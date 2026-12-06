@@ -1,0 +1,115 @@
+# SOTA methods and exact numbers for text-to-SQL ambiguity detection and ambiguity-aware parsing (2023 to Dec 2026)
+
+Scope note: this extends /home/yuan/research/intent/reports/Text to SQL ambiguity literature.md (earlier review). Numbers already in that review (AMBROSIA zero-shot LLMs, LogicalBeam, DTE, CLARITY DA/MA, TrustSQL, AmbiSQL v1 P/R/F1) are not repeated unless corrected. Verification tags: [READ] = number read in the fetched paper page/HTML in this session (via a summarising fetch tool, not raw PDF text); [SNIPPET] = from a search result summary only; [ABSTRACT] = abstract only. Tool limits: the fetch tool summarises pages, so a table transcribed here could still contain transcription slips; the Two Surfaces PDF could not be decoded (no pdftotext/pypdf here).
+
+## Q1. Which methods report binary ambiguous/clear detection, and what are the numbers per type?
+
+### Takeaway
+Almost nobody reports clean binary detection on AMBROSIA. The only explicit detection F1 found is PRECISE-LLM (a rule-based, no-LLM detector, AMBROSIA F1 0.657 held-out, Aug 2026, Zenodo preprint, not peer reviewed). IntentRL's and AIR's per-question metrics are interpretation-coverage metrics on both ambiguous and unambiguous subsets, from which a flag-rate can only be approximated. CLARITY reports DA ~99% but that is a different, easy, injected-ambiguity setting.
+
+### Cited Findings
+- PRECISE-LLM: deterministic, parameter-free detector with three formal rules (one per AMBROSIA ambiguity type) over the dependency tree and database schema, no API calls at detection time; generator is a local 7B model. Detection F1 0.675 (calibration split) and 0.657 (held-out); recall 0.731 overall, 0.844 and 0.918 on the two "structural" types (the page does not say which two; presumably scope and attachment, UNVERIFIED); precision and split sizes not reported on the page. Evaluation covers "all 1,149 ambiguous questions" (so the F1 appears to be computed on ambiguous questions; whether unambiguous questions are included, i.e. how false alarms are counted, is NOT stated). Full-coverage end-to-end 24.2% vs 0.4% for the same generator without enumeration vs 1.9% best prompted LLM; ablation coverage 0.463 formal rules vs 0.287 LLM-based detector vs 0.237 no detection. No code link on the page. [READ, page only] — [Zenodo 21938237](https://zenodo.org/records/21938237)
+- IntentRL (Qwen3-4B-Instruct-2507, DAPO RL, 5 epochs, lr 5e-7, 16 completions, 3:1 amb:unamb oversampling), AMBROSIA test = 131 ambiguous / 309 unambiguous (440). Ambiguous: recall 82.4, precision 77.5, full coverage 74.1. Unambiguous: recall 88.7, precision 74.7. [READ] — [IntentRL v4 HTML](https://arxiv.org/html/2511.10453v4). This confirms (earlier review had it UNVERIFIED) the 82.4/77.5/74.1 numbers.
+- IntentRL comparison rows, AMBROSIA ambiguous (recall / precision / full cov): IntentPrompt Qwen3-4B-Instruct 22.5/30.8/3.8; 235B Instruct 46.2/48.9/18.3; 235B Thinking 37.3/37.8/12.2; SFT (LoRA, 4B) 68.5/75.6/58.8; DisambigParse 59.7/26.3/30.5 (single cov 87.8). Unambiguous recall/precision: 235B Instruct 74.1/57.8; SFT 77.7/74.7. Ablation "w/o balancing": ambiguous recall 49.4, precision 85.0, full cov 9.2 (shows the over/under-flagging trade-off). Gemma3-4B IntentRL 78.8/72.8/69.5; Llama3.1-8B IntentRL 79.4/74.4/71.8. [READ] — [IntentRL v4](https://arxiv.org/html/2511.10453v4)
+- IntentRL out-of-domain on AmbiQT (trained on AMBROSIA only): recall 66.9, precision 58.2, full cov 49.1, single cov 84.7; DisambigParse 58.5/35.3/30.0 (single 88.0); IntentPrompt 235B Instruct 60.5/63.2/38.2. [READ] — [IntentRL v4](https://arxiv.org/html/2511.10453v4)
+- AIR (Adversarial Intent Resolution, Oct 2026; no training, multi-agent, Claude Sonnet 4.5 via Bedrock, Gemma 4 26B A4B, gpt-oss-20b; temperature 0). AMBROSIA test 440 (131 amb / 309 unamb), metrics over the whole test set (recall/precision/F1/One-Found/All-Found). Full-DB context: Prompt baseline Sonnet 4.5 R .697/P .592/F1 .610/OneF .797/AllF .590; IntentRL .854/.758/.786/.886/.823; AIR-Sonnet .818/.707/.729/.880/.758; AIR-Gemma .804/.584/.640/.876/.729; AIR-gpt-oss .759/.728/.718/.845/.673. Schema-only context: Prompt .610/.539/.548/.698/.520; IntentRL .691/.589/.618/.723/.664; AIR-Sonnet .757/.658/.679/.813/.701; AIR-Gemma .750/.518/.578/.820/.682; AIR-gpt-oss .648/.642/.626/.728/.568. Perfect-match accuracy: AIR 204 (46.4%) schema-only, 216 (49.1%) full; IntentRL 102 (23.2%) / 89 (20.2%). Outputs per query 1.76 (AIR) vs 5.00 (IntentRL); queries with extra outputs 33.0% vs 76.4%. [READ] — [AIR HTML](https://arxiv.org/html/2610.24248v1). Note: AIR is better only in the schema-only setting; with full DB, IntentRL wins every metric.
+- AIR on AmbiQT validation (1,911): full DB IntentRL R .695/P .590/F1 .594/AllF .525 vs AIR .650/.758/.686/.439; schema-only IntentRL .684/.549/.570/.527 vs AIR .642/.743/.675/.436. [READ] — [AIR HTML](https://arxiv.org/html/2610.24248v1). AIR LLM calls: no total reported; pipeline = 1 Anchor call + up to K=5 Adversary rounds + SQL generation per interpretation (up to 3 attempts) + 1 Synthesizer; median about 40 s end to end. [READ]
+- SpecBridge / "Text-to-SQL Models Make Choices Without Saying So" (Nov 2026): 204 hand-validated tests on BIRD-derived "open calculation choice" requests (e.g. COUNT rows vs COUNT DISTINCT), 4 LLMs (unnamed in abstract). Models return both readings for open requests in only 15-58% of tests. Detect-then-answer-each-reading raises the share of open requests with every interpretation by 29-63 points, with no reported precision loss on clear requests; also tested on AMBROSIA. Per-model detection numbers not read. [ABSTRACT] — [arXiv 2611.04318](https://arxiv.org/abs/2611.04318). Relevant to the "rows vs distinct" category.
+- CLARITY (DA/MA numbers; earlier review gave only Spider uni-facet column): AmbiSQL as detector, DA/MA %. Spider column: uni 99.6/57.8, multi-facet 100.0/20.4; AmbiSQL-CT 99.8/62.2 and 100.0/19.6. BIRD column: uni 98.9/50.1, multi 100.0/5.4; CT 99.3/57.7 and 100.0/7.0. Spider value: uni 98.0/22.0, multi 96.8/35.1; CT 100.0/21.8 and 100.0/40.8. BIRD value: uni 98.8/37.7, multi 98.0/26.0; CT 98.8/41.3 and 98.0/32.0. Detection evaluated only on single-turn ambiguity instances (no clear-question negatives reported, so DA is effectively recall); no unanswerable DA/MA; AmbiSQL is the only detection baseline; no fine-tuned model; five LLMs benchmarked for SQL (LLaMA-3.3, GPT-4o, GPT-4.1, GPT-5, Grok-3 Mini Fast). [READ, first 100k of 136k chars] — [CLARITY](https://arxiv.org/html/2604.22313)
+- Query Carefully (OncoMX-NAQ, 80 no-answer questions in 8 categories, llama3.3:70b with schema-aware prompt + No-Answer Rules + few-shot): best unanswerable-detection accuracy 0.8 overall (balanced prompting); missing-value 0.5; column ambiguity 0.3; structural categories "near perfect" (no figures). [READ] — [arXiv 2512.21345](https://arxiv.org/abs/2512.21345)
+- ABISS (arXiv 2607.23340, Findings of EACL 2027 per arXiv page): 8-category taxonomy of ambiguous and unanswerable questions; ABISS-BIRD 2,871 validated questions / 11 DBs, ABISS-Spider 2,984 / 11 DBs; ten models (nine open, 7B to 125B, plus Claude Haiku 5.5); four large open models recognise only 58% (BIRD) and 59% (Spider) of ambiguous items; models usually name the correct subcategory once they notice. Per-type numbers not read; code at github.com/giosullutrone/ABISS-Evaluating-Text-to-SQL-Systems-Through-Agent-Interaction (licence not checked). [SNIPPET for the 58/59%, ABSTRACT otherwise] — [arXiv 2607.23340](https://arxiv.org/abs/2607.23340)
+- Prior-review numbers still the only ones for other benchmarks: AMBROSIA binary side-result Llama3-70B 81.2% (amb) / 26.1% (unamb) ([AMBROSIA](https://arxiv.org/html/2406.19073)); DTE NoisySP AMB 83.2 / UNK 80.3 token accuracy ([DTE](https://ar5iv.labs.arxiv.org/html/2212.08902)); MMSQL macro-F1 GPT-4 Turbo 68.2, Llama3-8B 64.2 ([MMSQL](https://arxiv.org/html/2412.17867v4)); PRACTIQ 9-way 74.3-77.4% ([PRACTIQ](https://arxiv.org/html/2410.11076v1)). Not re-verified here.
+- Not found: any reported ambiguity-detection numbers on CoSQL/SParC ambiguity subsets from a 2025-26 method (only MMSQL, which refines CoSQL). No method reporting AUROC for ambiguous-vs-clear on AMBROSIA or AmbiQT was found.
+
+### Inferences
+- A fair detection comparison on AMBROSIA does not yet exist; the closest anchor points are PRECISE-LLM F1 0.657 (ambiguous-set recall-style, protocol unclear) and the Llama3-70B 81.2/26.1 split. A new method should report: flag-rate on the 131 ambiguous and 309 unambiguous test questions (the IntentRL/AIR split, 440 total), plus per-type (scope/attachment/vague) recall, so it can be compared to both.
+- AIR/IntentRL "precision" is over generated interpretations and cannot be converted to a detection precision without the per-question output counts (IntentRL: extra outputs on 76.4% of all test queries in full-DB mode [READ], which is a proxy for a high flag rate even on the 309 unambiguous questions).
+
+### Gaps
+- PRECISE-LLM PDF not read: exact negatives, precision, the per-type table and code release unknown. It is a preprint on Zenodo (peer review status unknown).
+- SpecBridge, ABISS per-type tables not read.
+- No numbers found for a fine-tuned small encoder on AMBROSIA/AmbiQT binary detection.
+
+## Q2. Interpretation coverage / recall of all valid readings: best systems
+
+### Takeaway
+On AMBROSIA the best number is IntentRL (4B) at 74.1 full coverage (recall 82.4, precision 77.5) on the 131 ambiguous test questions; on AmbiQT a recently claimed Shakespeare-SQL reaches 72.6 full coverage (abstract-level claim via mirror) vs 53.2 for Disambiguate-First. Different papers use different splits and "coverage" definitions, so numbers are not interchangeable.
+
+### Cited Findings
+- AMBROSIA protocol used by IntentRL/AIR: test = 131 ambiguous + 309 unambiguous (taken from the Saparina and Lapata data split; train 1,026 / 2,380) [READ] — [IntentRL v4](https://arxiv.org/html/2511.10453v4), [AIR](https://arxiv.org/html/2610.24248v1). The original AMBROSIA benchmark paper had no train/test split ([AMBROSIA](https://arxiv.org/html/2406.19073)), and its numbers (zero-shot Llama3-70B 30.7 R / 1.9 AllFound) are over the full ambiguous set, so they are not comparable with the 131-question test.
+- Disambiguate-First (DisambigParse) per IntentRL's re-run on the 131 test: ambiguous R 59.7 / P 26.3 / single cov 87.8 / full cov 30.5; AmbiQT R 58.5 / P 35.3 / single 88.0 / full 30.0 [READ] — [IntentRL v4](https://arxiv.org/html/2511.10453v4). These differ from the 84.4 single / 18.8 full AMBROSIA and 92.3 single / 53.2 full AmbiQT figures in the original paper ([DFPL](https://arxiv.org/html/2502.18448v2), from the earlier review), so there are two different DisambigParse protocols; cite both with the protocol.
+- Shakespeare-SQL (title not captured): abstract says 72.6% full coverage on AmbiQT with 300 training examples, 36.5% relative gain over DFPL (53.2%), 97% less training data, 73.0% on "Ambrosia+". Only an IEEE Xplore abstract mirror was seen; paper not opened. [SNIPPET] — [Georgia Tech mirror](https://scp.cc.gatech.edu/external-news/ieee-xplore-rag-or-not-rag-question-effective-text-sql-generation-under-ambiguity). That mirror's page title is "To RAG or Not to RAG, That Is the Question: Effective Text-to-SQL Generation Under Ambiguity" (IEEE Xplore), so the title/method attribution should be checked before citing; "Ambrosia+" is undefined.
+- AmbiQT validation set used by AIR/IntentRL: 1,911 (AIR) / 1,954 (IntentRL) examples (the two papers differ; DFPL filtered to 1.8K). AmbiQT results in Q1 above (AIR F1 .686 vs IntentRL .594 full-DB; All-Found IntentRL .525 vs AIR .439) [READ].
+- Autoformalization study (arXiv 2611.00340, cs.SE): raw model F1 53.35% on AMBROSIA and 60.85% on AmbiQT (leads the five SQL workflows); AutoCedar lowers F1 by 6.44-6.95 points and raises AMBROSIA tokens 2.2x; model not captured. [ABSTRACT] — [arXiv 2611.00340](https://arxiv.org/abs/2611.00340). Shows that elaborate structured workflows do not beat a raw model.
+- PlanPool (agentic, interactive; Claude-Opus-4.8 backbone and simulated user; no code link): ambiguity recall / EA / silent failure %: BIRD-Lite (171 tasks) 87.5 / 81.3 / 8.2; BIRD-Full (225) 84.6 / 67.1 / 8.4; Spider multi-ambiguity (297, built by extending PRACTIQ corruption operators) 94.3 / 76.1 / 4.0. Best baseline Plan-Prompt: 80.8 / 79.5 / 10.5; 78.8 / 69.8 / 11.1; 93.2 / 75.4 / 4.7. Naive ReAct: 73.9 / 74.3 / 17.0; 68.6 / 67.1 / 19.1; 87.4 / 73.4 / 7.1. Avg asks 4.2 / 3.6 / 2.5. Cost per query $0.32 / $0.30 / $0.07. [READ] — [PlanPool HTML](https://arxiv.org/html/2610.02739v1). Different protocol (interactive, user simulator), so not comparable to AMBROSIA coverage.
+- PRECISE-LLM full-coverage 24.2% (AMBROSIA, 1,149 questions, 7B generator) [READ] — [Zenodo](https://zenodo.org/records/21938237); different split and definition from IntentRL's 74.1, so not directly comparable.
+- Two Surfaces of Ambiguity (VLDB AIDB 2026; code Apache-2.0): AMBROSIA uses 1,149 ambiguous of 3,819 examples; BIRD-Interact lite-300 a-Interact normalised reward, ReAct baseline / Si-1 / Si-1 ∪ Mcs-1: GLM-4.5-Air 13.0 / 20.4 / 20.2; MiniMax-M2.5 18.2 / 24.6 / 25.2; Qwen3.5-122B 24.3 / 26.4 / 27.1. README calls these "sanity-check" numbers; detectors: Si-1 (one introspection call), Si-10, Mcs-1 (one call, up to 10 readings), Mcs-10 (10 SQL samples + AST clustering); Mcs-10 detection takes about 8-12 h on lite-300. [READ README] — [GitHub](https://github.com/BHT-Math/text2sql-ambiguity-detection)
+
+### Inferences
+- The three AMBROSIA protocols in circulation (original full set, IntentRL's 131/309 test, PRECISE-LLM's 1,149) must be stated by any new paper; the 131/309 test is the only one with trained-baseline numbers (IntentRL, SFT, AIR).
+
+### Gaps
+- Shakespeare-SQL full text, its AMBROSIA protocol and venue not verified.
+- Two Surfaces AMBROSIA numbers: PDF text not decodable here (file saved at /home/yuan/.claude/projects/-home-yuan-research-intent/13777482-6f54-49d8-a559-0ee1dc5312f3/tool-results/webfetch-1796493544832-7jxx1o.pdf; try pdftotext or a Python PDF library elsewhere).
+- AIR's AmbiQT baseline "IntentRL" figures differ from IntentRL's own paper (AIR: R .695 / P .590 vs IntentRL paper 66.9 / 58.2) because AIR uses a different split and different checkpoint context; unresolved.
+
+## Q3. Standard baselines
+
+### Takeaway
+Standard baselines are: prompted LLMs (Qwen3 4B/235B Instruct/Thinking; Sonnet 4.5; Llama3-70B; GPT-4o), DisambigParse, SFT of a 4B model, IntentRL; for uncertainty, self-consistency / AST or execution clustering (Two Surfaces) and token-level confidence; for small trained classifiers, BERT/RoBERTa (DTE, TriageSQL). Few papers compare to an encoder classifier.
+
+### Cited Findings
+- Prompted LLM baselines in IntentRL: Qwen3 4B Instruct/Thinking and 235B-A22B Instruct/Thinking with an "IntentPrompt" instruction; 235B Instruct is the strongest prompted result (AMBROSIA ambiguous R 46.2, full cov 18.3; but unambiguous recall 74.1/prec 57.8 and AmbiQT full cov 38.2) [READ] — [IntentRL v4](https://arxiv.org/html/2511.10453v4). AIR uses Sonnet 4.5 prompt baseline: AMBROSIA full-DB F1 .610, schema-only .548 [READ].
+- Fine-tuned small baseline: Qwen3-4B-Instruct LoRA SFT, 5 epochs, lr 2e-5, no gold CoT: AMBROSIA full cov 58.8 [READ] — [IntentRL v4](https://arxiv.org/html/2511.10453v4).
+- Uncertainty / disagreement: Two Surfaces compares self-introspection (Si-1, Si-10) with SQL sampling + AST clustering (Mcs-1, Mcs-10); both beat ReAct on all three models; union is best on 2 of 3 [READ README]. Execution disagreement is the detection trigger in AIR (competing readings must return different results) and EIG ([EIG](https://arxiv.org/html/2507.06467), prior review). Semantic-entropy-style baselines on ambiguity: [Clarify When Necessary](https://arxiv.org/html/2311.09469), AUROC 0.628 vs 0.625 (prior review).
+- Semantic validation as a detection-adjacent task (not ambiguity): HeroSQL (arXiv 2512.22744) trains a small MLP over question and SQL embeddings (Qwen3-Embedding-0.6B / embeddinggemma-300m) plus AST graph (NMPNN), with Qwen3-0.6B and Gemma-3-270m backbones; AUPRC/AUROC for "is this SQL correct for this question" on BIRD, Spider, EHRSQL, Spider 2.0. Qwen3-0.6B HeroSQL BIRD 67.39/61.51, Spider 51.92/67.32, EHRSQL 89.07/69.53, Spider 2.0 92.59/64.32; Prompt baseline BIRD 60.85/57.25; Gemma HeroSQL BIRD 67.10/63.48. [READ] — [HeroSQL](https://arxiv.org/html/2512.22744). A web summary claimed HeroSQL evaluates on AMBROSIA; the paper text I read lists BIRD/Spider/EHRSQL/Spider 2.0 only (contradiction, the part read is first 100k of 177k chars). This is a correctness validator, not an ambiguity detector, but shows small encoders around 0.6B/0.3B at AUROC about 60-70, i.e. weak.
+- Encoder classifier baselines for question intent: DTE (BERT-large), TriageSQL (RoBERTa ~60% F1), MMSQL (fine-tuned Llama3-8B 64.2 macro-F1) from the prior review.
+- Schema-linking-based detector: Bridge's offline Column Ambiguity Graph (see Q4) is the only schema-side ambiguity detector found; no schema-linking-score-margin baseline was found.
+- Conformal / abstention baselines are generator-based (RTS, TrustSQL; see prior review); two 2026 conformal/confidence papers (arXiv 2609.25938, 2610.17256) were not opened.
+
+### Inferences
+- A defensible baseline set for a no-LLM-at-query-time method: (a) prompted Qwen3-4B/235B and Sonnet-class with the same question + schema, (b) IntentRL-4B, (c) SFT-4B on the same training split, (d) a BERT/RoBERTa cross-encoder on question+schema, (e) a "same offline information" LLM baseline, (f) execution/AST disagreement (expensive).
+
+### Gaps
+- No paper reports AUROC of self-consistency or logit entropy for ambiguous-vs-clear on AMBROSIA/AmbiQT.
+
+## Q4. Offline per-database ambiguity precomputation, or detection without an LLM at query time
+
+### Takeaway
+Two relevant 2026 items: Bridge (precomputes a Column Ambiguity Graph and value index offline, but still uses LLMs in the offline step and for the online detection/clarification question) and PRECISE-LLM (rule-based, no LLM in detection, but per-question dependency parsing, no per-DB inventory). Neither is a per-database exclusive-group inventory used with a small encoder.
+
+### Cited Findings
+- Bridge (arXiv 2611.17770; BIRD-dev, no evidence, PVLDB artifact repo https://github.com/slyipae1/BRIDGE.git): offline Column Ambiguity Graph built from three candidate signals (enriched-name embedding similarity top-k 10, threshold 0.55; surface-name Jaccard >=0.30 / trigram Dice >=0.60 / edit sim >=0.70 / name-embedding cos >=0.60; value-domain overlap coefficient >=0.50 on textual columns), then LLM verification per candidate pair (AddEdge or Reject); 6,276 verified pairs with multi-view proposal vs 42,387 all-pairs; 2,272 accepted. Plus offline value similarity index (LSH). Online: graph lookup and value retrieval are rule-based; LLM does detection and clarification question. Results EX_col (BIRD-dev, final turn): CLEAR 52.87; AtomSQL 55.67; AmbiSQL 63.49 (20.27K tokens/case); Sphinteract T4 65.78 (cost-matched), T10 69.82; Bridge T4 77.38 (9.78K tokens), T1 70.66 (5.01K). Models: offline qwen3.7-plus, online Qwen3.5-27B, embeddings Qwen3-Embedding-0.6B, seed parser Qwen3-Coder-30B-A3B. Total offline cost not reported. [READ first 100k of 116k chars] — [Bridge](https://arxiv.org/html/2611.17770). The metric is end-to-end execution accuracy under interaction, not detection accuracy.
+- PRECISE-LLM: see Q1 (no API calls in detection; rules over dependency tree + schema). [READ page] — [Zenodo](https://zenodo.org/records/21938237)
+- EGRefine (arXiv 2605.00628): offline schema refinement with deterministic propagation (no LLM in propagation), targets schema ambiguity for execution accuracy, not clarification. [SNIPPET] — [EGRefine](https://arxiv.org/html/2605.00628)
+- A GitHub project "ambiguity-aware-text2sql" (vishalmurugan1986) claims 96.2% precision and silent-wrong-guess 100% to 0%; the repo URL returned 404 when fetched and is unvetted. [SNIPPET, treat as unreliable]
+- Search for a paper combining per-database offline ambiguity inventory with a no-LLM query-time detector found none (search-limited).
+
+### Inferences
+- Bridge is the closest published "offline ambiguity inventory" and should be cited as prior art for per-DB precomputation (column pairs only; no operation/extent/scope categories; LLM at both stages). PRECISE-LLM is the closest published "no LLM at detection" baseline on AMBROSIA.
+
+### Gaps
+- Bridge ambiguity-pair quality (precision/recall of the graph against gold) not seen in the part read; PRECISE-LLM details unread.
+
+## Q5. Released checkpoints or code for baselines with modest compute
+
+### Takeaway
+IntentRL-4B weights are public (MIT) and are the best runnable baseline; AMBROSIA data is password-gated; Two Surfaces and Bridge release code; AIR needs API-class LLMs or local 20-26B models.
+
+### Cited Findings
+- IntentRL-4B checkpoint: https://huggingface.co/irisaparina/IntentRL-Ambig-Text2SQL-4B (MIT, per prior review). Outputs several interpretation-answer pairs in one pass (about 5 SQL per query in AIR's runs [READ]). A 4B model fits a single consumer GPU.
+- Two Surfaces: https://github.com/BHT-Math/text2sql-ambiguity-detection, Apache-2.0, needs a vLLM-served 100B-class model for the headline numbers; smoke run uses `--num-samples 5`; AMBROSIA from `saparina/AMBROSIA` on GitHub via `AMBROSIA_DIR`. [READ]
+- Bridge code: https://github.com/slyipae1/BRIDGE.git. [READ as listed in paper; repo not opened]
+- ABISS code: https://github.com/giosullutrone/ABISS-Evaluating-Text-to-SQL-Systems-Through-Agent-Interaction (licence unchecked). [READ as listed]
+- Not released / not found: PRECISE-LLM code (no link), PlanPool (no repo), AIR (no repo link seen), CLARITY data (not stated), DisambigParse checkpoints (not checked here).
+
+### Gaps
+- Licences and availability of AMBROSIA/AmbiQT splits used by IntentRL (the 131/309 split) not checked; the prior review noted AMBROSIA's site is password protected.
+
+## Evaluation protocol checklist for a fair comparison (derived)
+- AMBROSIA: use the 440-question test (131 amb / 309 unamb), report per-type (scope 501 / attachment 362 / vague 414 of the full set, from the prior review) and a flag-rate on both subsets.
+- AmbiQT: report which validation subset (1,911 vs 1,954 vs 1.8K), per type (column / table / join / precomputed aggregate).
+- Always state context (schema-only vs full DB), LLM calls per query, model size, and whether numbers are re-run or copied.
+
+## Source index
+arXiv 2511.10453 (IntentRL v4); 2610.24248 (AIR); 2611.17770 (Bridge); 2610.02739 (PlanPool); 2604.22313 (CLARITY); 2512.21345 (Query Carefully); 2512.22744 (HeroSQL); 2607.23340 (ABISS); 2611.04318 (SpecBridge); 2611.00340 (autoformalization); 2605.00628 (EGRefine); Zenodo 21938237 (PRECISE-LLM); VLDB AIDB 2026 aidb26_10.pdf and GitHub BHT-Math/text2sql-ambiguity-detection (Two Surfaces).

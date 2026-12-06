@@ -1,0 +1,51 @@
+id,database,candidate site,real ambiguity site? (y/n),if n: no natural wording / implausible reading / same result,note
+1,amb__attachment_1tab_val_technology_careers,wording: two named values in roles | competing: the same one has rows with both named values / rows with either named value,n,same result,one row cannot hold both values; 'both' is empty
+2,amb__attachment_1tab_val_technology_careers,wording: Entry and Senior roles that are Software Developer career | items: roles.grade | competing: career condition applies only to Senior / applies to both grades,y,,
+3,amb__attachment_2tab_val_animal_study_careers,"wording: applicant | items: applications.applicantid, marine_biologists.id, zoologists.id | competing: biologist as applicant / zoologist as applicant",y,,
+4,amb__attachment_2tab_val_animal_study_careers,wording: size | items: companies.size | competing: employee count / other size notion,n,implausible reading,
+5,amb__attachment_2tab_val_animal_study_careers,wording: cut-off on applications.applicationdate | competing: applications.applicationdate beyond a fixed threshold / the top or latest few by applications.applicationdate,y,,
+6,amb__attachment_2tab_val_animal_study_careers,wording: two named values in marine_biologists | competing: the same one has rows with both named values / rows with either named value,n,same result,
+7,amb__attachment_2tab_val_animal_study_careers,"wording: condition on ""name"" over several tables | competing: the condition applies to the last-mentioned table only / the condition applies to every mentioned table",y,,
+8,amb__attachment_2tab_val_animal_study_careers,wording: two named values in jobs | competing: the same one has rows with both named values / rows with either named value,n,same result,
+9,amb__attachment_2tab_val_animal_study_careers,"wording: specialization / field | items: marine_biologists.specialization, zoologists.specialization | competing: marine biologist specialization / zoologist specialization",y,,
+10,amb__attachment_2tab_val_animal_study_careers,"wording: name | items: marine_biologists.name, zoologists.name, companies.companyname, skills.skillname | competing: person name / company name / skill name",n,no natural wording,
+11,amb__attachment_2tab_val_animal_study_careers,"wording: name | items: marine_biologists.name, zoologists.name, skills.skillname, companies.companyname | competing: biologist name / zoologist name / skill name / company name",n,no natural wording,
+12,amb__attachment_2tab_val_animal_study_careers,"wording: size / level | items: companies.size, skills.level, skills.proficiencyscore | competing: company size / skill level label / proficiency score",y,,real between skills.level and skills.proficiencyscore; companies.size does not belong
+13,amb__attachment_2tab_val_animal_study_careers,wording: best group in marine_biologists | competing: the group with the largest total or average over its rows / the group of the single row with the largest value,y,,
+14,amb__attachment_2tab_val_animal_study_careers,wording: two named values in companies | competing: the same one has rows with both named values / rows with either named value,n,same result,
+15,amb__scope_health_reporters_topics,"wording: several named health_reporters or topics, through health_reporters_topics | competing: related to all of the named ones / related to at least one of the named ones",y,,
+16,amb__scope_health_reporters_topics,"wording: name | items: health_reporters.name, sources.name, topics.name | competing: name of the reporter / name of the source / name of the topic",n,no natural wording,
+17,amb__scope_health_reporters_topics,wording: articles - health_reporters | competing: count or average over the rows of articles / over distinct health_reporters,y,,weak: reads more like a counting mistake than two readings
+18,amb__scope_health_reporters_topics,wording: date / when published | items: articles.publishdate | competing: full timestamp / date part only,n,implausible reading,
+19,amb__scope_loan_applications_requirements,wording: amount / loan size | items: loan_applications.amountmoney | competing: amount per application / total amount per customer or requirement,y,,
+20,amb__scope_loan_applications_requirements,wording: conditions joined by and with or | competing: A and (B or C) / (A and B) or C,y,,
+21,amb__scope_loan_applications_requirements,wording: cut-off on loan_applications.amountmoney | competing: loan_applications.amountmoney beyond a fixed threshold / the top or latest few by loan_applications.amountmoney,y,,
+22,amb__scope_loan_applications_requirements,"wording: the requirements every application has / requirements common to all applications | items: loan_applications, requirements, loan_applications_requirements | competing: for each application, its own requirements / only the requirements shared by all applications",y,,
+23,amb__scope_loan_applications_requirements,wording: manager / position | items: employee_details.position | competing: exactly 'Manager' / any position containing Manager such as Assistant Manager,y,,
+24,amb__scope_loan_applications_requirements,"wording: people / applicants / customers | items: applicant_details, loan_applications, employee_details | competing: rows of applicant_details / distinct customers in loan_applications / employees",y,,
+25,amb__vague_2cols_budget,wording: two named values in films | competing: the same one has rows with both named values / rows with either named value,n,same result,
+26,amb__vague_2cols_budget,"wording: pay / earnings / how much made | items: roles.salary, producers.networth | competing: actor salary per role / producer net worth",n,implausible reading,
+27,amb__vague_2cols_budget,"wording: award / title | items: awards.awardtitle, films.title | competing: award title / film title",n,no natural wording,
+28,amb__vague_2cols_budget,wording: kinds of actors by birthdate | competing: a condition after 'A and B' applies to the last-named kind only / the condition applies to both named kinds,n,no natural wording,
+29,amb__vague_2cols_budget,wording: cut-off on the number of films per producers | competing: more than a fixed number / the top few by number,y,,
+30,amb__vague_2cols_budget,"wording: ""name"" in several tables | competing: directors.name / producers.name",y,,real as 'who made the film': director or producer
+31,amb__vague_2cols_budget,"wording: salary / pay / cost of actors | items: roles.salary, films.production_cost | competing: actor salary from roles / film production cost",n,implausible reading,
+32,amb__vague_2cols_budget,"wording: award, award details, award information, award record | competing: awards.awardtitle / awards.yearofaward",n,implausible reading,
+33,amb__vague_2cols_budget,wording: kinds of films by genre | competing: a condition after 'A and B' applies to the last-named kind only / the condition applies to both named kinds,y,,
+34,amb__vague_2cols_budget,wording: cut-off on the number of roles per films | competing: more than a fixed number / the top few by number,y,,
+35,amb__vague_2cols_release_date,"wording: role / position in a movie | items: moviecast.role, moviecrew.position_held | competing: character role of a cast member / crew position",y,,
+36,amb__vague_2cols_release_date,"wording: release date, release information, release timing, when it came out | competing: movies.release_year / movies.streaming_release_date / movies.theatrical_release_date",y,,
+37,amb__vague_2cols_release_date,wording: movies - directors | competing: count or average over the rows of movies / over distinct directors,y,,
+38,amb__vague_2cols_release_date,"wording: the crew members every movie has | items: movies, filmcrew, moviecrew | competing: each movie with its own crew / only crew members common to all movies",n,same result,filmcrew is empty
+39,amb__vague_2cols_release_date,wording: cut-off on the number of moviecast per actors | competing: more than a fixed number / the top few by number,y,,
+40,amb__vague_2cols_release_date,"wording: ""birth date"" in several tables | competing: directors.birth_date / filmcrew.birth_date",n,same result,"filmcrew is empty, one side returns nothing"
+41,amb__vague_2cols_release_date,"wording: ""name"" in several tables | competing: actors.last_name / directors.name / filmcrew.full_name",n,no natural wording,
+42,amb__vague_2cols_release_date,wording: moviecrew - movies | competing: count or average over the rows of moviecrew / over distinct movies,n,same result,moviecrew is empty
+43,amb__vague_2cols_release_date,"wording: people / crew / who worked on | items: actors, directors, filmcrew | competing: actors only / directors only / filmcrew only / all of them",y,,
+44,amb__vague_2cols_release_date,"wording: the actors every movie has / actors common to all movies | items: movies, actors, moviecast | competing: each movie with its own actors / only actors in all movies",y,,
+45,amb__vague_2cols_release_date,wording: moviecast - actors | competing: count or average over the rows of moviecast / over distinct actors,y,,
+46,amb__vague_2cols_release_date,"wording: every actors or movies, through moviecast | competing: each one separately with its own: every actors with its movies, or every movies with its actors / only what all of them have in common: the movies common to all actors, or the actors common to all movies",y,,
+47,amb__vague_2cols_release_date,wording: moviecrew - filmcrew | competing: count or average over the rows of moviecrew / over distinct filmcrew,n,same result,moviecrew is empty
+48,amb__vague_2cols_release_date,wording: crew of types A and B that ... | items: filmcrew.member_type | competing: condition applies to only one member type / condition applies to both types,n,same result,filmcrew is empty
+49,amb__vague_2cols_release_date,"wording: birth date / born / age | items: actors.date_of_birth, directors.birth_date, filmcrew.birth_date | competing: birth dates of actors / birth dates of directors / birth dates of film crew members",y,,
+50,amb__vague_2cols_release_date,wording: editors and composers that worked on ... | items: filmcrew.member_type | competing: condition applies only to the second kind / condition applies to both kinds,n,same result,filmcrew is empty

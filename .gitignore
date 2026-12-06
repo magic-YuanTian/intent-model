@@ -1,0 +1,9 @@
+# caches, downloaded data sets (AMBROSIA must not be re-uploaded), checkpoints and large training files stay local
+.cache/
+data/
+train_data/
+checkpoints/*.pt
+*.pt
+*.pkl
+__pycache__/
+.claude/scheduled_tasks.lock

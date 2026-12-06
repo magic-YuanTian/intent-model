@@ -1,0 +1,126 @@
+"""Online ambiguity detection with ONE model (joint.py).  No LLM, no embedding API.
+
+Offline, per database (build_db.py, triggers.py):
+    element groups   several columns or tables under one everyday word, with a strength in [0, 1]
+    triggers         places where the same elements combine in two ways, or a gradable cut-off is unstated
+Online, per question:
+    the one encoder scores (question, schema item) -> roles, and (question, group or trigger) -> none / named / open
+    a group makes the question ambiguous iff it is strong (>= 0.5) and left open (>= 0.5)   [unified.decide]
+    a trigger makes it ambiguous iff the model reads it as open (P(open) >= 0.5)
+
+    from detector import Detector
+    d = Detector("world_1"); d.detect(["What is the population of Singapore?"])
+"""
+from __future__ import annotations
+
+import json
+import os
+
+import numpy as np
+
+import amb_score as A
+import evidence as EV
+import group_rel as GR
+import joint as J
+import triggers as TR
+import trigger_data as TD
+import unified as U
+from base_intents import load_database
+from canon import column_classes
+from vector_index import CACHE
+
+SEED = int(os.environ.get("JOINT_SEED", "10"))
+
+
+def READ(items, seed):
+    """The read head of the one model; env READER_TAG swaps in a standalone reader (group_read.py) for quick data checks."""
+    if os.environ.get("READER_TAG"):
+        os.environ["READ_TAG"] = os.environ["READER_TAG"]
+        import group_read as RD
+        return RD.score_pairs(items, seed)
+    return J.read_pairs(items, seed)
+
+
+class Detector:
+    def __init__(self, name: str, seed: int = SEED):
+        import verify3 as V3
+        import xenc
+        self.name, self.seed = name, seed
+        self.db = load_database(name)
+        self.cls = column_classes(self.db)
+        self.atoms = [tuple(a) for a in xenc.Schema(name).atoms]
+        v1p = CACHE / f"groups_verify_{name}.json"
+        v1 = json.load(open(v1p)) if v1p.exists() else {}
+        self.groups = []
+        built = (CACHE / f"groups_verify3_{name}.json").exists()     # element groups need the offline construction
+        for g in (V3.judged(name) if built else []):
+            cm = [self.cls.get(m, m) for m in g["members"]]             # FK-merged columns -> their class
+            if len(set(cm)) < len(cm):
+                continue
+            s = (v1.get(GR.key(g["members"]), {}).get("strength", 0.5) + g["rel"]["duplicates"] + g["rel"]["alternatives"]) / 2
+            self.groups.append(dict(members=g["members"], kind=g["kind"], phrases=g.get("phrases", []), text=GR.group_text(g),
+                                    raw=s, per=[U.member_atoms([m], self.atoms) for m in cm]))
+        top = sorted((g["raw"] for g in self.groups), reverse=True)[:3]
+        self.top = max(float(np.mean(top)), 0.05) if top else 1.0
+        self.triggers = [dict(t, text=TD.text(t)) for t in TR.triggers(self.db)]
+        mode = os.environ.get("SITE_VERIFY", "0")                       # probe test (group_probes.py): 1 drops groups whose members give
+        if mode in ("1", "2"):                                          # the same result here, 2 also those with an empty member
+            import sqlite3                                              # (off by default: the feature caches were built without it)
+            import group_probes as GP
+            con = sqlite3.connect(f"file:{self.db.path}?mode=ro", uri=True)
+            con.text_factory = lambda b: b.decode("utf-8", "replace")
+            bad = ("same",) if mode == "1" else ("same", "different, one empty")
+            ok = lambda g: GP.verify(con, self.db, g)[0] not in bad
+            self.groups = [g for g in self.groups if ok(dict(source="llm word group", kind=g["kind"], slot="any", name="", members=g["members"], readings=g["members"]))]
+            self.triggers = [t for t in self.triggers if ok(dict(source="schema rule", kind=t["kind"], slot=t["slot"], name=t["name"], members=t["elements"],
+                                                                 readings=t["readings"], path=t.get("path")))]
+            con.close()
+
+    def features(self, questions: list[str]) -> list[dict]:
+        """Per question: every group with its evidence and model outputs, every trigger with P(open)."""
+        X = J.role_scores(self.name, questions, self.seed) if self.groups else None   # roles are only needed for groups
+        texts = [g["text"] for g in self.groups] + [t["text"] for t in self.triggers]
+        P = np.asarray(READ([(q, t) for q in questions for t in texts], self.seed)).reshape(len(questions), len(texts), 3) \
+            if texts else np.zeros((len(questions), 0, 3))
+        out = []
+        for qi, q in enumerate(questions):
+            gs = []
+            for gi, g in enumerate(self.groups):
+                name = A.mention(q, g["members"])
+                val = EV.value_evidence(q, g["members"], self.db) if g["kind"] == "columns" else np.zeros(len(g["members"]))
+                gs.append(dict(members=g["members"], e=np.maximum(name, val).tolist(), s1=g["raw"], s3=g["raw"],
+                               xm=[float(X[qi][i].max()) if i else -20.0 for i in g["per"]],
+                               po=float(P[qi, gi, 2]), pr=1 - float(P[qi, gi, 0])))
+            ts = [dict(kind=t["kind"], slot=t["slot"], name=t["name"], readings=t["readings"],
+                       open=float(P[qi, len(self.groups) + ti, 2]) if TR.cue_present(t, q) else 0.0)   # no cue, no ambiguity
+                  for ti, t in enumerate(self.triggers)]
+            out.append(dict(db=self.name, q=q, groups=gs, top=self.top, triggers=ts))
+        return out
+
+    def detect(self, questions: list[str]) -> list[list[dict]]:
+        """Per question: the ambiguities found, each with its kind and exclusive readings (empty = clear)."""
+        return [findings(f) for f in self.features(questions)]
+
+
+def findings(f: dict) -> list[dict]:
+    """The ambiguities found in one question's features, best first (empty = clear)."""
+    found = [dict(kind="E", slot="any", readings=d["members"], score=min(d["open"], d["strength"])) for d in U.decide(f)]
+    found += [dict(kind=t["kind"], slot=t["slot"], name=t["name"], readings=t["readings"], score=t["open"])
+              for t in f["triggers"] if t["open"] >= 0.5]
+    return sorted(found, key=lambda x: -x["score"])
+
+
+def score(f: dict, use_triggers: bool = True) -> float:
+    """One number per question: the best group (min(open, strength)) or trigger (P(open))."""
+    import curve as C
+    s = C.our_score(f)
+    return max([s] + [t["open"] for t in f["triggers"]]) if use_triggers else s
+
+
+if __name__ == "__main__":
+    import sys
+    d = Detector(sys.argv[1])
+    for q, r in zip(sys.argv[2:], d.detect(sys.argv[2:])):
+        print(q)
+        for x in r[:4]:
+            print(f"   {x['score']:.2f} {x['kind']} {x.get('name', '')} {x['readings']}")

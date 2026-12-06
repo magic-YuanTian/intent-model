@@ -1,0 +1,400 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+% Local draft only. \pending marks a number that waits for the final model.
+\newcommand{\pending}[1]{\textcolor{red}{[#1]}}
+\newcommand{\todo}[1]{\textcolor{blue}{[TODO: #1]}}
+\input{numbers}
+
+\title{Detecting and Explaining Ambiguous Questions in Text-to-SQL\\ without an LLM at Query Time}
+\author{Anonymous authors}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A question to a database is ambiguous when its wording admits several readings that return different results.
+A text-to-SQL system that answers one reading silently can return a wrong result that looks correct.
+Existing detectors predominantly prompt a large language model (LLM) for every question, which adds cost and latency to each query.
+We observe that most ambiguity depends on the database.
+A question can only be ambiguous at a place where the database offers several exclusive readings.
+We therefore list these places, which we call ambiguity sites, once per database and offline.
+An LLM proposes groups of columns or tables that one everyday word can mean, and schema rules list structures that admit two computations or an unstated cut-off.
+At query time one small encoder (DeBERTa-v3-base, 184M parameters) reads the question against each site, and a fixed rule decides.
+The output names the kind of ambiguity and its readings.
+On the AMBROSIA test set the detector reaches \resAttTestF{} F1 on attachment ambiguity and \resScopeTestF{} F1 on scope ambiguity.
+On \resGenTwoN{} questions over 35 unseen databases it reaches \resGenTwoF{} F1, compared with \resGenTwoLLMF{} for a zero-shot LLM baseline (Claude Sonnet) that sees the same schema.
+On ambiguous questions written by an independent annotator, \resFreshCov{}\% fall on a site that the offline stage listed, and the detector finds \resFreshDet{}\% of them.
+\end{abstract}
+
+\section{Introduction}
+
+Consider a database of flights with one table of airports and two foreign keys from each flight to its source and destination airport.
+A user asks ``How many flights does the Aberdeen airport have?''.
+The question can count departures, arrivals, or both.
+A text-to-SQL system returns one number, and the user cannot see which reading produced it.
+The same database makes ``Which airlines fly to both Aberdeen and Abilene?'' clear, because the wording selects one reading.
+
+Ambiguous questions are common in practice and current systems handle them poorly.
+On AMBROSIA, the authors report that even the most advanced LLMs struggle to identify and interpret ambiguous questions~\citep{saparina2024ambrosia}.
+CLARITY reports that systems often detect ambiguity but struggle to localise its source in the schema~\citep{sarwar2026clarity}.
+
+Most existing detectors prompt an LLM with the question and the schema and ask whether the question is ambiguous.
+This has three limitations.
+First, every question pays for a call to a large model, including the clear questions, which are the majority.
+Second, the decision is hard to audit, because the model answers yes or no without reference to a fixed list of what can be ambiguous in this database.
+Third, the answer can change between calls and between model versions.
+
+We start from one observation.
+An ambiguity has two parts.
+The first part is a place in the database that offers several exclusive readings, for example two columns that the word ``date'' can mean, or a many-to-many relation that ``every'' can scope over in two ways.
+The second part is wording that leaves the choice open.
+The first part depends only on the database, so it can be listed once and offline.
+The second part depends on the question, and deciding it is a reading task that a small model can learn.
+
+Our method follows this split.
+Offline, for each database, we list the \emph{ambiguity sites}.
+An LLM proposes word groups, which are sets of columns or tables that one everyday word can stand for.
+Schema rules add structural sites, such as two join paths between the same tables, a one-to-many join that can be counted over rows or over distinct entities, and an ordered column that a word like ``recent'' can cut at different points.
+Each site carries its exclusive readings.
+Online, one encoder reads the question against every site of the database and classifies the pair as \emph{none}, \emph{named} or \emph{open}.
+A fixed rule flags the question when a site is read as open.
+The flagged site gives the explanation, because it names the kind of ambiguity and the competing readings.
+No LLM is called at query time.
+
+We organise the sites by a small taxonomy with three kinds.
+Element ambiguity leaves open which schema element is meant.
+Operation ambiguity leaves open how the same elements are combined.
+Extent ambiguity leaves open where a condition draws its line.
+The kinds combine with the part of the query they affect, so new cases are written as combinations and not as new types.
+
+We evaluate on AmbiQT and AMBROSIA, on two test sets of questions written for unseen databases, and on ambiguous questions that an independent annotator wrote without seeing our sites.
+\todo{three sentences of findings in words once the final numbers are in: (1) comparison with the LLM baseline per kind, (2) coverage of the offline stage on independent questions, (3) where the method is weaker (scope recall, element ambiguity on AmbiQT).}
+
+Our contributions are as follows.
+\begin{itemize}
+\item We formulate ambiguity detection for text-to-SQL as reading a question against ambiguity sites that are listed offline for each database.
+\item We give an offline procedure that lists the sites of any database from an LLM pass over the schema and from schema rules, and a recipe to train one encoder that reads questions against sites.
+\item We measure the coverage of the offline stage with questions from an independent annotator, in addition to detection accuracy on public benchmarks.
+\end{itemize}
+
+\section{Problem and Taxonomy}
+\label{sec:problem}
+
+\paragraph{Task.}
+The input is a database $D$ with its schema and content, and a natural-language question $q$.
+The output is a set of ambiguities.
+Each ambiguity names a kind and two or more readings.
+The question is ambiguous when the set is not empty.
+
+\paragraph{Definition.}
+A question is ambiguous over $D$ when its wording leaves one choice open and $D$ offers two or more mutually exclusive readings for that choice that return different results.
+We do not treat as ambiguous the choices that a convention settles, such as inclusive bounds, partial string match and output order.
+We also exclude unanswerable questions and questions that need outside knowledge.
+
+\paragraph{Three kinds.}
+Table~\ref{tab:taxonomy} lists the three kinds.
+In element ambiguity the readings differ in which column, table, join path or value is meant.
+In operation ambiguity the readings use the same elements and differ in how they are combined.
+In extent ambiguity the readings differ in a threshold, a range or a count.
+Each kind applies to a part of the query, which is the selected output, a filter, a grouping, an ordering, an aggregate or a join.
+For example, ``the flight's airport'' is element ambiguity on a join, and ``how many customers ordered'' is operation ambiguity on an aggregate.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{p{1.6cm}p{4.2cm}p{4.2cm}p{4.2cm}}
+\toprule
+Kind & Readings differ in & Site in the database & Example \\
+\midrule
+Element & which column, table, join path or value is meant & several elements that one expression can name & ``departure time'' with a scheduled and an actual time \\
+Operation & how the same elements are combined & a relation that admits two computations & ``instruments every technician uses'' over a many-to-many relation \\
+Extent & where a condition draws its line & an ordered column with no stated cut-off & ``recent orders'' over an order date \\
+\bottomrule
+\end{tabular}
+\caption{The three kinds of ambiguity. Each kind combines with the part of the query that it affects.}
+\label{tab:taxonomy}
+\end{table}
+
+\section{Method}
+\label{sec:method}
+
+Figure~\ref{fig:workflow} shows the method.
+It has an offline part that runs once per database, an online part that runs per question, and a training part that runs once.
+Offline, the word groups and the structural sites of the database are listed, and together they are the ambiguity sites.
+Online, the encoder reads the question against each site, and the rule decides.
+Training produces the one encoder from written and real questions.
+
+\begin{figure}[t]
+\centering
+\fbox{\parbox{0.9\linewidth}{\centering\vspace{2cm}\todo{workflow figure: Offline (Database $\rightarrow$ Ambiguity sites), Online (Question $\rightarrow$ Read each site $\rightarrow$ Rule $\rightarrow$ Ambiguous?), Training (Questions $\rightarrow$ One encoder)}\vspace{2cm}}}
+\caption{Overview. Offline, word groups and structural sites are listed for each database. Online, one encoder reads the question against each site and a fixed rule decides.}
+\label{fig:workflow}
+\end{figure}
+
+\subsection{Ambiguity sites}
+\label{sec:sites}
+
+A site is a triple of a kind, a short description, and a list of exclusive readings.
+The description and the readings are plain text.
+For example, a site of the flight database reads ``join path, readings: link through source airport, link through destination airport''.
+
+\paragraph{Word groups.}
+Element ambiguity among columns of one table or among tables cannot be found from names alone.
+The columns \texttt{scheduled\_time} and \texttt{actual\_time} share a name part, and \texttt{director} and \texttt{producer} do not, yet both pairs can sit under one word.
+We ask an LLM, once per database, to list every group of columns of one table, or of tables with parallel roles, that one broader everyday word can stand for.
+The prompt shows the schema with sample values and asks for the group members and for three to five words a user might say.
+A second pass shows the groups found so far and asks for missing ones.
+Two further passes list columns that store the same information under different names, within a table and across tables.
+A final pass judges each group and assigns a strength in $[0,1]$, which is the estimated chance that a question using the broader word leaves the choice open.
+We keep groups whose members exist in the schema and are structurally parallel.
+
+\paragraph{Words for columns in different tables.}
+A word can also mean columns of two related tables, such as the age of a student and the age of a pet.
+We list these in two ways.
+A rule groups columns in different tables whose names are equal or where one name ends with the other.
+An LLM pass, one call per database, adds pairs with different names, such as the city of an employee and the location of a shop.
+
+\paragraph{Structural sites.}
+Operation and extent ambiguity follow from the structure of the database, so schema rules list them without an LLM.
+Table~\ref{tab:sites} gives the rules.
+Each rule reads the declared foreign keys, the column types and simple statistics of the content, such as the number of distinct values.
+A foreign key that is not declared counts only when the child column is named after the parent table and the parent column is unique.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llp{5.2cm}p{5.6cm}}
+\toprule
+Kind & Part & Structure in the database & Readings \\
+\midrule
+Element & join & two foreign keys between the same two tables & one reading per key \\
+Element & any & one word for columns in several tables & one reading per column \\
+Operation & group & two tables joined through a junction table & each one with its own, or what all have in common \\
+Operation & filter & several named values across a junction table & related to all, or to at least one \\
+Operation & filter & two kinds of one table, or columns of two tables under one word, followed by a condition & the condition applies to the last one, or to both \\
+Operation & filter & two named values of one attribute & the same entity has both, or either \\
+Operation & filter & three conditions joined by ``and'' and ``or'' & the two bracketings \\
+Operation & aggregate & one-to-many join & over rows, or over distinct parents \\
+Operation & aggregate & stored number next to detail rows & read the stored value, or compute it \\
+Operation & aggregate & numeric column with several rows per group & largest group total, or group of the largest row \\
+Operation & aggregate & quantity with several rows per entity & each value, the total, or the average \\
+Extent & filter & numeric or date column & fixed threshold, or the top few \\
+Extent & filter & rows per parent, or time between two dates & fixed threshold, or the top few \\
+\bottomrule
+\end{tabular}
+\caption{Structural sites and their readings. All are listed from the schema and simple content statistics.}
+\label{tab:sites}
+\end{table}
+
+\subsection{Reading a question against a site}
+\label{sec:reading}
+
+\paragraph{Model.}
+We fine-tune one encoder with two linear heads.
+The \emph{read head} takes the question and the text of a site and predicts one of three classes.
+The class \emph{none} means that the question does not touch the site.
+The class \emph{named} means that the question touches the site and its wording selects one reading.
+The class \emph{open} means that the question touches the site and leaves the reading open.
+The \emph{role head} takes the question and the text of one schema item and predicts which roles the question asks of the item, such as output, filter or grouping.
+The two heads share all encoder weights.
+
+\paragraph{Decision rule.}
+Let $p_{\text{open}}(q,s)$ be the read-head probability of the class open for question $q$ and site $s$.
+For a structural site, the question is flagged when $p_{\text{open}}(q,s) \ge 0.5$ and the question contains the wording that the site needs.
+The wording check is a short list of patterns.
+A site about a condition after two coordinated things needs a coordination in the question, and the site about mixed conditions needs both ``and'' and ``or''.
+For a word group $g$ with members $m_1,\dots,m_k$ and strength $w_g$, we combine the read head with the role head.
+Let $r$ be the highest role-head score over the members, which measures whether the question asks about the group.
+Let $h$ be the normalised entropy of the distribution over members that results from the role-head scores and from explicit mentions of a member name or value in the question.
+The entropy is high when no single member is singled out.
+The group is flagged when
+\begin{equation}
+\tfrac{1}{2}\bigl(p_{\text{open}}(q,g) + \min(r,h)\bigr) \ge 0.5
+\quad\text{and}\quad
+w_g / w_{\max} \ge 0.5 ,
+\end{equation}
+where $w_{\max}$ is the largest strength among the groups of the database.
+Both thresholds are fixed at $0.5$ for all databases.
+The output for a flagged site is its kind and its readings.
+
+\subsection{Training}
+\label{sec:training}
+
+\paragraph{Written questions.}
+For a sample of sites of each training database, an LLM writes one or more open questions, rewrites of each open question that select one reading, and plain questions that touch none of the listed sites.
+An open question paired with its site is labelled open.
+A rewrite paired with its site is labelled named.
+Any question paired with another site of the same database is labelled none.
+
+\paragraph{Real questions.}
+Written questions alone make the model flag too often, because every written question is close to an open one.
+We add questions from an existing text-to-SQL training set as negatives.
+A real question paired with a site is labelled named when its SQL touches the elements of the site, and none otherwise.
+Real questions are left out for the few site types where a real question may itself be open.
+
+\paragraph{Balance.}
+Sites of some types are far more frequent than others.
+We keep at most one real pair per written pair of the same site type, and repeat the written pairs twice.
+
+\paragraph{Role head.}
+The role head is trained on pairs of a question and a schema item, labelled from the SQL of existing text-to-SQL training data.
+
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Setup}
+
+\paragraph{Model and training.}
+The encoder is DeBERTa-v3-base with 184M parameters.
+Training takes about 80 minutes on one 24\,GB GPU.
+We train with two seeds and report each seed.
+Appendix~\ref{app:training} gives the settings.
+The offline LLM steps use Claude Sonnet, and Claude Opus for test questions.
+
+\paragraph{Public benchmarks.}
+AmbiQT~\citep{bhaskar2023ambiqt} contains questions with column, table and join ambiguity built on Spider.
+AMBROSIA~\citep{saparina2024ambrosia} contains scope, attachment and vagueness ambiguity over databases built for the benchmark.
+For AMBROSIA scope and attachment we use the few-shot split for development and the test split for evaluation.
+For AMBROSIA vagueness we split the test databases into a development half and a test half.
+\todo{state that the AMBROSIA scope and attachment test sets were evaluated with three successive models, and that the vagueness split is ours.}
+
+\paragraph{Written test sets.}
+We write two test sets with the procedure of Section~\ref{sec:training} on databases that are not used in training.
+The first has 339 questions over 12 databases.
+The second has 821 questions over 35 databases, of which 227 are open, and its questions are written by a stronger LLM than the training questions.
+These sets are written from our own sites, so they measure reading accuracy and not the coverage of the offline stage.
+
+\paragraph{Independent questions.}
+To measure coverage, an annotator LLM that never sees our sites reads a schema and writes eight ambiguous questions with their readings and four clear questions.
+A second pass matches each ambiguous question to at most one of our sites, and counts a match only when the readings are the same choice.
+We use two sets.
+The development set has 120 ambiguous and 60 clear questions over 15 databases, and we used it to add site types.
+The held-out set has 88 ambiguous and 44 clear questions over 11 other databases.
+
+\paragraph{Baseline.}
+The LLM baseline is Claude Sonnet, zero-shot.
+It receives the schema with sample values and a batch of questions, and labels each question as ambiguous or clear.
+Questions that are rewrites of one another are never placed in the same batch.
+\todo{add baselines from the literature review, for example a fine-tuned encoder on question and schema without sites, and per-question prompting.}
+
+\paragraph{Metrics.}
+We report accuracy and F1 of the binary decision, with the ambiguous class as positive.
+For the independent questions we report the share of ambiguous questions that have a site, the share that is detected, and the share of clear questions that is flagged.
+
+\subsection{Main results}
+
+\todo{Table: detection on public benchmarks (AmbiQT dev, held-out, tables; AMBROSIA vagueness, scope, attachment), accuracy / F1, both seeds.}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrcc}
+\toprule
+Test set & Questions & LLM baseline & Ours \\
+\midrule
+AMBROSIA scope, 50 databases & 279 & 54.8 / 35.1 & \pending{H} \\
+AMBROSIA attachment, 50 databases & 150 & 64.7 / 62.9 & \pending{H} \\
+Written test set 1 & 339 & 87.0 / 74.4 & \pending{H} \\
+Written test set 2 & 821 & 87.1 / 71.8 & \pending{H} \\
+\bottomrule
+\end{tabular}
+\caption{Accuracy / F1 (\%) of the zero-shot LLM baseline (Claude Sonnet) and of our detector on the same questions.}
+\label{tab:baseline}
+\end{table}
+
+\todo{Result paragraphs, each with claim, numbers, significance (exact McNemar test paired by question, grouped by database), caveat.}
+
+\subsection{Coverage of the offline stage}
+
+\todo{Table: development and held-out independent sets. Columns: has a site, detected, detected given a site, clear questions flagged, per kind.}
+
+\subsection{Analysis}
+
+\todo{Ablations: remove word groups, remove structural sites, remove the wording check, remove real questions, remove the LLM pass for columns in different tables. Seed variation.}
+
+\paragraph{When the method does not help.}
+\todo{scope recall on AMBROSIA is below 50\%. Element ambiguity on AmbiQT stays near 60 F1. Questions whose ambiguity has no site cannot be explained.}
+
+\paragraph{Limitations.}
+The written test sets are produced by the same procedure as the training data.
+The independent questions and the matching are produced by an LLM and not by human annotators.
+The LLM baseline labels questions in batches in one pass, and a per-question prompt with examples may be stronger.
+The thresholds are fixed at $0.5$ and are not tuned per database.
+The offline stage needs one LLM pass per database, and a schema change requires a new pass.
+
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Benchmarks.}
+AmbiQT~\citep{bhaskar2023ambiqt} adds column, table, join and precomputed-aggregate ambiguity to Spider by editing the schema, and gives two SQL queries per question.
+AMBROSIA~\citep{saparina2024ambrosia} contains questions with scope, attachment and vagueness ambiguity over databases generated for the benchmark.
+Both benchmarks score whether a system produces a query for every interpretation.
+TriageSQL~\citep{zhang2020triagesql} and PRACTIQ~\citep{dong2024practiq} classify questions into answerable, ambiguous and several unanswerable categories.
+CLARITY~\citep{sarwar2026clarity} builds ambiguous questions from Spider and BIRD and reports that systems often detect ambiguity but struggle to localise its source in the schema.
+BIRD-Interact~\citep{huo2026birdinteract} evaluates multi-turn interaction with a simulated user.
+ARCS~\citep{hu2026arcs} annotates naturally occurring ambiguity over real databases.
+\citet{gomm2025asking} analyse 15 tabular datasets and find an uncontrolled mix of unambiguous, ambiguous and uncooperative queries.
+We use AmbiQT and AMBROSIA for detection, and we add questions from an independent annotator to measure how many ambiguities the offline stage covers.
+
+\paragraph{Detection and clarification with LLMs.}
+Most recent systems call an LLM for every question.
+\citet{saparina2025disambiguate} generate the interpretations of a question with an LLM and a trained infilling model before parsing.
+\citet{saparina2025intent} train a model with reinforcement learning to list every interpretation with its answer.
+AmbiSQL~\citep{ding2025ambisql} detects ambiguity with an LLM guided by a taxonomy and asks multiple-choice questions.
+\citet{qiu2025eig} choose the clarification question with the highest expected information gain over candidate SQL queries.
+\citet{yin2026probing} use several agents to build competing interpretations and check by execution that they differ.
+\citet{li2026beyond} keep a pool of planned clarification questions so that an agent cannot submit SQL before each is resolved.
+Our detector makes no LLM call at query time, and its output refers to a site that was listed before the question arrived.
+
+\paragraph{Database-side structures built offline.}
+The work closest to ours is Bridge~\citep{yip2026bridge}.
+Bridge builds, once per database, a graph of column pairs that a question can confuse, with one LLM call per candidate pair, and a value similarity index.
+At query time it retrieves the neighbours of the columns used by a first SQL query and calls an LLM to write clarification questions.
+Our method differs in three ways.
+It covers operation and extent ambiguity in addition to columns and values.
+It decides without a first SQL query and without an LLM call.
+It is trained to separate questions that leave a site open from questions that name one reading.
+
+\paragraph{Trained detectors.}
+\citet{wang2023dte} train a BERT-based tagger with weak supervision to detect and localise ambiguous and unanswerable spans in questions over single tables.
+TriageSQL reports a RoBERTa classifier over the question and the schema~\citep{zhang2020triagesql}.
+TrustSQL~\citep{lee2024trustsql} scores systems that abstain on infeasible questions.
+These detectors read the question and the schema directly.
+Our encoder reads the question against one listed site at a time, which gives the explanation together with the decision.
+
+\paragraph{Ambiguity in language understanding.}
+\citet{liu2023afraid} show that LLMs have difficulty recognising ambiguous sentences and their readings.
+CLAMBER~\citep{zhang2024clamber} reports that LLMs have limited ability to identify ambiguous information needs.
+\citet{kamath2024scope} study scope ambiguity in LLMs, and \citet{zhang2023clarify} study when a model should ask for clarification.
+These studies motivate a detector that does not rely on the judgement of a prompted LLM.
+
+\section{Conclusion}
+
+We presented a method that detects and explains ambiguous questions in text-to-SQL without an LLM at query time.
+The method lists word groups and structural sites offline for each database, reads each question against the sites with one encoder, and decides with a fixed rule.
+\todo{findings with the same qualifications as the body, and one sentence on scope.}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+
+\section{Training details}
+\label{app:training}
+
+We use AdamW with learning rate $2\times10^{-5}$, weight decay $0.01$, a one-cycle schedule with 6\% warm-up, and mixed precision.
+Role batches have 48 pairs and read batches have 32 pairs, and the two kinds of batches are interleaved at random.
+\todo{final counts of training pairs per site type, prompts of the offline passes, list of databases per split.}
+
+\end{document}
