@@ -62,9 +62,7 @@ def _cut(F, db, q, O):
 
 def report():
     F = pickle.load(open(OUT, "rb")); P = F.pop("__plan__")
-    B = json.load(open(FE.CACHE / "group_probes_bird.json")); G = json.load(open(FE.CACHE / "group_probes_bird_gaps.json"))
-    FE.OUT.update({db: ({tuple(g["members"]): g["outcome"] for g in gs if g["source"] != "schema rule"}, {g["name"]: g["outcome"] for g in gs if g["source"] == "schema rule"}) for db, gs in B.items()})
-    O = {(db, g["name"]): g["outcome"] for db, gs in G.items() for g in gs}
+    O = _outcomes()
     S = {h: {(db, t): AS.score(_cut(F, db, t, O), h) for db, rows in P.items() for _, _, t in rows} for h in AS.HOW}
     print(f"checkpoint {DE.TAG}\n\n1. clarify: the question alone against the same question with one reading stated")
     for h in AS.HOW:
@@ -95,6 +93,63 @@ def report():
         n = sum(step.values())
         print(f"   {h:5s} " + " ".join(f"{np.mean(lev[k]):8.3f}" for k in range(M + 1)) + f"   {np.mean(rho):.3f} (n {len(rho)})        {100 * step['up'] / n:.0f}% / {100 * step['same'] / n:.0f}% / {100 * step['down'] / n:.0f}%  of {n}")
     print("   flagged at 0.5 (max) by level: " + "  ".join(f"k={k}: {100 * np.mean(np.array(v) >= .5):.0f}%" for k, v in sorted((k, [S['max'][db, t] for db, rows in P.items() for kind, kk, t in rows if kind == 'ladder' and sum(kk[1]) == k]) for k in range(M + 1))))
+
+
+def _outcomes():
+    B = json.load(open(FE.CACHE / "group_probes_bird.json")); G = json.load(open(FE.CACHE / "group_probes_bird_gaps.json"))
+    FE.OUT.update({db: ({tuple(g["members"]): g["outcome"] for g in gs if g["source"] != "schema rule"}, {g["name"]: g["outcome"] for g in gs if g["source"] == "schema rule"}) for db, gs in B.items()})
+    return {(db, g["name"]): g["outcome"] for db, gs in G.items() for g in gs}
+
+
+def _own_plan(F, P, O):
+    """For every detected question: its top decision, and the question followed by each reading of that decision (group text)."""
+    import edit_rows as ER
+    out = []
+    for db, rows in P.items():
+        for kind, k, t in rows:
+            if kind != "alone":
+                continue
+            cs = AS.components(_cut(F, db, t, O), 0.0)
+            if cs and cs[0]["p"] >= .5:
+                out += [(db, t, cs[0]["name"], f"{t} Here I mean: {ER.say(str(r))}.") for r in cs[0]["readings"][:3]]
+    return out
+
+
+def own():
+    """Model inference for the texts of _own_plan (added to the same cache file)."""
+    F = pickle.load(open(OUT, "rb")); P = F["__plan__"]; O = _outcomes(); by = collections.defaultdict(list)
+    for db, _, _, t in _own_plan({k: v for k, v in F.items() if k != "__plan__"}, P, O):
+        if (db, t) not in F:
+            by[db].append(t)
+    for db, qs in by.items():
+        qs = list(dict.fromkeys(qs)); F.update({(db, q): f for q, f in zip(qs, D.Detector(db).features(qs))}); pickle.dump(F, open(OUT, "wb")); print(db, len(qs), "texts", flush=True)
+
+
+def levels():
+    """Consistency at two levels: the stated decision itself, and the question score (max).
+    free text   the annotator's reading of the written question is stated (target = the top decision of the question alone)
+    group text  a reading of the top decision, in the words of the group, is stated"""
+    F = pickle.load(open(OUT, "rb")); P = F.pop("__plan__"); O = _outcomes()
+    comp = lambda db, t: {c["name"]: c["p"] for c in AS.components(_cut(F, db, t, O), 0.0)}
+    alone = {(db, k[0]): t for db, rows in P.items() for kind, k, t in rows if kind == "alone"}
+    pairs = {"free text": [(db, alone[db, k[0]], None, t) for db, rows in P.items() for kind, k, t in rows if kind == "clarified"],
+             "group text": [x for x in _own_plan(F, P, O) if (x[0], x[3]) in F]}
+    print(f"checkpoint {DE.TAG}   detected questions only\n{'':11s} {'pairs':>5s} | stated decision: p alone -> stated, falls, below 0.5 | other decisions: best p alone -> stated, newly >= 0.5 | question score: lower, mean drop, still flagged")
+    for name, ps in pairs.items():
+        R = []
+        for db, a, top, t in ps:
+            ca, cc = comp(db, a), comp(db, t)
+            if not ca or max(ca.values()) < .5:
+                continue
+            top = top or max(ca, key=ca.get)
+            oa = max([v for n, v in ca.items() if n != top], default=0.0); oc = max([v for n, v in cc.items() if n != top], default=0.0)
+            R.append((ca[top], cc.get(top, 0.0), oa, oc, max(ca.values()), max(cc.values(), default=0.0)))
+        if not R:
+            print(f"{name:11s} no pairs (run: score_edits.py own)"); continue
+        a, c, oa, oc, sa, sc = np.array(R).T
+        print(f"{name:11s} {len(R):5d} | {a.mean():.2f} -> {c.mean():.2f}, {100 * np.mean(c < a):3.0f}%, {100 * np.mean(c < .5):3.0f}%"
+              f" | {oa.mean():.2f} -> {oc.mean():.2f}, {100 * np.mean((oc >= .5) & (oa < .5)):3.0f}%"
+              f" | {100 * np.mean(sc < sa):3.0f}%, {np.mean(sa - sc):.3f}, {100 * np.mean(sc >= .5):3.0f}%")
 
 
 if __name__ == "__main__":

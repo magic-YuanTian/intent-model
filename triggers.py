@@ -43,7 +43,7 @@ def _fk_pairs(db):
     return out
 
 
-GAPS = lambda: os.environ.get("TRIG_GAPS", "0") == "1"        # rules added after the BIRD coverage check (2026-12-02); off: trained model's groups unchanged
+GAPS = lambda: int(os.environ.get("TRIG_GAPS", "0"))          # 1: rules added after the BIRD coverage check (2026-12-02); 2: also the empty grid cells (2026-12-06); 0: the groups G10 was trained on
 IDLIKE = re.compile(r"(id|code|key|no)$")
 NAMELIKE = re.compile(r"(name|title)$")
 
@@ -140,6 +140,34 @@ NONQTY = re.compile(r"phone|zip|post|code|number|(^|_)(no|num|nr)($|_)|rank|year
 GENERIC = {"total", "count", "number", "amount", "value", "average", "detail", "other", "code", "name", "date", "type"}
 
 
+SUPER = re.compile(r"\b(most|least|fewest|top|best|worst|highest|lowest|largest|smallest|biggest|longest|shortest|oldest|youngest|newest|latest|earliest|\w{3,}est)\b")
+
+
+def grid_triggers(db, fks, keys):
+    """Two cells of the grid (part of the query x kind) that had no group at all (RECIPE 2026-12-06).
+    row filter x E   a table whose rows fall into a few kinds by a category column: all rows, or the rows of one kind
+    output x X       a superlative: the single top one, or the top few"""
+    T = lambda k: k.split(".")[0]; out = []; up = {a for a, b in fks}
+    for t in db.tables:
+        if t.startswith("sqlite_"):
+            continue
+        cols = [c for c in db.columns.values() if c.table == t]; rows_ = max([getattr(c, "n_rows", 0) for c in cols] + [1]); cat = []
+        for c in cols:
+            vals = [str(v).strip() for v in (c.samples or []) if str(v).strip()]
+            if c.numeric or getattr(c, "data_numeric", False) or c.key in keys or c.key in up or IDLIKE.search(c.name.lower()) or NAMELIKE.search(c.name.lower()) or DATE.search(c.name.lower()):
+                continue
+            if not vals or {v.lower() for v in vals} <= FLAG or any(len(v) > 30 for v in vals) or rows_ < 10:
+                continue
+            if 2 <= _distinct(db, c) <= 8:
+                cat.append(c)
+        for c in sorted(cat, key=lambda c: _distinct(db, c))[:2]:
+            v = sorted({str(v).strip() for v in c.samples if str(v).strip()})[:3]
+            out.append(dict(kind="E", slot="filter", name=f"all or one kind of {t} by {c.name}", elements=[t, c.key],
+                            readings=[f"every row of {t}, whatever its {c.name}", f"only the rows of one {c.name}, such as {' or '.join(v)}"]))
+    out.append(dict(kind="X", slot="output", name="top one or top few", elements=[], readings=["only the single top one", "the top few"]))
+    return out
+
+
 def shared_part(x: str, y: str, n: int = 5) -> bool:
     """Two column names share a word-like part of at least n letters that is not a generic word."""
     x, y = x.lower(), y.lower()
@@ -158,6 +186,8 @@ def cue_present(t: dict, question: str) -> bool:
         return bool(COORD.search(question.lower()))
     if t["name"].startswith("two named values"):
         return bool(re.search(r"\b(and|or|both)\b|&", question.lower()))
+    if t["name"] == "top one or top few":
+        return bool(SUPER.search(question.lower()))
     if t["name"] == "conditions joined by and with or":
         q = question.lower()
         return bool(re.search(r"\band\b", q) and re.search(r"\bor\b", q))
@@ -338,6 +368,8 @@ def triggers(db) -> list[dict]:
                             readings=[f"{c.key} beyond a fixed threshold", f"the top or latest few by {c.key}"]))
     if GAPS():
         out += gap_triggers(db, fks, keys)
+    if GAPS() >= 2:
+        out += grid_triggers(db, fks, keys)
     seen = set()                                                          # two foreign keys can give the same site twice
     out = [t for t in out if not ((k := (t['kind'], t['slot'], t['name'])) in seen or seen.add(k))]
     return out

@@ -94,5 +94,58 @@ def ends():
     print(len(out), "rows in", len({x[1] for x in out}), "groups"); [print("  ", x) for x in out[:3]]
 
 
+def grid(tag="grid1"):
+    """Rows for the two rule kinds of triggers.grid_triggers (TRIG_GAPS=2).
+    grid1_pairs.json   written questions (trigger_data, task trigdata_<tag>): open -> 2, reworded to one reading -> 1
+    grid1_none.json    a. plain questions, and written questions of the other kind of place, of the same database -> 0
+                       b. real Spider training questions labelled by their reference SQL:
+                          "top one or top few":  no ORDER BY ... LIMIT -> 0;  LIMIT n -> 1 (the question settles how many)
+                          "all or one kind of T by C":  C used -> 1;  T not used, or T used without C -> 0 (the benchmark's
+                          questions are taken as clear, as for every other group of the recipe)"""
+    import os; os.environ["TRIG_GAPS"] = "2"
+    import trigger_data as TD, triggers as TR
+    from base_intents import load_database
+    rng = random.Random(0); R = json.load(open(CACHE / f"trigdata_{tag}.json")); pairs, none = [], []
+    fam = lambda t: "top" if "top one or top few" in t else "kind"
+    by = collections.defaultdict(list)
+    for r in R:
+        by[r["db"]].append(r)
+    for db, rs in by.items():
+        trig = sorted({r["trigger"] for r in rs if r["trigger"]})
+        for r in rs:
+            if r["label"] in ("open", "named"):
+                pairs.append([r["q"], r["trigger"], 2 if r["label"] == "open" else 1])
+                none += [[r["q"], t, 0] for t in trig if fam(t) != fam(r["trigger"]) and (fam(t) == "kind" or not TR.SUPER.search(r["q"].lower()))][:1]
+            else:
+                none += [[r["q"], t, 0] for t in rng.sample(trig, min(2, len(trig)))]
+    real = pickle.load(open(CACHE / "real_group_labels.pkl", "rb")); sq = collections.defaultdict(dict)
+    for r in real:
+        sq[r["db"]][r["q"]] = r["sql"].lower()
+    k = collections.Counter()
+    for db in sorted(sq):
+        try:
+            d = load_database(db); ts = [t for t in TR.triggers(d) if t["name"].startswith(("all or one kind", "top one or top few"))]
+        except Exception:
+            continue
+        qs = sorted(sq[db]); rng.shuffle(qs)
+        for t in ts:
+            n = collections.Counter()
+            for q in qs:
+                sql = sq[db][q]; toks = set(re.findall(r"[a-z_][a-z0-9_]*", sql))
+                if t["name"] == "top one or top few":
+                    if not TR.SUPER.search(q.lower()):
+                        continue                                               # the wording cue is checked before the model anyway
+                    y = 1 if re.search(r"limit\s+\d+", sql) or re.search(r"\b(max|min)\s*\(", sql) else 0
+                else:
+                    tb, col = t["elements"][0].lower(), t["elements"][1].split(".")[1].lower()
+                    y = 1 if tb in toks and col in toks else 0
+                if n[y] < (6 if t["name"] == "top one or top few" else 2):
+                    n[y] += 1; k[fam(TD.text(t)), y] += 1; none.append([q, TD.text(t), y])
+    rng.shuffle(pairs); rng.shuffle(none)
+    json.dump(pairs, open(CACHE / f"{tag}_pairs.json", "w")); json.dump(none, open(CACHE / f"{tag}_none.json", "w"))
+    print(len(pairs), "written pairs", collections.Counter(y for _, _, y in pairs), "|", len(none), "other rows", collections.Counter(y for _, _, y in none), "| from reference SQL", dict(k))
+    [print("  ", x) for x in pairs[:3] + none[:5]]
+
+
 if __name__ == "__main__":
-    globals()[sys.argv[1]]()
+    globals()[sys.argv[1]](*sys.argv[2:])

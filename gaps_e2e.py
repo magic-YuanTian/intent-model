@@ -4,6 +4,7 @@ The stored features (bird_feats_<TAG>.pkl, rules without TRIG_GAPS) are kept; th
 and added.  A gap group counts when its probes differ (.cache/group_probes_bird_gaps.json), as for every other group.
 
     TRIG_GAPS=1 JOINT_TAG=<tag> python gaps_e2e.py feats      # GPU -> .cache/bird_feats_<TAG>_gaps.pkl
+    TRIG_GAPS=2 GAPS_LEVEL=2 ... feats / GAPS_LEVEL=2 ... report   # also the grid rules ("all or one kind", "top one or top few")
     JOINT_TAG=<tag> python gaps_e2e.py report                 # stored rules against stored + gap rules
 """
 import collections, json, pickle, sys
@@ -12,13 +13,15 @@ import precise_compare as PC
 
 FE, D, DE = PC.FE, PC.D, PC.DE
 BASE = FE.CACHE / (f"bird_feats_{DE.TAG}.pkl" if DE.TAG != "G10" else "bird_feats.pkl")
-OUT = FE.CACHE / f"bird_feats_{DE.TAG}_gaps.pkl"
+import os
+LEVEL = os.environ.get("GAPS_LEVEL", "1")                    # 2: with the grid rules of TRIG_GAPS=2 (own cache file)
+OUT = FE.CACHE / f"bird_feats_{DE.TAG}_gaps{'' if LEVEL == '1' else LEVEL}.pkl"
 PROBES = FE.CACHE / "group_probes_bird_gaps.json"
 
 
 def feats():
     import bird_eval as BE, trigger_data as TD, triggers as TR
-    assert TR.GAPS(), "set TRIG_GAPS=1"
+    assert str(TR.GAPS()) == LEVEL, "set TRIG_GAPS to the same value as GAPS_LEVEL (default 1)"
     R = BE.rows(); F0 = pickle.load(open(BASE, "rb")); P = json.load(open(PROBES)); F = {}
     for db in sorted({r["db"] for r in R}):
         qs = sorted({r["q"] for r in R if r["db"] == db}); d = D.Detector(db)
