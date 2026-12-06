@@ -1187,3 +1187,7 @@ subagent tokens, 31 groups proposed, 31 pass (`.cache/value_groups.json`).
   any or latest record, at least one or every, pooled or per group); 3 cross-table columns without a group; 3 extent.
 - Splitting a large word group into a two-member part does not change the read head's answer (3 questions tried:
   "street address", "in Fresno", "live in New York" stay "named").
+- Signal tried: a value quoted in the question is stored in two or more member columns of one word group ("Fresno" in
+  `schools.city` and `schools.county`). Written questions: 19 ambiguous and 0 clear have it, but only 5 of the 28 misses, and in
+  2 of those it is the gold group (Fresno, New York). It holds for 282 of 1,534 BIRD dev questions (a name stored in several
+  tables, forename / surname). Too broad to be a rule on its own; **not adopted**.
