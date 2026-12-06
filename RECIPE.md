@@ -1084,3 +1084,68 @@ Decisions:
 - Why the question score moves little when one reading is stated: the stated decision does fall (82% of pairs, p 0.91 -> 0.56),
   but (1) 52% of the detected questions have a second decision at 0.5 or more, so the max does not move, and (2) the written
   readings are free text ("schools located in Fresno County"), not the reading strings of a group.
+
+### Consistency at two levels, free text against group text (`score_edits.py own`, `levels`; 2026-12-06)
+
+BIRD written questions that are detected. One reading is stated after the question ("... Here I mean: <reading>.").
+free text = the annotator's reading of the question; group text = a reading of the question's top decision in the words of the group.
+
+| checkpoint | statement | pairs | stated decision p | falls | below 0.5 | other decisions newly >= 0.5 | question score lower | mean drop | still flagged |
+|---|---|---|---|---|---|---|---|---|---|
+| SH10 | free text | 130 | 0.91 -> 0.56 | 82% | 42% | 9% | 76% | 0.213 | 68% |
+| SH10 | group text | 135 | 0.90 -> 0.41 | 96% | 61% | 7% | 90% | 0.273 | 58% |
+| SK10 | free text | 126 | 0.91 -> 0.53 | 81% | 42% | 6% | 78% | 0.209 | 70% |
+| SK10 | group text | 132 | 0.89 -> 0.40 | 89% | 61% | 8% | 85% | 0.268 | 62% |
+| SL10 (trained with `clar2_pairs`) | free text | 124 | 0.91 -> 0.47 | 85% | 52% | 18% | 76% | 0.247 | 65% |
+| SL10 | group text | 127 | 0.90 -> 0.05 | 99% | 97% | 14% | 91% | 0.406 | 43% |
+
+Reading: (1) at the level of the stated decision the score is consistent in direction (falls in 81-99% of pairs); (2) when the
+statement uses the group's own words, a model trained on such rows settles the decision almost always (97%), so the mechanism
+works; (3) it transfers weakly to free-text statements (52%), which is the open problem: a free-text reading has to be mapped
+to a reading of the group; (4) the question score (max) stays flagged in 43-70% because a second decision is open.
+SK10 full edit report: clarify lower 67.8% / higher 27.9%; ladder 0.655 0.658 0.690 0.713, steps up 60%.
+SK10 with the two gap rule kinds on BIRD: flagged 30.8%, written recall 62/88, false alarms 10/44 (stored rules: 27.2%, 54/88, 6/44).
+
+### Score calibration (`ambiguity_score.py calibrate`, SK10, 2026-12-06)
+
+A monotone step map (isotonic regression) fitted on the dev sets (ambrosia-dev + ambiqt-dev, 1,601 questions, 343 ambiguous),
+measured on the test sets. Ranking and the 0.5 rule on the raw score are unchanged. A raw score of 1.00 maps to 0.73, 0.75 to 0.44.
+
+| | raw Brier / ECE | calibrated Brier / ECE |
+|---|---|---|
+| AMBROSIA test | 0.159 / 0.138 | 0.126 / 0.048 |
+| attachment | 0.089 / 0.087 | 0.086 / 0.080 |
+| scope | 0.069 / 0.068 | 0.071 / 0.077 |
+| vague | 0.286 / 0.243 | 0.201 / 0.154 |
+| ambiqt-heldout | 0.102 / 0.103 | 0.081 / 0.027 |
+| ambiqt-tables | 0.107 / 0.063 | 0.124 / 0.105 |
+| BIRD written | 0.218 / 0.204 | 0.278 / 0.297 |
+
+It helps where the share of ambiguous questions is close to the dev sets (21%: AMBROSIA 30%, ambiqt-heldout 15%) and hurts where
+it is far (ambiqt-tables 44%, BIRD written 67%). A calibrated probability needs the base rate of the question population; the
+raw score is kept as the default and the map is an option (`.cache/score_calibration_<TAG>.json`).
+
+### Two rule kinds for empty grid cells (`triggers.grid_triggers`, `TRIG_GAPS=2`), pilot SM10 (2026-12-06) — rules not adopted
+
+Rules: "all or one kind of T by C" (row filter x E: a text column with 2-8 distinct values; every row, or the rows of one kind)
+and "top one or top few" (output x X; one group per database, cue: a superlative word). Training questions: task
+`trigdata_grid1`, 40 Spider training databases, 116 places, written by Claude Sonnet 5.5 (about 227k tokens) ->
+`grid1_pairs.json` 696 rows; `grid1_none.json` 2,344 rows (plain questions, questions of the other kind of place, and real
+Spider questions labelled by their reference SQL; `edit_rows.py grid`). SM10 = SK10 rows + these, 1,500 steps from G10.
+
+| | SK10 | SM10 |
+|---|---|---|
+| AMBROSIA test F1 / few-shot split F1 | 0.744 / 0.812 | 0.750 / 0.804 |
+| ambiqt-dev / heldout / tables F1 | 0.572 / 0.599 / 0.849 | 0.550 / 0.606 / 0.840 |
+| BIRD, stored rules: flagged, written recall, false alarms | 27.2%, 54/88, 6/44 | 26.2%, 56/88, 4/44 |
+| + gap rules of 2026-12-02 | 30.8%, 62/88, 10/44 | 30.1%, 64/88, 8/44 (written F1 0.800) |
+| + "all or one kind" | – | 35.9%, 74/88, 13/44 (written F1 0.846) |
+| + "top one or top few" | – | no change (fires on 6 dev questions) |
+
+"all or one kind" adds 10 written detections and 5 false alarms, and fires on 159 BIRD dev questions. Of the 12 ambiguous
+questions it flags that nothing else flags, the flagged column is among the gold elements in 4 and is an unrelated column in 8
+("How many red cards are there?" flagged through `cards by rarity`). The gain in recall is mostly a coincidence of flagging
+any question about a table that has a category column, so the rule is **not adopted**. What these questions need is a group
+over the values of one column that a question word can mean ("withdrawn": VYDAJ or VYBER), which needs word knowledge about
+stored values, not a schema rule. "top one or top few" is harmless and gives nothing on BIRD: **not adopted** either.
+SM10 with the stored rules is on the level of SK10 (single seeds; the differences are within run-to-run variation).

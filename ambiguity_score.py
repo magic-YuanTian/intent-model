@@ -7,6 +7,7 @@ A question gets one value p per exclusive group of its database (word group: min
                     "sum"   the expected number of open decisions
 
     JOINT_TAG=<tag> python ambiguity_score.py accuracy      # AUROC, Brier, calibration error and reliability per data set
+    JOINT_TAG=<tag> python ambiguity_score.py calibrate     # monotone map fitted on the dev sets, measured on the test sets
     JOINT_TAG=<tag> python ambiguity_score.py pairs         # AMBROSIA: each ambiguous question against its own clear rewrites
     JOINT_TAG=<tag> python ambiguity_score.py show <split> [n]   # worked examples with components
 """
@@ -77,6 +78,27 @@ def accuracy():
     for h in ("max", "or"):
         s = np.array([score(r[1], h) for r in rows]); b = np.minimum((s * 5).astype(int), 4)
         print(f"   {h:4s} " + "  ".join(f"[{i / 5:.1f},{(i + 1) / 5:.1f}) n {int((b == i).sum()):4d} amb {100 * y[b == i].mean() if (b == i).any() else 0:3.0f}%" for i in range(5)))
+
+
+def calibrate():
+    """Map the score to a probability with a monotone step function fitted on the two dev sets (isotonic regression,
+    pool-adjacent-violators), then measure it on the test sets.  The map is monotone, so ranking (AUROC) and the 0.5 rule on
+    the raw score are untouched; only the number shown to the user changes."""
+    dev = [(bool(x["label"]), score(x)) for s in ("ambrosia-dev", "ambiqt-dev") for x in DE.feats(s)]
+    xs = np.array([s for _, s in dev]); ys = np.array([y for y, _ in dev], float); o = np.argsort(xs); xs, ys = xs[o], ys[o]
+    blocks = [[y, 1, x] for x, y in zip(xs, ys)]; st = []                      # value sum, weight, right edge
+    for b in blocks:
+        st.append(b)
+        while len(st) > 1 and st[-2][0] / st[-2][1] >= st[-1][0] / st[-1][1]:
+            a = st.pop(); st[-1] = [st[-1][0] + a[0], st[-1][1] + a[1], a[2]]
+    edges = np.array([b[2] for b in st]); vals = np.array([b[0] / b[1] for b in st])
+    f = lambda s: vals[np.minimum(np.searchsorted(edges, s, side="left"), len(vals) - 1)]
+    json.dump(dict(edges=edges.tolist(), values=vals.tolist()), open(FE.CACHE / f"score_calibration_{DE.TAG}.json", "w"))
+    print(f"checkpoint {DE.TAG}   fitted on {len(dev)} dev questions ({int(ys.sum())} ambiguous), {len(vals)} steps: " + "  ".join(f"<= {e:.2f}: {v:.2f}" for e, v in zip(edges, vals)))
+    print(f"{'':18s} {'n':>5s} {'amb':>5s} | raw score: Brier   ECE | calibrated: Brier   ECE | calibrated score of clear, ambiguous questions")
+    for name, rows in sets().items():
+        y = np.array([r[0] for r in rows]); s = np.array([score(r[1]) for r in rows]); c = f(s)
+        print(f"{name:18s} {len(y):5d} {int(y.sum()):5d} | {np.mean((s - y) ** 2):16.3f} {ece(y, s):5.3f} | {np.mean((c - y) ** 2):17.3f} {ece(y, c):5.3f} | {c[~y].mean():.2f}, {c[y].mean():.2f}")
 
 
 def pairs():
