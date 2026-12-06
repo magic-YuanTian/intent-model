@@ -152,5 +152,48 @@ def levels():
               f" | {100 * np.mean(sc < sa):3.0f}%, {np.mean(sa - sc):.3f}, {100 * np.mean(sc >= .5):3.0f}%")
 
 
+def _texts(db):
+    d = D.Detector(db)
+    return {**{" | ".join(g["members"]): g["text"] for g in d.groups}, **{t["name"]: t["text"] for t in d.triggers}}
+
+
+def settle():
+    """The stated reading is read on its own, against each decision the question leaves open (no concatenation):
+        p(decision | question, statement) = p(decision | question) * (1 - P(named | statement, decision))
+    Statements: the annotator's reading (free text), a reading of the top decision in the words of the group (group text),
+    and two controls that must NOT settle the top decision: the reading of another question of the same database, and a
+    reading of another open decision of the same question.   -> .cache/score_settle_<TAG>.pkl"""
+    import edit_rows as ER
+    import joint as J
+    F = pickle.load(open(OUT, "rb")); P = F.pop("__plan__"); O = _outcomes(); SP = FE.CACHE / f"score_settle_{DE.TAG}.pkl"
+    N = pickle.load(open(SP, "rb")) if SP.exists() else {}
+    rows = []                                                # (kind, db, question, decisions {name: p}, top, statement)
+    for db, plan_rows in P.items():
+        alone = {k[0]: t for kind, k, t in plan_rows if kind == "alone"}; st = {k: t.split(" Here I mean: ", 1)[1] for kind, k, t in plan_rows if kind == "clarified"}
+        for j, q in alone.items():
+            cs = AS.components(_cut(F, db, q, O), AS.FLOOR)
+            if not cs or cs[0]["p"] < .5:
+                continue
+            ps = {c["name"]: c["p"] for c in cs}; top = cs[0]["name"]; others = sorted(k for k in alone if k != j)
+            rows += [("free text", db, q, ps, top, s) for (jj, i), s in st.items() if jj == j]
+            rows += [("group text", db, q, ps, top, ER.say(str(r)) + ".") for r in cs[0]["readings"][:3]]
+            rows += [("control: other question", db, q, ps, top, st[others[(j + d) % len(others)], 0]) for d in (0, 1) if others]
+            rows += [("control: other decision", db, q, ps, top, ER.say(str(r)) + ".") for c in cs[1:3] for r in c["readings"][:2]]
+    for db in sorted({r[1] for r in rows}):
+        need = sorted({(r[5], n) for r in rows if r[1] == db for n in r[3]} - {(s, n) for d, s, n in N if d == db})
+        if need:
+            T = _texts(db); pr = J.read_pairs([(s, T[n]) for s, n in need], D.SEED)
+            N.update({(db, s, n): pr[i].tolist() for i, (s, n) in enumerate(need)}); pickle.dump(N, open(SP, "wb"))
+        print(db, len(need), "pairs", flush=True)
+    print(f"checkpoint {DE.TAG}   detected questions, decisions with p >= {AS.FLOOR}\n{'statement':24s} {'n':>4s} | top decision: P(named) by the statement, p before -> after, below 0.5 | question score: mean before -> after, still flagged")
+    for kind in dict.fromkeys(r[0] for r in rows):
+        R = []
+        for _, db, q, ps, top, s in (r for r in rows if r[0] == kind):
+            after = {n: p * (1 - N[db, s, n][1]) for n, p in ps.items()}
+            R.append((N[db, s, top][1], ps[top], after[top], max(ps.values()), max(after.values())))
+        nm, a, c, sa, sc = np.array(R).T
+        print(f"{kind:24s} {len(R):4d} | {nm.mean():.2f}, {a.mean():.2f} -> {c.mean():.2f}, {100 * np.mean(c < .5):3.0f}% | {sa.mean():.2f} -> {sc.mean():.2f}, {100 * np.mean(sc >= .5):3.0f}%")
+
+
 if __name__ == "__main__":
     globals()[sys.argv[1]](*sys.argv[2:])

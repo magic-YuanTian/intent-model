@@ -1149,3 +1149,41 @@ any question about a table that has a category column, so the rule is **not adop
 over the values of one column that a question word can mean ("withdrawn": VYDAJ or VYBER), which needs word knowledge about
 stored values, not a schema rule. "top one or top few" is harmless and gives nothing on BIRD: **not adopted** either.
 SM10 with the stored rules is on the level of SK10 (single seeds; the differences are within run-to-run variation).
+
+## A stated reading read on its own (`score_edits.py settle`, 2026-12-06) — no new training
+
+The clarification is not appended to the question. The statement is read by the same read head against each decision the
+question leaves open, and `p(decision | question, statement) = p(decision | question) * (1 - P(named | statement, decision))`.
+SK10, detected BIRD written questions, decisions with p >= 0.1 (`TRIG_GAPS=1`, CPU, 2,672 pairs):
+
+| statement | n | P(named) on the top decision | top decision p | below 0.5 | question score | still flagged |
+|---|---|---|---|---|---|---|
+| annotator's reading (free text) | 126 | 0.47 | 0.91 -> 0.47 | 47% | 0.91 -> 0.64 | 62% |
+| a reading of the top decision, group wording | 132 | 0.83 | 0.89 -> 0.16 | 84% | 0.89 -> 0.45 | 33% |
+| control: reading of another question, same database | 120 | 0.04 | 0.90 -> 0.87 | 5% | 0.90 -> 0.88 | 98% |
+| control: reading of another open decision, same question | 200 | 0.25 | 0.92 -> 0.69 | 26% | 0.92 -> 0.80 | 82% |
+
+Against appending the statement (same checkpoint): group wording 61% -> 84% settled without the `clar2` rows (which cost 1.7
+points on AMBROSIA); free text 42% -> 47%. The control with an unrelated statement settles 5%. Free text stays the open
+problem: in about half of the pairs the annotator's sentence is not read as naming a reading of the top decision (it may be
+about another decision; no label says which).
+
+## Groups over the stored values of a column (`value_groups.py`, pilot 2026-12-06) — not continued
+
+Offline step: per database, Claude Sonnet 5.5 gets the category columns (text, 2-30 distinct short values, not key / id /
+name / date; at most 14) with their values and row counts and proposes words that fit two or more different value sets.
+Data check: every value exists, readings are different sets. 9 jobs (2 BIRD dev databases have no such column), about 83k
+subagent tokens, 31 groups proposed, 31 pass (`.cache/value_groups.json`).
+
+- Target was the written ambiguous questions SK10 misses (28 with gap rules). Only 4 of them are about values of one column,
+  and the groups reach none: "withdrawn" is proposed as "withdrawal" (word form), `status.status` has more than 30 values,
+  "members" (all or not inactive) and `rtype` were not proposed.
+- The words occur in 4 other written ambiguous questions (3 on the gold column, all already detected) and 2 clear ones, and in
+  139 of 1,534 BIRD dev questions (88 from one loose word form, "normal").
+- Read head without training on this kind of group: of 4 ambiguous questions 1 open ("fast"), 1 named ("rare", which is also a
+  stored value), 2 none; of 2 clear ones 1 open. Using the groups would need training questions and a training run.
+- The 28 misses by cause: 10 have the right word group but the read head says named or none (2 of them are held back by a low
+  strength); 4 values of one column; about 10 operations with no rule (rows or distinct things 3, stored or computed value 3,
+  any or latest record, at least one or every, pooled or per group); 3 cross-table columns without a group; 3 extent.
+- Splitting a large word group into a two-member part does not change the read head's answer (3 questions tried:
+  "street address", "in Fresno", "live in New York" stay "named").
