@@ -1,6 +1,7 @@
 """LLM baselines on the two public benchmarks, one task per model (same prompt as baseline_llm.py).
 
     python baseline_llm2.py export <tag> <model>   # tag "amb": AMBROSIA scope + attachment questions of baseline_llm tag v1
+                                                   # tag "ambv": AMBROSIA vague questions of 50 random test databases
                                                    # tag "ambiqt": 150 random questions of AmbiQT held-out and of AmbiQT tables
     python baseline_llm2.py score                  # every model that has answers, and our two checkpoints from cached features
 
@@ -21,6 +22,10 @@ def items(tag):
     """[(set name, db, question, label)]"""
     if tag == "amb":
         return [(s, db, q, y) for s, db, q, y in BL.items("v1") if s in ("scope", "attachment")]
+    if tag == "ambv":                                  # AMBROSIA vague, test split, 50 random databases (as for scope and attachment)
+        import ambrosia as A
+        rows = A.test_rows(types=("vague",), split="test"); dbs = sorted({r["db"] for r in rows}); random.Random(0).shuffle(dbs)
+        return [("vague", r["db"], r["question"], bool(r["label"])) for r in rows if r["db"] in set(dbs[:50])]
     out = []
     for s in ("ambiqt-heldout", "ambiqt-tables"):
         F = pickle.load(open(CACHE / OURS["10"][1].format(s), "rb"))

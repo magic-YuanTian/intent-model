@@ -1191,3 +1191,33 @@ subagent tokens, 31 groups proposed, 31 pass (`.cache/value_groups.json`).
   `schools.city` and `schools.county`). Written questions: 19 ambiguous and 0 clear have it, but only 5 of the 28 misses, and in
   2 of those it is the gold group (Fresno, New York). It holds for 282 of 1,534 BIRD dev questions (a name stored in several
   tables, forename / surname). Too broad to be a rule on its own; **not adopted**.
+
+## LLM baselines completed; checkpoints removed; from-scratch run T10 started (2026-12-06)
+
+Rule from the user: large-model baselines are in every final comparison (name the model), one seed per training run.
+New runs through subagents, zero-shot, prompt of `baseline_llm.py`: AMBROSIA vague, 372 questions (93 ambiguous) of 50 random
+test databases (`baseline_llm2.py` tag `ambv`), with Claude Sonnet 5.5 and Claude Opus 5.5, in one context and in the
+separated protocol (`_sep`: a question and its rewrites go to different contexts); written BIRD questions with Claude Opus 5.5
+(task `llm_noinv_opus`, the prompts of `llm_noinv`). About 0.76M subagent tokens on Sonnet and 0.84M on Opus.
+
+F1, question level; ours = SK10 (one seed, continued from G10), fixed rule 0.5:
+
+| set | n | PRECISE-LLM (paper) | Sonnet 5.5 | Opus 5.5 | ours |
+|---|---|---|---|---|---|
+| AMBROSIA scope + attachment, separated | 429 | – | 46.9 | 80.5 | 90.0 |
+| AMBROSIA vague, separated | 372 | – | 75.3 (P 63 R 94) | 94.2 (P 93 R 96) | 56.1 (P 42 R 86) |
+| AMBROSIA three types, separated | 801 | – | 58.5 | 86.2 | 73.2 |
+| AMBROSIA test, full | 3,819 | 67.5 | – | – | 74.4 |
+| AmbiQT heldout + tables | 300 | – | 85.9 | 94.0 | 77.8 |
+| BIRD written (with gap rules) | 132 | – | 83.4 (63/88, 0/44) | 86.5 (67/88, 0/44) | 77.5 (62/88, 10/44) |
+
+One context instead of separated: Opus 91.4 on scope + attachment, vague Sonnet 83.2 / Opus 94.1. Earlier tables that put
+"Opus 91.4" next to "Sonnet 46.9" mixed the two protocols; the separated numbers are the comparable ones.
+Not run: an LLM on the full 3,819 questions; PRECISE-LLM on the samples (code on request only).
+
+Checkpoints deleted from `.cache` (44 files, about 30GB): all `joint_*` pilots except `joint_G10.pt` (base) and
+`joint_SK10.pt` (reported), and all `group_read_*` of the three-model pipeline. Feature caches of the deleted tags are kept,
+so their tables can still be printed. `checkpoints/` (hard links, SHA256SUMS) untouched.
+
+T10: one run from scratch, `JOINT_TAG=T READ_EXTRA=.cache/trigpairs_sk.json READ_EXTRA_X=1 python joint.py train 10`
+(`trigpairs_sk.json` = trigpairs_bal5 + scope23_pairs + gaps1_pairs + gaps1_none + ends_none, 64,158 rows), seed 10, GPU 6.
