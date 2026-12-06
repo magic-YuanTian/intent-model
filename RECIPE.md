@@ -1221,3 +1221,31 @@ so their tables can still be printed. `checkpoints/` (hard links, SHA256SUMS) un
 
 T10: one run from scratch, `JOINT_TAG=T READ_EXTRA=.cache/trigpairs_sk.json READ_EXTRA_X=1 python joint.py train 10`
 (`trigpairs_sk.json` = trigpairs_bal5 + scope23_pairs + gaps1_pairs + gaps1_none + ends_none, 64,158 rows), seed 10, GPU 6.
+
+## T10: one run from the public base model; delivered checkpoint (2026-12-06)
+
+`JOINT_TAG=T READ_EXTRA=.cache/trigpairs_sk.json READ_EXTRA_X=1 python joint.py train 10` (27,213 steps, one GPU), then
+`TRIG_GAPS=0 python tag_report.py score`, `TRIG_GAPS=1 python gaps_e2e.py feats`, `TRIG_GAPS=1 python score_edits.py run` and
+`settle`. Checkpoint `checkpoints/joint_T10.pt` (SHA256SUMS). SK10 = the two-stage run (G10, then continued on the added rows).
+
+| F1 unless noted | SK10 | T10 |
+|---|---|---|
+| AMBROSIA few-shot | 81.2 | 82.7 |
+| AMBROSIA test, full (3,819) | 74.4 (P 65.5 R 86.2) | 74.1 (P 68.5 R 80.7) |
+| attachment / scope / vague | 86.3 / 88.9 / 53.9 | 78.5 / 88.9 / 57.7 |
+| ambiqt-dev / heldout / tables | 57.2 / 59.9 / 84.9 | 58.8 / 66.3 / 86.6 |
+| BIRD written, stored rules | 54/88, 6/44 | 59/88, 7/44 |
+| BIRD written, with gap rules | 62/88, 10/44 (77.5) | 66/88, 10/44 (80.5) |
+| BIRD dev flagged, with gap rules | 30.8% | 30.6% |
+| samples of the LLM table: scope+att 429 / vague 372 / three 801 / AmbiQT 300 | 90.0 / 56.1 / 73.2 / 77.8 | 85.3 / 58.1 / 72.3 / 78.2 |
+| AUROC AMBROSIA / heldout / tables / BIRD written | 0.890 / 0.911 / 0.927 / 0.791 | 0.877 / 0.924 / 0.929 / 0.786 |
+| ECE raw, AMBROSIA / BIRD written | 0.138 / 0.204 | 0.130 / 0.182 |
+| rewrites ordered (AMBROSIA pairs) | 86.7% | 86.7% |
+| ladder k=0..3 (max); steps up | 0.655 0.658 0.690 0.713; 60% | 0.471 0.510 0.577 0.666; 53% |
+| settle, below 0.5: group text / free text / other question / other decision | 84% / 47% / 5% / 26% | 85% / 43% / 7% / 29% |
+
+Level overall, so T10 is the delivered checkpoint (one run, no dependence on G10). Lower in T10: attachment (-7.8 F1, recall
+89.6 -> 79.4) and the share of ladder steps that go up. Higher: vague precision, AmbiQT held-out, BIRD written recall.
+The cause of the attachment drop is not known. One seed each, so differences of a few points are not established.
+Against the LLM baselines (separated protocol) with T10: scope + attachment 85.3 vs Opus 80.5 / Sonnet 46.9; vague 58.1 vs
+94.2 / 75.3; three types 72.3 vs 86.2 / 58.5; AmbiQT 78.2 vs 94.0 / 85.9; BIRD written 80.5 vs 86.5 / 83.4.
