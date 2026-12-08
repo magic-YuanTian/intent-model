@@ -7,7 +7,7 @@ groups.space(); everything here is read off the schema: foreign keys, column nam
 
     python triggers.py <db>          # list the triggers of a database
 """
-import collections
+import collections, functools, sqlite3
 import re, itertools, os, re, sys
 from base_intents import load_database
 from canon import column_classes
@@ -194,6 +194,48 @@ def cue_present(t: dict, question: str) -> bool:
     return True
 
 
+@functools.lru_cache(None)
+def _both_ways(path: str, t: str, a: str, b: str) -> bool:
+    con = sqlite3.connect(f"file:{path}?mode=ro", uri=True); con.text_factory = lambda x: x.decode("utf-8", "replace")
+    n = lambda x, y: con.execute(f'SELECT MAX(n) FROM (SELECT COUNT(DISTINCT "{y}") n FROM "{t}" WHERE "{x}" IS NOT NULL GROUP BY "{x}")').fetchone()[0] or 0
+    try:
+        return n(a, b) >= 2 and n(b, a) >= 2
+    except sqlite3.Error:
+        return True
+    finally:
+        con.close()
+
+
+def linked_both_ways(db, p: str, q: str, t: str) -> bool:
+    """Data condition of the two rules over a linking table t between p and q ("each one or common to all", "all or any of
+    the named"): some p must be linked to two q and some q to two p.  When every p has one q (a concert has one city and
+    one country), "the q common to all p" is not a reading anyone can mean, and the rule only produces false alarms
+    (AMBROSIA dev F1 73.7 -> 76.1, 2026-12-08).  TRIG_M2M=0 gives the earlier behaviour (structure only)."""
+    if os.environ.get("TRIG_M2M", "1") != "1":
+        return True
+    import site_verify as SV
+    fp, fq = SV.fk_between(db, t, p), SV.fk_between(db, t, q)
+    return True if not fp or not fq else _both_ways(str(db.path), t, fp[0], fq[0])
+
+
+@functools.lru_cache(None)
+def _stale(name: str) -> frozenset:
+    from base_intents import load_database
+    db = load_database(name); out = set()
+    for tr in triggers(db, all_links=True):
+        if tr["name"].startswith(("every ", "several named ")) and len(tr["elements"]) == 3 and not linked_both_ways(db, *tr["elements"]):
+            out.add(tr["name"])
+    return frozenset(out)
+
+
+def current(f: dict) -> list[dict]:
+    """The rule groups of stored features that the rules still propose (features cached before a rule got a data condition)."""
+    if os.environ.get("TRIG_M2M", "1") != "1" or not any(t["name"].startswith(("every ", "several named ")) for t in f["triggers"]):
+        return f["triggers"]
+    bad = _stale(f["db"])
+    return [t for t in f["triggers"] if t["name"] not in bad]
+
+
 def many_to_many(p: str, q: str, t: str) -> list[dict]:
     """Two different ambiguities on a many-to-many relation, each with one pair of readings:
     quantifier scope ("every X ...") and conjunction ("A and B ...")."""
@@ -204,7 +246,7 @@ def many_to_many(p: str, q: str, t: str) -> list[dict]:
                  readings=["related to all of the named ones", "related to at least one of the named ones"])]
 
 
-def triggers(db) -> list[dict]:
+def triggers(db, all_links: bool = False) -> list[dict]:
     import cross
     out = []
     T = lambda k: k.split(".")[0]
@@ -261,8 +303,9 @@ def triggers(db) -> list[dict]:
                     out.append(dict(kind="O", slot="group", name=f"{p} - {q} through {t}", elements=[p, q, t],
                                     readings=[f"for each {p}, its own {q}", f"the {q} shared by all (or by both named) {p}", f"the {q} of any of the named {p}"]))
                     continue
-                out += many_to_many(p, q, t)
-                junctions.append((p, q, t))
+                if all_links or linked_both_ways(db, p, q, t):
+                    out += many_to_many(p, q, t)
+                    junctions.append((p, q, t))
     # O / one-to-many: counting or averaging across a join
     for a, b in fks:
         if T(a) != T(b):

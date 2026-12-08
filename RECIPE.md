@@ -1286,3 +1286,38 @@ Result at 3 rows per table, groups by (structure, current data):
 - Effect on detection: none worth reporting.  The data test already removes what the checker removes (5 of 7), so false
   alarms do not come from equivalent readings.  The check is useful as the "structure" layer of the definition (13 groups
   that the data test drops are real decisions on other data) and as an audit of the probes.
+
+## Data condition for the two rules over a linking table (`triggers.linked_both_ways`, 2026-12-08) — adopted
+
+Where the false alarms on AMBROSIA "vague" questions come from (T10, 1,118 clear questions, 317 flagged): 72% are rule
+groups, not word groups; the largest single source is "every P or Q, through T" (each one with its own, or only what all
+have in common), 138 firings in 48 databases, most with p near 1.0 on questions with no quantifier.
+Cause: the rule was proposed for any table with two foreign keys and few own columns.  In 129 of the 138 firings the data
+is not many-to-many (a concert has one city and one country), so "the country common to all cities" is not a reading.
+Of the 408 correct firings on scope questions, 386 are many-to-many in the data.
+
+Change: the rules "every P or Q, through T" and "several named P or Q, through T" are proposed only when, in the data,
+some P is linked to two Q and some Q to two P.  `TRIG_M2M=0` restores the earlier behaviour.  Stored features are
+filtered by `triggers.current(f)` (used by `detector.score`, `detector.findings`, `ambiguity_score.components`), so no
+inference was rerun.  The training rows were not rebuilt (rows of the dropped groups are still in `trigpairs_sk.json`).
+
+Decided on the dev split (AMBROSIA few-shot / dev F1 73.7 -> 76.1), then measured, T10, before -> after:
+
+| | before | after |
+|---|---|---|
+| AMBROSIA test, full | 74.1 (P 68.5 R 80.7) | 76.0 (P 72.7 R 79.7) |
+| attachment / scope / vague | 78.5 / 88.9 / 57.7 | 78.7 / 88.5 / 61.8 |
+| vague precision | 46.9 | 53.5 |
+| AmbiQT heldout / tables | 66.3 / 86.6 | 66.3 / 86.6 |
+| BIRD written, stored rules | 59/88, 7/44 | 58/88, 7/44 |
+| BIRD written, with gap rules | 66/88, 10/44 | 66/88, 10/44 |
+| samples of the LLM table: scope+att / vague / three types / AmbiQT | 85.3 / 58.1 / 72.3 / 78.2 | 85.3 / 65.8 / 76.5 / 78.6 |
+| AUROC AMBROSIA / vague | 0.877 / 0.743 | 0.889 / 0.796 |
+| rewrites ordered | 86.7% | 88.9% |
+
+Tried on the same day, not adopted:
+- wording condition for the same rule (a quantifier word must be in the question): AMBROSIA +1.6 but dev unchanged and
+  three correct BIRD flags lost (plural definites such as "the officers" also carry the ambiguity).
+- "kinds of T by C" (a condition after "A and B") only when the question names values of C: dev 76.1 -> 75.6; in 105 of
+  the correct attachment firings no value of C is named.
+- pure linking tables only (no own columns): loses 49 of 408 correct scope firings.

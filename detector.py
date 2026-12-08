@@ -106,7 +106,7 @@ def findings(f: dict) -> list[dict]:
     """The ambiguities found in one question's features, best first (empty = clear)."""
     found = [dict(kind="E", slot="any", readings=d["members"], score=min(d["open"], d["strength"])) for d in U.decide(f)]
     found += [dict(kind=t["kind"], slot=t["slot"], name=t["name"], readings=t["readings"], score=t["open"])
-              for t in f["triggers"] if t["open"] >= 0.5]
+              for t in TR.current(f) if t["open"] >= 0.5]
     return sorted(found, key=lambda x: -x["score"])
 
 
@@ -114,7 +114,7 @@ def score(f: dict, use_triggers: bool = True) -> float:
     """One number per question: the best group (min(open, strength)) or trigger (P(open))."""
     import curve as C
     s = C.our_score(f)
-    return max([s] + [t["open"] for t in f["triggers"]]) if use_triggers else s
+    return max([s] + [t["open"] for t in TR.current(f)]) if use_triggers else s
 
 
 if __name__ == "__main__":

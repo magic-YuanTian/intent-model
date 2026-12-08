@@ -14,6 +14,7 @@ A question gets one value p per exclusive group of its database (word group: min
 import collections, json, pickle, sys
 import numpy as np
 import precise_compare as PC
+import triggers as TR
 
 FE, A, D, DE, EK = PC.FE, PC.A, PC.D, PC.DE, PC.EK
 FLOOR = 0.10
@@ -24,7 +25,7 @@ def components(f, floor=FLOOR):
     import curve as C
     out = [dict(name=" | ".join(g["members"]), kind="E", readings=g["members"], p=float(min(s["open"], s["strength"])), source="word group")
            for g, s in zip(f["groups"], C.all_groups(f))]
-    out += [dict(name=t["name"], kind=t["kind"], readings=t["readings"], p=float(t["open"]), source="rule") for t in f["triggers"]]
+    out += [dict(name=t["name"], kind=t["kind"], readings=t["readings"], p=float(t["open"]), source="rule") for t in TR.current(f)]
     out = sorted((c for c in out if c["p"] >= floor), key=lambda c: -c["p"]); tot = sum(c["p"] for c in out)
     for c in out:
         c["share"] = c["p"] / tot
