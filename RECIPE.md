@@ -1321,3 +1321,36 @@ Tried on the same day, not adopted:
 - "kinds of T by C" (a condition after "A and B") only when the question names values of C: dev 76.1 -> 75.6; in 105 of
   the correct attachment firings no value of C is named.
 - pure linking tables only (no own columns): loses 49 of 408 correct scope firings.
+
+## Where word-meaning ("vague") questions are lost; routing estimate; latency (2026-12-08)
+
+Coverage check on the 373 ambiguous AMBROSIA vague test questions (T10): the two gold queries of a question differ in some
+columns or tables; a word group "joins the readings" when one member is on each side.
+right group and flagged 243 (65%); right group but offline strength < 0.5: 58 (16%); right group, strong, read as not open:
+50 (13%); no group joins the readings: 22 (6%).  So the offline space has the knowledge in 94% of the cases.
+With rules never firing on these questions the set would be at F1 69.9 (P 70.1, R 69.7); now 61.8.
+Recombining the model's own outputs without the offline strength (drop it, lower it to 0.3, min / product of reader,
+relevance, entropy) does not help: dev 76.1 -> 67..72, AmbiQT held-out 66.3 -> 52..62.  Not adopted; the strength gate stays.
+
+Routing estimate (user decision 2026-12-08: part of the questions may go to a large model if accuracy is higher and
+tokens fewer than LLM-only).  Simulation from stored answers of Claude Opus 5.5 (separated protocol) on the 1,101 sampled
+questions; thresholds were picked on these test samples, so the numbers are optimistic.  F1 (share sent to the LLM):
+
+| policy | structure 429 | word meaning 372 | AmbiQT 300 | all |
+|---|---|---|---|---|
+| ours only (T10) | 85.3 (0%) | 65.8 (0%) | 78.6 (0%) | 77.1 (0%) |
+| Opus only | 80.5 | 94.2 | 94.0 | 88.5 (100%) |
+| send if score in 0.1-0.9 | 86.2 (2%) | 80.9 (60%) | 88.6 (38%) | 85.3 (31%) |
+| send if a word group >= 0.05 or another rule fires, and no structure rule fires | 85.9 (1%) | 84.8 (81%) | 94.5 (73%) | 88.0 (48%) |
+| send unless a structure rule fires | 89.5 (69%) | 84.8 (94%) | 94.0 (100%) | 89.4 (86%) |
+
+Latency of the detector, T10, one GPU (shared), BIRD databases with 18 / 72 / 89 / 136 groups: one question at a time,
+median 0.4 / 1.4 / 3.0 / 1.2 s; in a batch of 32: 0.10 / 0.45 / 0.20 / 0.31 s per question.  Every group is one
+forward pass with the question, so the time grows with the number of groups.  CPU was not measured (stopped after an hour).
+LLM baselines: about 550 prompt tokens per question when 40 questions of one database share the schema in one context;
+75-88k subagent tokens per bundle of about 40 questions as measured.
+
+Pilot `group_pairs_llm.py` (task `group_pairs1`): 40 training databases, 106 strong word groups, questions written by
+Claude Sonnet 5.5 subagents (176k subagent tokens): 211 open, 362 named (one per member, and one naming all members),
+419 none (the question with another group) -> `.cache/group_pairs1.json`, 992 rows.
+`trigpairs_u.json` = trigpairs_sk + 3 x group_pairs1 (67,134 rows); run U10 = one run from scratch on it.
