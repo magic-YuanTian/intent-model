@@ -1249,3 +1249,40 @@ Level overall, so T10 is the delivered checkpoint (one run, no dependence on G10
 The cause of the attachment drop is not known. One seed each, so differences of a few points are not established.
 Against the LLM baselines (separated protocol) with T10: scope + attachment 85.3 vs Opus 80.5 / Sonnet 46.9; vague 58.1 vs
 94.2 / 75.3; three types 72.3 vs 86.2 / 58.5; AmbiQT 78.2 vs 94.0 / 85.9; BIRD written 80.5 vs 86.5 / 83.4.
+
+## Bounded equivalence check of the probe queries (`group_equiv.py`, 2026-12-08) — a second layer, not a filter
+
+Question: when two readings of a group give the same result on the current data, are they the same query, or only the same
+on this data?  Tool: VeriEQL as shipped with SpotIt+ (https://github.com/ai-ar-research/SpotIt-plus, modified BSD;
+papers https://arxiv.org/abs/2510.26840 and https://arxiv.org/abs/2603.04334).  It searches for a database with at most
+k rows per table on which two queries differ.  No LLM, no GPU; the mined constraints of SpotIt+ (which use an LLM) are not used.
+
+Setup (downloaded code in its own directory and environment, not in the repository):
+`git clone https://github.com/ai-ar-research/SpotIt-plus data/spotit_dl/repo; git submodule update --init verieql`;
+`python -m venv data/spotit_dl/venv`; `pip install z3-solver==4.15.0 mo-sql-parsing==8.205.22260 ujson ordered_set lark tqdm
+pandas==2.3.3 pyyaml prettytable func_timeout`; copy `verieql/z3py_libs/*.py` into the environment's `z3/` package.
+Run: `python group_equiv.py run` (1,955 probe pairs of the 917 BIRD groups, 8 processes, about 9 minutes), `report`.
+
+Two things had to be changed to get correct answers:
+- the tool's own BIRD schema file lists a two-column primary key as two one-column keys, which made 15 pairs "equivalent"
+  that the real data separates.  `group_equiv.schema` now reads tables, types and keys from the SQLite file (any database).
+- 2 rows per table are too few (26 of 49 "equivalent" verdicts turned into counterexamples at 3 rows); default is 3.
+
+Result at 3 rows per table, groups by (structure, current data):
+
+| | groups |
+|---|---|
+| checked | 497 of 917 (54%) |
+| different by structure, different on the data | 475 |
+| different by structure, same on the data (ambiguous by structure, not visible in this data) | 13 |
+| same by structure, same on the data (not a decision; already dropped by the data test) | 5 |
+| same by structure, "different" on the data | 2 |
+| not checked | 420 (46%) |
+
+- The 2 contradictions are a flaw of our data test, not of the checker: `GROUP BY <primary key> ORDER BY SUM(x) DESC LIMIT 1`
+  against `ORDER BY x DESC LIMIT 1`; the two are the same query and differ on the data only by how ties are ordered.
+- Not checked: 327 pairs fail inside the checker on our cut-off probes (`OFFSET (SELECT ...)`), 61 use `rowid` in a table
+  without a usable primary key, 20 do not parse (table named `order`, ...).
+- Effect on detection: none worth reporting.  The data test already removes what the checker removes (5 of 7), so false
+  alarms do not come from equivalent readings.  The check is useful as the "structure" layer of the definition (13 groups
+  that the data test drops are real decisions on other data) and as an audit of the probes.
