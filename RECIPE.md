@@ -1437,3 +1437,22 @@ separated protocol; Claude Sonnet 5.5 (about 230k subagent tokens) and Claude Op
   content), which AMBROSIA does not label; the strength gate removes most of them and costs recall.
 - In the narrow form Sonnet equals Opus, and both stay near 80; the 94 of Opus needs the whole question and schema.
 - The detector's own rule false alarms cost 8 to 10 points when its verdict is added: the system as designed is at 70.
+
+## The intent space as context for a large model (`llm_space.py`, 2026-12-09) — pilot, no gain
+
+Claude Opus 5.5, same instruction and full schema as the baseline, plus the candidate decisions of the question (rule groups
+with P(open) >= 0.1, touched word groups with strength >= 0.3; readings shown, the detector's verdict not shown; 1.22
+candidates per question, none for 107 of 300).  150 structure and 150 word-meaning AMBROSIA questions, 30 jobs of 10
+questions from different databases, about 342k subagent tokens.  F1 (P / R) on the same questions:
+
+| | detector only (T10) | Opus, schema + question | Opus + candidate decisions |
+|---|---|---|---|
+| structure, 150 | 85.5 (87 / 84) | 82.7 (90 / 77) | 80.0 (81 / 79) |
+| word meaning, 150 | 63.5 (56 / 73) | 90.7 (89 / 92) | 90.9 (88 / 95) |
+| both, 300 | 75.9 | 86.0 | 84.5 |
+
+No gain; on structure questions precision falls by 9 points and recall rises by 2.  When Opus calls a question ambiguous it
+names one of our candidates in 78 of 94 cases, so it reads them; it still rejects structure candidates that the benchmark
+counts as ambiguous ("one clearly dominant reading").  Its weakness on structure questions is the judgement, not a missing
+candidate.  Same direction as the BIRD run of 2026-12-05 (Sonnet: 83.4 -> 84.4).  Caveat: the baseline jobs held about two
+questions of one database, these ten questions of different databases; differences of 2 points are within that.
