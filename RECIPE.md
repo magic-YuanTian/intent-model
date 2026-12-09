@@ -1373,3 +1373,25 @@ Both columns with the many-to-many data condition, fixed rule 0.5, one seed each
 The target (vague questions) does not move, both dev sets go down, AmbiQT held-out loses 5 points (more false alarms:
 FA 11.5% -> 14.9%) and BIRD loses 4 correct flags.  992 written rows, weighted three times, do not teach the reading that is
 missing; they shift the model towards "open".  T10 stays the delivered checkpoint.  `joint_U10.pt` deleted.
+
+## WK10: questions for weak groups, so that the model replaces the strength gate (2026-12-09) — not adopted
+
+Idea: the read head has never seen a weak group together with a question that uses its word, so a fixed gate
+(strength >= 0.5, judged offline) is needed.  `group_pairs_llm.py export_weak / ingest_weak` (task `group_pairs2`, Claude
+Sonnet 5.5 subagents, about 200k subagent tokens): 59 training databases, 365 weak groups, 2 questions each that use
+the group's word, label 1 (not open) -> `.cache/group_pairs2.json`, 730 rows.
+`trigpairs_wk.json` = trigpairs_sk + 3 x group_pairs1 + 3 x group_pairs2 (69,324 rows); WK10 = one run from scratch.
+
+| F1 | T10, gate | WK10, gate | WK10, no gate |
+|---|---|---|---|
+| AMBROSIA dev | 76.1 | 73.3 | 70.1 |
+| ambiqt-dev | 58.8 | 55.6 | 54.6 |
+| vague (P / R) | 61.8 (54 / 73) | 61.9 (55 / 71) | 63.6 (52 / 81) |
+| AMBROSIA test | 76.0 | 76.6 | 76.7 |
+| ambiqt-heldout / tables | 66.3 / 86.6 | 65.0 / 87.5 | 60.6 / 86.0 |
+| BIRD written, stored rules | 75.8 | 74.8 | 79.3 |
+
+Both dev sets go down with and without the gate; the target moves by at most 1.8 points; without the gate AmbiQT
+held-out loses 5.  The model does not learn to replace the offline strength from 730 rows.  T10 with the gate stays.
+`joint_WK10.pt` deleted.  With this, four attempts on word-meaning questions without an LLM at query time have been
+made (data condition: adopted, +4; wording condition, written questions for strong groups, questions for weak groups: no).

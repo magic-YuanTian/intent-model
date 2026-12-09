@@ -11,6 +11,12 @@ Each new question is also paired with another group of the same database        
 
     python group_pairs_llm.py export [n databases=40] [groups per database=8]   # task group_pairs1
     python group_pairs_llm.py ingest                                            # -> .cache/group_pairs1.json  [question, group text, label]
+    python group_pairs_llm.py export_weak / ingest_weak                         # task group_pairs2 -> .cache/group_pairs2.json
+
+Weak groups (second task).  Offline every group has a strength (how readily one word means either member); the detector
+drops groups below 0.5 with a fixed gate, and the read head has never seen a weak group with a question that uses its
+word.  Here every training database gets, per weak group (at most 12), 2 questions that use the group's word: label 1 (not open), so that
+the model itself can learn which groups a word does not leave open (members that are parts of one thing, or different things).
 Groups are the strong groups of the training databases that already carry rewrites (real_rewrites_strong.pkl).
 """
 import ast, collections, json, pickle, random, sys
@@ -52,6 +58,58 @@ def groups():
     for k, _ in n.most_common():
         out[k[0]].append(G[k])
     return out
+
+
+def weak(db, limit=12):
+    """Groups of the offline space whose strength (as in detector.Detector, without the first-pass score) is below half of
+    the database's scale, most clearly weak first: dict(members, kind, phrase, rel)."""
+    V = json.load(open(CACHE / f"groups_verify3_{db}.json")); raw = {k: (0.5 + v["duplicates"] + v["alternatives"]) / 2 for k, v in V.items()}
+    top = max(sum(sorted(raw.values(), reverse=True)[:3]) / max(min(len(raw), 3), 1), 0.05)
+    ks = sorted((k for k in raw if raw[k] / top < 0.5 and V[k].get("word")), key=lambda k: raw[k])[:limit]
+    return [dict(members=k.split("|"), kind="columns" if "." in k else "tables", phrase=V[k]["word"], rel=V[k]) for k in ks]
+
+
+PROMPT_W = """You write questions that a user could ask about a database, for training an ambiguity detector.
+
+Database "{db}". Tables involved (columns with a few stored values):
+{schema}
+
+Below are {n} groups of columns or tables, each with an everyday WORD that relates to its members.
+For every group write 2 natural, different questions that use that word (or a close everyday phrase for it) the way a
+real user would: wh-questions, requests or short commands, with or without filters, counts or ordering.
+Do not copy column names with underscores into a question and do not name the members explicitly.
+
+Groups:
+{groups}
+
+Answer with one JSON object and nothing else, keyed by group number:
+{{"1": ["...", "..."], "2": ["...", "..."]}}"""
+
+
+def jobs_weak(n_db=101):
+    G = groups(); dbs = sorted(G); random.Random(0).shuffle(dbs); out = {}
+    for db in dbs[:n_db]:
+        gs = weak(db)
+        if gs:
+            txt = "\n".join(f"{i + 1}. MEMBERS: {' | '.join(g['members'])}   WORD: {g['phrase']}" for i, g in enumerate(gs))
+            out[db] = (PROMPT_W.format(db=db, schema=schema(db, gs), n=len(gs), groups=txt), gs)
+    return out
+
+
+def export_weak():
+    J = jobs_weak(); print(OL.export("group_pairs2", {k: p for k, (p, _) in J.items()}), "jobs written;", sum(len(g) for _, g in J.values()), "weak groups")
+
+
+def ingest_weak():
+    import group_read as RD
+    J = jobs_weak(); A = OL.collect("group_pairs2"); rng = random.Random(0); rows = []
+    for db, (_, gs) in J.items():
+        a = A.get(db) or {}
+        for i, g in enumerate(gs):
+            for q in (a.get(str(i + 1)) or [])[:2]:
+                if isinstance(q, str) and 12 <= len(q) <= 300 and "_" not in q:
+                    rows.append([q, RD.gtext(g["members"], g["kind"], g["phrase"], rng), 1])
+    json.dump(rows, open(CACHE / "group_pairs2.json", "w")); print(len(rows), "rows -> group_pairs2.json")
 
 
 def schema(db, gs):
