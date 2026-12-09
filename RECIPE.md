@@ -1476,3 +1476,31 @@ file, 2.3 s for bird__financial) for every call.  Now cached per database (`join
 cue is absent are no longer sent to the model (7-24% of the pairs; their output was already forced to 0).
 One question at a time, one shared GPU, BIRD databases with 18 / 72 / 89 / 136 groups, median: before 0.4 / 1.4 / 3.0 /
 1.2 s, after 0.14 / 0.64 / 0.23 / 0.42 s (p90 0.16 / 1.14 / 0.27 / 0.58 s).  Outputs equal to the stored features up to 0.02.
+
+## Ablations and cost (2026-12-09, `ablation.py`; T10, stored features)
+
+F1 at the fixed rule 0.5 (precision / recall), one part removed at a time:
+
+| | AMBROSIA all | condition after A and B | each or all | one word, several columns | AmbiQT held-out | AmbiQT tables | BIRD written |
+|---|---|---|---|---|---|---|---|
+| full detector | 76.0 (73/80) | 78.7 | 88.5 | 61.8 (54/73) | 66.3 (55/83) | 86.6 | 75.8 (89/66) |
+| without word groups (rules only) | 65.9 | 78.7 | 88.5 | 15.5 | 6.3 | 25.3 | 52.0 (91/36) |
+| without rule groups (word groups only) | 34.2 | 0.0 | 0.0 | 69.9 (70/70) | 71.9 (64/82) | 88.2 | 58.5 (90/43) |
+| without the offline strength of word groups | 75.3 | 78.7 | 88.5 | 61.9 (49/85) | 61.3 (48/84) | 84.6 | 78.0 (87/70) |
+| without the many-to-many data condition | 74.1 | 78.5 | 88.9 | 57.7 (47/75) | 66.3 | 86.6 | 76.6 |
+| without the data test on probe queries (BIRD) | – | – | – | – | – | – | 75.8 |
+
+Both sources are needed (rules carry the two structure kinds, word groups the rest).  Rule groups cost 8 points on
+word-meaning questions and 5.6 on AmbiQT held-out through false alarms; the data test changes nothing on the written BIRD
+questions at this threshold.
+
+Cost per 1,000 questions.  Prompt sizes are measured (characters / 4); prices are the list prices per million tokens in
+the Claude API reference dated 2026-11-03 (Opus 5.5 $4 in / $20 out, Sonnet 5.5 $2 / $10, Haiku 5.5 $0.10 / $0.50);
+output counted as 50 visible tokens per question, thinking tokens not counted (not measured).
+
+| | small databases (AMBROSIA, AmbiQT: about 500 prompt tokens) | BIRD (about 3,100 prompt tokens, up to 22,500) |
+|---|---|---|
+| detector only | 0 tokens; 2.5 to 11 GPU-minutes (0.15-0.65 s per question, one shared GPU) | same |
+| Opus 5.5, every question | about $3.0 | about $13.4 |
+| Sonnet 5.5, every question | about $1.5 | about $6.7 |
+| detector + Opus for 31% of the questions | about $0.9 | about $4.2 |
