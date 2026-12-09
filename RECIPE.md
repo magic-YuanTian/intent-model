@@ -1354,3 +1354,22 @@ Pilot `group_pairs_llm.py` (task `group_pairs1`): 40 training databases, 106 str
 Claude Sonnet 5.5 subagents (176k subagent tokens): 211 open, 362 named (one per member, and one naming all members),
 419 none (the question with another group) -> `.cache/group_pairs1.json`, 992 rows.
 `trigpairs_u.json` = trigpairs_sk + 3 x group_pairs1 (67,134 rows); run U10 = one run from scratch on it.
+
+## U10: from scratch with the pilot word-group questions (2026-12-09) — not adopted
+
+`JOINT_TAG=U READ_EXTRA=.cache/trigpairs_u.json READ_EXTRA_X=1 python joint.py train 10` (27,585 steps), then score.
+Both columns with the many-to-many data condition, fixed rule 0.5, one seed each:
+
+| F1 | T10 | U10 |
+|---|---|---|
+| AMBROSIA few-shot (dev) | 83.6 | 80.4 |
+| AMBROSIA test, full | 76.0 | 76.6 |
+| attachment / scope / vague | 78.7 / 88.5 / 61.8 | 79.5 / 89.0 / 62.0 |
+| ambiqt-dev / heldout / tables | 58.8 / 66.3 / 86.6 | 56.7 / 61.0 / 86.6 |
+| BIRD written, with gap rules | 66/88, 10/44 | 62/88, 9/44 |
+| samples: structure 429 / vague 372 / three 801 / AmbiQT 300 | 85.3 / 65.8 / 76.5 / 78.6 | 87.5 / 65.2 / 77.5 / 79.2 |
+| vague: right group, strong, read as not open | 50 | 44 |
+
+The target (vague questions) does not move, both dev sets go down, AmbiQT held-out loses 5 points (more false alarms:
+FA 11.5% -> 14.9%) and BIRD loses 4 correct flags.  992 written rows, weighted three times, do not teach the reading that is
+missing; they shift the model towards "open".  T10 stays the delivered checkpoint.  `joint_U10.pt` deleted.
