@@ -1504,3 +1504,26 @@ output counted as 50 visible tokens per question, thinking tokens not counted (n
 | Opus 5.5, every question | about $3.0 | about $13.4 |
 | Sonnet 5.5, every question | about $1.5 | about $6.7 |
 | detector + Opus for 31% of the questions | about $0.9 | about $4.2 |
+
+## Embedding matching for "one word fits several columns" (`emb_match.py`, 2026-12-09) — no gain, not adopted
+
+Question: columns that one word can stand for should be close in an embedding space; can matching replace the offline LLM?
+No LLM, no training, CPU.  Three encoders: public DeBERTa-v3-base (mean pooled), the T10 encoder (mean pooled), and
+BAAI/bge-large-en-v1.5 (trained for similarity; a diagnostic only, not part of the system).  AMBROSIA vague test.
+
+| | bge-large | DeBERTa base | T10 encoder |
+|---|---|---|---|
+| pairs: gold pair is rank 1 / in top 3 among all pairs of the database | 6% / 17% | 6% / 12% | 7% / 14% |
+| pairs: median rank (about 320 pairs per database), AUROC gold vs other pairs | 29, 0.679 | 46, 0.613 | 35, 0.628 |
+| detect: span matches two elements, logistic regression fitted on 162 few-shot questions: AUROC, F1 | 0.616, 22.0 | 0.546, 12.9 | 0.603, 0.0 |
+| detect: the same features added to our score: AUROC, F1 (ours alone 0.796, 61.8) | 0.806, 56.3 | 0.791, 58.3 | 0.824, 59.4 |
+| strength: correlation of member cosine with the offline LLM strength | 0.33 | 0.19 | 0.08 |
+| strength: cosine gate instead of the LLM strength, vague / AmbiQT held-out F1 (LLM gate 61.8 / 66.3, no gate 61.9 / 61.3) | 61.9 / 61.4 | 61.1 / 59.8 | 61.9 / 61.5 |
+| strength: LLM strength or cosine | 62.1 / 64.5 | 61.9 / 66.3 | 61.9 / 66.3 |
+
+Why (from the printed examples): closeness is not interchangeability.  The closest pairs are complements that no question
+confuses (firstname ~ lastname 0.89, startdate ~ enddate 0.82, borrowerid ~ lenderid 0.92), while gold pairs are often far
+apart and only meet in the question's word (bodypartaffected ~ conditionname 0.50 for "diagnosis", brand_name ~ camera_type
+0.53 for "model").  Online, similarity of a span to the elements is higher for the clear rewrites, which name a column
+(AUROC of the raw features below 0.5).  Limits: element text is the name only (no values, no descriptions); spans are
+embedded without context; the online test is one simple detector, not every possible procedure.
