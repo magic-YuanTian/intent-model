@@ -1395,3 +1395,23 @@ Both dev sets go down with and without the gate; the target moves by at most 1.8
 held-out loses 5.  The model does not learn to replace the offline strength from 730 rows.  T10 with the gate stays.
 `joint_WK10.pt` deleted.  With this, four attempts on word-meaning questions without an LLM at query time have been
 made (data condition: adopted, +4; wording condition, written questions for strong groups, questions for weak groups: no).
+
+## Routing to a large model, held-out (`route_eval.py`, 2026-12-09)
+
+Parameters chosen on one half of the databases, measured on the other half, both ways; stored answers of Claude Opus 5.5
+(separated protocol on AMBROSIA), detector T10.  F1 (share of questions sent):
+
+| rule | structure 429 | word 372 | AmbiQT 300 | all 1,101 |
+|---|---|---|---|---|
+| detector only | 85.3 (0%) | 65.8 (0%) | 78.6 (0%) | 77.1 (0%) |
+| Opus only | 80.5 | 94.2 | 94.0 | 88.5 (100%) |
+| send when the score is in a band, at most 20% | 86.5 (3%) | 77.7 (33%) | 88.1 (26%) | 84.3 (19%) |
+| band, at most 35% | 86.9 (3%) | 81.7 (56%) | 90.6 (38%) | 86.4 (31%) |
+| band, at most 50% | 87.3 (3%) | 84.0 (75%) | 90.8 (57%) | 87.3 (42%) |
+| send when a word group is in play and no structure rule fires, at most 35% | 85.3 (0%) | 83.2 (60%) | 91.4 (48%) | 86.4 (34%) |
+| same, at most 50% | 85.3 (0%) | 83.6 (82%) | 93.9 (74%) | 87.2 (48%) |
+| send unless a structure rule fires (no parameter) | 89.5 (69%) | 84.8 (94%) | 94.0 (100%) | 89.4 (86%) |
+
+A third of the questions sent recovers 9.3 of the 11.4 points between the detector and Opus.  Only the rule without a
+parameter is above Opus alone (89.4 vs 88.5), and it sends 86%.  On word questions routing stops at about 84: the
+questions it keeps are the detector's own false alarms from rules, which are never sent.  Shares are questions, not tokens.
