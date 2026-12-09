@@ -1415,3 +1415,25 @@ Parameters chosen on one half of the databases, measured on the other half, both
 A third of the questions sent recovers 9.3 of the 11.4 points between the detector and Opus.  Only the rule without a
 parameter is above Opus alone (89.4 vs 88.5), and it sends 86%.  On word questions routing stops at about 84: the
 questions it keeps are the detector's own false alarms from rules, which are never sent.  Shares are questions, not tokens.
+
+## One narrow judgement sent to a large model (`route_narrow.py`, 2026-12-09) — pilot, does not reach the whole-question LLM
+
+Design: the detector decides rule groups itself; for every word group the question touches (P(not none) >= 0.5, at most 4)
+the LLM sees only the question and the members of the group (about 140 prompt tokens per question instead of the whole
+schema) and answers one / all / none / open.  372 AMBROSIA word-meaning questions (93 ambiguous), 38 jobs of 10 questions,
+separated protocol; Claude Sonnet 5.5 (about 230k subagent tokens) and Claude Opus 5.5 (about 240k).  F1 (P / R):
+
+| | Sonnet 5.5 | Opus 5.5 |
+|---|---|---|
+| whole question with the full schema (baseline) | 75.3 (63 / 94) | 94.2 (93 / 96) |
+| narrow, every touched group (2.87 groups per question) | 76.3 (69 / 85) | 78.1 (70 / 88) |
+| narrow, groups with strength >= 0.5 (1.40 per question) | 80.0 (83 / 77) | 79.8 (79 / 81) |
+| narrow, strength >= 0.7 (1.11 per question) | 80.2 (91 / 72) | 81.4 (89 / 75) |
+| narrow (every touched group) + the detector's rule groups | 69.9 | 70.6 |
+| detector only | 65.8 (56 / 81) | |
+
+- On the group that joins the two gold readings Opus answers "open" for 80 of the 87 questions where it was sent.
+- 33 of its 35 false alarms are "open" on another group of the database (resource: url or title; story: title or
+  content), which AMBROSIA does not label; the strength gate removes most of them and costs recall.
+- In the narrow form Sonnet equals Opus, and both stay near 80; the 94 of Opus needs the whole question and schema.
+- The detector's own rule false alarms cost 8 to 10 points when its verdict is added: the system as designed is at 70.
