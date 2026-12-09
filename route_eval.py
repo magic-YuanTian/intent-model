@@ -32,7 +32,9 @@ def rows(model):
             cs = S.components(f, 0.0)
             st = max([c["p"] for c in cs if c["source"] == "rule" and c["name"].startswith(STRUCT)], default=0.0)
             w = max([g["open"] for g in C.all_groups(f)], default=0.0)
-            out.append(dict(tag=tag, y=bool(y), llm=bool(a), score=S.score(f), struct=st, word=w, half=int(hashlib.md5(db.encode()).hexdigest(), 16) % 2))
+            oth = max([c["p"] for c in cs if c["source"] == "rule" and not c["name"].startswith(STRUCT)], default=0.0)
+            rel = max([g["pr"] for g in f["groups"]], default=0.0)          # read head: some word group concerns the question
+            out.append(dict(other=oth, rel=rel, tag=tag, y=bool(y), llm=bool(a), score=S.score(f), struct=st, word=w, half=int(hashlib.md5(db.encode()).hexdigest(), 16) % 2))
     return out
 
 
@@ -58,6 +60,13 @@ def main(model="opus"):
     print(f"{'rule':34s}" + "".join(f"{NAMES[t] + ' ' + str(sum(r['tag'] == t for r in R)):>16s}" for t in NAMES) + f"{'all':>16s}")
     for name, h, send in (("detector only", [r["score"] >= .5 for r in R], [False] * len(R)), ("LLM only", [r["llm"] for r in R], [True] * len(R))):
         print(f"{name:34s}" + "".join(f"{cell(h, send, t):>16s}" for t in NAMES) + f"{cell(h, send):>16s}")
+    # by type, no fitted parameter: structure and calculation types by the detector's rules; the word type by the LLM, which
+    # is called only when the read head says that some word group concerns the question (P(not none) >= 0.5)
+    for name, gate in (("by type, LLM when a word group concerns it", lambda r: r["rel"] >= .5), ("by type, LLM unless a structure rule fires", lambda r: r["struct"] < .5),
+                       ("by type, LLM always for the word type", lambda r: True)):
+        send = [bool(gate(r)) for r in R]
+        h = [r["struct"] >= .5 or r["other"] >= .5 or (s and r["llm"]) for r, s in zip(R, send)]
+        print(f"{name:44s}" + "".join(f"{cell(h, send, t):>16s}" for t in NAMES) + f"{cell(h, send):>16s}")
     for rule in GRID:
         for budget in (.2, .35, .5, 1.0):
             H, SD, chosen = [None] * len(R), [None] * len(R), []

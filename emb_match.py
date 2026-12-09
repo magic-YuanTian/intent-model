@@ -13,7 +13,7 @@ Three measurements on the AMBROSIA questions where one word fits several columns
     python emb_match.py <model>      # deberta (public base, mean pooled) | t10 (our encoder, mean pooled)
                                      # | bge (BAAI/bge-large-en-v1.5; a diagnostic, not part of the system)
 """
-import collections, itertools, pickle, re, sys
+import collections, itertools, json, os, pickle, re, sys
 import numpy as np
 import torch
 from vector_index import CACHE
@@ -41,7 +41,7 @@ class Emb:
         new = sorted({t for t in texts if t not in self.store}, key=len)
         for i in range(0, len(new), 128):
             b = new[i:i + 128]
-            enc = self.tok(b, truncation=True, max_length=32, padding=True, return_tensors="pt")
+            enc = self.tok(b, truncation=True, max_length=48, padding=True, return_tensors="pt")
             h = self.enc(**enc).last_hidden_state
             if self.model == "bge":
                 v = h[:, 0]
@@ -68,14 +68,35 @@ def prf(y, p):
     return f"F1 {200 * P * R / max(P + R, 1e-9):5.1f} (P {100 * P:3.0f} R {100 * R:3.0f})"
 
 
+DESC = os.environ.get("DESC", "")                         # "" names only | d name + LLM sentence | w name + LLM phrases | dw both
+SUBSET = DESC or os.environ.get("SUBSET", "")             # only the databases that have descriptions (emb_desc.py)
+_D = json.load(open(CACHE / "col_desc1.json")) if SUBSET else {}
 _DB = {}
 def elements(name):
-    """[(element, kind, text)]: every column and every table of a database."""
+    """[(element, kind, texts)]: every column and table of a database; an element is matched by its best text."""
     if name not in _DB:
         from base_intents import load_database
-        db = load_database(name)
-        _DB[name] = [(c, "col", words(c.split(".")[1])) for c in sorted(db.columns)] + [(t, "tab", words(t)) for t in db.tables]
+        db = load_database(name); out = []
+        for e, kind in [(c, "col") for c in sorted(db.columns)] + [(t, "tab") for t in db.tables]:
+            n = words(e.split(".")[-1]); x = _D.get(name, {}).get(e, {}); ts = [n]
+            if "d" in DESC and x.get("d"): ts.append(x["d"].lower())
+            if "w" in DESC: ts += [w.lower() for w in x.get("w", [])]
+            out.append((e, kind, list(dict.fromkeys(ts))))
+        _DB[name] = out
     return _DB[name]
+
+
+def el_vecs(E, name):
+    el = elements(name)
+    return E([t for _, _, ts in el for t in ts]), np.array([i for i, (_, _, ts) in enumerate(el) for _ in ts])
+
+
+def to_el(S, own, n):
+    """Similarity to texts [.., texts] -> to elements [.., n]: an element's best text."""
+    out = np.full(S.shape[:-1] + (n,), -1.0)
+    for i in range(n):
+        out[..., i] = S[..., own == i].max(-1)
+    return out
 
 
 IDS = lambda sql: set(re.findall(r"[a-z_][a-z0-9_]*", sql.lower()))
@@ -87,16 +108,17 @@ def pairs(E):
     ranks, ys, ss, n_none = [], [], [], 0
     for r in A.test_rows(types=("vague",), split="test"):
         qs = [q for q in r["gold_queries"].split("\n\n") if q.strip()]
-        if not r["label"] or len(qs) < 2:
+        if not r["label"] or len(qs) < 2 or (SUBSET and r["db"] not in _D):
             continue
         a, b = IDS(qs[0]) - KW, IDS(qs[1]) - KW; da, db_ = a - b, b - a
-        el = elements(r["db"]); V = E([t for _, _, t in el])
-        cand = [(i, j) for i, j in itertools.combinations(range(len(el)), 2) if el[i][1] == el[j][1] and el[i][2] != el[j][2]]   # same name = a key copy
+        el = elements(r["db"]); V, own = el_vecs(E, r["db"])
+        M = to_el(to_el(V @ V.T, own, len(el)).T, own, len(el))          # element x element: best pair of texts
+        cand = [(i, j) for i, j in itertools.combinations(range(len(el)), 2) if el[i][1] == el[j][1] and el[i][2][0] != el[j][2][0]]   # same name = a key copy
         last = lambda i: el[i][0].split(".")[-1]
         gold = [(last(i) in da and last(j) in db_) or (last(i) in db_ and last(j) in da) for i, j in cand]
         if not any(gold):
             n_none += 1; continue
-        s = np.array([float(V[i] @ V[j]) for i, j in cand])
+        s = np.array([float(M[i, j]) for i, j in cand])
         ranks.append(int((s > s[np.array(gold)].max()).sum()) + 1); ys += gold; ss += s.tolist()
         if len(ranks) % 60 == 1:
             o = np.argsort(-s)[:3]; g = int(np.argmax(np.where(gold, s, -9)))
@@ -114,12 +136,17 @@ def spans(q):
     return list(dict.fromkeys(out)) or [q.lower()]
 
 
+FEATS = ("sim best", "sim second", "gap", "question: sim second", "question: gap", "a or b named elsewhere", "a and b named elsewhere", "largest gap a-b over spans")
+
+
 def qfeat(E, db, q):
-    """Best span = the one whose second-best element is most similar: [sim best, sim second, gap, whole-question second]."""
-    el = elements(db); V = E([t for _, _, t in el]); sp = spans(q)
-    S = E(sp) @ V.T; top = np.sort(S, 1)[:, ::-1][:, :2]
-    k = int(top[:, 1].argmax()); w = np.sort(E([q.lower()]) @ V.T, 1)[0, ::-1]
-    return [top[k, 0], top[k, 1], top[k, 0] - top[k, 1], w[1], w[0] - w[1]]
+    """Best span = the one whose second-best element is most similar; a, b = its two best elements.  Then: how well any
+    span matches a or b (a clear question names one of them), and the largest difference between a and b over the spans."""
+    el = elements(db); (V, own), sp = el_vecs(E, db), spans(q)
+    S = to_el(E(sp) @ V.T, own, len(el)); top = np.sort(S, 1)[:, ::-1][:, :2]
+    k = int(top[:, 1].argmax()); w = np.sort(to_el(E([q.lower()]) @ V.T, own, len(el)), 1)[0, ::-1]
+    ia, ib = np.argsort(-S[k])[:2]; na, nb = S[:, ia].max(), S[:, ib].max()
+    return [top[k, 0], top[k, 1], top[k, 0] - top[k, 1], w[1], w[0] - w[1], max(na, nb), min(na, nb), float(np.abs(S[:, ia] - S[:, ib]).max())]
 
 
 def detect(E):
@@ -135,14 +162,14 @@ def detect(E):
         def predict_proba(self, X):
             p = 1 / (1 + np.exp(-(np.c_[(X - self.mu) / self.sd, np.ones(len(X))] @ self.w))); return np.c_[1 - p, p]
     import detector as D
-    F = {s: pickle.load(open(CACHE / f"detfeats_T10_{s}.pkl", "rb")) for s in ("ambrosia-dev", "ambrosia-test")}
+    F = {s: [f for f in pickle.load(open(CACHE / f"detfeats_T10_{s}.pkl", "rb")) if not SUBSET or f["db"] in _D] for s in ("ambrosia-dev", "ambrosia-test")}
     X = {s: np.array([qfeat(E, f["db"], f["q"]) for f in F[s]]) for s in F}
     Y = {s: np.array([f["label"] for f in F[s]]) for s in F}
     O = {s: np.array([D.score(f) for f in F[s]]) for s in F}
     yt = Y["ambrosia-test"]
     print(f"[detect] fitted on {len(Y['ambrosia-dev'])} few-shot questions, measured on {len(yt)} test questions ({yt.sum()} ambiguous)")
-    for i, n in enumerate(("sim best", "sim second", "gap", "question: sim second", "question: gap")):
-        print(f"   AUROC of {n:22s} {auroc(yt, X['ambrosia-test'][:, i]):.3f}")
+    for i, n in enumerate(FEATS):
+        print(f"   AUROC of {n:28s} {auroc(yt, X['ambrosia-test'][:, i]):.3f}")
     print(f"   AUROC of our score            {auroc(yt, O['ambrosia-test']):.3f}   at 0.5: {prf(yt, O['ambrosia-test'] >= .5)}")
     for name, cols in (("embedding features only", lambda s: X[s]), ("embedding features + our score", lambda s: np.c_[X[s], O[s]])):
         m = LogisticRegression(C=10, max_iter=2000).fit(cols("ambrosia-dev"), Y["ambrosia-dev"])

@@ -1527,3 +1527,41 @@ apart and only meet in the question's word (bodypartaffected ~ conditionname 0.5
 0.53 for "model").  Online, similarity of a span to the elements is higher for the clear rewrites, which name a column
 (AUROC of the raw features below 0.5).  Limits: element text is the name only (no values, no descriptions); spans are
 embedded without context; the online test is one simple detector, not every possible procedure.
+
+## Column descriptions by an LLM, then embedding matching (`emb_desc.py`, `emb_match.py` with DESC, 2026-12-09) — not adopted
+
+User's idea: the column name carries little; let an LLM describe every column offline (seeing stored values) and match the
+question to the descriptions with embeddings.  Task `col_desc1`, Claude Sonnet 5.5 subagents, 71 databases (50 sampled
+AMBROSIA vague test databases = the 372 questions of the Opus comparison, 21 few-shot databases), 2,102 elements, each with
+one sentence ("d") and 3-6 everyday phrases ("w"); 304k subagent tokens (about 4.3k per database) -> `.cache/col_desc1.json`.
+An element is matched by its best text.  93 ambiguous of 372 questions; ours 65.8 (AUROC 0.837), Opus 5.5 94.2.
+
+| element text | bge-large: gold pair rank 1 / median rank; F1 embedding only; F1 with our score | T10 encoder | DeBERTa base |
+|---|---|---|---|
+| name | 5% / 18; 46.4; 64.9 | 9% / 33; 4.2; 65.7 | 9% / 39; 21.1; 65.1 |
+| name + sentence | 14% / 10; 36.7; 69.9 | 16% / 19; 2.1; 67.0 | 12% / 27; 6.8; 61.9 |
+| name + phrases | 25% / 5; 26.3; 61.8 | 23% / 8; 12.0; 58.1 | 28% / 10; 12.6; 57.8 |
+| name + sentence + phrases | 28% / 4; 26.9; 62.7 | 29% / 8; 11.8; 56.3 | 18% / 15; 2.1; 57.9 |
+
+Descriptions help the offline step (which columns can one word mean: median rank 18 -> 4 of about 290 pairs) but stay far
+below the LLM word groups (94% coverage).  They do not help the online step: a clear rewrite that names a column matches the
+same two elements, and no similarity feature separates "left open" from "named" (AUROC 0.27-0.58).  The gains with our
+score (bge 69.9, T10 67.0) rest on a regression fitted on 162 questions and 372 test questions; not a result.
+
+## Decision by type of ambiguity, from stored answers (`route_eval.py`, "by type" rows, 2026-12-09)
+
+User's design: a short list of ambiguity types, one score per type and question, each type decided by its own mechanism.
+Simulation: structure and calculation types by the detector's rules, the word type by Claude Opus 5.5 (stored whole-question
+answers); the question is flagged when any type fires.  No fitted parameter.  F1 (share sent to the LLM):
+
+| | structure 429 | word 372 | AmbiQT 300 | all |
+|---|---|---|---|---|
+| detector only | 85.3 | 65.8 | 78.6 | 77.1 (0%) |
+| Opus 5.5 only | 80.5 | 94.2 | 94.0 | 88.5 (100%) |
+| by type, LLM called when a word group concerns the question | 85.3 (0%) | 80.9 (100%) | 87.7 (89%) | 84.7 (58%) |
+| by type, LLM called unless a structure rule fires | 89.0 (69%) | 80.9 (94%) | 88.3 (100%) | 86.4 (86%) |
+| LLM answer replaces the detector unless a structure rule fires (earlier row) | 89.5 | 84.8 | 94.0 | 89.4 (86%) |
+
+With one score per type and "any type fires", the rule types' false alarms on word questions stay in the result: the word
+category is 80.9, not the 94.2 of Opus alone.  The per-type design needs rule types that stay silent on word questions
+(72% of the detector's false alarms there come from rules); the LLM cannot veto them without giving up the separation.
