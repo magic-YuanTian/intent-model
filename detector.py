@@ -80,8 +80,13 @@ class Detector:
         """Per question: every group with its evidence and model outputs, every trigger with P(open)."""
         X = J.role_scores(self.name, questions, self.seed) if self.groups else None   # roles are only needed for groups
         texts = [g["text"] for g in self.groups] + [t["text"] for t in self.triggers]
-        P = np.asarray(READ([(q, t) for q in questions for t in texts], self.seed)).reshape(len(questions), len(texts), 3) \
-            if texts else np.zeros((len(questions), 0, 3))
+        ng = len(self.groups)                                            # a rule group whose wording cue is absent is 0 anyway: not scored
+        need = [(qi, ti) for qi, q in enumerate(questions) for ti in range(len(texts)) if ti < ng or TR.cue_present(self.triggers[ti - ng], q)]
+        P = np.zeros((len(questions), len(texts), 3)); P[:, :, 0] = 1.0
+        if need:
+            R = np.asarray(READ([(questions[qi], texts[ti]) for qi, ti in need], self.seed))
+            for (qi, ti), r in zip(need, R):
+                P[qi, ti] = r
         out = []
         for qi, q in enumerate(questions):
             gs = []

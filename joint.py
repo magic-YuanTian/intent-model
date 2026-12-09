@@ -15,6 +15,7 @@ tasks are interleaved at random in proportion to their number of steps.
 """
 from __future__ import annotations
 
+import functools
 import os
 import random
 import sys
@@ -196,12 +197,20 @@ def read_pairs(items: list[tuple[str, str]], seed: int) -> np.ndarray:
     return out
 
 
+@functools.lru_cache(maxsize=64)
+def _schema(name: str):
+    """The schema items of a database, built once (it reads the SQLite file: 2 s for a BIRD database, which was paid for every
+    question until 2026-12-09)."""
+    import xenc
+    return xenc.Schema(name)
+
+
 @torch.no_grad()
 def role_scores(name: str, questions: list[str], seed: int) -> np.ndarray:
     """Logits [question, atom] for the canonical atoms of a database (same layout as xenc.score)."""
     import xenc
     net, tok = load(seed)
-    sch = xenc.Schema(name)
+    sch = _schema(name)
     out = np.full((len(questions), len(sch.atoms)), -20.0, dtype=np.float32)
     pairs = [(qi, ii) for qi in range(len(questions)) for ii in range(len(sch.items))]
     for s in range(0, len(pairs), 256):

@@ -1456,3 +1456,23 @@ names one of our candidates in 78 of 94 cases, so it reads them; it still reject
 counts as ambiguous ("one clearly dominant reading").  Its weakness on structure questions is the judgement, not a missing
 candidate.  Same direction as the BIRD run of 2026-12-05 (Sonnet: 83.4 -> 84.4).  Caveat: the baseline jobs held about two
 questions of one database, these ten questions of different databases; differences of 2 points are within that.
+
+## Rule false alarms on word-meaning questions, second round; latency fix (2026-12-09)
+
+"kinds of T by C" (a condition after "A and B": the last-named kind only, or both) is the largest remaining source: 70
+firings on clear AMBROSIA vague questions.  Tried, T10, none adopted (dev = AMBROSIA dev, now 76.1):
+- the data test on probe queries for every set (drop groups whose readings give the same result): AMBROSIA 76.0 -> 76.2,
+  dev 82.4, but AmbiQT held-out 66.3 -> 10.8.  AmbiQT's ambiguity is duplicated columns with the same content, which
+  our definition does not count; the test stays on for BIRD only, as before.  (No probes exist for 467 AMBROSIA test databases.)
+- only on true category columns (values repeat): 88 of the 92 false firings are on "all distinct" name columns of small
+  referenced tables, but so are 219 of the 336 correct firings on attachment questions: attachment 78.7 -> 71.7, vague +3.6.
+- "all distinct" columns only when a row is referenced twice from another table: attachment 76.3, vague 64.3, dev 75.6.
+- a condition word after the coordination: strict list attachment 66.5; with prepositions 76.5 / vague 63.6 / dev 76.1.
+The training rows of this rule have open questions that name two values only (128 rows); the distinction that fails is
+"two things joined by and, with or without a condition after them", for tables as well as values.
+
+Latency.  The time per question was not the model: `joint.role_scores` rebuilt `xenc.Schema` (a full read of the SQLite
+file, 2.3 s for bird__financial) for every call.  Now cached per database (`joint._schema`).  Rule groups whose wording
+cue is absent are no longer sent to the model (7-24% of the pairs; their output was already forced to 0).
+One question at a time, one shared GPU, BIRD databases with 18 / 72 / 89 / 136 groups, median: before 0.4 / 1.4 / 3.0 /
+1.2 s, after 0.14 / 0.64 / 0.23 / 0.42 s (p90 0.16 / 1.14 / 0.27 / 0.58 s).  Outputs equal to the stored features up to 0.02.
