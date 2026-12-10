@@ -1625,3 +1625,7 @@ Decision by type with AW10 (`JOINT_TAG=AW python route_eval.py opus`, same 1,101
 | by type, LLM when a word group concerns it, T10 | 85.3 | 80.9 | 87.7 | 84.7 (58%) |
 | by type, LLM when a word group concerns it, AW10 | 89.8 | 87.3 | 88.9 | 88.8 (57%) |
 | by type, LLM unless a structure rule fires, AW10 | 91.2 | 87.3 | 89.5 | 89.6 (86%) |
+
+**Adopted (2026-12-10, user decision): AW10 is the delivered checkpoint.** `checkpoints/joint_AW10.pt` (hard link, SHA256SUMS);
+run everything with `JOINT_TAG=AW`. T10 stays in `checkpoints/` for the earlier tables. Still to recompute with AW10: the
+gap-rule BIRD numbers (`gaps_e2e.py feats`), the edit report (`score_edits.py run`, `settle`) and the latency table.
