@@ -1673,3 +1673,12 @@ With OUR word groups (strength >= 0.5, 3.8 per question) instead of the referenc
 use cases, 52.9 with names only; "open by the model AND by matching" 88.2 = unchanged.  Other strong groups of the database
 also have a phrase close to both members and no preference.  These 20 databases are easy for the detector (88 here, 64.9 on
 all vague test questions), so the pilot cannot show a gain where the detector fails.
+
+### Errors of AW10 on "one word, several columns or tables" by cause (AMBROSIA vague test, 373 ambiguous + 1,118 clear)
+
+Word groups per question 9.8, strong (>= 0.5) 3.5, strong and the pair of the reference SQL 0.90.
+False alarms 200 (17.9% of clear): another word group fires 78 (+15 with a rule group, +4 with the right group);
+a rule group only 65; the right word group read as left open 33 (+5 with a rule group).
+Misses 98 (26.3%): the right group exists but strength < 0.5: 44; strong but read as not left open: 38; no group for the pair: 16.
+So 60 of 98 misses and about 97 of 200 false alarms are offline (which groups exist and count as strong), 38 + 38 are the
+online reading, 65 to 85 false alarms are rule groups.
