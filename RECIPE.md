@@ -1643,3 +1643,33 @@ AW10, remaining numbers (`TRIG_GAPS=1 python gaps_e2e.py feats`, `score_edits.py
 
 Worse with AW10: BIRD (3 fewer found, 2 more false alarms) and the ladder (the score rises less as more parts are left open).
 Better: a stated reading settles the decision more often (group text 85% -> 94%, free text 43% -> 55%) with the controls unchanged.
+
+## Use cases per column and table + embedding matching (`usecase.py`, `usecase_match.py`, `usecase_groups.py`; pilot 2026-12-10, not adopted)
+
+Idea (user): offline, write SQL queries that use each column or table and translate them into questions; online, embed the
+question and match; a question that matches the use cases of two elements is ambiguous.
+Task `usecase1`, Claude Sonnet 5.5 subagents, 20 AMBROSIA "vague" databases (10 few-shot for thresholds, 10 test), 480 elements,
+3 use cases each = 1,440 (SQL, question, words that stand for the element); all SQL valid, all word spans inside their question.
+237k subagent tokens (11.8k per database).  The prompt has no benchmark question and no database name (AMBROSIA names carry the
+vague word, e.g. `vague_2cols_cost`; job files are `db00..db19`).  Note: `emb_desc.py` did put the database name in its prompt,
+so the description numbers above were measured with that hint.
+
+Test databases: 60 questions, 15 ambiguous.  Thresholds chosen on the 74 few-shot questions.
+
+| decision | bge-large-en-v1.5 | our encoder (AW10) |
+|---|---|---|
+| whole question vs use-case questions: two best elements almost equally close | 33.3 (P 22 R 73) | 27.1 |
+| some phrase of the question close to two elements, almost equally | 35.3 (P 25 R 60) | 36.1 |
+| the same, and no other phrase prefers one of the two | 37.0 (P 42 R 33) | 36.1 |
+| our detector AW10, same questions | 88.2 (P 79 R 100) | |
+
+The two best elements are the two of the reference SQL in 20% (whole question) / 33% (best phrase) of the ambiguous questions:
+table names and common words ("movies", "order") match two elements more closely than the vague word does.
+
+With the two columns or tables GIVEN (from the reference SQL), bge: AUROC of "no phrase prefers one of the two" 0.996, of
+"best match of either is low" 0.999, of "a phrase is close to both" 0.476.  So matching separates "named" from "left open"
+once the pair is known; it does not find the pair.
+With OUR word groups (strength >= 0.5, 3.8 per question) instead of the reference pair: matching only 60.0 (P 48 R 80) with
+use cases, 52.9 with names only; "open by the model AND by matching" 88.2 = unchanged.  Other strong groups of the database
+also have a phrase close to both members and no preference.  These 20 databases are easy for the detector (88 here, 64.9 on
+all vague test questions), so the pilot cannot show a gain where the detector fails.
