@@ -1692,3 +1692,16 @@ paths (flight_4: airports - routes by `dst_apid` or by `src_apid`).  Databases w
 28 of 30 AmbiQT held-out.  Open: wrong links in the stored foreign keys give wrong paths (bird__financial:
 `card.card_id = loan.duration`); the readings of the other rule groups are still text, not SQL; no component has a
 description yet.
+
+### Every reading as a SQL template (`components.py`, 2026-12-10)
+
+`templates(db, group)` gives one SQL template per reading for every rule group kind, the multi-path join groups and the
+stored word groups; `:a :b :v :n :k` are values the question supplies and `<...>` is a part the rule does not fix.
+`difference(sqls)` names the clauses in which the readings differ (output, tables and joins, row filter, grouping, group
+filter, order, how many).  Joins come from `triggers._fk_pairs` (declared keys, undeclared only when the names agree).
+Check with `TRIG_GAPS=2` on 311 databases (AMBROSIA, AmbiQT, 11 BIRD dev): 13,684 groups (10,375 rule, 3,309 word), all
+have templates; 10,561 run on their database (`EXPLAIN`), 3,123 contain a `<...>` part and are not run, 0 fail.
+Readings differ in: output 3,854; row filter 2,437; row filter + order + how many 1,987; group filter + order + how many
+1,276; tables and joins 1,206; output + grouping + group filter 1,030; output + tables and joins 947; others 947.
+`Detector.detect` now returns `sql` and `differs in` with every finding (scores unchanged).
+Not done: the model still reads the text of a reading, not the template; no component has a description yet.

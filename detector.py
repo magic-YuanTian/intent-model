@@ -104,7 +104,15 @@ class Detector:
 
     def detect(self, questions: list[str]) -> list[list[dict]]:
         """Per question: the ambiguities found, each with its kind and exclusive readings (empty = clear)."""
-        return [findings(f) for f in self.features(questions)]
+        import components as CP
+        if not hasattr(self, "_sql"):                                    # SQL template of every reading, by group name (components.py)
+            self._sql = {g["name"]: g["sql"] for g in CP.all_groups(self.db) if g["source"] == "rule" and g["sql"]}
+        out = [findings(f) for f in self.features(questions)]
+        for r in out:
+            for x in r:
+                x["sql"] = self._sql.get(x.get("name")) or [f"SELECT {CP.Q(m)} FROM {CP.Q(CP.T(m))}" if "." in m else f"SELECT * FROM {CP.Q(m)}" for m in x["readings"]]
+                x["differs in"] = CP.difference(x["sql"])
+        return out
 
 
 def findings(f: dict) -> list[dict]:
@@ -128,4 +136,6 @@ if __name__ == "__main__":
     for q, r in zip(sys.argv[2:], d.detect(sys.argv[2:])):
         print(q)
         for x in r[:4]:
-            print(f"   {x['score']:.2f} {x['kind']} {x.get('name', '')} {x['readings']}")
+            print(f"   {x['score']:.2f} {x.get('name', 'one word, several columns or tables')} | readings differ in: {', '.join(x['differs in'])}")
+            for r, q in zip(x["readings"], x["sql"]):
+                print(f"        {r}\n           {q}")
