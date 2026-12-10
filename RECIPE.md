@@ -1682,3 +1682,13 @@ a rule group only 65; the right word group read as left open 33 (+5 with a rule 
 Misses 98 (26.3%): the right group exists but strength < 0.5: 44; strong but read as not left open: 38; no group for the pair: 16.
 So 60 of 98 misses and about 97 of 200 false alarms are offline (which groups exist and count as strong), 38 + 38 are the
 online reading, 65 to 85 false alarms are rule groups.
+
+## Intent components as SQL fragments (`components.py`, 2026-12-10, first step)
+
+Direction (user): represent an intent by SQL templates built from components, each with one meaning; different joins are
+different meanings.  `python components.py <database>` lists, without an LLM: elements (`SELECT t.c FROM t`), joins (one
+foreign-key link each) and, for two tables linked in more than one way, an exclusive group whose readings are the join
+paths (flight_4: airports - routes by `dst_apid` or by `src_apid`).  Databases with such a group: 45 of 196 AMBROSIA test,
+28 of 30 AmbiQT held-out.  Open: wrong links in the stored foreign keys give wrong paths (bird__financial:
+`card.card_id = loan.duration`); the readings of the other rule groups are still text, not SQL; no component has a
+description yet.
