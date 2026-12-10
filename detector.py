@@ -63,6 +63,11 @@ class Detector:
         top = sorted((g["raw"] for g in self.groups), reverse=True)[:3]
         self.top = max(float(np.mean(top)), 0.05) if top else 1.0
         self.triggers = [dict(t, text=TD.text(t)) for t in TR.triggers(self.db)]
+        if os.environ.get("TRIG_TEXT"):                                   # readings as SQL templates (components.py): sql | both
+            import components as CP
+            for t in self.triggers:
+                q = CP.templates(self.db, t)
+                if q: t["text"] = CP.model_text(t, q, os.environ["TRIG_TEXT"])
         mode = os.environ.get("SITE_VERIFY", "0")                       # probe test (group_probes.py): 1 drops groups whose members give
         if mode in ("1", "2"):                                          # the same result here, 2 also those with an empty member
             import sqlite3                                              # (off by default: the feature caches were built without it)

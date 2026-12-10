@@ -30,6 +30,7 @@ from vector_index import CACHE
 MODEL = os.environ.get("JOINT_MODEL", "microsoft/deberta-v3-base")      # larger backbones: set JOINT_MODEL and a new JOINT_TAG
 DEV = "cuda" if torch.cuda.is_available() else "cpu"
 TAG = os.environ.get("JOINT_TAG", "")
+READ_LEN = int(os.environ.get("READ_LEN", "128"))                    # tokens of (question, group text) for the read head
 N_ROLES = 10
 
 
@@ -137,7 +138,7 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
             for t, o, n, z in rng.sample(S, bs_scl):
                 rows += [(rng.choice(o), t, 2), (rng.choice(n), t, 1)] + ([(rng.choice(z), t, 0)] if z else [])
             rows = rows * 2
-            enc = tok([q for q, _, _ in rows], [t for _, t, _ in rows], truncation=True, max_length=128, padding=True, return_tensors="pt").to(DEV)
+            enc = tok([q for q, _, _ in rows], [t for _, t, _ in rows], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
             y = torch.tensor([c for _, _, c in rows], device=DEV)
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 lg, x = net("scl", **enc)
@@ -149,7 +150,7 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
         elif task == "pair":
             # same site, an open question and one that names a reading: the open score must be higher by a margin
             b = [(t, rng.choice(o), rng.choice(n)) for t, o, n in rng.sample(P, bs_pair)]
-            enc = tok([q for _, q, _ in b] + [q for _, _, q in b], [t for t, _, _ in b] * 2, truncation=True, max_length=128, padding=True, return_tensors="pt").to(DEV)
+            enc = tok([q for _, q, _ in b] + [q for _, _, q in b], [t for t, _, _ in b] * 2, truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 lg = net("read", **enc).float()
             s = lg[:, 2] - torch.logsumexp(lg[:, :2], -1)          # log-odds of "open"
@@ -158,7 +159,7 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
             if ib + bs_read > len(B):
                 rng.shuffle(B); ib = 0
             b = B[ib:ib + bs_read]; ib += bs_read
-            enc = tok([q for q, _, _ in b], [t for _, t, _ in b], truncation=True, max_length=128, padding=True, return_tensors="pt").to(DEV)
+            enc = tok([q for q, _, _ in b], [t for _, t, _ in b], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 lg = net("read", **enc)
             loss = nn.functional.cross_entropy(lg.float(), torch.tensor([y for _, _, y in b], device=DEV))
@@ -191,7 +192,7 @@ def read_pairs(items: list[tuple[str, str]], seed: int) -> np.ndarray:
     out = np.zeros((len(items), 3), dtype=np.float32)
     for i in range(0, len(items), 256):
         idx = order[i:i + 256]
-        enc = tok([items[j][0] for j in idx], [items[j][1] for j in idx], truncation=True, max_length=128, padding=True, return_tensors="pt").to(DEV)
+        enc = tok([items[j][0] for j in idx], [items[j][1] for j in idx], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
         with torch.autocast("cuda", dtype=torch.bfloat16):
             out[idx] = torch.softmax(net("read", **enc).float(), -1).cpu().numpy()
     return out

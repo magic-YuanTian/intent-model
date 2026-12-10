@@ -179,6 +179,13 @@ def difference(sqls):
     return [NAME[k] for k in CLAUSES if len({c.get(k, "") for c in C}) > 1]
 
 
+def model_text(t, sql, mode):
+    """A rule group as the reading model sees it.  mode "sql": the readings as SQL templates; "both": each reading's text, then its template."""
+    plain = [x.replace('"', "") for x in sql]
+    r = plain if mode == "sql" else [f"{a} = {b}" for a, b in zip(t["readings"], plain)]
+    return f"{t['kind']} {t['slot']}: {t['name']} ; readings: " + " | ".join(r)
+
+
 def compiles(db, sql):
     import sqlite3
     if "<" in sql: return None                                             # a schema-free pattern
