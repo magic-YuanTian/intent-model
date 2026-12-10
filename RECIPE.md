@@ -1614,3 +1614,14 @@ AMBROSIA gains are outside the spread of the other runs (attachment +6.4 over th
 and heldout are the lowest or second lowest of the four, and BIRD false alarms the highest (10/44); T10 is the outlier on
 ambiqt-dev (U10, WK10 and AW10 all have a false-alarm rate near 0.26).  Not adopted yet: `checkpoints/` still delivers T10,
 `.cache/joint_AW10.pt` is kept.
+
+Decision by type with AW10 (`JOINT_TAG=AW python route_eval.py opus`, same 1,101 questions, stored Claude Opus 5.5 answers):
+
+| F1 (share sent to the LLM) | structure 429 | word 372 | AmbiQT 300 | all 1,101 |
+|---|---|---|---|---|
+| detector only, T10 | 85.3 | 65.8 | 78.6 | 77.1 (0%) |
+| detector only, AW10 | 89.8 | 72.1 | 81.4 | 81.9 (0%) |
+| Claude Opus 5.5 only | 80.5 | 94.2 | 94.0 | 88.5 (100%) |
+| by type, LLM when a word group concerns it, T10 | 85.3 | 80.9 | 87.7 | 84.7 (58%) |
+| by type, LLM when a word group concerns it, AW10 | 89.8 | 87.3 | 88.9 | 88.8 (57%) |
+| by type, LLM unless a structure rule fires, AW10 | 91.2 | 87.3 | 89.5 | 89.6 (86%) |
