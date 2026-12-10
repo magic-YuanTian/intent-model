@@ -1591,3 +1591,26 @@ pods that cost 150."), and the written rows had "all / every" in 1 of 285 open, 
 questions (the prompt's examples carried the word).  Fix without an LLM: every open question that starts with show / list /
 give me / ... gets a copy with "all" (189 rows) -> `attach1c_h.json`.  Next: one run from scratch on
 `trigpairs_aw.json` = trigpairs_sk + 3 x attach1c (68,145 rows), tag AW.
+
+### AW10: one run from scratch on the added rows (2026-12-10)
+
+`JOINT_TAG=AW READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1 python joint.py train 10` (27,709 steps, GPU 4), then
+`tag_report.py score` and `tag_report.py`.  All four columns are single runs from the public base model, seed 10; U10 and
+WK10 (two earlier data variants) are shown to give the spread between such runs.
+
+| F1 | T10 (delivered) | U10 | WK10 | AW10 |
+|---|---|---|---|---|
+| AMBROSIA few-shot (dev) | 83.6 | 80.4 | 81.2 | 85.4 |
+| AMBROSIA test | 76.0 | 76.6 | 76.6 | 79.7 |
+| attachment (P / R) | 78.7 (78 / 79) | 79.5 (75 / 85) | 78.0 (73 / 83) | 85.9 (85 / 87) |
+| scope | 88.5 | 89.0 | 89.8 | 89.2 |
+| vague | 61.8 | 62.0 | 61.9 | 64.9 |
+| ambiqt-dev (false-alarm rate) | 58.8 (0.155) | 56.7 (0.263) | 55.6 (0.252) | 54.3 (0.281) |
+| ambiqt-heldout | 66.3 | 61.0 | 65.0 | 63.0 |
+| ambiqt-tables | 86.6 | 86.6 | 87.5 | 86.0 |
+| BIRD written: recall, false alarms | 58/88, 7/44 | 52/88, 7/44 | 58/88, 9/44 | 56/88, 10/44 |
+
+AMBROSIA gains are outside the spread of the other runs (attachment +6.4 over the best, test +3.1, dev +1.8).  AmbiQT dev
+and heldout are the lowest or second lowest of the four, and BIRD false alarms the highest (10/44); T10 is the outlier on
+ambiqt-dev (U10, WK10 and AW10 all have a false-alarm rate near 0.26).  Not adopted yet: `checkpoints/` still delivers T10,
+`.cache/joint_AW10.pt` is kept.
