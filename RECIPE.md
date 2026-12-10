@@ -1565,3 +1565,29 @@ answers); the question is flagged when any type fires.  No fitted parameter.  F1
 With one score per type and "any type fires", the rule types' false alarms on word questions stay in the result: the word
 category is 80.9, not the 94.2 of Opus alone.  The per-type design needs rule types that stay silent on word questions
 (72% of the detector's false alarms there come from rules); the LLM cannot veto them without giving up the separation.
+
+## More questions for the rule "a condition after 'A and B'" (`attach_data.py`, pilots 2026-12-10)
+
+Largest source of rule false alarms on word-meaning questions: 70 + 12 firings of "kinds of T by C" / 'condition on "W"'
+on clear AMBROSIA vague test questions, all of the kind "two things joined by and, no condition to attach".  Training
+rows had 192 open questions of one form and "none" rows without "and".  (The forms to add were chosen after reading
+these test false alarms; the first prompt quoted three of them and was replaced before any job ran.)
+Task `attach1`, Claude Sonnet 5.5 subagents, 40 Spider training databases, 101 rule groups, 231k subagent tokens:
+3 open (varied forms), 3 resolved, 6 joined-but-nothing-to-decide per group -> `attach1_pairs.json`, 1,140 rows.
+Pilots: T10 continued for 1,500 steps, 8 new rows per batch of 32 (`hard_pilot.py`), one GPU, then `tag_report.py`.
+
+| F1 | T10 | control (no new rows) | all 1,140 rows | without the third kind of "joined" (950) | all + "all" variants of open (1,329) |
+|---|---|---|---|---|---|
+| AMBROSIA few-shot (dev) | 83.6 | 83.1 | 84.8 | 83.8 | 87.2 |
+| AMBROSIA test | 76.0 | 75.1 | 75.7 | 75.9 | 79.1 |
+| attachment (P / R) | 78.7 (78 / 79) | 78.8 | 76.8 (84 / 71) | 76.3 (84 / 70) | 86.6 (83 / 90) |
+| scope | 88.5 | 87.3 | 86.3 | 88.6 | 87.5 |
+| vague | 61.8 | 60.1 | 64.2 | 62.4 | 64.2 |
+| ambiqt-dev / heldout / tables | 58.8 / 66.3 / 86.6 | 58.7 / 67.4 / 86.5 | 59.1 / 66.9 / 86.8 | 56.7 / 67.8 / 87.1 | 56.9 / 67.9 / 86.9 |
+| BIRD written: recall, false alarms | 58/88, 7/44 | 54/88, 5/44 | 56/88, 7/44 | 52/88, 6/44 | 56/88, 6/44 |
+
+The first two pilots lost attachment recall: 42 of the 44 lost questions contain "all" or "every" ("List all hotels and
+pods that cost 150."), and the written rows had "all / every" in 1 of 285 open, 84 of 285 resolved and 185 of 380 joined
+questions (the prompt's examples carried the word).  Fix without an LLM: every open question that starts with show / list /
+give me / ... gets a copy with "all" (189 rows) -> `attach1c_h.json`.  Next: one run from scratch on
+`trigpairs_aw.json` = trigpairs_sk + 3 x attach1c (68,145 rows), tag AW.
