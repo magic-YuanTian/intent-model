@@ -1629,3 +1629,17 @@ Decision by type with AW10 (`JOINT_TAG=AW python route_eval.py opus`, same 1,101
 **Adopted (2026-12-10, user decision): AW10 is the delivered checkpoint.** `checkpoints/joint_AW10.pt` (hard link, SHA256SUMS);
 run everything with `JOINT_TAG=AW`. T10 stays in `checkpoints/` for the earlier tables. Still to recompute with AW10: the
 gap-rule BIRD numbers (`gaps_e2e.py feats`), the edit report (`score_edits.py run`, `settle`) and the latency table.
+
+AW10, remaining numbers (`TRIG_GAPS=1 python gaps_e2e.py feats`, `score_edits.py run`, `settle`, then the two `report`s; GPU 4):
+
+| | T10 | AW10 |
+|---|---|---|
+| BIRD written, stored rules | 58/88, 7/44 | 56/88, 10/44 |
+| BIRD written, with gap rules | 66/88, 10/44 (F1 80.5) | 63/88, 12/44 (F1 77.3) |
+| BIRD dev flagged, with gap rules | 30.6% | 33.3% |
+| ladder k=0..3 (max); steps up | 0.471 0.510 0.577 0.666; 53% | 0.478 0.480 0.491 0.532; 50% |
+| settle, below 0.5: group text / free text / other question / other decision | 85% / 43% / 7% / 29% | 94% / 55% / 8% / 30% |
+| clarify (max): lower / higher | – | 61.2% / 32.8% (detected questions: 74.2% lower) |
+
+Worse with AW10: BIRD (3 fewer found, 2 more false alarms) and the ladder (the score rises less as more parts are left open).
+Better: a stated reading settles the decision more often (group text 85% -> 94%, free text 43% -> 55%) with the controls unchanged.
