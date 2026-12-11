@@ -1861,3 +1861,36 @@ AIR with Claude Haiku 5.5, SQL stage run (405k more tokens): F1 26.7 (P 75.0 / R
 IntentRL-4B with schema and rows, all 440: see `python ext_baselines.py report`; on the 100: F1 79.5 (P 68.6 / R 94.6, false
 alarms 25.4%).  "Ours + LLM by type" on the 100 with the stored zero-shot answers: Opus 79.4, Sonnet 76.1, Haiku 74.3 (38% sent).
 `python ext_table.py 100` prints the table.
+
+## Opus-built word groups on the test databases; AX10 = AW10 recipe + format-suffix training (2026-12-11)
+
+Word groups for the 85 databases of the 440-question split, built by Claude Opus 5.5 with the unchanged PROPOSE / COMPLETE
+prompts, database name hidden, no strength judges (`REBUILD_DBS=.cache/ext440_dbs.json NO_STRENGTH=1 python rebuild_model.py
+export opus` twice, then `nostrength opus`; 166 jobs, about 0.55M subagent tokens; 5.1 groups per database).  Used with
+`GROUP_TAG=opus_ns GROUP_ONLY=1`.  On the few-shot databases this setting gave 75.3 against 72.9 (stored build); on the test
+split it does not: 76.9 against 78.7 with AW10 (word questions: 40 found / 21 false alarms against 39 / 16).  Not adopted for
+the scores; it is the reproducible build (the stored one was made by GPT-5.4 and saw the database name).
+A second prompt that lets the LLM filter its own candidates was tried on the few-shot databases and dropped (Opus 63.4,
+Sonnet 37.1: the needed group was proposed and then rejected by the LLM as "parts of one answer").
+
+`JOINT_TAG=AX QSUFFIX=0.3 READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1 python joint.py train 10` (27,709 steps, GPU 4).
+
+| F1 | AW10 | AX10 |
+|---|---|---|
+| 440-question split, all | 78.7 (P 75.9 / R 81.7, FA 11.0%) | 79.3 (P 72.3 / R 87.8, FA 14.2%) |
+|   each or shared / what a condition covers / one word, several columns | 92.6 / 65.4 / 71.4 | 92.3 / 80.6 / 67.2 |
+| 440-question split, Opus-built groups | 76.9 | 79.3 |
+| the 100 pilot questions | 78.3 (FA 7.9%) | 88.0 (P 86.8 / R 89.2, FA 7.9%) |
+| the 100, + LLM by type (Claude Opus 5.5 / Sonnet 5.5 / Haiku 5.5; 36% sent) | 79.4 / - / - | 88.9 / 85.3 / 83.8 |
+| AMBROSIA few-shot | 85.4 | 87.1 |
+| AMBROSIA test (original wording) | 79.7 | 78.3 |
+|   attachment / scope / vague | 85.9 / 89.2 / 64.9 | 85.6 / 87.3 / 63.1 |
+| ambiqt-dev / heldout / tables | 54.3 / 63.0 / 86.0 | 52.5 / 63.9 / 86.1 |
+| BIRD written: recall, false alarms | 56/88, 10/44 | 54/88, 7/44 |
+
+Baselines on the 440: IntentRL-4B with schema and rows 70.1 (P 55.9 / R 93.9, FA 31.4%), schema only 62.4 (FA 30.4%).
+On the 100: AIR + Claude Opus 5.5 81.9, IntentRL-4B 79.5 / 74.2, zero-shot Opus 76.1, AmbiSQL + Opus 74.7.
+The format-suffix training repairs the questions that end with "Show them in one table." (the sentence itself is not in the
+training variants) and costs 1 to 2 points on the original wording (within the spread of single runs).  Not yet decided
+which checkpoint is delivered.  `python ext_table.py [100]` prints the table.
+Encoder ablation started (same recipe as AX10): EM10 all-MiniLM-L6-v2, EB10 bge-large-en-v1.5, EL10 deberta-v3-large.

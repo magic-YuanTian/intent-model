@@ -8,7 +8,7 @@ stated as such; no paper defines one).
     python ext_baselines.py ours            # GPU: features of our detector -> .cache/ext440_ours_<TAG>.pkl
     python ext_baselines.py report          # every system that has results
 """
-import collections, csv, json, pickle, sqlite3, sys
+import collections, csv, json, os, pickle, sqlite3, sys
 import numpy as np
 from vector_index import CACHE
 
@@ -53,7 +53,7 @@ def ours():
         for q, f in zip(qs, D.Detector(db).features(qs)):
             out[(db, q)] = f
         print(k, db, len(qs), flush=True)
-    pickle.dump(out, open(CACHE / f"ext440_ours_{DE.TAG}.pkl", "wb"))
+    pickle.dump(out, open(CACHE / f"ext440_ours_{DE.TAG}{os.environ.get('GROUP_TAG', '')}.pkl", "wb"))
 
 
 def prf(y, h):

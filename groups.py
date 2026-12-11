@@ -175,6 +175,8 @@ def space(name: str) -> list[dict]:
     import confusable
     db = load_database(name)
     out = {tuple(sorted(g["members"])): dict(g, source="facet") for g in groups(name)}
+    if os.environ.get("GROUP_ONLY") == "1":             # only the proposed word groups of this build (rebuild_model.py)
+        return list(out.values())
     look = [(g["columns"], g["strength"], "columns") for g in confusable.schema_groups(db)]
     cross = confusable.cross_groups(db)
     look += [(g["columns"], g["strength"], "columns") for g in cross.get("columns", [])]

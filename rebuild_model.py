@@ -19,7 +19,7 @@ import offline_llm as OL
 from vector_index import CACHE
 
 TASK = f"rebuild_{MODEL}"
-DBS = json.load(open(CACHE / "strength6_dbs.json"))
+DBS = json.load(open(os.environ.get("REBUILD_DBS") or CACHE / "strength6_dbs.json"))     # default: the 21 few-shot databases
 
 
 class Pending(BaseException):
@@ -55,7 +55,7 @@ def export():
             G.groups(name)
         except Pending:
             waiting += 1; continue
-        for step in (G.verified, V3.judged):
+        for step in (() if os.environ.get("NO_STRENGTH") == "1" else (G.verified, V3.judged)):
             try:
                 step(name)
             except Pending:
@@ -64,6 +64,22 @@ def export():
     print(f"{TASK}: {waiting} steps wait, {len(jobs)} jobs pending, prompt tokens about {sum(len(json.load(open(p))['prompt']) for p in jobs) // 4}")
     for p in jobs:
         print(p)
+
+
+def nostrength():
+    """Copies the proposed groups of this build to the build <model>_ns, where every group has strength 1: the strength
+    judges are not used and the reading model alone decides (use with GROUP_TAG=<model>_ns GROUP_ONLY=1)."""
+    import groups as G
+    src, dst = CACHE / f"groups_build_{MODEL}", CACHE / f"groups_build_{MODEL}_ns"; dst.mkdir(exist_ok=True); n = k = 0
+    key = lambda g: "|".join(sorted(g["members"]))
+    for p in sorted(src.glob("groups_*.json")):
+        name = p.name[len("groups_"):-5]
+        if name.startswith(("raw_", "verify")): continue
+        gs = json.load(open(p)); n += 1; k += len(gs)
+        json.dump(gs, open(dst / f"groups_{name}.json", "w"), indent=1)
+        json.dump({key(g): {"strength": 1.0, "word": ""} for g in gs}, open(dst / f"groups_verify_{name}.json", "w"))
+        json.dump({key(g): dict(duplicates=0.0, alternatives=1.0, parts=0.0, different=0.0, word="") for g in gs}, open(dst / f"groups_verify3_{name}.json", "w"))
+    print(f"{dst}: {n} databases, {k} groups ({k / max(n, 1):.1f} per database)")
 
 
 def report():
@@ -87,4 +103,4 @@ def report():
 
 
 if __name__ == "__main__":
-    {"export": export, "report": report}[sys.argv[1]]()
+    {"export": export, "nostrength": nostrength, "report": report}[sys.argv[1]]()

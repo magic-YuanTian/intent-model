@@ -23,20 +23,24 @@ def flags(stem):
 def main(n=None):
     n = int(n) if n else None
     I = L.questions(n); suf = f"_n{n}" if n else ""
-    F = pickle.load(open(CACHE / "ext440_ours_AW10.pkl", "rb"))
-    rows = [("Ours (reading model only)", "DeBERTa-v3-base, 184M", {k: D.score(f) >= .5 for k, f in F.items()}, 0.0, 0)]
-    for m in NAME:
-        Z = flags(f"zero-shot_{m}{suf}")
-        if not Z: continue
-        H, sent = {}, []
-        for x in I:
-            k = (x["db"], x["q"]); f = F.get(k)
-            if f is None or k not in Z: continue
-            cs = S.components(f, 0.0)
-            rule = max([c["p"] for c in cs if c["source"] == "rule"], default=0.0) >= .5
-            rel = max([g["pr"] for g in f["groups"]], default=0.0) >= .5
-            H[k] = rule or (rel and Z[k]); sent.append(rel and not rule)
-        rows.append(("Ours + LLM by type", "DeBERTa-v3-base + " + NAME[m], H, float(np.mean(sent)), TOK[f"zero-shot, {m}"] * float(np.mean(sent))))
+    rows = []
+    for tag, label in (("AW10", "before"), ("AX10", "after: format-suffix training"), ("AX10opus_ns", "after: format-suffix training + word groups by Claude Opus 5.5")):
+        p = CACHE / f"ext440_ours_{tag}.pkl"
+        if not p.exists(): continue
+        F = pickle.load(open(p, "rb"))
+        rows.append((f"Ours, {label}", "DeBERTa-v3-base, 184M", {k: D.score(f) >= .5 for k, f in F.items()}, 0.0, 0))
+        for m in NAME:
+            Z = flags(f"zero-shot_{m}{suf}")
+            if not Z or tag == "AW10" and m != "opus": continue
+            H, sent = {}, []
+            for x in I:
+                k = (x["db"], x["q"]); f = F.get(k)
+                if f is None or k not in Z: continue
+                cs = S.components(f, 0.0)
+                rule = max([c["p"] for c in cs if c["source"] == "rule"], default=0.0) >= .5
+                rel = max([g["pr"] for g in f["groups"]], default=0.0) >= .5
+                H[k] = rule or (rel and Z[k]); sent.append(rel and not rule)
+            rows.append((f"Ours + LLM by type, {label}", "DeBERTa-v3-base + " + NAME[m], H, float(np.mean(sent)), TOK[f"zero-shot, {m}"] * float(np.mean(sent))))
     for meth, stem in (("Zero-shot prompt", "zero-shot"), ("AmbiSQL", "AmbiSQL"), ("AIR", "AIR")):
         for m in NAME:
             H = flags(f"{stem}_{m}{suf}")
