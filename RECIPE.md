@@ -1773,3 +1773,6 @@ Stored outputs of AW10 are reused, only the strength changes. 162 few-shot word 
 
 Claude Sonnet 5.5 on the same 1,101 questions, pooled (stored answers; structure 46.9, word 75.3, AmbiQT 85.9): F1 65.3 (P 58 / R 75).
 Figure for the paper: `paper/figures/pipeline.py` -> `pipeline.pdf` (offline construction, online decision by type).
+Decision by type with Claude Sonnet 5.5 as the large model (AW10, same 1,101 questions, stored answers, LLM when a word group
+concerns the question): structure 89.8 (0% sent), word 71.6 (100%), AmbiQT 82.4 (87%), all 81.7 (57% sent).  Detector only
+81.9, Sonnet only 65.3.  Sonnet adds nothing over the detector alone; the division needs a model as strong as Opus 5.5.
