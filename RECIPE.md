@@ -1744,3 +1744,29 @@ SQL only helps the two structure types (+3.1 attachment, +1.7 scope; +2.9 on the
 (readings differ by one column name, the templates are nearly the same string) and BIRD false alarms. Text + SQL is not
 better than text on any group of sets. AW10 stays delivered. The SQL templates stay as the explanation attached to every
 finding (`detector.py`), not as model input. Gap-rule BIRD numbers were not computed for SQ10 / SB10.
+
+## Strength of word groups judged again (2026-12-11, `strength6.py`) — no gain, not adopted
+
+Reason for the pilot: 157 of the 298 errors of AW10 on word questions come from the offline strength. Correction of an
+earlier statement: the relation judge (`verify3.py`) already saw every group of a database in one call (at most 25); what
+it also saw is the database name, which for AMBROSIA contains the vague word. Two new judgements without the name, Claude
+Sonnet 5.5 subagents, 21 few-shot databases, 200 groups, 42 jobs in 8 bundles, 228k subagent tokens (estimate was 100k):
+`plain` = the verify3 prompt without the name; `compare` = pick the few open groups first, then rate all groups.
+Stored outputs of AW10 are reused, only the strength changes. 162 few-shot word questions, 41 ambiguous, F1 (P / R):
+
+| strength | all groups | word groups only | AUROC |
+|---|---|---|---|
+| stored = (open judge + relation judge) / 2, both saw the name | 72.9 (70 / 76) | 77.9 (83 / 73) | 0.902 |
+| old open judge alone | 66.7 | 71.2 | 0.893 |
+| old relation judge alone | 63.3 | 65.7 | 0.841 |
+| new relation judge alone, plain | 66.7 | 69.4 | 0.846 |
+| new relation judge alone, compare | 65.8 | 68.6 | 0.871 |
+| (open judge + new plain) / 2 | 72.9 (70 / 76) | 77.9 (83 / 73) | 0.901 |
+| (open judge + new compare) / 2 | 69.9 (69 / 71) | 74.7 (82 / 68) | 0.908 |
+
+- The name in the relation judge's prompt made no difference (same decisions with and without it). The open judge
+  (`groups.verified`) still has the name in its prompt; not tested.
+- Comparing the groups before rating does not help (one or two questions fewer of 41).
+- The benchmark's group is strong in 39 of 41 questions with the stored strength, 31 with plain, 29 with compare. The lost
+  ones are pairs every relation judge calls "parts" (start_month / start_year, opening_month / opening_year, city /
+  street_address); the benchmark labels them ambiguous, and only the open judge rates them high.
