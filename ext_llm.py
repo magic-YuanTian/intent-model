@@ -123,10 +123,12 @@ def answers(task):
     p = CACHE / f"{task}_index.json"
     if not p.exists(): return None
     index, ans, out = json.load(open(p)), OL.collect(task), collections.defaultdict(list)
+    sk = CACHE / f"{task}_skipped.json"       # jobs a subagent could not answer (stopped by the provider): an Adversary
+    skipped = set(json.load(open(sk))) if sk.exists() else set()      # round without an answer adds no interpretation
     for jid, part in index.items():
         a = ans.get(jid) or {}
         for i, (qid, payload) in enumerate(part):
-            v = a.get(str(i + 1))
+            v = a.get(str(i + 1)) if jid not in skipped else dict(skipped=True)
             if isinstance(v, dict): out[qid].append((payload, v))
     return out
 

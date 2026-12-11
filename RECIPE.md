@@ -1805,3 +1805,31 @@ second interpretation, 7 a third; 1.55 interpretations and 1.53 different result
 failed. Deviations from the paper: few-shot examples are ours (the paper's are not published; five from AMBROSIA's few-shot
 split, databases outside the test split); the SQL calls of one question share a job; no Synthesizer (does not affect the flag).
 One Adversary subagent was stopped by a safety classifier and its three jobs were given to a new subagent.
+
+### Backbone: Claude Sonnet 5.5 and Claude Haiku 5.5 on the same 100 questions (2026-12-11)
+
+`python ext_llm.py export <zs|air> <sonnet|haiku> 100`, one subagent per context and stage, then `report <model> 100`.
+
+| 100 questions (37 ambiguous) | F1 | P | R | false alarms | subagent tokens |
+|---|---|---|---|---|---|
+| ours AW10 (no LLM) | 78.3 | 84.4 | 73.0 | 7.9% | 0 |
+| zero-shot, Claude Opus 5.5 | 76.1 | 79.4 | 73.0 | 11.1% | 261k |
+| zero-shot, Claude Sonnet 5.5 | 56.2 | 66.7 | 48.6 | 14.3% | 257k |
+| zero-shot, Claude Haiku 5.5 | 51.6 | 64.0 | 43.2 | 14.3% | 275k |
+| AIR, Claude Opus 5.5 | 81.9 | 73.9 | 91.9 | 19.0% | about 1.75M |
+| AIR, Claude Sonnet 5.5 | 41.3 | 50.0 | 35.1 | 20.6% | 1.31M |
+| AIR, Claude Haiku 5.5 | at most 26.7 | at most 75.0 | at most 16.2 | at most 3.2% | 0.98M (SQL stage not run) |
+
+By type, F1 (scope = "each or shared", attachment = "what a condition covers", vague = "one word, several columns or tables"):
+zero-shot Sonnet 21.1 / 70.0 / 72.0, zero-shot Haiku 20.0 / 66.7 / 66.7, AIR Sonnet 52.2 / 27.3 / 44.4, ours 90.9 / 46.2 / 78.3.
+
+AIR depends on the backbone: Sonnet gave 1.27 interpretations per question (Opus 1.55); its Adversary found a second
+interpretation for 27 questions (Opus 48). Haiku found a second interpretation for 8 questions (6 of them ambiguous), so its
+flag can be raised for at most 8 questions; the SQL stage (about 430k more tokens) was not run and the row is an upper bound.
+One Sonnet subagent of the third Adversary round (13 questions, context c00) was stopped by the provider's safeguards and was
+not retried: `.cache/ext_air_sonnet_adv2_skipped.json` marks its two jobs, and a skipped round adds no interpretation. All 13
+questions already had two interpretations.
+
+`joint.py`: new option `QSUFFIX=p` appends a sentence that only says how to show the answer ("Show the results in a single
+table.", 12 variants, none equal to the benchmark's "Show them in one table.") to a training question with probability p.
+Default 0 = the AW10 recipe. Not trained yet.

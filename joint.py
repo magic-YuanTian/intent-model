@@ -92,7 +92,23 @@ def supcon(x: torch.Tensor, y: torch.Tensor, temp: float) -> torch.Tensor:
     return (-(logp * pos).sum(1) / pos.sum(1).clamp(min=1))[pos.any(1)].mean()
 
 
+# Sentences that only say how the answer should be shown.  With QSUFFIX=p a training question gets one of them appended
+# with probability p; the label does not change.  Real questions often end with such a request.
+FORMAT_TAILS = ["Show the results in a single table.", "Put everything in one list.", "Give me the answer as a table.",
+                "Please display it as one table.", "List them all in one result.", "I want it all in one view.",
+                "Display the output together.", "Return a single result set.", "Show it to me in a list.",
+                "Present them in the same table.", "Just one table please.", "Output everything at once."]
+
+
+def with_tail(q: str, rng: random.Random, p: float) -> str:
+    if p <= 0 or rng.random() >= p:
+        return q
+    q = q.rstrip()
+    return (q if q[-1:] in ".?!" else q + ".") + " " + rng.choice(FORMAT_TAILS)
+
+
 def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, read_epochs: int = 4) -> None:
+    q_tail = float(os.environ.get("QSUFFIX", "0"))     # 0 (default) is the recipe of joint_AW10
     pair_w, margin, bs_pair = float(os.environ.get("PAIR_W", "0")), float(os.environ.get("PAIR_MARGIN", "4")), 16
     import group_read as RD
     import xenc
@@ -124,7 +140,7 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
     for step, task in enumerate(order, 1):
         if task == "role":
             b = A[ia:ia + bs_role]; ia += bs_role
-            enc = tok([x[0] for x in b], [x[1] for x in b], truncation=True, max_length=xenc.MAX_LEN, padding=True, return_tensors="pt").to(DEV)
+            enc = tok([with_tail(x[0], rng, q_tail) for x in b], [x[1] for x in b], truncation=True, max_length=xenc.MAX_LEN, padding=True, return_tensors="pt").to(DEV)
             y = torch.tensor(np.stack([x[2] for x in b]), device=DEV)
             v = torch.tensor(np.stack([x[3] for x in b]), device=DEV)
             with torch.autocast("cuda", dtype=torch.bfloat16):
@@ -159,7 +175,7 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
             if ib + bs_read > len(B):
                 rng.shuffle(B); ib = 0
             b = B[ib:ib + bs_read]; ib += bs_read
-            enc = tok([q for q, _, _ in b], [t for _, t, _ in b], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
+            enc = tok([with_tail(q, rng, q_tail) for q, _, _ in b], [t for _, t, _ in b], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 lg = net("read", **enc)
             loss = nn.functional.cross_entropy(lg.float(), torch.tensor([y for _, _, y in b], device=DEV))
