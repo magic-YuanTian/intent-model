@@ -52,7 +52,7 @@ amb = box(82, 15, 15, 10.5, "Ambiguous", "open group\nreadings as SQL", GREEN)
 clr = box(82, 3.5, 15, 7, "Clear")
 arrow(R(q), L(m)); arrow((49, 18.5), L(dec)); arrow((49, 12), L(llm))
 arrow(R(dec), (82, 21.5), "yes", BLUE)
-arrow(R(llm), (82, 17.5), "it says open", ORANGE, at=(76.6, 14.3))
+arrow(R(llm), (82, 17.5), "it says open", ORANGE, at=(74.6, 14.4))
 arrow((73, 6.5), L(clr), "otherwise", GREY, at=(77.5, 4.2))
 arrow((81, 37.5), (35.5, 23), "groups of this database", GREY, at=(84.5, 33.2))
 
