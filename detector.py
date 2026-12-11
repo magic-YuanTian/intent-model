@@ -44,15 +44,16 @@ def READ(items, seed):
 class Detector:
     def __init__(self, name: str, seed: int = SEED):
         import verify3 as V3
+        import groups as G_
         import xenc
         self.name, self.seed = name, seed
         self.db = load_database(name)
         self.cls = column_classes(self.db)
         self.atoms = [tuple(a) for a in xenc.Schema(name).atoms]
-        v1p = CACHE / f"groups_verify_{name}.json"
+        v1p = G_.gp("groups_verify", name)
         v1 = json.load(open(v1p)) if v1p.exists() else {}
         self.groups = []
-        built = (CACHE / f"groups_verify3_{name}.json").exists()     # element groups need the offline construction
+        built = G_.gp("groups_verify3", name).exists()     # element groups need the offline construction
         for g in (V3.judged(name) if built else []):
             cm = [self.cls.get(m, m) for m in g["members"]]             # FK-merged columns -> their class
             if len(set(cm)) < len(cm):

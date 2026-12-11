@@ -26,7 +26,16 @@ from base_intents import Database, load_database
 from pipeline import schema_text
 from vector_index import CACHE, _json, chat
 
-MODEL = "gpt-5.4"
+MODEL = "gpt-5.4"          # the model of the stored build (2026-11-24, a gateway that no longer exists)
+GROUP_TAG = os.environ.get("GROUP_TAG", "")     # a second build of the word groups by another model (rebuild_model.py)
+
+
+def gp(stem: str, name: str):
+    """Cache file of one construction step; with GROUP_TAG the files of that build live in their own directory."""
+    if not GROUP_TAG:
+        return CACHE / f"{stem}_{name}.json"
+    d = CACHE / f"groups_build_{GROUP_TAG}"; d.mkdir(exist_ok=True)
+    return d / f"{stem}_{name}.json"
 
 PROPOSE = """A user asks questions about this database in plain English without seeing the schema.
 
@@ -136,7 +145,7 @@ def _check(db: Database, raw: list[dict]) -> list[dict]:
 
 
 def groups(name: str) -> list[dict]:
-    path = CACHE / f"groups_{name}.json"
+    path = gp("groups", name)
     if path.exists():
         return json.load(open(path))
     db = load_database(name)
@@ -149,7 +158,7 @@ def groups(name: str) -> list[dict]:
         print(name, "failed", type(e).__name__, file=sys.stderr)
         return []
     out = _check(db, raw)
-    json.dump({"raw": raw, "kept": out}, open(CACHE / f"groups_raw_{name}.json", "w"), indent=1)
+    json.dump({"raw": raw, "kept": out}, open(gp("groups_raw", name), "w"), indent=1)
     json.dump(out, open(path, "w"), indent=1)
     return out
 
@@ -224,7 +233,7 @@ Return JSON only: {{"groups": [{{"n": <group number>, "strength": <0..1>, "word"
 
 def verified(name: str) -> list[dict]:
     """space() with an LLM-judged strength per group (one call per database, cached per group)."""
-    path = CACHE / f"groups_verify_{name}.json"
+    path = gp("groups_verify", name)
     done = json.load(open(path)) if path.exists() else {}
     gs = space(name)
     key = lambda g: "|".join(sorted(g["members"]))
@@ -250,11 +259,11 @@ def verified(name: str) -> list[dict]:
 
 def recheck(name: str) -> list[dict]:
     """Re-apply the structural check to the cached LLM proposals (no LLM call)."""
-    p = CACHE / f"groups_raw_{name}.json"
+    p = gp("groups_raw", name)
     if not p.exists():
         return groups(name)
     out = _check(load_database(name), json.load(open(p))["raw"])
-    json.dump(out, open(CACHE / f"groups_{name}.json", "w"), indent=1)
+    json.dump(out, open(gp("groups", name), "w"), indent=1)
     return out
 
 

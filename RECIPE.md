@@ -1833,3 +1833,31 @@ questions already had two interpretations.
 `joint.py`: new option `QSUFFIX=p` appends a sentence that only says how to show the answer ("Show the results in a single
 table.", 12 variants, none equal to the benchmark's "Show them in one table.") to a training question with probability p.
 Default 0 = the AW10 recipe. Not trained yet.
+
+## Is the offline construction sensitive to the LLM that does it? (`rebuild_model.py`, 2026-12-11)
+
+The stored word groups of the evaluation databases were proposed and rated on 2026-11-24 by GPT-5.4 through a gateway that
+no longer exists (`groups.MODEL`); that build cannot be reproduced.  Test: the proposal (PROPOSE, COMPLETE) and the two
+strength judges were run again from scratch for the 21 databases of AMBROSIA's few-shot split by Claude Sonnet 5.5 and by
+Claude Opus 5.5 (subagents, 84 jobs per model, 372k and 367k subagent tokens).  The database name is hidden (the stored
+build saw it).  Look-alike and sibling groups are the stored ones, rated again.  Reading model unchanged (AW10).
+`GROUP_TAG=<model>` keeps a build in `.cache/groups_build_<model>/`.
+
+`python rebuild_model.py export <model>` (three rounds) | `report <stored|sonnet|opus>`; 162 word questions, 41 ambiguous:
+
+| Build | Word groups per database | F1, all groups | F1, word groups only | AUROC, word groups | Group holds both readings | ... and rated strong | ... and read as open |
+|---|---|---|---|---|---|---|---|
+| GPT-5.4, stored (saw the database name) | 9.4 | 72.9 (P 70 / R 76) | 77.9 | 0.901 | 41 / 41 | 39 | 30 |
+| Claude Sonnet 5.5 | 8.9 | 61.2 (P 59 / R 63) | 64.9 | 0.862 | 41 / 41 | 31 | 25 |
+| Claude Opus 5.5 | 5.5 | 68.9 (P 63 / R 76) | 74.7 | 0.912 | 41 / 41 | 35 | 30 |
+
+Every build finds a group that holds the two readings of every ambiguous question: the proposal step is not sensitive.  The
+strength rating is: Sonnet rates the needed group strong for 31 of 41, Opus for 35, the stored build for 39.  Opus proposes
+fewer groups and has the best ranking (AUROC) but 4 fewer needed groups pass the fixed strength rule.
+
+## Baselines completed on the 100 questions; one table (`ext_table.py`, 2026-12-11)
+
+AIR with Claude Haiku 5.5, SQL stage run (405k more tokens): F1 26.7 (P 75.0 / R 16.2, false alarms 3.2%), equal to the bound.
+IntentRL-4B with schema and rows, all 440: see `python ext_baselines.py report`; on the 100: F1 79.5 (P 68.6 / R 94.6, false
+alarms 25.4%).  "Ours + LLM by type" on the 100 with the stored zero-shot answers: Opus 79.4, Sonnet 76.1, Haiku 74.3 (38% sent).
+`python ext_table.py 100` prints the table.

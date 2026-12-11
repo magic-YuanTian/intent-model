@@ -65,7 +65,7 @@ KEYS = ("duplicates", "alternatives", "parts", "different")
 
 
 def judged(name: str) -> list[dict]:
-    path = CACHE / f"groups_verify3_{name}.json"
+    path = G.gp("groups_verify3", name)
     done = json.load(open(path)) if path.exists() else {}
     gs = G.space(name)
     key = lambda g: "|".join(sorted(g["members"]))
