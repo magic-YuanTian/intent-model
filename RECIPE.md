@@ -1705,3 +1705,42 @@ Readings differ in: output 3,854; row filter 2,437; row filter + order + how man
 1,276; tables and joins 1,206; output + grouping + group filter 1,030; output + tables and joins 947; others 947.
 `Detector.detect` now returns `sql` and `differs in` with every finding (scores unchanged).
 Not done: the model still reads the text of a reading, not the template; no component has a description yet.
+
+## Readings as SQL templates as the model's input (2026-12-11) — not adopted
+
+Two runs from scratch, same 68,145 read rows and recipe as AW10, only the group text differs (`sql_text.py build`,
+`TRIG_TEXT=sql|both`, `READ_LEN=192`; GPUs 4 and 5, about 2 h each including scoring). SQ10 = group name + one SQL template
+per reading; SB10 = reading text + SQL template. F1, fixed rule 0.5:
+
+| | AW10 (text) | SQ10 (SQL only) | SB10 (text + SQL) |
+|---|---|---|---|
+| AMBROSIA few-shot | 85.4 | 85.6 | 86.2 |
+| AMBROSIA test | 79.7 | 79.9 | 79.2 |
+| attachment | 85.9 | 89.0 | 84.3 |
+| scope | 89.2 | 90.9 | 90.5 |
+| vague (P / R, false alarms) | 64.9 (58 / 74, 17.9%) | 62.1 (53 / 75, 21.9%) | 63.2 (56 / 73, 19.5%) |
+| AmbiQT dev | 54.3 | 55.3 | 53.4 |
+| AmbiQT heldout | 63.0 | 60.9 | 61.7 |
+| AmbiQT tables | 86.0 | 85.2 | 84.6 |
+| BIRD written, stored rules | 56/88, 10/44 | 55/88, 13/44 | 52/88, 8/44 |
+| BIRD dev flagged | – | 32.3% | 23.4% |
+
+Same 1,101 questions as the Claude Opus 5.5 comparison (`JOINT_TAG=<X> TRIG_TEXT=<mode> READ_LEN=192 python route_eval.py opus`),
+F1 (share sent to the LLM):
+
+| | structure 429 | word 372 | AmbiQT 300 | all 1,101 |
+|---|---|---|---|---|
+| detector only, AW10 | 89.8 | 72.1 | 81.4 | 81.9 (0%) |
+| detector only, SQ10 | 92.7 | 64.4 | 79.6 | 79.8 (0%) |
+| detector only, SB10 | 88.5 | 65.8 | 82.2 | 79.4 (0%) |
+| Claude Sonnet 5.5 only (earlier runs; no total stored) | 46.9 | 75.3 | 85.9 | – |
+| Claude Opus 5.5 only | 80.5 | 94.2 | 94.0 | 88.5 (100%) |
+| by type, LLM when a word group concerns it, AW10 | 89.8 | 87.3 | 88.9 | 88.8 (57%) |
+| by type, same, SQ10 | 92.7 | 80.6 | 88.9 | 87.9 (57%) |
+| by type, same, SB10 | 88.5 | 84.0 | 89.8 | 87.5 (57%) |
+| by type, LLM unless a structure rule fires, AW10 / SQ10 / SB10 | 91.2 | 87.3 / 81.7 / 84.0 | 89.5 / 89.5 / 90.4 | 89.6 / 88.4 / 88.9 (86%) |
+
+SQL only helps the two structure types (+3.1 attachment, +1.7 scope; +2.9 on the 429 sample) and costs the word type
+(readings differ by one column name, the templates are nearly the same string) and BIRD false alarms. Text + SQL is not
+better than text on any group of sets. AW10 stays delivered. The SQL templates stay as the explanation attached to every
+finding (`detector.py`), not as model input. Gap-rule BIRD numbers were not computed for SQ10 / SB10.
