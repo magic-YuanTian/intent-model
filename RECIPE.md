@@ -1776,3 +1776,32 @@ Figure for the paper: `paper/figures/pipeline.py` -> `pipeline.pdf` (offline con
 Decision by type with Claude Sonnet 5.5 as the large model (AW10, same 1,101 questions, stored answers, LLM when a word group
 concerns the question): structure 89.8 (0% sent), word 71.6 (100%), AmbiQT 82.4 (87%), all 81.7 (57% sent).  Detector only
 81.9, Sonnet only 65.3.  Sonnet adds nothing over the detector alone; the division needs a model as strong as Opus 5.5.
+
+## External baselines on the split the literature uses (2026-12-11, `ext_baselines.py`, `ext_intentrl.py`, `ext_llm.py`) — pilot
+
+Search for end-to-end baselines: `reports/Ambiguity detection baseline methods.md` (17 prompting pipelines, 8 trained systems).
+No published method reports a question-level ambiguous / clear decision with a false-alarm rate; every such number is a re-run.
+Test set: the AMBROSIA re-split of IntentRL (arXiv 2511.10453) and AIR (arXiv 2610.24248): 131 ambiguous + 309 clear questions,
+85 databases (file from the benchmark authors' share, local only). Attachment questions in this file end with
+"Show them in one table."; every system gets the question as in the file. 27 of the 440 are in AMBROSIA's original few-shot
+split (our development set, not training data). Flag rule for systems that return SQL: at least two queries run and give
+different results (our rule, no published protocol).
+
+- Ours, AW10, all 440: F1 78.7 (P 75.9 / R 81.7), false alarms 11.0%; scope 92.6, attachment 65.4, vague 71.4.
+  (Attachment is 85.9 on the original wording; the added sentence is outside the training wording.)
+- IntentRL-4B: public weights, authors' prompt / system prompt / decoding, full dump and schema-only context; running.
+- Large-model baselines through Claude Opus 5.5 subagents; context = the authors' database dump, no database name; a question
+  and its rewrites never share a subagent. Pilot on the first 100 questions of a fixed random order (37 ambiguous):
+
+| | F1 | P | R | false alarms | subagent tokens, 100 questions |
+|---|---|---|---|---|---|
+| ours AW10 (no LLM) | 78.3 | 84.4 | 73.0 | 7.9% | 0 |
+| zero-shot "is it ambiguous" | 76.1 | 79.4 | 73.0 | 11.1% | 261k |
+| AmbiSQL detection prompt (authors' prompt and examples) | 74.7 | 63.0 | 91.9 | 31.7% | 344k |
+| AIR, re-implemented from the paper's appendix | 81.9 | 73.9 | 91.9 | 19.0% | about 1.75M |
+
+AIR details: Anchor confidence never reached 0.95 (0 of 100), so the Adversary ran for every question; 48 questions got a
+second interpretation, 7 a third; 1.55 interpretations and 1.53 different results per question (paper: 1.76 outputs); no SQL
+failed. Deviations from the paper: few-shot examples are ours (the paper's are not published; five from AMBROSIA's few-shot
+split, databases outside the test split); the SQL calls of one question share a job; no Synthesizer (does not affect the flag).
+One Adversary subagent was stopped by a safety classifier and its three jobs were given to a new subagent.
