@@ -1770,3 +1770,6 @@ Stored outputs of AW10 are reused, only the strength changes. 162 few-shot word 
 - The benchmark's group is strong in 39 of 41 questions with the stored strength, 31 with plain, 29 with compare. The lost
   ones are pairs every relation judge calls "parts" (start_month / start_year, opening_month / opening_year, city /
   street_address); the benchmark labels them ambiguous, and only the open judge rates them high.
+
+Claude Sonnet 5.5 on the same 1,101 questions, pooled (stored answers; structure 46.9, word 75.3, AmbiQT 85.9): F1 65.3 (P 58 / R 75).
+Figure for the paper: `paper/figures/pipeline.py` -> `pipeline.pdf` (offline construction, online decision by type).
