@@ -1992,3 +1992,34 @@ table (FROM / JOIN). Run EU10 = EL10 recipe + `TAB_FROM=1` is training.
 
 Second observation from the same probe, not yet acted on: the long word list at inference ("words: players / competitors /
 women players / ...") lowers P(left open) from 1.00 to 0.31 against a single word; training shows one word.
+
+## Label fix run (EU10) and where the gap to the LLM is (2026-12-12)
+
+EU10 = EL10 recipe + `TAB_FROM=1`. Single run each.
+
+| Set | EL10 | EU10 |
+|---|---|---|
+| Re-split test, 440 / 100 sampled | 82.8 / 89.5 | 80.4 / 87.2 |
+| AMBROSIA test, original wording (3,819) | 79.8 | 80.9 |
+| - attachment / scope / vague | 87.8 / 88.8 / 64.1 | 88.4 / 90.3 / 65.2 |
+| ambiqt-dev / heldout / tables (full) | 59.3 / 67.3 / 84.4 | 64.8 / 70.0 / 87.7 |
+| AmbiQT sample of 300 | 82.7 | 82.7 |
+| BIRD written: recall, false alarms | 51/88, 6/44 | 52/88, 7/44 |
+
+Synonym-table questions found 578 -> 596 of 637, split-table 179 -> 197 of 249. Higher on every large set, lower on the two
+small ones; three runs of the large encoder (EL, ES, EU) span 80.4 to 82.8 on the 440 questions, so differences of about 2
+points there are run-to-run variation.
+
+Same 1,101 sampled questions as the stored zero-shot answers (`route_eval.rows`, separated protocol on AMBROSIA), F1:
+
+| Questions | Ours EL10 | Ours EU10 | Claude Opus 5.5 | Opus unless a structure rule is left open (EU10) |
+|---|---|---|---|---|
+| AMBROSIA structure (429) | 90.8 | 93.0 | 80.5 | 91.4 (67% sent) |
+| AMBROSIA one word, several columns or tables (372) | 65.2 | 68.1 | 94.2 | 90.4 (98% sent) |
+| AmbiQT (300) | 82.7 | 82.7 | 94.0 | 93.1 (99% sent) |
+| All (1,101) | 80.2 | 82.1 | 88.5 | 91.6 (86% sent) |
+
+Reading: ahead of the LLM by 10 to 12 points on structure, behind by 11 to 26 on word-level ambiguity. Training-data fixes
+moved word-level results by 1 to 3 points. The zero-shot Opus number on word questions is 94.2 on this sample and 81.8 on the
+"one word" part of the 100-question sample of the re-split test (12 ambiguous questions), so the 100-question sample
+understates the LLM there.
