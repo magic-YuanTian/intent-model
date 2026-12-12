@@ -12,6 +12,7 @@ from vector_index import CACHE
 
 TOK = {"zero-shot, opus": 261, "zero-shot, sonnet": 257, "zero-shot, haiku": 275, "AmbiSQL, opus": 344,
        "AIR, opus": 1750, "AIR, sonnet": 1310, "AIR, haiku": 1390}       # measured subagent tokens (thousands) on the 100 questions
+ENC = {"EM10": "all-MiniLM-L6-v2, 23M", "EB10": "bge-large-en-v1.5, 335M", "EL10": "DeBERTa-v3-large, 435M"}
 NAME = {"opus": "Claude Opus 5.5", "sonnet": "Claude Sonnet 5.5", "haiku": "Claude Haiku 5.5"}
 
 
@@ -24,14 +25,16 @@ def main(n=None):
     n = int(n) if n else None
     I = L.questions(n); suf = f"_n{n}" if n else ""
     rows = []
-    for tag, label in (("AW10", "before"), ("AX10", "after: format-suffix training"), ("AX10opus_ns", "after: format-suffix training + word groups by Claude Opus 5.5")):
+    for tag, label in (("AW10", "before"), ("AX10", "after: format-suffix training"), ("AX10opus_ns", "after: format-suffix training + word groups by Claude Opus 5.5"),
+                       ("EM10", "after, smaller encoder"), ("EB10", "after, other encoder"), ("EL10", "after, larger encoder")):
+        enc = ENC.get(tag, "DeBERTa-v3-base, 184M")
         p = CACHE / f"ext440_ours_{tag}.pkl"
         if not p.exists(): continue
         F = pickle.load(open(p, "rb"))
-        rows.append((f"Ours, {label}", "DeBERTa-v3-base, 184M", {k: D.score(f) >= .5 for k, f in F.items()}, 0.0, 0))
+        rows.append((f"Ours, {label}", enc, {k: D.score(f) >= .5 for k, f in F.items()}, 0.0, 0))
         for m in NAME:
             Z = flags(f"zero-shot_{m}{suf}")
-            if not Z or tag == "AW10" and m != "opus": continue
+            if not Z or tag in ("AW10", "EM10", "EB10") and m != "opus" or tag in ("EM10", "EB10"): continue
             H, sent = {}, []
             for x in I:
                 k = (x["db"], x["q"]); f = F.get(k)
@@ -40,7 +43,7 @@ def main(n=None):
                 rule = max([c["p"] for c in cs if c["source"] == "rule"], default=0.0) >= .5
                 rel = max([g["pr"] for g in f["groups"]], default=0.0) >= .5
                 H[k] = rule or (rel and Z[k]); sent.append(rel and not rule)
-            rows.append((f"Ours + LLM by type, {label}", "DeBERTa-v3-base + " + NAME[m], H, float(np.mean(sent)), TOK[f"zero-shot, {m}"] * float(np.mean(sent))))
+            rows.append((f"Ours + LLM by type, {label}", enc.split(",")[0] + " + " + NAME[m], H, float(np.mean(sent)), TOK[f"zero-shot, {m}"] * float(np.mean(sent))))
     for meth, stem in (("Zero-shot prompt", "zero-shot"), ("AmbiSQL", "AmbiSQL"), ("AIR", "AIR")):
         for m in NAME:
             H = flags(f"{stem}_{m}{suf}")
