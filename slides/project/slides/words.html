@@ -1,0 +1,20 @@
+<section id="words" data-transition="fade">
+<h2>Offline · word groups</h2>
+<div class="pipe">
+<div class="node"><x-icon name="Database" class="ico"></x-icon><h3>Schema</h3><p class="desc">tables, columns, sample values</p></div>
+<x-shape kind="arrow-right" class="arrow-new"></x-shape>
+<div class="node"><x-icon name="Lightbulb" class="ico"></x-icon><h3>Propose</h3><p class="desc">LLM: columns or tables one everyday word could mean</p></div>
+<x-shape kind="arrow-right" class="arrow-new"></x-shape>
+<div class="node"><x-icon name="Search" class="ico"></x-icon><h3>Complete</h3><p class="desc">LLM: add members the group is missing</p></div>
+<x-shape kind="arrow-right" class="arrow-new"></x-shape>
+<div class="node"><x-icon name="Chart" class="ico"></x-icon><h3>Rate strength</h3><p class="desc">LLM: alternatives, or parts of one answer?</p></div>
+<x-shape kind="arrow-right" class="arrow-new"></x-shape>
+<div class="node"><x-icon name="Link" class="ico"></x-icon><h3>Word group</h3><p class="desc">members + strength between 0 and 1</p></div>
+</div>
+<div class="calc">
+<div class="card"><p class="k">STRONG GROUP · TABLE immigrants</p><p class="v mono">country_of_origin · region_of_origin</p><p class="line">“Where do they come from?” fits either. Rated <b>0.81</b> ÷ 0.57 (top-3 mean) → strength <b>1.00</b></p></div>
+<div class="card"><p class="k">WEAK GROUP · SAME TABLE</p><p class="v mono">age · gender</p><p class="line">No everyday word covers both. Rated <b>0.07</b> → strength <b>0.11</b>, too weak to flag a question</p></div>
+</div>
+<p class="small note">Strength = rating ÷ mean rating of the database's top 3 groups, capped at 1. About 4 word groups per test database.</p>
+<aside>Word groups cover the case where one everyday word fits several columns or tables. This needs knowledge of how people talk, so an LLM does it, offline and once per database. Step one proposes groups from the schema with sample values. Step two completes each group with members it missed. Step three rates the group: are the members the same information stored twice or alternatives of one kind, which makes a real choice, or are they parts of one answer like first name and last name, or simply different things. The rating becomes a strength between 0 and 1, divided by the mean of the three strongest groups of the database so that databases are comparable. The example is from a test database: country of origin and region of origin form a strong group, age and gender a weak one. The LLM never sees the database name, which in AMBROSIA contains the vague word.</aside>
+</section>

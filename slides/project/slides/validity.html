@@ -1,0 +1,16 @@
+<section id="validity" data-transition="fade">
+<h2>Offline · probe test</h2>
+<p class="lead">One test for every group: write its members as probe queries, run them, keep the group if the results differ.</p>
+<table class="res">
+<tr class="head"><th style="width:34%">Databases</th><th style="width:16%; text-align:right">Groups / db</th><th style="width:16%; text-align:right">Different</th><th style="width:18%; text-align:right">One empty</th><th style="width:16%; text-align:right">Same</th></tr>
+<tr><td>Spider (152)</td><td style="text-align:right">48.0</td><td style="text-align:right; color:#1F5FA8">84%</td><td style="text-align:right">4%</td><td style="text-align:right">9%</td></tr>
+<tr><td>AmbiQT variants (83)</td><td style="text-align:right">40.3</td><td style="text-align:right; color:#1F5FA8">76%</td><td style="text-align:right">4%</td><td style="text-align:right">17%</td></tr>
+<tr><td>AMBROSIA (317)</td><td style="text-align:right">33.2</td><td style="text-align:right; color:#1F5FA8">57%</td><td style="text-align:right">8%</td><td style="text-align:right">32%</td></tr>
+</table>
+<div class="split">
+<p class="tag tag-off">AMBROSIA gold ambiguity covered: 96.7% → 95.3% after the test</p>
+<p class="tag tag-on">BIRD, blind judge: 70% of groups judged real</p>
+</div>
+<p class="small note">Two layers. The group is built once per database. It is active only while its probes return different results on the current data.</p>
+<aside>A question is ambiguous only if its readings give different results on the database. So every group, from a schema rule or from the LLM, gets one probe query per member, and the group is admitted when the probes return different results. 552 databases, 21,147 groups, no LLM in this test. On AMBROSIA the test removes a third of the groups and costs 1.4 points of coverage of the gold ambiguity. On BIRD an LLM judge saw 273 sampled groups without knowing their source and judged 70 percent real. Groups whose probes return the same result were judged real in 41 percent of cases.</aside>
+</section>

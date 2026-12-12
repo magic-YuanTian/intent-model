@@ -1,0 +1,18 @@
+<section id="hybrid" data-transition="fade">
+<h2>Ablation · adding an LLM online</h2>
+<p class="lead">Word questions go to an LLM, the rest stays with our model. 100 test questions.</p>
+<table class="res-s">
+<tr class="head"><th style="width:44%">System</th><th style="width:12%" class="num">F1</th><th style="width:22%" class="num">Questions sent to the LLM</th><th style="width:22%" class="num">LLM tokens per question</th></tr>
+<tr class="ours"><td>Ours, no LLM online</td><td class="num best">89.5</td><td class="num">0%</td><td class="num best">0</td></tr>
+<tr><td>Ours + Claude Opus 5.5 on word questions</td><td class="num">88.0</td><td class="num">36%</td><td class="num">940</td></tr>
+<tr><td>Ours + Claude Sonnet 5.5 on word questions</td><td class="num">86.1</td><td class="num">36%</td><td class="num">925</td></tr>
+<tr><td>Ours + Claude Haiku 5.5 on word questions</td><td class="num">84.6</td><td class="num">36%</td><td class="num">990</td></tr>
+<tr><td>Zero-shot Claude Opus 5.5 on every question</td><td class="num">76.1</td><td class="num">100%</td><td class="num">2,610</td></tr>
+</table>
+<div class="split">
+<p class="tag tag-off">An LLM online does not add accuracy</p>
+<p class="tag tag-on">The detector stands alone: no LLM at query time</p>
+</div>
+<p class="small note">A question is sent when no rule group is left open and the model says a word group is involved. 89.5 against 88.0 is one question.</p>
+<aside>Could an LLM help at query time on the type where we are weakest? In this variant a question goes to an LLM when no rule group is left open and the reading model says that a word group is involved; the LLM's zero-shot answer then decides. 36 percent of the questions are sent. With Claude Opus 5.5 the result is 88.0, with Sonnet 86.1, with Haiku 84.6, against 89.5 without any LLM. The difference between 89.5 and 88.0 is one question, so the honest reading is that the LLM does not help, not that it hurts. This variant was measured on the 100 sampled questions only.</aside>
+</section>

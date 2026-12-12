@@ -1,0 +1,15 @@
+<section id="related" data-transition="fade">
+<h2>Related work</h2>
+<div class="cards">
+<div class="step"><x-icon name="Chat" class="ico"></x-icon><h3>LLM at query time</h3><p class="d">Writes every reading, checks them by execution, or asks the user. Several LLM calls per question</p><p class="links"><a href="https://arxiv.org/abs/2610.24248">AIR</a> · <a href="https://arxiv.org/abs/2511.10453">IntentRL</a> · <a href="https://arxiv.org/abs/2508.15276">AmbiSQL</a> · <a href="https://arxiv.org/abs/2502.18448">Disambiguate-First</a></p></div>
+<div class="step"><x-icon name="Database" class="ico"></x-icon><h3>Offline structure, LLM online</h3><p class="d">A column-pair graph or a query log per database. An LLM still decides online</p><p class="links"><a href="https://arxiv.org/abs/2611.17770">Bridge</a> · <a href="https://arxiv.org/abs/2606.11424">SOMA-SQL</a></p></div>
+<div class="step"><x-icon name="Wrench" class="ico"></x-icon><h3>Rules, no LLM</h3><p class="d">Hand-written rules on a dependency parse of the question. Nothing built per database</p><p class="links"><a href="https://zenodo.org/records/21938237">PRECISE-LLM</a></p></div>
+<div class="step"><x-icon name="Lightning" class="ico"></x-icon><h3>Small trained tagger</h3><p class="d">BERT + CRF tags ambiguous words. Single tables, no list of readings</p><p class="links"><a href="https://arxiv.org/abs/2212.08902">DTE</a></p></div>
+</div>
+<div class="split">
+<p class="tag tag-off">Benchmarks: AMBROSIA, AmbiQT</p>
+<p class="tag tag-on">Not found: exclusive groups built offline + a small model online</p>
+</div>
+<p class="refs">Benchmarks: <a href="https://arxiv.org/abs/2406.19073">AMBROSIA (NeurIPS 2024)</a> · <a href="https://arxiv.org/abs/2310.13659">AmbiQT (EMNLP 2023)</a></p>
+<aside>Four families. First, systems that run an LLM at query time. AIR is a multi-agent pipeline: one agent writes the most likely reading, an adversary proposes other readings over several rounds, each reading becomes SQL, and readings with the same execution result are merged. IntentRL trains a 4B model with reinforcement learning to output reading and answer pairs. AmbiSQL prompts an LLM with a taxonomy and asks the user. Disambiguate-First chains three models and execution. Second, Bridge and SOMA-SQL build something per database offline, a column-pair graph and a synthetic query log, but an LLM still decides online. Third, PRECISE-LLM, the only detector without any LLM: three hand rules on a dependency parse. Fourth, DTE, a small BERT tagger on single tables. We found no method that stores exclusive groups per database and uses only a small model online. The search was limited, so this is "not found", not "does not exist". Several of these papers are preprints.</aside>
+</section>

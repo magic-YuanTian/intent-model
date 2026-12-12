@@ -1,0 +1,16 @@
+<section id="detection" data-transition="fade">
+<h2>Result · against baselines</h2>
+<p class="lead">F1 on the same 100 test questions (37 ambiguous, 63 clear).</p>
+<div class="bars bars-w">
+<div class="bar"><p class="name">Ours<br><span class="sub2">DeBERTa-v3-large, no LLM online</span></p><div class="track"><div class="fill" style="width:89.5%"></div></div><p class="val">89.5</p></div>
+<div class="bar"><p class="name">AIR<br><span class="sub2">Claude Opus 5.5</span></p><div class="track"><div class="fill-grey" style="width:81.9%"></div></div><p class="val">81.9</p></div>
+<div class="bar"><p class="name">IntentRL-4B<br><span class="sub2">Qwen3-4B, fine-tuned</span></p><div class="track"><div class="fill-grey" style="width:79.5%"></div></div><p class="val">79.5</p></div>
+<div class="bar"><p class="name">Zero-shot prompt<br><span class="sub2">Claude Opus 5.5</span></p><div class="track"><div class="fill-grey" style="width:76.1%"></div></div><p class="val">76.1</p></div>
+<div class="bar"><p class="name">AmbiSQL<br><span class="sub2">Claude Opus 5.5</span></p><div class="track"><div class="fill-grey" style="width:74.7%"></div></div><p class="val">74.7</p></div>
+</div>
+<div class="split">
+<p class="tag tag-off">+7.6 F1 over the best baseline</p>
+<p class="tag tag-on">With Sonnet 5.5 or Haiku 5.5 the LLM baselines fall to 27 – 56</p>
+</div>
+<aside>The main comparison. Every system answers the same 100 questions sampled from the test set. Ours uses one encoder and no LLM online and reaches F1 89.5, precision 87.2, recall 91.9. The best baseline is AIR with Claude Opus 5.5 at 81.9, then IntentRL-4B with schema and sample rows at 79.5, a zero-shot prompt with Opus at 76.1 and AmbiSQL with Opus at 74.7. With smaller LLMs the baselines drop: AIR 41.3 with Sonnet and 26.7 with Haiku, zero-shot 56.2 and 51.6. Limits: 100 questions with 37 ambiguous ones, so one question is about 1.5 points of F1; one training run; AIR is our re-implementation from the paper.</aside>
+</section>

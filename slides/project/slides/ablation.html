@@ -1,0 +1,16 @@
+<section id="ablation" data-transition="fade">
+<h2>Ablation · two kinds of groups</h2>
+<p class="lead">F1 on the 440 test questions when only one kind of group is used. Same model, same rule.</p>
+<table class="res">
+<tr class="head"><th style="width:34%">Intent space</th><th style="width:12%" class="num">All</th><th style="width:18%" class="num">Each or shared</th><th style="width:18%" class="num">Condition covers</th><th style="width:18%" class="num">One word</th></tr>
+<tr class="ours"><td>Rule groups + word groups</td><td class="num best">82.8</td><td class="num">92.5</td><td class="num">89.9</td><td class="num">69.6</td></tr>
+<tr><td>Rule groups only</td><td class="num">74.9</td><td class="num">92.5</td><td class="num">89.9</td><td class="num warn">32.4</td></tr>
+<tr><td>Word groups only</td><td class="num">41.5</td><td class="num warn">0.0</td><td class="num warn">0.0</td><td class="num best">75.0</td></tr>
+</table>
+<div class="split">
+<p class="tag tag-off">Both kinds are needed: each one covers what the other cannot</p>
+<p class="tag tag-on">On word questions the rule groups add false flags: 75.0 → 69.6</p>
+</div>
+<p class="small note">Rule groups: built from schema and data without an LLM. Word groups: proposed and rated by an LLM offline.</p>
+<aside>What each half of the intent space contributes, on the full test set with the final model. With rule groups only, the two structural types are unchanged at 92.5 and 89.9, and word questions fall to 32.4. With word groups only, the structural types are not found at all and word questions reach 75.0. So the two sources are complementary. The table also shows our main remaining loss: on word questions the full system is at 69.6, below word groups alone at 75.0, because rule groups fire on some clear word questions.</aside>
+</section>

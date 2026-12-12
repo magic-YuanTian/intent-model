@@ -1,0 +1,20 @@
+<section id="online" data-transition="fade">
+<h2>Online · per question</h2>
+<div class="pipe">
+<div class="node node-on"><x-icon name="Chat" class="ico"></x-icon><h3>Question</h3><p class="desc">and its database</p></div>
+<x-shape kind="arrow-right" class="arrow-on"></x-shape>
+<div class="node node-on"><x-icon name="Link" class="ico"></x-icon><h3>Pair</h3><p class="desc">with every group of the database, as text</p></div>
+<x-shape kind="arrow-right" class="arrow-on"></x-shape>
+<div class="node node-on"><x-icon name="Lightning" class="ico"></x-icon><h3>Reading model</h3><p class="desc">per pair: P(not involved), P(stated), P(left open)</p></div>
+<x-shape kind="arrow-right" class="arrow-on"></x-shape>
+<div class="node node-on"><x-icon name="Chart" class="ico"></x-icon><h3>Score</h3><p class="desc">per group, then the largest one is the question's score</p></div>
+<x-shape kind="arrow-right" class="arrow-on"></x-shape>
+<div class="node node-on"><x-icon name="Search" class="ico"></x-icon><h3>Explanation</h3><p class="desc">groups at 0.5 or more, with their readings</p></div>
+</div>
+<div class="calc">
+<div class="card"><p class="k">RULE GROUP</p><p class="v mono">score = P(left open)</p><p class="line">The rule already proved on the data that the readings differ</p></div>
+<div class="card"><p class="k">WORD GROUP</p><p class="v mono">score = min(left open, strength)</p><p class="line">A weak group cannot flag a question, however the question is worded</p></div>
+</div>
+<p class="small note">Ambiguous if any group scores 0.5 or more. Same rule for every database. Encoder: DeBERTa-v3-large, 435M.</p>
+<aside>Online there is no LLM. The question is paired with every group of its database; the group is written as a short text that names its members. One encoder reads each pair and gives three probabilities: the question does not involve the group, it states one reading, or it leaves the group open. For a rule group the score is the probability of left open. For a word group the score is the smaller of left open and the group's strength from the offline step, so a weak group cannot flag a question. The question's score is the largest group score and the question is flagged at 0.5, the same rule for every database and every benchmark. The output lists the open groups with their readings.</aside>
+</section>

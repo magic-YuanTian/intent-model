@@ -1,0 +1,18 @@
+<section id="taxonomy" data-transition="fade">
+<h2>Taxonomy</h2>
+<p class="lead">An ambiguity = a kind × a part of the query. Three kinds, five parts.</p>
+<table class="res-s">
+<tr class="head"><th style="width:16%">Part of query</th><th style="width:28%">Element: which one?</th><th style="width:30%">Operation: combined how?</th><th style="width:26%">Extent: where is the line?</th></tr>
+<tr><td>Join</td><td>source or destination airport</td><td>–</td><td>–</td></tr>
+<tr><td>Row filter</td><td>“Washington”: city or state</td><td>“A and B that are C”: B, or both</td><td>“recent”: which cut-off</td></tr>
+<tr><td>Grouping</td><td>–</td><td>each one, or shared by all</td><td>–</td></tr>
+<tr><td>Aggregate</td><td>–</td><td>count rows, or distinct things</td><td>–</td></tr>
+<tr><td>Output / order</td><td>“name”: artist or performer</td><td>–</td><td>top one, or top few</td></tr>
+</table>
+<div class="split">
+<p class="tag tag-off">Element with a broad word → word groups (LLM offline)</p>
+<p class="tag tag-on">Everything else → rule groups (schema and data, no LLM)</p>
+</div>
+<p class="small note">Rule: a question is ambiguous only if the readings give different results on the database. Readings settled by convention (output order, exact or partial match) are not targets.</p>
+<aside>The taxonomy has two axes. The kind says how the readings differ: which schema element fills a slot, how the same elements are combined, or where a condition draws its line. The part of the query says where the decision sits: join, row filter, grouping, aggregate, output and order. A concrete ambiguity is a combination, and one question can carry several. The cells show one example each. The taxonomy decides how the offline pipeline builds its groups. Element ambiguity with a broad everyday word needs world knowledge, so an LLM proposes these groups offline. The other cells follow from the structure of the schema and the data, so rules build them without an LLM.</aside>
+</section>

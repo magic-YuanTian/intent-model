@@ -1911,3 +1911,24 @@ re-split test with `ext_baselines.py` (`.cache/ext440_ours_<tag>.pkl`).
 
 DeBERTa-v3-large is the best on every column except false alarms (12.6% against 12.3% for bge-large). The small encoder loses mostly on word questions.
 Training time on one GPU: about 1 h (MiniLM), 2 h (bge-large), 3 h (DeBERTa-v3-large).
+
+## Final model (DeBERTa-v3-large, tag EL10): 100-question table and parts of the intent space (2026-12-12)
+
+`python ext_table.py 100` and `python ext_table.py` now include the encoder rows. On the 100 sampled questions the final model
+reaches F1 89.5 (P 87.2, R 91.9, 7.9% of clear questions flagged; by type 90.9 / 90.0 / 87.0), against AIR + Claude Opus 5.5 81.9,
+IntentRL-4B 79.5, zero-shot Claude Opus 5.5 76.1, AmbiSQL + Claude Opus 5.5 74.7.
+Sending word questions to an LLM does not help with this model: + Claude Opus 5.5 88.0, + Sonnet 5.5 86.1, + Haiku 5.5 84.6
+(36% of questions sent). 89.5 against 88.0 is one question.
+
+Parts of the intent space on the 440 questions, same stored features (`D.score(f)`, `D.score(f, False)`, largest rule P(open)):
+
+| Intent space | All | Each or shared | What a condition covers | One word, several columns or tables |
+|---|---|---|---|---|
+| Rule groups + word groups | 82.8 | 92.5 | 89.9 | 69.6 |
+| Rule groups only | 74.9 | 92.5 | 89.9 | 32.4 |
+| Word groups only | 41.5 | 0.0 | 0.0 | 75.0 |
+
+Observation: on word questions the rule groups cost 5.4 points through false flags (75.0 with word groups only, 69.6 with both).
+AUROC of the question score on the 440 questions: 0.938 (base encoder 0.915).
+
+Slides: sources in `slides/` (24 slides: motivation, related work, taxonomy, method, results, ablations).

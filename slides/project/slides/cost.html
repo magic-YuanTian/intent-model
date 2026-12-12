@@ -1,0 +1,20 @@
+<section id="cost" data-transition="fade">
+<h2>Result · accuracy and cost</h2>
+<table class="res-s">
+<tr class="head"><th style="width:24%">Method</th><th style="width:28%">Model online</th><th style="width:10%" class="num">F1</th><th style="width:18%" class="num">Clear questions flagged</th><th style="width:20%" class="num">LLM tokens per question</th></tr>
+<tr class="ours"><td>Ours</td><td>DeBERTa-v3-large, 435M</td><td class="num best">89.5</td><td class="num">7.9%</td><td class="num best">0</td></tr>
+<tr><td>AIR</td><td>Claude Opus 5.5</td><td class="num">81.9</td><td class="num">19.0%</td><td class="num warn">17,500</td></tr>
+<tr><td>AIR</td><td>Claude Sonnet 5.5</td><td class="num">41.3</td><td class="num">20.6%</td><td class="num">13,100</td></tr>
+<tr><td>AIR</td><td>Claude Haiku 5.5</td><td class="num">26.7</td><td class="num">3.2%</td><td class="num">13,900</td></tr>
+<tr><td>Zero-shot prompt</td><td>Claude Opus 5.5</td><td class="num">76.1</td><td class="num">11.1%</td><td class="num">2,610</td></tr>
+<tr><td>Zero-shot prompt</td><td>Claude Sonnet 5.5</td><td class="num">56.2</td><td class="num">14.3%</td><td class="num">2,570</td></tr>
+<tr><td>Zero-shot prompt</td><td>Claude Haiku 5.5</td><td class="num">51.6</td><td class="num">14.3%</td><td class="num">2,750</td></tr>
+<tr><td>AmbiSQL</td><td>Claude Opus 5.5</td><td class="num">74.7</td><td class="num warn">31.7%</td><td class="num">3,440</td></tr>
+<tr><td>IntentRL-4B</td><td>Qwen3-4B, fine-tuned, local</td><td class="num">79.5</td><td class="num">25.4%</td><td class="num">0 (4B model)</td></tr>
+</table>
+<div class="split">
+<p class="tag tag-off">Highest F1, fewest false flags among systems above 60 F1</p>
+<p class="tag tag-on">The LLM cost is paid once per database, not per question</p>
+</div>
+<aside>The same 100 questions with the two costs a user feels. Tokens: ours uses no LLM online. AIR used about 17,500 tokens per question with Opus, a zero-shot prompt about 2,600, AmbiSQL about 3,400; these are measured totals including the schema in the prompt. False flags: ours flags 7.9 percent of the clear questions; AIR with Opus 19.0, IntentRL-4B 25.4, AmbiSQL 31.7. AIR with Haiku flags only 3.2 percent because it finds almost nothing: its recall is 16 percent. IntentRL-4B is a 4B model that runs locally; ours is a 435M encoder. Our offline step uses an LLM once per database to build the word groups.</aside>
+</section>

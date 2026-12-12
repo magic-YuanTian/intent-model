@@ -1,0 +1,16 @@
+<section id="offllm" data-transition="fade">
+<h2>Ablation · LLM used offline</h2>
+<p class="lead">Word groups rebuilt with three LLMs, same prompts. 21 development databases, 162 word questions.</p>
+<table class="res">
+<tr class="head"><th style="width:28%">LLM that builds the word groups</th><th style="width:14%" class="num">F1</th><th style="width:26%" class="num">Needed group is proposed</th><th style="width:32%" class="num">Needed group is rated strong</th></tr>
+<tr><td>GPT-5.4</td><td class="num">72.9</td><td class="num">41 of 41</td><td class="num">39 of 41</td></tr>
+<tr><td>Claude Opus 5.5</td><td class="num">68.9</td><td class="num">41 of 41</td><td class="num">35 of 41</td></tr>
+<tr><td>Claude Sonnet 5.5</td><td class="num">61.2</td><td class="num">41 of 41</td><td class="num warn">31 of 41</td></tr>
+</table>
+<div class="split">
+<p class="tag tag-off">Proposing groups is robust: every LLM finds all 41</p>
+<p class="tag tag-on">Rating strength is the sensitive step</p>
+</div>
+<p class="small note">On the test set, word groups rebuilt by Claude Opus 5.5 with strength fixed at 1 give the same F1 as the stored build (79.3 and 79.3, DeBERTa-v3-base).</p>
+<aside>Is the offline construction sensitive to the LLM? The word groups of 21 development databases were rebuilt from scratch with three LLMs and the same prompts, and the same reading model scored 162 word questions, 41 of them ambiguous. All three LLMs propose the group that each ambiguous question needs, 41 of 41. They differ in the strength rating: the needed group is rated strong in 39, 35 and 31 cases, and F1 follows, 72.9, 68.9, 61.2. So the proposal step is robust and the rating step is where the LLM matters. On the test set we also rebuilt the word groups with Claude Opus 5.5 and no strength rating at all: F1 is 79.3, the same as with the stored build, measured with the base encoder.</aside>
+</section>

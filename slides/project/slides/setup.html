@@ -1,0 +1,17 @@
+<section id="setup" data-transition="fade">
+<h2>Evaluation setup</h2>
+<table class="res-s">
+<tr class="head"><th style="width:26%">Question type</th><th style="width:44%">Example of an ambiguous question</th><th style="width:15%" class="num">Ambiguous</th><th style="width:15%" class="num">Clear</th></tr>
+<tr><td>Each or shared</td><td>“What equipment do we have for each facility?”</td><td class="num">51</td><td class="num">102</td></tr>
+<tr><td>What a condition covers</td><td>“Show all screenwriters and editors with 15 completed projects.”</td><td class="num">33</td><td class="num">66</td></tr>
+<tr><td>One word, several columns or tables</td><td>“When were the computers purchased?” (month or year)</td><td class="num">47</td><td class="num">141</td></tr>
+<tr class="ours"><td>All</td><td>AMBROSIA test split, 85 databases never seen in training</td><td class="num">131</td><td class="num">309</td></tr>
+</table>
+<div class="three" style="margin-top:36px">
+<div class="card"><p class="k">TASK</p><p class="v">Question + database → ambiguous or clear. Metric: F1 on the ambiguous class, and the share of clear questions flagged</p></div>
+<div class="card"><p class="k">LLM BASELINES</p><p class="v">AIR · AmbiSQL · zero-shot prompt, each with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5. 100 sampled questions</p></div>
+<div class="card"><p class="k">TRAINED BASELINE</p><p class="v">IntentRL-4B, the released Qwen3-4B checkpoint, run locally on all 440 questions</p></div>
+</div>
+<p class="small note">The clear questions are rewrites of the ambiguous ones that state a reading, so a detector cannot win by topic or database.</p>
+<aside>The test set is the test part of AMBROSIA under the split used in the literature: 440 questions on 85 databases, 131 ambiguous and 309 clear. No test database and no test question is used in training or in designing rules. AMBROSIA has three question types; we describe them by what is unclear. Each ambiguous question comes with clear rewrites that state one reading, so the clear questions are hard negatives. Baselines: AIR, re-implemented from the paper's appendix, flags a question when at least two of its readings give different execution results. AmbiSQL: its detection prompt. Zero-shot: the schema with sample values and the question. Each was run with three Claude models. Because AIR costs about 17,500 tokens per question, the LLM baselines were run on a random sample of 100 of the 440 questions, 37 ambiguous and 63 clear. IntentRL-4B is a released fine-tuned model and runs locally, so it has numbers on all 440.</aside>
+</section>

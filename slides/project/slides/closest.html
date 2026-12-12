@@ -1,0 +1,19 @@
+<section id="closest" data-transition="fade">
+<h2>Closest methods</h2>
+<table class="res-s">
+<tr class="head"><th style="width:15%">Method</th><th style="width:23%">Built offline per database</th><th style="width:24%">Online</th><th style="width:16%">Readings checked on data</th><th style="width:22%">Output</th></tr>
+<tr><td>AIR</td><td>nothing</td><td>LLM agents, several rounds</td><td>yes, online</td><td>readings as SQL</td></tr>
+<tr><td>IntentRL</td><td>nothing</td><td>4B LLM, fine-tuned</td><td>no</td><td>reading + answer pairs</td></tr>
+<tr><td>AmbiSQL</td><td>nothing</td><td>LLM prompt with a taxonomy</td><td>no</td><td>flag + question to the user</td></tr>
+<tr><td>Bridge</td><td>column-pair graph</td><td>27B LLM</td><td>no</td><td>clarification turns</td></tr>
+<tr><td>SOMA-SQL</td><td>synthetic query log</td><td>LLM, 8 to 9 probes</td><td>yes, online</td><td>SQL</td></tr>
+<tr><td>PRECISE-LLM</td><td>nothing</td><td>3 rules, no LLM</td><td>no</td><td>flag</td></tr>
+<tr><td>DTE</td><td>nothing</td><td>BERT + CRF</td><td>no</td><td>tagged words</td></tr>
+<tr class="ours"><td>Ours</td><td>exclusive groups</td><td>one encoder, no LLM</td><td>yes, offline</td><td>flag + open groups + readings</td></tr>
+</table>
+<div class="split">
+<p class="tag tag-off">Each neighbour has half of the design</p>
+<p class="tag tag-on">Ours: the list of readings offline, a small model online</p>
+</div>
+<aside>The same works on four questions: what is built per database before any question arrives, what runs when a question arrives, whether the readings are checked against the data, and what the user gets. AIR, IntentRL and AmbiSQL build nothing per database and run an LLM per question. Bridge builds a graph of confusable column pairs and uses a 27B model online. SOMA-SQL keeps a synthetic query log and runs 8 to 9 probe queries online with an LLM. PRECISE-LLM and DTE use no LLM but build nothing per database. Ours builds exclusive groups offline, checks that their readings give different results on the data, and uses one encoder online; the output names the open groups and their readings. Descriptions of Bridge and SOMA-SQL come from their preprints.</aside>
+</section>

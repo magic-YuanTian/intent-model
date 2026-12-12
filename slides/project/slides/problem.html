@@ -1,0 +1,28 @@
+<section id="problem" data-transition="fade">
+<h2>Problem</h2>
+<div class="prob">
+<div class="question">
+<p class="lab">QUESTION</p>
+<p class="q">“What are the names of the singers?”</p>
+</div>
+<x-shape kind="arrow-right" class="arrow-old"></x-shape>
+<div class="card">
+<p class="k">TABLE · singer</p>
+<p class="col mono">singer_id</p>
+<p class="col hit mono">artist_name</p>
+<p class="col hit mono">performer_name</p>
+<p class="col mono">country</p>
+<p class="col mono">age</p>
+</div>
+<x-shape kind="arrow-right" class="arrow-old"></x-shape>
+<div class="stack">
+<div class="card"><p class="k">READING 1</p><p class="sql mono">SELECT artist_name FROM singer</p></div>
+<div class="card"><p class="k">READING 2</p><p class="sql mono">SELECT performer_name FROM singer</p></div>
+</div>
+</div>
+<div class="split">
+<p class="tag tag-off">Today: text-to-SQL picks one reading silently</p>
+<p class="tag tag-on">Goal: flag the question and show the readings</p>
+</div>
+<aside>The question is fine in English, but on this database it has two valid SQL queries. A text-to-SQL system returns one of them and the user never learns there was a choice. We want to detect this before SQL is written, and explain it by showing the readings. The example follows the AmbiQT benchmark.</aside>
+</section>

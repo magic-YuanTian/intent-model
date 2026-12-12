@@ -1,0 +1,71 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-30T12:00:00Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "Ambiguity detection for text-to-SQL",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "problem",
+    "why",
+    "related",
+    "closest",
+    "taxlit",
+    "taxonomy",
+    "idea",
+    "rules",
+    "words",
+    "validity",
+    "training",
+    "online",
+    "example",
+    "setup",
+    "detection",
+    "cost",
+    "types",
+    "full",
+    "ablation",
+    "encoder",
+    "offllm",
+    "hybrid",
+    "next"
+  ],
+  "sections": {
+    "s1": {
+      "description": "The problem, the motivation and related work",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "The taxonomy and the method: offline construction, training data, online detection with a worked example",
+      "start": "taxlit"
+    },
+    "s3": {
+      "description": "Results against baselines, ablations and limits",
+      "start": "setup"
+    }
+  },
+  "faces": {
+    "space-grotesk": {
+      "family": "Space Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    },
+    "jetbrains-mono": {
+      "family": "JetBrains Mono",
+      "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+    }
+  },
+  "designSystems": []
+}

@@ -1,0 +1,16 @@
+<section id="encoder" data-transition="fade">
+<h2>Ablation · encoder</h2>
+<p class="lead">Same training data and recipe, only the encoder changes. F1 on the 440 test questions.</p>
+<div class="bars bars-w">
+<div class="bar"><p class="name">all-MiniLM-L6-v2<br><span class="sub2">23M parameters</span></p><div class="track"><div class="fill-grey" style="width:70.6%"></div></div><p class="val">70.6</p></div>
+<div class="bar"><p class="name">DeBERTa-v3-base<br><span class="sub2">184M</span></p><div class="track"><div class="fill-grey" style="width:79.3%"></div></div><p class="val">79.3</p></div>
+<div class="bar"><p class="name">bge-large-en-v1.5<br><span class="sub2">335M</span></p><div class="track"><div class="fill-grey" style="width:78.4%"></div></div><p class="val">78.4</p></div>
+<div class="bar"><p class="name">DeBERTa-v3-large<br><span class="sub2">435M, used in all results</span></p><div class="track"><div class="fill" style="width:82.8%"></div></div><p class="val">82.8</p></div>
+</div>
+<div class="split">
+<p class="tag tag-off">Size alone does not explain it: bge-large is below DeBERTa-v3-base</p>
+<p class="tag tag-on">Clear questions flagged: 21.7% · 14.2% · 12.3% · 12.6%</p>
+</div>
+<p class="small note">One run each. The two large encoders use a smaller learning rate and batch size to fit one GPU. Training: about 1, 1.3, 2 and 3 hours.</p>
+<aside>The method does not depend on one encoder, but the encoder matters. With the same data and recipe, a 23M sentence encoder reaches 70.6; it loses mostly on word questions, 51.6. DeBERTa-v3-base reaches 79.3, bge-large 78.4 and DeBERTa-v3-large 82.8. bge-large has almost twice the parameters of DeBERTa-v3-base and is not better, so the gain of DeBERTa-v3-large is not only size. Caveats: one run per encoder, and the two large encoders were trained with a smaller learning rate and batch size so that they fit on one GPU.</aside>
+</section>

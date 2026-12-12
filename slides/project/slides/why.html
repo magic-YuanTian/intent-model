@@ -1,0 +1,14 @@
+<section id="why" data-transition="fade">
+<h2>Motivation</h2>
+<p class="lead">Current detectors ask an LLM at query time. Measured on 100 test questions:</p>
+<div class="cards">
+<div class="step"><p class="n">17,500</p><h3>Tokens per question</h3><p class="d">AIR with Claude Opus 5.5. A zero-shot prompt still needs 2,600</p></div>
+<div class="step"><p class="n">19 – 32%</p><h3>Clear questions flagged</h3><p class="d">AIR 19%, IntentRL-4B 25%, AmbiSQL 32%. Every false flag is a needless question to the user</p></div>
+<div class="step"><p class="n">82 → 41 → 27</p><h3>F1 as the LLM gets smaller</h3><p class="d">AIR with Claude Opus 5.5, Sonnet 5.5, Haiku 5.5. The result depends on the largest model</p></div>
+</div>
+<div class="split">
+<p class="tag tag-off">The database is known before any question arrives</p>
+<p class="tag tag-on">Goal: do the expensive work once per database, read each question with a small model</p>
+</div>
+<aside>Three measured problems of detectors that run an LLM per question. Cost: AIR, a multi-agent pipeline, used about 17,500 tokens per question with Claude Opus 5.5; a single zero-shot prompt with the schema used about 2,600. False alarms: these systems flag 19 to 32 percent of the clear questions. Dependence on the model: AIR falls from F1 81.9 with Opus to 41.3 with Sonnet and 26.7 with Haiku. Our starting point: where a question can be ambiguous is a property of the database, so it can be listed before any question arrives.</aside>
+</section>
