@@ -1909,5 +1909,5 @@ re-split test with `ext_baselines.py` (`.cache/ext440_ours_<tag>.pkl`).
 | BAAI/bge-large-en-v1.5 | EB10 | 335M | 78.4 | 74.1 | 83.2 | 12.3% | 85.7 | 89.6 | 65.5 |
 | microsoft/deberta-v3-large | EL10 | 435M | 82.8 | 75.5 | 91.6 | 12.6% | 92.5 | 89.9 | 69.6 |
 
-DeBERTa-v3-large is the best on every column except precision ties. The small encoder loses mostly on word questions.
+DeBERTa-v3-large is the best on every column except false alarms (12.6% against 12.3% for bge-large). The small encoder loses mostly on word questions.
 Training time on one GPU: about 1 h (MiniLM), 2 h (bge-large), 3 h (DeBERTa-v3-large).
