@@ -1894,3 +1894,20 @@ The format-suffix training repairs the questions that end with "Show them in one
 training variants) and costs 1 to 2 points on the original wording (within the spread of single runs).  Not yet decided
 which checkpoint is delivered.  `python ext_table.py [100]` prints the table.
 Encoder ablation started (same recipe as AX10): EM10 all-MiniLM-L6-v2, EB10 bge-large-en-v1.5, EL10 deberta-v3-large.
+
+## Encoder ablation (2026-12-12)
+
+Same training data and recipe as AX10 (`QSUFFIX=0.3`, `READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1`, 10 epochs, one seed),
+only the encoder changes. The two large encoders use `JOINT_LR=1e-5 JOINT_BS_ROLE=24 JOINT_BS_READ=16` (55,422 steps instead of
+27,709) to fit one GPU, so learning rate and batch size differ from the base runs. Scored on the 440 questions of the AMBROSIA
+re-split test with `ext_baselines.py` (`.cache/ext440_ours_<tag>.pkl`).
+
+| Encoder | Tag | Parameters | F1 | P | R | False alarms | Each or shared | What a condition covers | One word, several columns or tables |
+|---|---|---|---|---|---|---|---|---|---|
+| sentence-transformers/all-MiniLM-L6-v2 | EM10 | 23M | 70.6 | 61.7 | 82.4 | 21.7% | 85.2 | 82.9 | 51.6 |
+| microsoft/deberta-v3-base | AX10 | 184M | 79.3 | 72.3 | 87.8 | 14.2% | 92.3 | 80.6 | 67.2 |
+| BAAI/bge-large-en-v1.5 | EB10 | 335M | 78.4 | 74.1 | 83.2 | 12.3% | 85.7 | 89.6 | 65.5 |
+| microsoft/deberta-v3-large | EL10 | 435M | 82.8 | 75.5 | 91.6 | 12.6% | 92.5 | 89.9 | 69.6 |
+
+DeBERTa-v3-large is the best on every column except precision ties. The small encoder loses mostly on word questions.
+Training time on one GPU: about 1 h (MiniLM), 2 h (bge-large), 3 h (DeBERTa-v3-large).
