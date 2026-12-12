@@ -1,0 +1,10 @@
+# detector (cli.py ask / serve)
+torch>=2.3
+transformers>=4.44
+sentencepiece
+protobuf
+numpy
+sqlglot
+huggingface_hub
+# word groups in `cli.py build` (not needed with --llm none)
+anthropic

@@ -1,0 +1,11 @@
+.git
+.cache
+data
+train_data
+annotations
+slides
+paper
+reports
+research_notes
+checkpoints
+__pycache__

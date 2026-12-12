@@ -22,10 +22,12 @@ import sqlite3
 from dataclasses import dataclass, field
 from pathlib import Path
 
-SPIDER = Path("/home/yuan/research/SPA/dataset/spider")
+import os
+SPIDER = Path(os.environ.get("INTENT_SPIDER", "/home/yuan/research/SPA/dataset/spider"))   # only needed for the Spider databases
 EXTRA_ROOTS = [Path(__file__).parent / "data" / "ambiqt_dbs",     # derived databases (see ambiqt.py)
                Path(__file__).parent / "data" / "ambrosia_dbs",  # AMBROSIA (see ambrosia.py)
-               Path(__file__).parent / "data" / "bird_dbs"]      # BIRD dev, 11 databases, links named bird__<db> (third source, clean test)
+               Path(__file__).parent / "data" / "bird_dbs",      # BIRD dev, 11 databases, links named bird__<db> (third source, clean test)
+               Path(__file__).parent / "data" / "user_dbs"]      # any SQLite file added with `python cli.py add`
 _META: dict = {}
 
 

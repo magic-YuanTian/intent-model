@@ -20,9 +20,11 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, "/home/yuan/research")
-from utils import embeddings as E  # noqa: E402
-from utils.llm import chat as _gateway_chat  # noqa: E402,F401  (kept for reference; never called)
+try:                                              # embedding helper of the early experiments; not needed by the detector
+    sys.path.insert(0, "/home/yuan/research")
+    from utils import embeddings as E  # noqa: E402
+except Exception:
+    E = None
 
 
 def chat(*_, **__):
