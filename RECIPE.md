@@ -1932,3 +1932,21 @@ Observation: on word questions the rule groups cost 5.4 points through false fla
 AUROC of the question score on the 440 questions: 0.938 (base encoder 0.915).
 
 Slides: sources in `slides/` (24 slides: motivation, related work, taxonomy, method, results, ablations).
+
+## Final model (EL10) on the other test sets (2026-12-12)
+
+`JOINT_TAG=EL JOINT_MODEL=microsoft/deberta-v3-large python tag_report.py score`, then `python tag_report.py` (LLM calls disabled).
+
+| Set | EL10 (DeBERTa-v3-large) | AW10 (base, before) | AX10 (base, after) |
+|---|---|---|---|
+| AMBROSIA few-shot (128/295) | 85.6 | 85.4 | 87.1 |
+| AMBROSIA test, original wording (1,149/2,670) | 79.8 (P 76.4, R 83.5, FA 11.1%) | 79.7 | 78.3 |
+| - attachment / scope / vague | 87.8 / 88.8 / 64.1 | 85.9 / 89.2 / 64.9 | 85.6 / 87.3 / 63.1 |
+| ambiqt-dev / heldout / tables | 59.3 / 67.3 / 84.4 | 54.3 / 63.0 / 86.0 | 52.5 / 63.9 / 86.1 |
+| BIRD written: recall, false alarms | 51/88, 6/44 (F1 70.3) | 56/88, 10/44 | 54/88, 7/44 |
+| BIRD dev questions flagged | 26.5% | | |
+
+Observation: the large encoder gains on the re-split test (82.8 against 79.3) and on AmbiQT held-out, is level on the original
+AMBROSIA wording, and finds fewer written BIRD questions (51 against 56) with fewer false alarms (6 against 10).
+On AmbiQT and BIRD a zero-shot Claude Opus 5.5 prompt scored higher in earlier measurements on samples (94.0 on 300 AmbiQT
+questions, 86.5 on the BIRD written questions); those were not rerun.

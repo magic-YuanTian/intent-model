@@ -4,7 +4,7 @@
 <div class="step"><p class="n">1</p><h3>Word questions</h3><p class="d">69.6 F1 on the full test set, and most of the false flags. Rule groups fire on clear word questions</p></div>
 <div class="step"><p class="n">2</p><h3>LLM baselines on all 440</h3><p class="d">AIR, AmbiSQL and zero-shot have numbers on 100 questions. The sample is easier than the full set</p></div>
 <div class="step"><p class="n">3</p><h3>One run</h3><p class="d">Every model was trained once. Differences of 1 to 2 points are within run-to-run variation</p></div>
-<div class="step"><p class="n">4</p><h3>Beyond AMBROSIA</h3><p class="d">Real user questions, human labels, and whether the explanation helps the user pick a reading</p></div>
+<div class="step"><p class="n">4</p><h3>Beyond AMBROSIA</h3><p class="d">AmbiQT columns 67.3 and BIRD 70.3, behind a zero-shot LLM. Real user questions and human labels are still to do</p></div>
 </div>
 <aside>Four limits. First, questions where one word fits several columns or tables are at 69.6 on the full test set and carry most of our false flags. Second, the LLM baselines were run on 100 sampled questions because of token cost, and our own score is higher on that sample than on the full set, so the comparison with AIR should be repeated on all 440 questions. Third, every model was trained once. Fourth, the test questions come from one benchmark with generated databases; real user questions with human labels, and a study of whether the listed readings help a user, are still to do.</aside>
 </section>
