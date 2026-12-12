@@ -1,0 +1,65 @@
+{
+ "addresses.city|addresses.country|addresses.line_1_number_building|addresses.state_province_county|addresses.zip_postcode": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.01,
+  "word": "address"
+ },
+ "contacts.first_name|contacts.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.94,
+  "different": 0.01,
+  "word": "name"
+ },
+ "customers.customer_address|customers.customer_email|customers.customer_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.03,
+  "different": 0.18,
+  "word": "contact"
+ },
+ "contacts|customers": {
+  "duplicates": 0.08,
+  "alternatives": 0.04,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "customer"
+ },
+ "contacts.contact_phone|contacts.gender": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "contact details"
+ },
+ "customer_address_history.date_from|customer_address_history.date_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.94,
+  "different": 0.01,
+  "word": "period"
+ },
+ "customer_orders.order_date|customer_orders.order_status_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "order details"
+ },
+ "products.product_name|products.product_price|products.product_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "product details"
+ },
+ "addresses.line_1_number_building|customers.customer_address": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.12000000000000001,
+  "different": 0.08000000000000002,
+  "word": "address"
+ }
+}

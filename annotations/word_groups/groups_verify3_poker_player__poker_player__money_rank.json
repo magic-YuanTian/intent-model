@@ -1,0 +1,16 @@
+{
+ "poker_player.cash_ranking|poker_player.financial_position": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "ranking"
+ },
+ "poker_player.best_finish|poker_player.final_table_made": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.3,
+  "word": "performance"
+ }
+}

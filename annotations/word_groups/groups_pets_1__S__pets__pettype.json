@@ -1,0 +1,127 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex"
+  ],
+  "entity": "student",
+  "phrases": [
+   "demographics",
+   "personal details",
+   "basic info",
+   "student profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "academic information",
+   "school details",
+   "program information",
+   "education details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.lname",
+   "student.fname"
+  ],
+  "entity": "student",
+  "phrases": [
+   "name",
+   "student name",
+   "full name",
+   "who the student is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pets.pet_age",
+   "pets.weight"
+  ],
+  "entity": "pet",
+  "phrases": [
+   "physical characteristics",
+   "pet details",
+   "animal stats",
+   "pet information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "pets",
+   "pets_pettype"
+  ],
+  "entity": "pet",
+  "phrases": [
+   "pet information",
+   "animal details",
+   "pet records",
+   "type information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student background",
+   "personal profile",
+   "student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student record",
+   "school profile",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pets.pettype",
+   "pets.pet_age",
+   "pets.weight"
+  ],
+  "entity": "pet",
+  "phrases": [
+   "pet profile",
+   "pet attributes",
+   "animal information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pets_pettype.petid",
+   "pets_pettype.pettype"
+  ],
+  "entity": "pet type record",
+  "phrases": [
+   "pet type assignment",
+   "type record",
+   "pet classification"
+  ]
+ }
+]

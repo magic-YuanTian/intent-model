@@ -1,0 +1,209 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "budget.spent",
+   "budget.remaining",
+   "budget.amount"
+  ],
+  "entity": "budget line money",
+  "phrases": [
+   "money",
+   "funds",
+   "budget figure",
+   "dollars"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "budget.spent",
+   "expense.cost"
+  ],
+  "entity": "money spent",
+  "phrases": [
+   "expenditure",
+   "how much was paid",
+   "outlay"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "event.event_date",
+   "income.date_received",
+   "expense.expense_date"
+  ],
+  "entity": "dates of records",
+  "phrases": [
+   "when",
+   "date",
+   "time it happened"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "event.type",
+   "event.status"
+  ],
+  "entity": "event classification",
+  "phrases": [
+   "kind of event",
+   "state of the event",
+   "category"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "event.notes",
+   "event.event_name"
+  ],
+  "entity": "event description",
+  "phrases": [
+   "description",
+   "details",
+   "what the event is about"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "major.department",
+   "major.college"
+  ],
+  "entity": "academic unit",
+  "phrases": [
+   "school",
+   "faculty",
+   "academic division",
+   "unit"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "member.first_name",
+   "member.last_name"
+  ],
+  "entity": "member name",
+  "phrases": [
+   "name",
+   "who",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "member.email",
+   "member.phone"
+  ],
+  "entity": "member contact",
+  "phrases": [
+   "contact info",
+   "how to reach",
+   "contact details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "zip_code.city",
+   "zip_code.county",
+   "zip_code.state",
+   "zip_code.short_state"
+  ],
+  "entity": "place",
+  "phrases": [
+   "where",
+   "location",
+   "area",
+   "region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "budget.category",
+   "event.type"
+  ],
+  "entity": "kind classification",
+  "phrases": [
+   "type",
+   "kind",
+   "category"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "budget.event_status",
+   "event.status"
+  ],
+  "entity": "event status",
+  "phrases": [
+   "state",
+   "progress",
+   "stage"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "expense.expense_description",
+   "income.notes",
+   "event.notes"
+  ],
+  "entity": "free-text description",
+  "phrases": [
+   "description",
+   "details",
+   "remarks"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "expense",
+   "income"
+  ],
+  "entity": "money transactions of members",
+  "phrases": [
+   "transactions",
+   "money",
+   "finances",
+   "payments"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "budget",
+   "expense",
+   "income"
+  ],
+  "entity": "club finances",
+  "phrases": [
+   "finances",
+   "money records",
+   "funds"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "major.major_name",
+   "major.department",
+   "major.college"
+  ],
+  "entity": "major",
+  "phrases": [
+   "field of study",
+   "subject",
+   "program",
+   "academic area"
+  ]
+ }
+]

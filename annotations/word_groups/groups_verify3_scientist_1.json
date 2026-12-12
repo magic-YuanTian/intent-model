@@ -1,0 +1,37 @@
+{
+ "projects.hours|projects.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "project details"
+ },
+ "projects|scientists": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "records"
+ },
+ "projects.code|projects.name": {
+  "duplicates": 0.05,
+  "alternatives": 0.12,
+  "parts": 0.08,
+  "different": 0.75,
+  "word": "project"
+ },
+ "scientists.name|scientists.ssn": {
+  "duplicates": 0.04,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.7,
+  "word": "scientist"
+ },
+ "assignedto.project|assignedto.scientist": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.95,
+  "word": "assignment"
+ }
+}

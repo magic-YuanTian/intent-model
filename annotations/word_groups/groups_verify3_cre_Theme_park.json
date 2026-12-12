@@ -1,0 +1,233 @@
+{
+ "hotels.other_hotel_details|hotels.pets_allowed_yn": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.74,
+  "word": "hotel info"
+ },
+ "hotels.other_hotel_details|hotels.price_range": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.02,
+  "different": 0.69,
+  "word": "hotel info"
+ },
+ "locations.address|locations.location_name": {
+  "duplicates": 0.020000000000000004,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.08000000000000002,
+  "word": "location"
+ },
+ "locations.location_name|locations.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.2,
+  "parts": 0.04,
+  "different": 0.75,
+  "word": "location info"
+ },
+ "locations.address|locations.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.03,
+  "different": 0.8,
+  "word": "location info"
+ },
+ "photos.description|photos.name": {
+  "duplicates": 0.03,
+  "alternatives": 0.34,
+  "parts": 0.18,
+  "different": 0.45,
+  "word": "photo info"
+ },
+ "photos.filename|photos.name": {
+  "duplicates": 0.18,
+  "alternatives": 0.42,
+  "parts": 0.05,
+  "different": 0.35,
+  "word": "photo name"
+ },
+ "photos.description|photos.other_details": {
+  "duplicates": 0.02,
+  "alternatives": 0.24,
+  "parts": 0.03,
+  "different": 0.71,
+  "word": "photo info"
+ },
+ "photos.filename|photos.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "photo info"
+ },
+ "tourist_attractions.how_to_get_there|tourist_attractions.location_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "location"
+ },
+ "tourist_attractions.description|tourist_attractions.other_details": {
+  "duplicates": 0.08,
+  "alternatives": 0.24,
+  "parts": 0.04,
+  "different": 0.64,
+  "word": "attraction info"
+ },
+ "tourist_attractions.description|tourist_attractions.name": {
+  "duplicates": 0.02,
+  "alternatives": 0.36,
+  "parts": 0.16,
+  "different": 0.46,
+  "word": "attraction info"
+ },
+ "tourist_attractions.name|tourist_attractions.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.74,
+  "word": "attraction info"
+ },
+ "tourist_attractions.description|tourist_attractions.opening_hours": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "attraction info"
+ },
+ "tourist_attractions.opening_hours|tourist_attractions.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.2,
+  "parts": 0.03,
+  "different": 0.76,
+  "word": "attraction info"
+ },
+ "visits.visit_date|visits.visit_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.1,
+  "different": 0.75,
+  "word": "visit info"
+ },
+ "museums|theme_parks": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.01,
+  "different": 0.19,
+  "word": "attraction type"
+ },
+ "museums|shops": {
+  "duplicates": 0.02,
+  "alternatives": 0.76,
+  "parts": 0.01,
+  "different": 0.21,
+  "word": "attraction type"
+ },
+ "museums|street_markets": {
+  "duplicates": 0.02,
+  "alternatives": 0.76,
+  "parts": 0.01,
+  "different": 0.21,
+  "word": "attraction type"
+ },
+ "museums|royal_family": {
+  "duplicates": 0.01,
+  "alternatives": 0.58,
+  "parts": 0.01,
+  "different": 0.4,
+  "word": "attraction type"
+ },
+ "shops|theme_parks": {
+  "duplicates": 0.02,
+  "alternatives": 0.8,
+  "parts": 0.01,
+  "different": 0.17,
+  "word": "attraction type"
+ },
+ "street_markets|theme_parks": {
+  "duplicates": 0.02,
+  "alternatives": 0.82,
+  "parts": 0.01,
+  "different": 0.15,
+  "word": "attraction type"
+ },
+ "royal_family|theme_parks": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.01,
+  "different": 0.36,
+  "word": "attraction type"
+ },
+ "shops|street_markets": {
+  "duplicates": 0.02,
+  "alternatives": 0.8,
+  "parts": 0.01,
+  "different": 0.17,
+  "word": "attraction type"
+ },
+ "royal_family|shops": {
+  "duplicates": 0.01,
+  "alternatives": 0.6,
+  "parts": 0.01,
+  "different": 0.38,
+  "word": "attraction type"
+ },
+ "royal_family|street_markets": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.01,
+  "different": 0.25,
+  "word": "attraction type"
+ },
+ "hotels.price_range|hotels.star_rating_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.38,
+  "parts": 0.03,
+  "different": 0.58,
+  "word": "hotel info"
+ },
+ "hotels.other_hotel_details|hotels.star_rating_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "hotel info"
+ },
+ "photos.name|photos.other_details": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.05,
+  "different": 0.7,
+  "word": "photo info"
+ },
+ "tourist_attractions.name|tourist_attractions.opening_hours": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "attraction info"
+ },
+ "tourist_attractions.description|tourist_attractions.how_to_get_there": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.02,
+  "different": 0.7,
+  "word": "attraction info"
+ },
+ "tourist_attractions.how_to_get_there|tourist_attractions.opening_hours": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.03,
+  "different": 0.67,
+  "word": "visit info"
+ },
+ "tourist_attractions.how_to_get_there|tourist_attractions.other_details": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.01,
+  "different": 0.89,
+  "word": "attraction info"
+ }
+}

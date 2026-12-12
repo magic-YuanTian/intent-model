@@ -1,0 +1,43 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "highschooler",
+   "highschooler_grade"
+  ],
+  "entity": "students/high schoolers",
+  "phrases": [
+   "student records",
+   "kids",
+   "people at the school",
+   "students",
+   "classmates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "friend.student_id",
+   "friend.friend_id"
+  ],
+  "entity": "friendship",
+  "phrases": [
+   "friends",
+   "friend pair",
+   "friendship connection"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "likes.student_id",
+   "likes.liked_id"
+  ],
+  "entity": "like relationship",
+  "phrases": [
+   "crush",
+   "like pair",
+   "admiration relationship"
+  ]
+ }
+]

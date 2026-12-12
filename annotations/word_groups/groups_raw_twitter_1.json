@@ -1,0 +1,240 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "user_profiles.name",
+    "user_profiles.email"
+   ],
+   "entity": "user profile / user identity and contact details",
+   "phrases": [
+    "person details",
+    "profile info",
+    "who they are",
+    "user information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "user_profiles.name",
+    "user_profiles.followers"
+   ],
+   "entity": "user profile / public account information",
+   "phrases": [
+    "account details",
+    "profile information",
+    "user stats",
+    "about the user"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tweets.text",
+    "tweets.createdate"
+   ],
+   "entity": "tweet / post content and posting information",
+   "phrases": [
+    "post details",
+    "tweet information",
+    "message info",
+    "what they posted"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "follows",
+    "tweets"
+   ],
+   "entity": "user activity / actions associated with a user",
+   "phrases": [
+    "activity",
+    "user actions",
+    "things users do",
+    "user interactions"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "user_profiles.email",
+    "user_profiles.followers"
+   ],
+   "entity": "user profile",
+   "phrases": [
+    "account information",
+    "profile details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tweets.id",
+    "tweets.uid"
+   ],
+   "entity": "tweet record",
+   "phrases": [
+    "post identifiers",
+    "tweet metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "follows.f1",
+    "follows.f2"
+   ],
+   "entity": "follow relationship",
+   "phrases": [
+    "connection details",
+    "follow info",
+    "relationship endpoints"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "user_profiles",
+    "tweets"
+   ],
+   "entity": "user",
+   "phrases": [
+    "user content",
+    "profiles and posts"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "user_profiles",
+    "follows"
+   ],
+   "entity": "user",
+   "phrases": [
+    "user network",
+    "profiles and connections"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "user_profiles.name",
+    "user_profiles.email"
+   ],
+   "entity": "user profile / user identity and contact details",
+   "phrases": [
+    "person details",
+    "profile info",
+    "who they are",
+    "user information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "user_profiles.name",
+    "user_profiles.followers"
+   ],
+   "entity": "user profile / public account information",
+   "phrases": [
+    "account details",
+    "profile information",
+    "user stats",
+    "about the user"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tweets.text",
+    "tweets.createdate"
+   ],
+   "entity": "tweet / post content and posting information",
+   "phrases": [
+    "post details",
+    "tweet information",
+    "message info",
+    "what they posted"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "follows",
+    "tweets"
+   ],
+   "entity": "user activity / actions associated with a user",
+   "phrases": [
+    "activity",
+    "user actions",
+    "things users do",
+    "user interactions"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "user_profiles.email",
+    "user_profiles.followers"
+   ],
+   "entity": "user profile",
+   "phrases": [
+    "account information",
+    "profile details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tweets.id",
+    "tweets.uid"
+   ],
+   "entity": "tweet record",
+   "phrases": [
+    "post identifiers",
+    "tweet metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "follows.f1",
+    "follows.f2"
+   ],
+   "entity": "follow relationship",
+   "phrases": [
+    "connection details",
+    "follow info",
+    "relationship endpoints"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "user_profiles",
+    "tweets"
+   ],
+   "entity": "user",
+   "phrases": [
+    "user content",
+    "profiles and posts"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "user_profiles",
+    "follows"
+   ],
+   "entity": "user",
+   "phrases": [
+    "user network",
+    "profiles and connections"
+   ]
+  }
+ ]
+}

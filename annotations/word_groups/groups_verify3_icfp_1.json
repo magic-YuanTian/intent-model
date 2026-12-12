@@ -1,0 +1,30 @@
+{
+ "authors.fname|authors.lname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "authorship.authorder|authorship.instid": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "author details"
+ },
+ "authors|inst": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.92,
+  "word": "people/organizations"
+ },
+ "inst.country|inst.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.9,
+  "different": 0.04,
+  "word": "institution details"
+ }
+}

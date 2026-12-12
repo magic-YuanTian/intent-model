@@ -1,0 +1,21 @@
+{
+ "train.destination|train.origin": [
+  "itinerary",
+  "path",
+  "line",
+  "from and to",
+  "ends of the line",
+  "stops",
+  "leg"
+ ],
+ "train.name|train.train_number": [
+  "number",
+  "label",
+  "designation",
+  "title",
+  "tag",
+  "which one",
+  "handle",
+  "service"
+ ]
+}

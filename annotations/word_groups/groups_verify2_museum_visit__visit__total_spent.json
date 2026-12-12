@@ -1,0 +1,145 @@
+{
+ "museum.num_of_staff|museum.open_year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "visit.expenditure_total|visit.num_of_ticket": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "visit.num_of_ticket|visit.total_paid": {
+  "votes": [
+   0.18,
+   0.58,
+   0.55
+  ],
+  "questions": [
+   "How much did the visitor buy?",
+   "What did the visitor buy?",
+   "How much did the visitor buy?"
+  ],
+  "strength": 0.4366666666666667
+ },
+ "visit.expenditure_total|visit.total_paid": {
+  "votes": [
+   0.95,
+   0.96,
+   0.95
+  ],
+  "questions": [
+   "How much did the visit cost?",
+   "How much did they spend?",
+   "How much did the visitor spend?"
+  ],
+  "strength": 0.9533333333333333
+ },
+ "visitor.age|visitor.level_of_membership": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "museum.name|museum.open_year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "museum.name|museum.num_of_staff": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "visit.expenditure_total|visit.num_of_ticket|visit.total_paid": {
+  "votes": [
+   0.12,
+   0.0,
+   0.45
+  ],
+  "questions": [
+   "How much did the visitor buy?",
+   "",
+   "How much did the visitor buy?"
+  ],
+  "strength": 0.19000000000000003
+ },
+ "visitor.age|visitor.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "visitor.level_of_membership|visitor.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "visitor.age|visitor.level_of_membership|visitor.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

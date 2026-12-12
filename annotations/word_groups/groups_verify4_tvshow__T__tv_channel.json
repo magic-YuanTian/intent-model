@@ -1,0 +1,458 @@
+{
+ "broadcasting_channel.country|broadcasting_channel.language": {
+  "alone": [
+   7.0,
+   0.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "broadcasting_channel.content|broadcasting_channel.package_option": {
+  "alone": [
+   4.0,
+   1.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   7.0,
+   0.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.pay_per_view_ppv": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 5.0,
+  "other": 2.0,
+  "strength": 0.6000000000000001
+ },
+ "broadcasting_channel.package_option|broadcasting_channel.pay_per_view_ppv": {
+  "alone": [
+   1.0,
+   3.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "cartoon.directed_by|cartoon.written_by": {
+  "alone": [
+   3.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "cartoon.original_air_date|cartoon.production_code": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "television_channel.country|television_channel.language": {
+  "alone": [
+   7.0,
+   0.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "television_channel.content|television_channel.package_option": {
+  "alone": [
+   2.0,
+   3.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "television_channel.hight_definition_tv|television_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   3.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "television_channel.hight_definition_tv|television_channel.pay_per_view_ppv": {
+  "alone": [
+   3.0,
+   3.0
+  ],
+  "all": 2.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "television_channel.package_option|television_channel.pay_per_view_ppv": {
+  "alone": [
+   3.0,
+   4.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "tv_series.air_date|tv_series.weekly_rank": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "alone": [
+   1.0,
+   1.0,
+   1.0,
+   3.0,
+   0.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "broadcasting_channel|television_channel": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "broadcasting_channel.content|broadcasting_channel.country|broadcasting_channel.language": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "broadcasting_channel.content|broadcasting_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   1.0,
+   9.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "broadcasting_channel.content|broadcasting_channel.hight_definition_tv": {
+  "alone": [
+   2.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "broadcasting_channel.content|broadcasting_channel.pay_per_view_ppv": {
+  "alone": [
+   2.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "broadcasting_channel.pay_per_view_ppv|broadcasting_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "broadcasting_channel.package_option|broadcasting_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.package_option": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "cartoon.original_air_date|cartoon.title": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "cartoon.production_code|cartoon.title": {
+  "alone": [
+   4.0,
+   5.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "cartoon.directed_by|cartoon.production_code|cartoon.written_by": {
+  "alone": [
+   2.0,
+   2.0,
+   1.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "television_channel.content|television_channel.country|television_channel.language": {
+  "alone": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "television_channel.content|television_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "television_channel.content|television_channel.hight_definition_tv": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "television_channel.content|television_channel.pay_per_view_ppv": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "television_channel.pay_per_view_ppv|television_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "television_channel.package_option|television_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "television_channel.hight_definition_tv|television_channel.package_option": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "tv_series.air_date|tv_series.rating": {
+  "alone": [
+   1.0,
+   6.0
+  ],
+  "all": 2.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "tv_series.air_date|tv_series.share": {
+  "alone": [
+   1.0,
+   4.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "tv_series.18_49_rating_share|tv_series.air_date": {
+  "alone": [
+   1.0,
+   5.0
+  ],
+  "all": 3.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "tv_series.air_date|tv_series.viewers_m": {
+  "alone": [
+   1.0,
+   5.0
+  ],
+  "all": 3.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "tv_series.rating|tv_series.share": {
+  "alone": [
+   5.0,
+   1.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "tv_series.18_49_rating_share|tv_series.rating": {
+  "alone": [
+   3.0,
+   4.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "tv_series.rating|tv_series.viewers_m": {
+  "alone": [
+   6.0,
+   2.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "tv_series.18_49_rating_share|tv_series.share": {
+  "alone": [
+   2.0,
+   5.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "tv_series.share|tv_series.viewers_m": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "tv_series.18_49_rating_share|tv_series.viewers_m": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "broadcasting_channel.series_name|television_channel.series_name": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "broadcasting_channel.country|television_channel.country": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "broadcasting_channel.language|television_channel.language": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "broadcasting_channel.content|television_channel.content": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "broadcasting_channel.pixel_aspect_ratio_par|television_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "broadcasting_channel.hight_definition_tv|television_channel.hight_definition_tv": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "broadcasting_channel.pay_per_view_ppv|television_channel.pay_per_view_ppv": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "broadcasting_channel.package_option|television_channel.package_option": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

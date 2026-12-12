@@ -1,0 +1,97 @@
+{
+ "charges.amount|charges.fee": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "dogs.date_adopted|dogs.date_departed": {
+  "alone": [
+   2.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "owners.cell_number|owners.home_phone": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "owners|professionals": {
+  "alone": [
+   3.0,
+   3.0
+  ],
+  "all": 3.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "alone": [
+   1.0,
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "owners.first_name|owners.last_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "professionals.first_name|professionals.last_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "alone": [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "alone": [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ }
+}

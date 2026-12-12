@@ -1,0 +1,217 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.city",
+   "addresses.state_province_county",
+   "addresses.country",
+   "addresses.zip_postcode"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "location",
+   "where it is",
+   "area",
+   "place",
+   "region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_addresses.date_from",
+   "customer_addresses.date_to"
+  ],
+  "entity": "a customer's address assignment",
+  "phrases": [
+   "time period",
+   "dates",
+   "when it was valid",
+   "duration",
+   "address history"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_phone",
+   "customers.customer_email"
+  ],
+  "entity": "a customer",
+  "phrases": [
+   "contact info",
+   "how to reach them",
+   "contact details",
+   "communication method"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "delivery_route_locations.location_code",
+   "delivery_route_locations.location_address_id",
+   "delivery_route_locations.location_name"
+  ],
+  "entity": "a route location",
+  "phrases": [
+   "stop",
+   "location",
+   "place on the route",
+   "delivery point",
+   "route point"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employees.employee_name",
+   "employees.employee_phone"
+  ],
+  "entity": "an employee",
+  "phrases": [
+   "staff details",
+   "worker info",
+   "person details",
+   "employee information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "order_deliveries.driver_employee_id",
+   "order_deliveries.truck_id"
+  ],
+  "entity": "an order delivery",
+  "phrases": [
+   "delivery resources",
+   "assigned transport",
+   "who or what handled it",
+   "delivery assignment",
+   "carrier details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_price",
+   "products.product_description"
+  ],
+  "entity": "a product",
+  "phrases": [
+   "product details",
+   "item information",
+   "listing details",
+   "what it's like",
+   "product info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "actual_orders",
+   "regular_orders"
+  ],
+  "entity": "orders",
+  "phrases": [
+   "order",
+   "purchase",
+   "request",
+   "order record",
+   "transaction"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "actual_order_products",
+   "regular_order_products"
+  ],
+  "entity": "products associated with an order",
+  "phrases": [
+   "order items",
+   "products in an order",
+   "items purchased",
+   "ordered products",
+   "line items"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.address_details",
+   "addresses.city",
+   "addresses.state_province_county",
+   "addresses.country",
+   "addresses.zip_postcode"
+  ],
+  "entity": "address",
+  "phrases": [
+   "address",
+   "full address",
+   "mailing address",
+   "where they live",
+   "location details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_name",
+   "customers.customer_phone",
+   "customers.customer_email"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "customer details",
+   "person info",
+   "customer information",
+   "who they are",
+   "contact profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "delivery_routes.route_name",
+   "delivery_routes.other_route_details"
+  ],
+  "entity": "route",
+  "phrases": [
+   "route details",
+   "delivery route info",
+   "route information",
+   "route description",
+   "route profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "trucks.truck_licence_number",
+   "trucks.truck_details"
+  ],
+  "entity": "truck",
+  "phrases": [
+   "truck details",
+   "vehicle info",
+   "truck information",
+   "vehicle details",
+   "truck profile"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "addresses",
+   "customer_addresses"
+  ],
+  "entity": "customer address",
+  "phrases": [
+   "address",
+   "customer address",
+   "where the customer lives",
+   "address record",
+   "location history"
+  ]
+ }
+]

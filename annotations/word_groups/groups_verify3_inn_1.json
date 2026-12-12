@@ -1,0 +1,37 @@
+{
+ "reservations.checkin|reservations.checkout": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "stay dates"
+ },
+ "reservations.firstname|reservations.lastname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "reservations.adults|reservations.kids": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.66,
+  "different": 0.05,
+  "word": "guests"
+ },
+ "rooms.beds|rooms.bedtype": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.74,
+  "different": 0.07,
+  "word": "bed information"
+ },
+ "reservations.rate|rooms.baseprice": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.2,
+  "word": "price"
+ }
+}

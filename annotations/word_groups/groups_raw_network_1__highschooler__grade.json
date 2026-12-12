@@ -1,0 +1,62 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "highschooler.level",
+    "highschooler.class_grade"
+   ],
+   "entity": "a high school student",
+   "phrases": [
+    "grade",
+    "year in school",
+    "school year",
+    "class level"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "friend",
+    "likes"
+   ],
+   "entity": "relationships between high school students",
+   "phrases": [
+    "relationship",
+    "connection",
+    "social tie",
+    "how students relate"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "highschooler.level",
+    "highschooler.class_grade"
+   ],
+   "entity": "a high school student",
+   "phrases": [
+    "grade",
+    "year in school",
+    "school year",
+    "class level"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "friend",
+    "likes"
+   ],
+   "entity": "relationships between high school students",
+   "phrases": [
+    "relationship",
+    "connection",
+    "social tie",
+    "how students relate"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "buildings.height|buildings.stories": [
+  "how tall",
+  "dimensions",
+  "measurements",
+  "scale",
+  "tall",
+  "floors and height",
+  "bigness",
+  "proportions"
+ ],
+ "companies.assets_billion|companies.market_value_billion|companies.profits_billion|companies.sales_billion": [
+  "revenue",
+  "earnings",
+  "wealth",
+  "how rich",
+  "numbers",
+  "money",
+  "worth",
+  "bottom line"
+ ]
+}

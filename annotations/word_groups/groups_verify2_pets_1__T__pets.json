@@ -1,0 +1,93 @@
+{
+ "animals|companions": {
+  "votes": [
+   0.96,
+   0.96,
+   0.93
+  ],
+  "questions": [
+   "What pets are there?",
+   "What pets are there?",
+   "What are the pets?"
+  ],
+  "strength": 0.9500000000000001
+ },
+ "animals.pet_age|animals.pettype|animals.weight": {
+  "votes": [
+   0.27,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What are the pet characteristics?",
+   "",
+   ""
+  ],
+  "strength": 0.09000000000000001
+ },
+ "companions.pet_age|companions.pettype|companions.weight": {
+  "votes": [
+   0.27,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What are the pet characteristics?",
+   "",
+   ""
+  ],
+  "strength": 0.09000000000000001
+ },
+ "student.fname|student.lname": {
+  "votes": [
+   0.98,
+   0.98,
+   0.96
+  ],
+  "questions": [
+   "What is the student's name?",
+   "What is the student's name?",
+   "What is the student's name?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "animals.pettype|companions.pettype": {
+  "votes": [
+   0.99,
+   0.95,
+   0.98
+  ],
+  "questions": [
+   "What type of pet is it?",
+   "What type of pet is it?",
+   "What kind of pet is it?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "animals.pet_age|companions.pet_age": {
+  "votes": [
+   0.99,
+   0.95,
+   0.98
+  ],
+  "questions": [
+   "How old is the pet?",
+   "How old is the pet?",
+   "How old is the pet?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "animals.weight|companions.weight": {
+  "votes": [
+   0.99,
+   0.95,
+   0.98
+  ],
+  "questions": [
+   "How much does the pet weigh?",
+   "How much does the pet weigh?",
+   "How much does the pet weigh?"
+  ],
+  "strength": 0.9733333333333333
+ }
+}

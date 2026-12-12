@@ -1,0 +1,145 @@
+{
+ "singer.birth_year|singer.citizenship": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.birth_year|singer.net_worth_millions": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.citizenship|singer.name": {
+  "votes": [
+   0.0,
+   0.1,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What are the singer's details?",
+   "What is the singer's information?"
+  ],
+  "strength": 0.03333333333333333
+ },
+ "song.highest_position|song.sales": {
+  "votes": [
+   0.15,
+   0.55,
+   0.66
+  ],
+  "questions": [
+   "What is the song's ranking?",
+   "How did the song perform?",
+   "How did the song do on the charts?"
+  ],
+  "strength": 0.45333333333333337
+ },
+ "singer|singer_citizenship": {
+  "votes": [
+   0.96,
+   0.9,
+   0.95
+  ],
+  "questions": [
+   "What is the singer's citizenship?",
+   "What is the singer's citizenship?",
+   "What is the singer's citizenship?"
+  ],
+  "strength": 0.9366666666666665
+ },
+ "singer.birth_year|singer.name": {
+  "votes": [
+   0.0,
+   0.15,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the singer's profile?",
+   ""
+  ],
+  "strength": 0.049999999999999996
+ },
+ "singer.name|singer.net_worth_millions": {
+  "votes": [
+   0.0,
+   0.1,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the singer's profile?",
+   ""
+  ],
+  "strength": 0.03333333333333333
+ },
+ "song.sales|song.title": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "song.highest_position|song.title": {
+  "votes": [
+   0.1,
+   0.0,
+   0.18
+  ],
+  "questions": [
+   "What is the song's ranking?",
+   "What song is it?",
+   "What is the song's chart information?"
+  ],
+  "strength": 0.09333333333333334
+ },
+ "singer|song": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.citizenship|singer_citizenship.citizenship": {
+  "votes": [
+   0.99,
+   1.0,
+   0.99
+  ],
+  "questions": [
+   "What is the singer's citizenship?",
+   "What is the singer's citizenship?",
+   "What is the singer's citizenship?"
+  ],
+  "strength": 0.9933333333333333
+ }
+}

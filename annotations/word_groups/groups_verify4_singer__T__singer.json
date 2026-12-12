@@ -1,0 +1,47 @@
+{
+ "musician|vocalist": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "musician.name|vocalist.name": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "musician.birth_year|vocalist.birth_year": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "musician.net_worth_millions|vocalist.net_worth_millions": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "musician.citizenship|vocalist.citizenship": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

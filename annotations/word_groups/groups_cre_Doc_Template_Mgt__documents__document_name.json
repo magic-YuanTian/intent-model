@@ -1,0 +1,112 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "documents.file_name",
+   "documents.record_name"
+  ],
+  "entity": "document",
+  "phrases": [
+   "name",
+   "title",
+   "what it's called",
+   "document label"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.file_name",
+   "documents.document_description",
+   "documents.record_name"
+  ],
+  "entity": "document",
+  "phrases": [
+   "document details",
+   "document information",
+   "description or title",
+   "how the document is identified"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.document_description",
+   "documents.other_details"
+  ],
+  "entity": "document",
+  "phrases": [
+   "details",
+   "additional information",
+   "notes",
+   "description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "templates.date_effective_from",
+   "templates.date_effective_to"
+  ],
+  "entity": "template",
+  "phrases": [
+   "effective date",
+   "validity period",
+   "date range",
+   "when it applies"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "documents",
+   "templates"
+  ],
+  "entity": "document/template artifact",
+  "phrases": [
+   "document item",
+   "file or template",
+   "content record",
+   "document-related item"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.file_name",
+   "documents.document_description"
+  ],
+  "entity": "documents",
+  "phrases": [
+   "document summary",
+   "document info",
+   "document description or name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "templates.template_type_code",
+   "templates.template_details"
+  ],
+  "entity": "templates",
+  "phrases": [
+   "template information",
+   "template details",
+   "template specification"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "paragraphs.paragraph_text",
+   "paragraphs.other_details"
+  ],
+  "entity": "paragraphs",
+  "phrases": [
+   "paragraph details",
+   "paragraph content information",
+   "paragraph notes"
+  ]
+ }
+]

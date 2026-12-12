@@ -1,0 +1,58 @@
+{
+ "book_club.author_or_editor|book_club.publisher": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.16,
+  "different": 0.75,
+  "word": "publication details"
+ },
+ "book_club.category|book_club.result": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.07,
+  "different": 0.8,
+  "word": "award info"
+ },
+ "movie.budget_million|movie.gross_worldwide": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.21,
+  "word": "money"
+ },
+ "book_club|movie": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.01,
+  "different": 0.8,
+  "word": "works"
+ },
+ "culture_company.company_name|culture_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "company info"
+ },
+ "culture_company.group_equity_shareholding|culture_company.incorporated_in": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.04,
+  "different": 0.9,
+  "word": "company details"
+ },
+ "movie.director|movie.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "movie info"
+ },
+ "movie.director|movie.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.03,
+  "different": 0.92,
+  "word": "movie details"
+ }
+}

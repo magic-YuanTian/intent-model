@@ -1,0 +1,272 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "images.image_alt_text",
+    "images.image_name"
+   ],
+   "entity": "image",
+   "phrases": [
+    "label",
+    "image text",
+    "caption",
+    "what it's called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "users.user_name",
+    "users.user_login"
+   ],
+   "entity": "user",
+   "phrases": [
+    "account name",
+    "user identity",
+    "login details",
+    "username"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "document_structures",
+    "functional_areas"
+   ],
+   "entity": "document classification/category",
+   "phrases": [
+    "category",
+    "classification",
+    "type of grouping",
+    "organizational grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "images.image_name",
+    "images.image_url"
+   ],
+   "entity": "images",
+   "phrases": [
+    "image reference",
+    "image file details",
+    "image identifier"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_sections.section_code",
+    "document_sections.section_title"
+   ],
+   "entity": "document_sections",
+   "phrases": [
+    "section heading",
+    "section label",
+    "section identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "users.user_login",
+    "users.password"
+   ],
+   "entity": "users",
+   "phrases": [
+    "login credentials",
+    "sign-in details",
+    "authentication info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_type_code",
+    "documents.document_structure_code"
+   ],
+   "entity": "documents",
+   "phrases": [
+    "document classification",
+    "document category",
+    "document type details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_structures.document_structure_code",
+    "document_structures.document_structure_description"
+   ],
+   "entity": "document_structures",
+   "phrases": [
+    "structure type",
+    "structure classification",
+    "structure label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "functional_areas.functional_area_code",
+    "functional_areas.functional_area_description"
+   ],
+   "entity": "functional_areas",
+   "phrases": [
+    "functional area type",
+    "functional area classification",
+    "functional area label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roles.role_code",
+    "roles.role_description"
+   ],
+   "entity": "roles",
+   "phrases": [
+    "role type",
+    "role classification",
+    "role label"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "images.image_alt_text",
+    "images.image_name"
+   ],
+   "entity": "image",
+   "phrases": [
+    "label",
+    "image text",
+    "caption",
+    "what it's called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "users.user_name",
+    "users.user_login"
+   ],
+   "entity": "user",
+   "phrases": [
+    "account name",
+    "user identity",
+    "login details",
+    "username"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "document_structures",
+    "functional_areas"
+   ],
+   "entity": "document classification/category",
+   "phrases": [
+    "category",
+    "classification",
+    "type of grouping",
+    "organizational grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "images.image_name",
+    "images.image_url"
+   ],
+   "entity": "images",
+   "phrases": [
+    "image reference",
+    "image file details",
+    "image identifier"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_sections.section_code",
+    "document_sections.section_title"
+   ],
+   "entity": "document_sections",
+   "phrases": [
+    "section heading",
+    "section label",
+    "section identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "users.user_login",
+    "users.password"
+   ],
+   "entity": "users",
+   "phrases": [
+    "login credentials",
+    "sign-in details",
+    "authentication info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_type_code",
+    "documents.document_structure_code"
+   ],
+   "entity": "documents",
+   "phrases": [
+    "document classification",
+    "document category",
+    "document type details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_structures.document_structure_code",
+    "document_structures.document_structure_description"
+   ],
+   "entity": "document_structures",
+   "phrases": [
+    "structure type",
+    "structure classification",
+    "structure label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "functional_areas.functional_area_code",
+    "functional_areas.functional_area_description"
+   ],
+   "entity": "functional_areas",
+   "phrases": [
+    "functional area type",
+    "functional area classification",
+    "functional area label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roles.role_code",
+    "roles.role_description"
+   ],
+   "entity": "roles",
+   "phrases": [
+    "role type",
+    "role classification",
+    "role label"
+   ]
+  }
+ ]
+}

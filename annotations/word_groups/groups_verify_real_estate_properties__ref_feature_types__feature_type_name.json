@@ -1,0 +1,46 @@
+{
+ "properties.date_on_market|properties.date_sold": {
+  "strength": 0.1,
+  "word": "date"
+ },
+ "properties.agreed_selling_price|properties.buyer_offered_price|properties.vendor_requested_price": {
+  "strength": 0.85,
+  "word": "price"
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3": {
+  "strength": 0.95,
+  "word": "feature"
+ },
+ "properties.fld_feature_1|properties.fld_feature_2|properties.fld_feature_3": {
+  "strength": 0.95,
+  "word": "feature"
+ },
+ "properties.hse_feature_1|properties.hse_feature_2|properties.hse_feature_3": {
+  "strength": 0.95,
+  "word": "feature"
+ },
+ "properties.oth_feature_1|properties.oth_feature_2|properties.oth_feature_3": {
+  "strength": 0.95,
+  "word": "feature"
+ },
+ "properties.shp_feature_1|properties.shp_feature_2|properties.shp_feature_3": {
+  "strength": 0.95,
+  "word": "feature"
+ },
+ "ref_feature_types.category_name|ref_feature_types.type_name": {
+  "strength": 0.35,
+  "word": "category"
+ },
+ "other_available_features|other_property_features": {
+  "strength": 0.15,
+  "word": "features"
+ },
+ "properties.property_address|properties.property_name": {
+  "strength": 0.0,
+  "word": "property details"
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "strength": 0.0,
+  "word": "feature details"
+ }
+}

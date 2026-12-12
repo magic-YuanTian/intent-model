@@ -1,0 +1,90 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker / manufacturer",
+   "phrases": [
+    "brand",
+    "manufacturer",
+    "make",
+    "company name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car naming / model designation",
+   "phrases": [
+    "model name",
+    "car name",
+    "designation",
+    "vehicle name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "model_list",
+    "model_list_model"
+   ],
+   "entity": "car models / model catalog",
+   "phrases": [
+    "model",
+    "car model",
+    "model listing",
+    "vehicle model"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker / manufacturer",
+   "phrases": [
+    "brand",
+    "manufacturer",
+    "make",
+    "company name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car naming / model designation",
+   "phrases": [
+    "model name",
+    "car name",
+    "designation",
+    "vehicle name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "model_list",
+    "model_list_model"
+   ],
+   "entity": "car models / model catalog",
+   "phrases": [
+    "model",
+    "car model",
+    "model listing",
+    "vehicle model"
+   ]
+  }
+ ]
+}

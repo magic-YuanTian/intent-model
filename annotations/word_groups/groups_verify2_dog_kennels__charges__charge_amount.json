@@ -1,0 +1,132 @@
+{
+ "charges.amount|charges.fee": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the charge?",
+   "What is the charge?",
+   "What is the charge?"
+  ],
+  "strength": 0.98
+ },
+ "dogs.date_adopted|dogs.date_departed": {
+  "votes": [
+   0.63,
+   0.62,
+   0.67
+  ],
+  "questions": [
+   "When did the dog leave?",
+   "When did the dog leave the kennel?",
+   "When did the dog leave the kennel?"
+  ],
+  "strength": 0.64
+ },
+ "owners.cell_number|owners.home_phone": {
+  "votes": [
+   0.92,
+   0.94,
+   0.95
+  ],
+  "questions": [
+   "What is the owner's phone number?",
+   "What is the owner's phone number?",
+   "What is the owner's phone number?"
+  ],
+  "strength": 0.9366666666666665
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "votes": [
+   0.92,
+   0.94,
+   0.95
+  ],
+  "questions": [
+   "What is the professional's phone number?",
+   "What is the professional's phone number?",
+   "What is the professional's phone number?"
+  ],
+  "strength": 0.9366666666666665
+ },
+ "owners|professionals": {
+  "votes": [
+   0.0,
+   0.22,
+   0.0
+  ],
+  "questions": [
+   "",
+   "Who are the people?",
+   ""
+  ],
+  "strength": 0.07333333333333333
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "votes": [
+   0.02,
+   0.0,
+   0.05
+  ],
+  "questions": [
+   "What is the dog's date?",
+   "What is the dog's date?",
+   "What are the dog's dates?"
+  ],
+  "strength": 0.023333333333333334
+ },
+ "owners.first_name|owners.last_name": {
+  "votes": [
+   0.95,
+   0.96,
+   0.96
+  ],
+  "questions": [
+   "What is the owner's name?",
+   "What is the owner's name?",
+   "What is the owner's name?"
+  ],
+  "strength": 0.9566666666666667
+ },
+ "professionals.first_name|professionals.last_name": {
+  "votes": [
+   0.95,
+   0.96,
+   0.96
+  ],
+  "questions": [
+   "What is the professional's name?",
+   "What is the professional's name?",
+   "What is the professional's name?"
+  ],
+  "strength": 0.9566666666666667
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "votes": [
+   0.96,
+   0.97,
+   0.97
+  ],
+  "questions": [
+   "What is the owner's address?",
+   "What is the owner's address?",
+   "What is the owner's address?"
+  ],
+  "strength": 0.9666666666666667
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "votes": [
+   0.96,
+   0.97,
+   0.97
+  ],
+  "questions": [
+   "What is the professional's address?",
+   "What is the professional's address?",
+   "What is the professional's address?"
+  ],
+  "strength": 0.9666666666666667
+ }
+}

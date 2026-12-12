@@ -1,0 +1,12 @@
+{
+ "film.number_in_season|film.rank_in_series": [
+  "episode number",
+  "sequence",
+  "which one",
+  "installment",
+  "slot",
+  "ranking",
+  "where it falls",
+  "number"
+ ]
+}

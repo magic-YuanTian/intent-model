@@ -1,0 +1,280 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "city.name",
+   "city.district"
+  ],
+  "entity": "city",
+  "phrases": [
+   "location",
+   "place",
+   "area",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "nation.name",
+   "nation.localname"
+  ],
+  "entity": "country",
+  "phrases": [
+   "name",
+   "country name",
+   "what it is called",
+   "designation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "nation.surfacearea",
+   "nation.population"
+  ],
+  "entity": "country",
+  "phrases": [
+   "size",
+   "scale",
+   "how big it is",
+   "country stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "nation.population",
+   "nation.lifeexpectancy"
+  ],
+  "entity": "country",
+  "phrases": [
+   "demographics",
+   "population facts",
+   "people statistics",
+   "social indicators"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "nation.gnp",
+   "nation.gnpold"
+  ],
+  "entity": "country",
+  "phrases": [
+   "economy",
+   "economic output",
+   "national income",
+   "financial stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "nation.governmentform",
+   "nation.headofstate"
+  ],
+  "entity": "country",
+  "phrases": [
+   "leadership",
+   "politics",
+   "government",
+   "ruling system"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "state.name",
+   "state.localname"
+  ],
+  "entity": "country",
+  "phrases": [
+   "name",
+   "country name",
+   "what it is called",
+   "designation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "state.surfacearea",
+   "state.population"
+  ],
+  "entity": "country",
+  "phrases": [
+   "size",
+   "scale",
+   "how big it is",
+   "country stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "state.population",
+   "state.lifeexpectancy"
+  ],
+  "entity": "country",
+  "phrases": [
+   "demographics",
+   "population facts",
+   "people statistics",
+   "social indicators"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "state.gnp",
+   "state.gnpold"
+  ],
+  "entity": "country",
+  "phrases": [
+   "economy",
+   "economic output",
+   "national income",
+   "financial stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "state.governmentform",
+   "state.headofstate"
+  ],
+  "entity": "country",
+  "phrases": [
+   "leadership",
+   "politics",
+   "government",
+   "ruling system"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "nation",
+   "state"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country",
+   "nation",
+   "state",
+   "country record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "nation.continent",
+   "nation.region"
+  ],
+  "entity": "country",
+  "phrases": [
+   "location",
+   "geography",
+   "where it is in the world",
+   "world region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "state.continent",
+   "state.region"
+  ],
+  "entity": "country",
+  "phrases": [
+   "location",
+   "geography",
+   "where it is in the world",
+   "world region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "countrylanguage.language",
+   "countrylanguage.isofficial",
+   "countrylanguage.percentage"
+  ],
+  "entity": "country language",
+  "phrases": [
+   "language",
+   "languages spoken",
+   "linguistic profile",
+   "language facts"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "nation.code",
+   "nation.code2"
+  ],
+  "entity": "country",
+  "phrases": [
+   "code",
+   "country code",
+   "country identifier",
+   "abbreviation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "state.code",
+   "state.code2"
+  ],
+  "entity": "country",
+  "phrases": [
+   "code",
+   "country code",
+   "country identifier",
+   "abbreviation"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "nation",
+   "countrylanguage"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country details",
+   "country information",
+   "country facts"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "state",
+   "countrylanguage"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country details",
+   "country information",
+   "country facts"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "city",
+   "countrylanguage"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country-related records",
+   "facts about a country",
+   "country information"
+  ]
+ }
+]

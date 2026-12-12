@@ -1,0 +1,482 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "employee.full_name",
+    "employee.given_name"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "name",
+    "employee name",
+    "person's name",
+    "what they are called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.city",
+    "employee.given_name"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "background detail",
+    "personal detail",
+    "basic info",
+    "employee details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.full_name",
+    "employee.city"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee details",
+    "basic info",
+    "personal information",
+    "profile info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.district"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "evaluation",
+    "hiring"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee records",
+    "staff information",
+    "employment details",
+    "employee-related data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.full_name",
+    "employee.age"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "personal details",
+    "basic info",
+    "employee profile",
+    "person info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.age",
+    "employee.city"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "personal details",
+    "basic info",
+    "employee profile",
+    "background info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.location"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store info",
+    "basic information",
+    "venue details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.district"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store info",
+    "basic information",
+    "venue details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.manager_name"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch details",
+    "location and management info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.district",
+    "shop.manager_name"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch details",
+    "location and management info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.number_products"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch profile",
+    "shop stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.district",
+    "shop.number_products"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch profile",
+    "shop stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.manager_name"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "branch information",
+    "shop overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.number_products"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "branch information",
+    "shop overview"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employee",
+    "evaluation"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee information",
+    "staff records",
+    "personnel data",
+    "employee details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employee",
+    "hiring"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee information",
+    "staff records",
+    "employment data",
+    "employee details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "employee.full_name",
+    "employee.given_name"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "name",
+    "employee name",
+    "person's name",
+    "what they are called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.city",
+    "employee.given_name"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "background detail",
+    "personal detail",
+    "basic info",
+    "employee details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.full_name",
+    "employee.city"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee details",
+    "basic info",
+    "personal information",
+    "profile info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.district"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "evaluation",
+    "hiring"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee records",
+    "staff information",
+    "employment details",
+    "employee-related data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.full_name",
+    "employee.age"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "personal details",
+    "basic info",
+    "employee profile",
+    "person info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.age",
+    "employee.city"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "personal details",
+    "basic info",
+    "employee profile",
+    "background info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.location"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store info",
+    "basic information",
+    "venue details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.district"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store info",
+    "basic information",
+    "venue details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.manager_name"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch details",
+    "location and management info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.district",
+    "shop.manager_name"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch details",
+    "location and management info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.number_products"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch profile",
+    "shop stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.district",
+    "shop.number_products"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "branch profile",
+    "shop stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.manager_name"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "branch information",
+    "shop overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.name",
+    "shop.number_products"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "branch information",
+    "shop overview"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employee",
+    "evaluation"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee information",
+    "staff records",
+    "personnel data",
+    "employee details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employee",
+    "hiring"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee information",
+    "staff records",
+    "employment data",
+    "employee details"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "concert.concert_name|concert.theme": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.age|singer.country|singer.is_male|singer.song_release_year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.song_name|singer.song_release_year": {
+  "votes": [
+   0.45,
+   0.46,
+   0.46
+  ],
+  "questions": [
+   "What is the song information for the singer?",
+   "What is the song information for the singer?",
+   "What is the song info for each singer?"
+  ],
+  "strength": 0.4566666666666667
+ },
+ "stadium.appellation|stadium.location|stadium.title": {
+  "votes": [
+   0.92,
+   0.88,
+   0.88
+  ],
+  "questions": [
+   "What is the stadium name?",
+   "What is the stadium name?",
+   "What is the stadium name?"
+  ],
+  "strength": 0.8933333333333334
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "votes": [
+   0.9,
+   0.93,
+   0.93
+  ],
+  "questions": [
+   "What is the attendance?",
+   "What is the attendance?",
+   "What is the attendance?"
+  ],
+  "strength": 0.92
+ },
+ "concert.concert_name|concert.theme|concert.year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.age|singer.country|singer.is_male|singer.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.average|stadium.capacity|stadium.highest|stadium.lowest": {
+  "votes": [
+   0.72,
+   0.42,
+   0.67
+  ],
+  "questions": [
+   "What is the attendance?",
+   "What are the stadium numbers?",
+   "What is the stadium attendance?"
+  ],
+  "strength": 0.6033333333333334
+ },
+ "stadium.appellation|stadium.title": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What is the stadium name?",
+   "What is the stadium name?",
+   "What is the stadium name?"
+  ],
+  "strength": 0.9833333333333334
+ }
+}

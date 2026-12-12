@@ -1,0 +1,327 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "votes": [
+   0.9,
+   0.9,
+   0.24
+  ],
+  "questions": [
+   "When did the dog leave?",
+   "What is the dog's departure date?",
+   "What is the dog's departure date?"
+  ],
+  "strength": 0.68
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "votes": [
+   0.2,
+   0.2,
+   0.02
+  ],
+  "questions": [
+   "What are the dog's dates?",
+   "What is the dog's date?",
+   "What is the dog's date?"
+  ],
+  "strength": 0.14
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "votes": [
+   0.65,
+   0.7,
+   0.84
+  ],
+  "questions": [
+   "How old is the dog?",
+   "How old is the dog?",
+   "How old is the dog?"
+  ],
+  "strength": 0.73
+ },
+ "dogs.abandoned_yn|dogs.gender": {
+  "votes": [
+   0.0,
+   0.0,
+   0.28
+  ],
+  "questions": [
+   "",
+   "",
+   "What is the dog's status?"
+  ],
+  "strength": 0.09333333333333334
+ },
+ "dogs.size_code|dogs.weight": {
+  "votes": [
+   0.35,
+   0.25,
+   0.75
+  ],
+  "questions": [
+   "What size is the dog?",
+   "What size is the dog?",
+   "How big is the dog?"
+  ],
+  "strength": 0.45
+ },
+ "owners.first_name|owners.last_name": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the owner's name?",
+   "What is the owner's name?",
+   "What is the owner's name?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What is the owner's address?",
+   "What is the owner's address?",
+   "What is the owner's address?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "owners.cell_number|owners.email_address|owners.home_phone": {
+  "votes": [
+   0.75,
+   0.85,
+   0.62
+  ],
+  "questions": [
+   "What is the owner's contact information?",
+   "What is the owner's contact information?",
+   "What is the owner's contact information?"
+  ],
+  "strength": 0.7400000000000001
+ },
+ "professionals.first_name|professionals.last_name": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the professional's name?",
+   "What is the professional's name?",
+   "What is the professional's name?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What is the professional's address?",
+   "What is the professional's address?",
+   "What is the professional's address?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone": {
+  "votes": [
+   0.75,
+   0.85,
+   0.62
+  ],
+  "questions": [
+   "What is the professional's contact information?",
+   "What is the professional's contact information?",
+   "What is the professional's contact information?"
+  ],
+  "strength": 0.7400000000000001
+ },
+ "treatments.doctor_id|treatments.vet_id": {
+  "votes": [
+   0.95,
+   0.95,
+   0.98
+  ],
+  "questions": [
+   "Which doctor handled the treatment?",
+   "Which doctor treated the dog?",
+   "Which doctor treated the dog?"
+  ],
+  "strength": 0.96
+ },
+ "owners|professionals": {
+  "votes": [
+   0.25,
+   0.45,
+   0.18
+  ],
+  "questions": [
+   "Which people are in the system?",
+   "Who is the person associated with the dog?",
+   "Which people are in the system?"
+  ],
+  "strength": 0.2933333333333333
+ },
+ "dogs.breed_code|dogs.name": {
+  "votes": [
+   0.2,
+   0.1,
+   0.0
+  ],
+  "questions": [
+   "What kind of dog is it?",
+   "What kind of dog is it?",
+   ""
+  ],
+  "strength": 0.10000000000000002
+ },
+ "dogs.gender|dogs.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "dogs.breed_code|dogs.gender|dogs.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "owners.city|owners.state": {
+  "votes": [
+   0.8,
+   0.6,
+   0.68
+  ],
+  "questions": [
+   "Where does the owner live?",
+   "Where is the owner located?",
+   "Where does the owner live?"
+  ],
+  "strength": 0.6933333333333334
+ },
+ "professionals.city|professionals.state": {
+  "votes": [
+   0.8,
+   0.6,
+   0.68
+  ],
+  "questions": [
+   "Where is the professional located?",
+   "Where is the professional located?",
+   "Where does the professional live?"
+  ],
+  "strength": 0.6933333333333334
+ },
+ "professionals.first_name|professionals.last_name|professionals.role_code": {
+  "votes": [
+   0.5,
+   0.75,
+   0.46
+  ],
+  "questions": [
+   "Who is the professional?",
+   "Who is the professional?",
+   "Who is the professional?"
+  ],
+  "strength": 0.57
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone|professionals.role_code": {
+  "votes": [
+   0.7,
+   0.7,
+   0.58
+  ],
+  "questions": [
+   "How can I contact the professional?",
+   "How can I reach the professional?",
+   "How can I contact the professional?"
+  ],
+  "strength": 0.66
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What are the treatment details?",
+   "What are the treatment details?",
+   "What are the treatment details?"
+  ],
+  "strength": 0.0
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment|treatments.treatment_type_code": {
+  "votes": [
+   0.0,
+   0.45,
+   0.0
+  ],
+  "questions": [
+   "What are the treatment details?",
+   "What was the treatment?",
+   "What are the treatment details?"
+  ],
+  "strength": 0.15
+ },
+ "charges.charge_amount|charges.charge_type": {
+  "votes": [
+   0.9,
+   0.9,
+   0.86
+  ],
+  "questions": [
+   "What is the charge?",
+   "What was the charge?",
+   "What is the charge?"
+  ],
+  "strength": 0.8866666666666667
+ },
+ "breeds|sizes": {
+  "votes": [
+   0.2,
+   0.2,
+   0.12
+  ],
+  "questions": [
+   "What categories are used for dogs?",
+   "What type is it?",
+   "What kind is it?"
+  ],
+  "strength": 0.17333333333333334
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "votes": [
+   0.97,
+   0.95,
+   0.96
+  ],
+  "questions": [
+   "What is the professional's phone number?",
+   "What is the professional's phone number?",
+   "What is the professional's phone number?"
+  ],
+  "strength": 0.96
+ }
+}

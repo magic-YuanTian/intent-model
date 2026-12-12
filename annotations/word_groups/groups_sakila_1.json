@@ -1,0 +1,380 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "address.address",
+   "address.address2"
+  ],
+  "entity": "an address record's street/location details",
+  "phrases": [
+   "street address",
+   "location",
+   "mailing address",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer.first_name",
+   "customer.last_name"
+  ],
+  "entity": "a customer's personal name",
+  "phrases": [
+   "name",
+   "customer name",
+   "full name",
+   "who they are"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.rental_duration",
+   "film.rental_rate"
+  ],
+  "entity": "a film's rental terms",
+  "phrases": [
+   "rental info",
+   "rental terms",
+   "rental details",
+   "borrowing terms"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.rental_duration",
+   "film.replacement_cost"
+  ],
+  "entity": "a film's rental/replacement policy details",
+  "phrases": [
+   "rental policy",
+   "fees and terms",
+   "cost details",
+   "borrowing policy"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.rental_rate",
+   "film.replacement_cost"
+  ],
+  "entity": "a film's monetary charges",
+  "phrases": [
+   "price",
+   "cost",
+   "fees",
+   "charges"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.description",
+   "film.special_features"
+  ],
+  "entity": "a film's content/extras information",
+  "phrases": [
+   "details",
+   "info",
+   "what comes with it",
+   "what it's about"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.rating",
+   "film.special_features"
+  ],
+  "entity": "a film's release/package details",
+  "phrases": [
+   "movie details",
+   "edition details",
+   "listing info",
+   "film info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "payment.amount",
+   "payment.payment_date"
+  ],
+  "entity": "a payment record",
+  "phrases": [
+   "payment details",
+   "transaction info",
+   "charge info",
+   "billing record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "rental.rental_date",
+   "rental.return_date"
+  ],
+  "entity": "a rental's time span",
+  "phrases": [
+   "rental period",
+   "dates",
+   "timing",
+   "when it was out"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff.first_name",
+   "staff.last_name"
+  ],
+  "entity": "a staff member's personal name",
+  "phrases": [
+   "name",
+   "staff name",
+   "full name",
+   "employee name"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customer",
+   "staff"
+  ],
+  "entity": "people involved in the rental business",
+  "phrases": [
+   "person",
+   "people",
+   "individual",
+   "account holder"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "actor.first_name",
+   "actor.last_name"
+  ],
+  "entity": "actor",
+  "phrases": [
+   "name",
+   "actor name",
+   "full name",
+   "who they are"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "address.district",
+   "address.postal_code"
+  ],
+  "entity": "address",
+  "phrases": [
+   "location details",
+   "regional address info",
+   "area and postal info",
+   "address details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.city",
+   "city.country_id"
+  ],
+  "entity": "city",
+  "phrases": [
+   "location",
+   "place",
+   "city location",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer.email",
+   "customer.active"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "account details",
+   "customer account info",
+   "contact and status",
+   "profile details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.title",
+   "film.description"
+  ],
+  "entity": "film",
+  "phrases": [
+   "movie info",
+   "film details",
+   "listing info",
+   "what it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.title",
+   "film.rating"
+  ],
+  "entity": "film",
+  "phrases": [
+   "movie listing",
+   "film info",
+   "title and rating",
+   "listing details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.title",
+   "film.special_features"
+  ],
+  "entity": "film",
+  "phrases": [
+   "movie details",
+   "edition info",
+   "listing info",
+   "what comes with it"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.description",
+   "film.rating"
+  ],
+  "entity": "film",
+  "phrases": [
+   "movie details",
+   "film info",
+   "content info",
+   "listing details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.length",
+   "film.rating"
+  ],
+  "entity": "film",
+  "phrases": [
+   "movie specs",
+   "film details",
+   "runtime and rating",
+   "content details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.length",
+   "film.special_features"
+  ],
+  "entity": "film",
+  "phrases": [
+   "movie details",
+   "edition details",
+   "runtime and extras",
+   "film info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "film.rating",
+   "film.rental_rate"
+  ],
+  "entity": "film",
+  "phrases": [
+   "movie listing",
+   "film details",
+   "pricing and rating",
+   "rental listing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "payment.customer_id",
+   "payment.staff_id"
+  ],
+  "entity": "payment",
+  "phrases": [
+   "parties involved",
+   "who was involved",
+   "transaction participants",
+   "payment parties"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "rental.inventory_id",
+   "rental.customer_id"
+  ],
+  "entity": "rental",
+  "phrases": [
+   "rental parties",
+   "who rented what",
+   "rental record",
+   "checkout details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "rental.customer_id",
+   "rental.staff_id"
+  ],
+  "entity": "rental",
+  "phrases": [
+   "people involved",
+   "rental participants",
+   "who handled it",
+   "rental parties"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff.email",
+   "staff.username"
+  ],
+  "entity": "staff",
+  "phrases": [
+   "login details",
+   "account credentials",
+   "staff account info",
+   "contact and login"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "actor",
+   "staff"
+  ],
+  "entity": "person",
+  "phrases": [
+   "person",
+   "people",
+   "individual",
+   "human"
+  ]
+ }
+]

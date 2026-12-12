@@ -1,0 +1,107 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "age"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "entry"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "hand"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "height"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "country"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "rank"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "ranking points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "seed"
+ },
+ "players.first_name|players.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.94,
+  "different": 0.01,
+  "word": "name"
+ },
+ "rankings.ranking|rankings.ranking_points": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "ranking"
+ },
+ "players|players_first_name": {
+  "duplicates": 0.15,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.8,
+  "word": "player"
+ },
+ "matches.loser_name|matches.winner_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "name"
+ },
+ "matches.loser_id|matches.winner_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.01,
+  "different": 0.08,
+  "word": "player"
+ },
+ "players.hand|players_first_name.first_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.97,
+  "word": "player info"
+ },
+ "players.first_name|players_first_name.first_name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "first name"
+ }
+}

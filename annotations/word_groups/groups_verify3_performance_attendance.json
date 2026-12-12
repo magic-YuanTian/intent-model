@@ -1,0 +1,30 @@
+{
+ "performance.host|performance.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.06,
+  "different": 0.31,
+  "word": "venue"
+ },
+ "member|performance": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "records"
+ },
+ "member.name|member.nationality|member.role": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.89,
+  "word": "member info"
+ },
+ "performance.date|performance.host|performance.location": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.18,
+  "different": 0.76,
+  "word": "performance details"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "customer.firstname|customer.lastname": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "name"
+ },
+ "customer.address|customer.city|customer.country|customer.postalcode|customer.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "address"
+ },
+ "customer.email|customer.fax|customer.phone": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.8200000000000001,
+  "parts": 0.060000000000000005,
+  "different": 0.11000000000000001,
+  "word": "contact"
+ },
+ "employee.firstname|employee.lastname": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "name"
+ },
+ "employee.birthdate|employee.hiredate": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.03,
+  "different": 0.25,
+  "word": "date"
+ },
+ "employee.address|employee.city|employee.country|employee.postalcode|employee.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "address"
+ },
+ "employee.email|employee.fax|employee.phone": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.8200000000000001,
+  "parts": 0.060000000000000005,
+  "different": 0.11000000000000001,
+  "word": "contact"
+ },
+ "invoice.billingaddress|invoice.billingcity|invoice.billingcountry|invoice.billingpostalcode|invoice.billingstate": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.94,
+  "different": 0.02,
+  "word": "billing address"
+ },
+ "invoiceline.quantity|invoiceline.unitprice": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "line item details"
+ },
+ "track.bytes|track.milliseconds": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "size"
+ },
+ "customer.company|customer.supportrepid": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.93,
+  "word": "customer info"
+ },
+ "employee.reportsto|employee.title": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.87,
+  "word": "job info"
+ },
+ "invoice.invoicedate|invoice.total": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.91,
+  "word": "invoice info"
+ },
+ "track.composer|track.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.01,
+  "different": 0.85,
+  "word": "track info"
+ }
+}

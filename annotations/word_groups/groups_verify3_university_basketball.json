@@ -1,0 +1,65 @@
+{
+ "basketball_match.acc_percent|basketball_match.acc_regular_season": {
+  "duplicates": 0.7,
+  "alternatives": 0.1,
+  "parts": 0.15,
+  "different": 0.05,
+  "word": "ACC record"
+ },
+ "basketball_match.acc_home|basketball_match.acc_road": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.06,
+  "different": 0.02,
+  "word": "ACC record"
+ },
+ "basketball_match.all_games|basketball_match.all_games_percent": {
+  "duplicates": 0.72,
+  "alternatives": 0.1,
+  "parts": 0.14,
+  "different": 0.04,
+  "word": "overall record"
+ },
+ "basketball_match.all_home|basketball_match.all_neutral|basketball_match.all_road": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.04,
+  "different": 0.02,
+  "word": "overall record"
+ },
+ "university.location|university.primary_conference": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "school details"
+ },
+ "basketball_match.team_id|basketball_match.team_name": {
+  "duplicates": 0.05,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.85,
+  "word": "team"
+ },
+ "university.nickname|university.school": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "school name"
+ },
+ "university.enrollment|university.founded": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.94,
+  "word": "school details"
+ },
+ "basketball_match.school_id|university.school_id": {
+  "duplicates": 0.95,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "school id"
+ }
+}

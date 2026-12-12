@@ -1,0 +1,194 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "campuses.location",
+   "campuses.county"
+  ],
+  "entity": "a campus's place",
+  "phrases": [
+   "location",
+   "where it is",
+   "area",
+   "place",
+   "region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "discipline_enrollments.undergraduate",
+   "discipline_enrollments.graduate"
+  ],
+  "entity": "enrollment counts within a discipline at a campus and year",
+  "phrases": [
+   "students",
+   "enrollment",
+   "student count",
+   "level",
+   "program level"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "enrollments.totalenrollment_ay",
+   "enrollments.fte_ay"
+  ],
+  "entity": "overall enrollment size for a campus and year",
+  "phrases": [
+   "enrollment",
+   "student population",
+   "size",
+   "attendance",
+   "student count"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "degrees",
+   "discipline_enrollments"
+  ],
+  "entity": "academic activity associated with a campus",
+  "phrases": [
+   "academics",
+   "academic records",
+   "education data",
+   "program data",
+   "student outcomes"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "enrollments",
+   "discipline_enrollments"
+  ],
+  "entity": "student counts associated with a campus",
+  "phrases": [
+   "enrollment",
+   "student numbers",
+   "student count",
+   "attendance",
+   "population"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "campuses.campus",
+   "campuses.location"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus identity",
+   "campus details",
+   "school information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "campuses.campus",
+   "campuses.county"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus identity",
+   "campus details",
+   "school information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "campuses.location",
+   "campuses.year"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus profile",
+   "campus details",
+   "school background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "campuses.county",
+   "campuses.year"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus profile",
+   "campus details",
+   "school background"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "csu_fees",
+   "faculty"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus resources",
+   "campus finances and staffing",
+   "institutional data"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "csu_fees",
+   "enrollments"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus statistics",
+   "institutional measures",
+   "school data"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "csu_fees",
+   "degrees"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus statistics",
+   "institutional measures",
+   "school data"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "faculty",
+   "enrollments"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "campus size and staffing",
+   "institutional capacity",
+   "school statistics"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "faculty",
+   "degrees"
+  ],
+  "entity": "campus",
+  "phrases": [
+   "academic capacity and output",
+   "institutional performance",
+   "school statistics"
+  ]
+ }
+]

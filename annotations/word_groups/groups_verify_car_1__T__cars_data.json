@@ -1,0 +1,46 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "strength": 0.72,
+  "word": "manufacturer"
+ },
+ "car_names.make|car_names.model": {
+  "strength": 0.18,
+  "word": "name"
+ },
+ "auto_data|vehicle_data": {
+  "strength": 0.05,
+  "word": "car data"
+ },
+ "auto_data.id|vehicle_data.id": {
+  "strength": 0.98,
+  "word": "id"
+ },
+ "auto_data.mpg|vehicle_data.mpg": {
+  "strength": 0.98,
+  "word": "mpg"
+ },
+ "auto_data.cylinders|vehicle_data.cylinders": {
+  "strength": 0.98,
+  "word": "cylinders"
+ },
+ "auto_data.edispl|vehicle_data.edispl": {
+  "strength": 0.98,
+  "word": "engine displacement"
+ },
+ "auto_data.horsepower|vehicle_data.horsepower": {
+  "strength": 0.98,
+  "word": "horsepower"
+ },
+ "auto_data.weight|vehicle_data.weight": {
+  "strength": 0.98,
+  "word": "weight"
+ },
+ "auto_data.accelerate|vehicle_data.accelerate": {
+  "strength": 0.98,
+  "word": "acceleration"
+ },
+ "auto_data.year|vehicle_data.year": {
+  "strength": 0.98,
+  "word": "year"
+ }
+}

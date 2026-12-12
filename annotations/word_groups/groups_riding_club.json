@@ -1,0 +1,215 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "club.region",
+   "club.start_year"
+  ],
+  "entity": "club",
+  "phrases": [
+   "background",
+   "profile",
+   "club details",
+   "about the club"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "coach.gender",
+   "coach.rank"
+  ],
+  "entity": "coach",
+  "phrases": [
+   "coach details",
+   "profile",
+   "information about the coach",
+   "coach status"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "match_result.gold",
+   "match_result.big_silver",
+   "match_result.small_silver",
+   "match_result.bronze"
+  ],
+  "entity": "match result for a club",
+  "phrases": [
+   "medals",
+   "awards",
+   "podium finishes",
+   "medal haul",
+   "prizes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "match_result.gold",
+   "match_result.big_silver",
+   "match_result.small_silver",
+   "match_result.bronze",
+   "match_result.points"
+  ],
+  "entity": "match result for a club",
+  "phrases": [
+   "results",
+   "performance",
+   "record",
+   "outcome",
+   "standing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.sponsor_name",
+   "player.residence",
+   "player.occupation"
+  ],
+  "entity": "player",
+  "phrases": [
+   "background",
+   "personal details",
+   "profile",
+   "about the player"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.gender",
+   "player.residence",
+   "player.occupation"
+  ],
+  "entity": "player",
+  "phrases": [
+   "personal details",
+   "profile",
+   "background",
+   "player information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.votes",
+   "player.rank"
+  ],
+  "entity": "player",
+  "phrases": [
+   "standing",
+   "result",
+   "performance",
+   "placement",
+   "how well they did"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "coach",
+   "player_coach"
+  ],
+  "entity": "coaching relationship around a player or club",
+  "phrases": [
+   "coach",
+   "coaching staff",
+   "training side",
+   "who trains whom"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "club.club_name",
+   "club.region",
+   "club.start_year"
+  ],
+  "entity": "club",
+  "phrases": [
+   "club profile",
+   "club information",
+   "about the club",
+   "club details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "coach.coach_name",
+   "coach.gender",
+   "coach.rank"
+  ],
+  "entity": "coach",
+  "phrases": [
+   "coach profile",
+   "coach information",
+   "about the coach",
+   "coach details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "match_result.rank",
+   "match_result.points"
+  ],
+  "entity": "match_result",
+  "phrases": [
+   "standing",
+   "ranking",
+   "placement",
+   "position"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.player_name",
+   "player.gender",
+   "player.residence",
+   "player.occupation"
+  ],
+  "entity": "player",
+  "phrases": [
+   "player profile",
+   "player information",
+   "about the player",
+   "personal details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.player_name",
+   "player.sponsor_name",
+   "player.residence",
+   "player.occupation"
+  ],
+  "entity": "player",
+  "phrases": [
+   "player profile",
+   "player information",
+   "about the player",
+   "background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.player_name",
+   "player.votes",
+   "player.rank"
+  ],
+  "entity": "player",
+  "phrases": [
+   "player result",
+   "player standing",
+   "election result",
+   "performance"
+  ]
+ }
+]

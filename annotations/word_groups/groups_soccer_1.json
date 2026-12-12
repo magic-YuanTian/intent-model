@@ -1,0 +1,466 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "player.height",
+   "player.weight"
+  ],
+  "entity": "player",
+  "phrases": [
+   "size",
+   "build",
+   "physical profile",
+   "body measurements"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.overall_rating",
+   "player_attributes.potential"
+  ],
+  "entity": "player attribute record",
+  "phrases": [
+   "quality",
+   "ability",
+   "level",
+   "how good the player is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.preferred_foot",
+   "player_attributes.attacking_work_rate",
+   "player_attributes.defensive_work_rate"
+  ],
+  "entity": "player attribute record",
+  "phrases": [
+   "playing style",
+   "profile",
+   "tendencies",
+   "approach"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.crossing",
+   "player_attributes.finishing",
+   "player_attributes.heading_accuracy",
+   "player_attributes.short_passing",
+   "player_attributes.volleys",
+   "player_attributes.dribbling",
+   "player_attributes.curve",
+   "player_attributes.free_kick_accuracy",
+   "player_attributes.long_passing",
+   "player_attributes.ball_control"
+  ],
+  "entity": "player attribute record",
+  "phrases": [
+   "technical ability",
+   "skill on the ball",
+   "ball skills",
+   "technique",
+   "attacking technique"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.acceleration",
+   "player_attributes.sprint_speed",
+   "player_attributes.agility",
+   "player_attributes.reactions",
+   "player_attributes.balance",
+   "player_attributes.jumping",
+   "player_attributes.stamina",
+   "player_attributes.strength"
+  ],
+  "entity": "player attribute record",
+  "phrases": [
+   "athleticism",
+   "physical ability",
+   "fitness",
+   "physical traits",
+   "mobility"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.shot_power",
+   "player_attributes.long_shots",
+   "player_attributes.positioning",
+   "player_attributes.vision",
+   "player_attributes.penalties"
+  ],
+  "entity": "player attribute record",
+  "phrases": [
+   "attacking ability",
+   "offensive skills",
+   "chance creation and finishing",
+   "forward play",
+   "threat going forward"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.aggression",
+   "player_attributes.interceptions",
+   "player_attributes.marking",
+   "player_attributes.standing_tackle",
+   "player_attributes.sliding_tackle"
+  ],
+  "entity": "player attribute record",
+  "phrases": [
+   "defending",
+   "defensive ability",
+   "ball-winning",
+   "defensive skills",
+   "work without the ball"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.gk_diving",
+   "player_attributes.gk_handling",
+   "player_attributes.gk_kicking",
+   "player_attributes.gk_positioning",
+   "player_attributes.gk_reflexes"
+  ],
+  "entity": "player attribute record",
+  "phrases": [
+   "goalkeeping",
+   "keeper ability",
+   "goalkeeper skills",
+   "ability in goal"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.team_long_name",
+   "team.team_short_name"
+  ],
+  "entity": "team",
+  "phrases": [
+   "team name",
+   "club name",
+   "what the team is called",
+   "name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.buildupplayspeed",
+   "team_attributes.buildupplaydribbling",
+   "team_attributes.buildupplaypassing",
+   "team_attributes.buildupplaypositioningclass"
+  ],
+  "entity": "team attribute record",
+  "phrases": [
+   "build-up play",
+   "possession style",
+   "how the team starts attacks",
+   "style in possession"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.chancecreationpassing",
+   "team_attributes.chancecreationcrossing",
+   "team_attributes.chancecreationshooting",
+   "team_attributes.chancecreationpositioningclass"
+  ],
+  "entity": "team attribute record",
+  "phrases": [
+   "chance creation",
+   "attacking style",
+   "how the team creates opportunities",
+   "offensive approach"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.defencepressure",
+   "team_attributes.defenceaggression",
+   "team_attributes.defenceteamwidth",
+   "team_attributes.defencedefenderlineclass"
+  ],
+  "entity": "team attribute record",
+  "phrases": [
+   "defending style",
+   "defensive setup",
+   "how the team defends",
+   "back-line approach"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "player",
+   "player_attributes"
+  ],
+  "entity": "player",
+  "phrases": [
+   "player",
+   "footballer",
+   "person on the squad",
+   "individual player"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "team",
+   "team_attributes"
+  ],
+  "entity": "team",
+  "phrases": [
+   "team",
+   "club",
+   "side",
+   "squad"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "country",
+   "league"
+  ],
+  "entity": "competition geography",
+  "phrases": [
+   "place",
+   "region",
+   "competition area",
+   "where it is based"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.player_name",
+   "player.birthday"
+  ],
+  "entity": "player",
+  "phrases": [
+   "personal details",
+   "bio",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "league.country_id",
+   "league.name"
+  ],
+  "entity": "league",
+  "phrases": [
+   "league identity",
+   "competition details",
+   "league information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.id",
+   "country.name"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country",
+   "nation",
+   "country details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.team_api_id",
+   "team.team_fifa_api_id"
+  ],
+  "entity": "team",
+  "phrases": [
+   "team identifiers",
+   "club IDs",
+   "external IDs"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.player_api_id",
+   "player.player_fifa_api_id"
+  ],
+  "entity": "player",
+  "phrases": [
+   "player identifiers",
+   "player IDs",
+   "external IDs"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_attributes.date",
+   "player_attributes.overall_rating",
+   "player_attributes.potential"
+  ],
+  "entity": "player_attributes",
+  "phrases": [
+   "player development over time",
+   "rating snapshot",
+   "form and potential at a given time"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.date",
+   "team_attributes.buildupplayspeed",
+   "team_attributes.buildupplaydribbling",
+   "team_attributes.buildupplaypassing",
+   "team_attributes.buildupplaypositioningclass",
+   "team_attributes.chancecreationpassing",
+   "team_attributes.chancecreationcrossing",
+   "team_attributes.chancecreationshooting",
+   "team_attributes.chancecreationpositioningclass",
+   "team_attributes.defencepressure",
+   "team_attributes.defenceaggression",
+   "team_attributes.defenceteamwidth",
+   "team_attributes.defencedefenderlineclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "team tactics at a given time",
+   "tactical snapshot",
+   "style profile over time"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.buildupplayspeed",
+   "team_attributes.buildupplayspeedclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "build-up speed",
+   "tempo in possession",
+   "how fast the team builds up"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.buildupplaydribbling",
+   "team_attributes.buildupplaydribblingclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "dribbling in build-up",
+   "carry tendency",
+   "how much the team dribbles in possession"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.buildupplaypassing",
+   "team_attributes.buildupplaypassingclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "build-up passing directness",
+   "passing style in build-up",
+   "how direct the passing is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.chancecreationpassing",
+   "team_attributes.chancecreationpassingclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "chance creation through passing",
+   "passing risk in attack",
+   "how the team uses passes to create chances"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.chancecreationcrossing",
+   "team_attributes.chancecreationcrossingclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "chance creation through crossing",
+   "crossing tendency",
+   "how much the team relies on crosses"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.chancecreationshooting",
+   "team_attributes.chancecreationshootingclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "shooting tendency",
+   "willingness to shoot",
+   "how much the team looks to shoot"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.defencepressure",
+   "team_attributes.defencepressureclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "defensive pressure",
+   "pressing intensity",
+   "how much pressure the team applies"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.defenceaggression",
+   "team_attributes.defenceaggressionclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "defensive aggression",
+   "aggressiveness out of possession",
+   "how aggressively the team defends"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_attributes.defenceteamwidth",
+   "team_attributes.defenceteamwidthclass"
+  ],
+  "entity": "team_attributes",
+  "phrases": [
+   "defensive width",
+   "how wide the team defends",
+   "back-line width"
+  ]
+ }
+]

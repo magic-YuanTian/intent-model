@@ -1,0 +1,90 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "battle.bulgarian_commander",
+    "battle.latin_commander"
+   ],
+   "entity": "battle",
+   "phrases": [
+    "commander",
+    "leader",
+    "general",
+    "who led each side"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "death.killed",
+    "death.injured"
+   ],
+   "entity": "death record / casualties in an incident",
+   "phrases": [
+    "casualties",
+    "losses",
+    "victims",
+    "people affected"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "battle",
+    "battle_name"
+   ],
+   "entity": "battle",
+   "phrases": [
+    "battle",
+    "engagement",
+    "conflict",
+    "fight"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "battle.bulgarian_commander",
+    "battle.latin_commander"
+   ],
+   "entity": "battle",
+   "phrases": [
+    "commander",
+    "leader",
+    "general",
+    "who led each side"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "death.killed",
+    "death.injured"
+   ],
+   "entity": "death record / casualties in an incident",
+   "phrases": [
+    "casualties",
+    "losses",
+    "victims",
+    "people affected"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "battle",
+    "battle_name"
+   ],
+   "entity": "battle",
+   "phrases": [
+    "battle",
+    "engagement",
+    "conflict",
+    "fight"
+   ]
+  }
+ ]
+}

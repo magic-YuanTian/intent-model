@@ -1,0 +1,10 @@
+{
+ "candidate.consider_rate|candidate.oppose_rate|candidate.support_rate|candidate.unsure_rate": [
+  "percentages",
+  "polling numbers",
+  "approval",
+  "favorability",
+  "how people feel",
+  "voter mood"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "chip_model.ram_mib|chip_model.rom_mib": [
+  "space",
+  "megabytes",
+  "how much it holds",
+  "chip size",
+  "built-in",
+  "specs"
+ ],
+ "chip_model.bluetooth|chip_model.wifi": [
+  "connectivity",
+  "go online",
+  "pairing",
+  "signal",
+  "links",
+  "online access"
+ ],
+ "screen_mode.char_cells|screen_mode.pixels": [
+  "dots",
+  "grid",
+  "sharpness",
+  "screen detail",
+  "layout",
+  "how detailed"
+ ]
+}

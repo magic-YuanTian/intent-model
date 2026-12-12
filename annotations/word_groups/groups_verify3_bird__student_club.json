@@ -1,0 +1,107 @@
+{
+ "expense|income": {
+  "duplicates": 0.05,
+  "alternatives": 0.4,
+  "parts": 0.05,
+  "different": 0.5,
+  "word": "money"
+ },
+ "budget.amount|budget.remaining|budget.spent": {
+  "duplicates": 0.02,
+  "alternatives": 0.5,
+  "parts": 0.1,
+  "different": 0.38,
+  "word": "budget amount"
+ },
+ "budget.spent|expense.cost": {
+  "duplicates": 0.1,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "expenditure"
+ },
+ "event.event_date|expense.expense_date|income.date_received": {
+  "duplicates": 0.02,
+  "alternatives": 0.6,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "date"
+ },
+ "event.status|event.type": {
+  "duplicates": 0.03,
+  "alternatives": 0.4,
+  "parts": 0.02,
+  "different": 0.55,
+  "word": "category"
+ },
+ "event.event_name|event.notes": {
+  "duplicates": 0.02,
+  "alternatives": 0.25,
+  "parts": 0.03,
+  "different": 0.7,
+  "word": "description"
+ },
+ "major.college|major.department": {
+  "duplicates": 0.02,
+  "alternatives": 0.5,
+  "parts": 0.1,
+  "different": 0.38,
+  "word": "school"
+ },
+ "member.first_name|member.last_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.9,
+  "different": 0.05,
+  "word": "name"
+ },
+ "member.email|member.phone": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.04,
+  "different": 0.04,
+  "word": "contact"
+ },
+ "zip_code.city|zip_code.county|zip_code.short_state|zip_code.state": {
+  "duplicates": 0.1,
+  "alternatives": 0.35,
+  "parts": 0.4,
+  "different": 0.15,
+  "word": "location"
+ },
+ "budget.category|event.type": {
+  "duplicates": 0.03,
+  "alternatives": 0.55,
+  "parts": 0.02,
+  "different": 0.4,
+  "word": "type"
+ },
+ "budget.event_status|event.status": {
+  "duplicates": 0.35000000000000003,
+  "alternatives": 0.30000000000000004,
+  "parts": 0.0,
+  "different": 0.35000000000000003,
+  "word": "status"
+ },
+ "event.notes|expense.expense_description|income.notes": {
+  "duplicates": 0.02,
+  "alternatives": 0.6,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "description"
+ },
+ "budget|expense|income": {
+  "duplicates": 0.02,
+  "alternatives": 0.5,
+  "parts": 0.03,
+  "different": 0.45,
+  "word": "finances"
+ },
+ "major.college|major.department|major.major_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.4,
+  "parts": 0.15,
+  "different": 0.43,
+  "word": "field of study"
+ }
+}

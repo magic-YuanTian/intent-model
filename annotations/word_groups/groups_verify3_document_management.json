@@ -1,0 +1,114 @@
+{
+ "images.image_alt_text|images.image_name": {
+  "duplicates": 0.08,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "image name"
+ },
+ "users.user_login|users.user_name": {
+  "duplicates": 0.2,
+  "alternatives": 0.55,
+  "parts": 0.05,
+  "different": 0.2,
+  "word": "user name"
+ },
+ "document_structures|functional_areas": {
+  "duplicates": 0.08,
+  "alternatives": 0.42,
+  "parts": 0.05,
+  "different": 0.45,
+  "word": "classification"
+ },
+ "images.image_name|images.image_url": {
+  "duplicates": 0.03,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.27,
+  "word": "image reference"
+ },
+ "document_sections.section_code|document_sections.section_title": {
+  "duplicates": 0.12,
+  "alternatives": 0.63,
+  "parts": 0.08,
+  "different": 0.17,
+  "word": "section name"
+ },
+ "users.password|users.user_login": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.56,
+  "different": 0.25,
+  "word": "login"
+ },
+ "documents.document_structure_code|documents.document_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.02,
+  "different": 0.69,
+  "word": "document type"
+ },
+ "document_structures.document_structure_code|document_structures.document_structure_description": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "document structure"
+ },
+ "functional_areas.functional_area_code|functional_areas.functional_area_description": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "functional area"
+ },
+ "roles.role_code|roles.role_description": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "role"
+ },
+ "document_functional_areas.functional_area_code|functional_areas.functional_area_code": {
+  "duplicates": 0.97,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "functional area code"
+ },
+ "document_structures.document_structure_code|documents.document_structure_code": {
+  "duplicates": 0.97,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "document structure code"
+ },
+ "roles.role_code|users.role_code": {
+  "duplicates": 0.97,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "role code"
+ },
+ "document_sections.section_id|document_sections_images.section_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "section id"
+ },
+ "document_sections_images.image_id|images.image_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "image id"
+ },
+ "document_sections.document_code|documents.document_code": {
+  "duplicates": 0.97,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "document code"
+ }
+}

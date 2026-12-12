@@ -1,0 +1,93 @@
+{
+ "poker_player.best_finish|poker_player.final_table_made": {
+  "votes": [
+   0.71,
+   0.63,
+   0.66
+  ],
+  "questions": [
+   "What is this player's result?",
+   "What are this player's results?",
+   "What are this player's results?"
+  ],
+  "strength": 0.6666666666666666
+ },
+ "poker_player.earnings|poker_player.money_rank": {
+  "votes": [
+   0.3,
+   0.48,
+   0.17
+  ],
+  "questions": [
+   "What is this player's ranking?",
+   "What is this player's standing?",
+   "What are this player's winnings?"
+  ],
+  "strength": 0.3166666666666667
+ },
+ "poker_player|poker_player_final_table_made": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "people.birth_date|people.height|people.nationality": {
+  "votes": [
+   0.18,
+   0.16,
+   0.08
+  ],
+  "questions": [
+   "What are this person's physical details?",
+   "What are this person's physical details?",
+   "What are this person's physical details?"
+  ],
+  "strength": 0.13999999999999999
+ },
+ "people.birth_date|people.height|people.name|people.nationality": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   "What are this person's details?"
+  ],
+  "strength": 0.0
+ },
+ "poker_player.best_finish|poker_player.earnings|poker_player.money_rank": {
+  "votes": [
+   0.55,
+   0.58,
+   0.58
+  ],
+  "questions": [
+   "What is this player's standing?",
+   "What is this player's performance?",
+   "How has this player performed?"
+  ],
+  "strength": 0.57
+ },
+ "poker_player.final_table_made|poker_player_final_table_made.final_table_made": {
+  "votes": [
+   0.99,
+   0.96,
+   0.98
+  ],
+  "questions": [
+   "How many final tables did this player make?",
+   "What is the player's final tables made?",
+   "How many final tables did the player make?"
+  ],
+  "strength": 0.9766666666666666
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "characteristics.characteristic_data_type|characteristics.characteristic_name|characteristics.characteristic_type_code|characteristics.other_characteristic_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "characteristic"
+ },
+ "products.color_code|products.product_category_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.02,
+  "different": 0.35,
+  "word": "classification"
+ },
+ "products.typical_buying_price|products.typical_selling_price": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "price"
+ },
+ "products.other_product_details|products.product_description|products.product_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.06,
+  "different": 0.71,
+  "word": "product info"
+ },
+ "ref_product_categories.product_category_description|ref_product_categories.unit_of_measure": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "category info"
+ },
+ "characteristics|ref_characteristic_types": {
+  "duplicates": 0.06,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.88,
+  "word": "characteristic type"
+ },
+ "ref_colors.color_code|ref_colors.color_description": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.87,
+  "word": "color"
+ },
+ "ref_characteristic_types.characteristic_type_code|ref_characteristic_types.characteristic_type_description": {
+  "duplicates": 0.78,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.12,
+  "word": "characteristic type"
+ },
+ "ref_product_categories.product_category_code|ref_product_categories.product_category_description": {
+  "duplicates": 0.7999999999999998,
+  "alternatives": 0.06999999999999999,
+  "parts": 0.019999999999999997,
+  "different": 0.10999999999999997,
+  "word": "product category"
+ },
+ "characteristics.characteristic_type_code|ref_characteristic_types.characteristic_type_code": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "characteristic type"
+ },
+ "products.product_category_code|ref_product_categories.product_category_code": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "product category"
+ },
+ "products.color_code|ref_colors.color_code": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "color"
+ }
+}

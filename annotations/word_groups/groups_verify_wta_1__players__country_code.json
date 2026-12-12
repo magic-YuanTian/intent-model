@@ -1,0 +1,54 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "strength": 0.95,
+  "word": "age"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "strength": 0.85,
+  "word": "entry status"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "strength": 0.95,
+  "word": "handedness"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "strength": 0.95,
+  "word": "height"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "strength": 0.9,
+  "word": "country"
+ },
+ "matches.loser_name|matches.winner_name": {
+  "strength": 0.8,
+  "word": "player"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "strength": 0.9,
+  "word": "ranking"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "strength": 0.9,
+  "word": "ranking points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "strength": 0.9,
+  "word": "seed"
+ },
+ "players.country_id|players.nationality_code": {
+  "strength": 0.95,
+  "word": "country code"
+ },
+ "players|rankings": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "players.first_name|players.last_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "matches.loser_id|matches.winner_id": {
+  "strength": 0.8,
+  "word": "player ID"
+ }
+}

@@ -1,0 +1,64 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "company.sales_billion",
+   "company.profits_billion",
+   "company.assets_billion",
+   "company.market_value"
+  ],
+  "entity": "company",
+  "phrases": [
+   "financials",
+   "money figures",
+   "business metrics",
+   "company value numbers",
+   "financial performance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "gas_station.manager_name",
+   "gas_station.vice_manager_name",
+   "gas_station.representative_name"
+  ],
+  "entity": "gas station",
+  "phrases": [
+   "staff",
+   "people in charge",
+   "personnel",
+   "contacts",
+   "leadership"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "company",
+   "gas_station"
+  ],
+  "entity": "business locations or business units in the gas company domain",
+  "phrases": [
+   "business",
+   "operation",
+   "facility",
+   "organization unit",
+   "company location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "company.headquarters",
+   "gas_station.location"
+  ],
+  "entity": "place",
+  "phrases": [
+   "place",
+   "site",
+   "where it is",
+   "geographic location"
+  ]
+ }
+]

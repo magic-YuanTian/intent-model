@@ -1,0 +1,30 @@
+{
+ "company.assets_billion|company.market_value|company.profits_billion|company.sales_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.08,
+  "different": 0.17,
+  "word": "financials"
+ },
+ "gas_station.manager_name|gas_station.representative_name|gas_station.vice_manager_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.84,
+  "parts": 0.1,
+  "different": 0.05,
+  "word": "staff"
+ },
+ "company|gas_station": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "company"
+ },
+ "company.headquarters|gas_station.location": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "location"
+ }
+}

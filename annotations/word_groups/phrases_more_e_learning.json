@@ -1,0 +1,41 @@
+{
+ "course_authors_and_tutors.login_name|course_authors_and_tutors.password": [
+  "username and password",
+  "log in",
+  "passcode",
+  "sign on",
+  "security info",
+  "access keys"
+ ],
+ "students.login_name|students.password": [
+  "username and password",
+  "log in",
+  "passcode",
+  "sign on",
+  "security info",
+  "access keys"
+ ],
+ "student_course_enrolment.date_of_completion|student_course_enrolment.date_of_enrolment": [
+  "start and finish",
+  "duration",
+  "from and to",
+  "how long",
+  "span"
+ ],
+ "students.date_of_latest_logon|students.date_of_registration": [
+  "joined",
+  "last seen",
+  "sign-up",
+  "history",
+  "recent activity",
+  "when active"
+ ],
+ "course_authors_and_tutors|students": [
+  "folks",
+  "participants",
+  "registered people",
+  "individuals",
+  "persons",
+  "the crowd"
+ ]
+}

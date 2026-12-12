@@ -1,0 +1,145 @@
+{
+ "instructor.hometown|instructor.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "professor.hometown|professor.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "instructor|professor": {
+  "votes": [
+   0.98,
+   0.97,
+   0.98
+  ],
+  "questions": [
+   "Who are the teachers?",
+   "What are the teachers?",
+   "Who are the teachers?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "course.course|course.staring_date": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "instructor.age|instructor.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "instructor.age|instructor.hometown": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "professor.age|professor.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "professor.age|professor.hometown": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "instructor.name|professor.name": {
+  "votes": [
+   0.95,
+   0.98,
+   0.96
+  ],
+  "questions": [
+   "What are the teachers' names?",
+   "What are the teachers' names?",
+   "What are the teachers' names?"
+  ],
+  "strength": 0.9633333333333333
+ },
+ "instructor.age|professor.age": {
+  "votes": [
+   0.95,
+   0.98,
+   0.96
+  ],
+  "questions": [
+   "What are the teachers' ages?",
+   "What are the teachers' ages?",
+   "What are the teachers' ages?"
+  ],
+  "strength": 0.9633333333333333
+ },
+ "instructor.hometown|professor.hometown": {
+  "votes": [
+   0.95,
+   0.98,
+   0.96
+  ],
+  "questions": [
+   "What are the teachers' hometowns?",
+   "What are the teachers' hometowns?",
+   "What are the teachers' hometowns?"
+  ],
+  "strength": 0.9633333333333333
+ }
+}

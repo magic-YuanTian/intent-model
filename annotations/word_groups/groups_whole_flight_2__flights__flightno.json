@@ -1,0 +1,6 @@
+{
+ "airlines.abbreviation|airlines.airline": 0.35,
+ "airports.airportname|airports.city": 0.3,
+ "airports.country|airports.countryabbrev": 0.7,
+ "flights.destairport|flights.sourceairport": 0.2
+}

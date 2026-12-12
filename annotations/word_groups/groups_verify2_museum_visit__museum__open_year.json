@@ -1,0 +1,15 @@
+{
+ "museum.establishment_year|museum.foundation_year": {
+  "votes": [
+   0.97,
+   0.96,
+   0.97
+  ],
+  "questions": [
+   "What year was the museum established?",
+   "What year was the museum established?",
+   "What year was the museum established?"
+  ],
+  "strength": 0.9666666666666667
+ }
+}

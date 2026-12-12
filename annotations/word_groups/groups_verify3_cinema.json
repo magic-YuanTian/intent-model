@@ -1,0 +1,93 @@
+{
+ "cinema.capacity|cinema.openning_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "details"
+ },
+ "film.number_in_season|film.rank_in_series": {
+  "duplicates": 0.05,
+  "alternatives": 0.75,
+  "parts": 0.1,
+  "different": 0.1,
+  "word": "number"
+ },
+ "film.directed_by|film.production_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "identifier"
+ },
+ "film.original_air_date|film.production_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "code"
+ },
+ "schedule.date|schedule.show_times_per_day": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.62,
+  "different": 0.19,
+  "word": "schedule"
+ },
+ "schedule.price|schedule.show_times_per_day": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.08,
+  "different": 0.77,
+  "word": "showing"
+ },
+ "cinema.location|cinema.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.72,
+  "different": 0.15,
+  "word": "cinema"
+ },
+ "cinema.location|cinema.openning_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.03,
+  "different": 0.91,
+  "word": "cinema details"
+ },
+ "film.original_air_date|film.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.18,
+  "different": 0.71,
+  "word": "film"
+ },
+ "film.directed_by|film.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "film"
+ },
+ "film.production_code|film.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "film identifier"
+ },
+ "film.directed_by|film.original_air_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "film details"
+ },
+ "schedule.date|schedule.price": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.58,
+  "different": 0.25,
+  "word": "showing"
+ }
+}

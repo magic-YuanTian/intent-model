@@ -1,0 +1,6 @@
+{
+ "people.complete_name|people.full_name": {
+  "strength": 0.98,
+  "word": "name"
+ }
+}

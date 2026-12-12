@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "animals",
+   "companions"
+  ],
+  "entity": "pets/animals",
+  "phrases": [
+   "pets",
+   "animals",
+   "pet records",
+   "types of pets",
+   "pet information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "animals.pettype",
+   "animals.pet_age",
+   "animals.weight"
+  ],
+  "entity": "animals",
+  "phrases": [
+   "pet details",
+   "pet characteristics",
+   "pet information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "companions.pettype",
+   "companions.pet_age",
+   "companions.weight"
+  ],
+  "entity": "companions",
+  "phrases": [
+   "pet details",
+   "pet characteristics",
+   "pet information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.fname",
+   "student.lname"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student name",
+   "name"
+  ]
+ }
+]

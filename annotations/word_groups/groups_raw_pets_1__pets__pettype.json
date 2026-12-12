@@ -1,0 +1,36 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "pets.type",
+    "pets.kind"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "what it is",
+    "animal category",
+    "pet classification",
+    "species/type",
+    "kind of animal"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "pets.type",
+    "pets.kind"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "what it is",
+    "animal category",
+    "pet classification",
+    "species/type",
+    "kind of animal"
+   ]
+  }
+ ]
+}

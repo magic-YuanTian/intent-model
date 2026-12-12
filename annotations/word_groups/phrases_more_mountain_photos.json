@@ -1,0 +1,26 @@
+{
+ "camera_lens.brand|camera_lens.name": [
+  "make and model",
+  "which lens",
+  "lens model",
+  "lens type",
+  "kind of lens",
+  "product"
+ ],
+ "camera_lens.focal_length_mm|camera_lens.max_aperture": [
+  "zoom",
+  "optics",
+  "capabilities",
+  "glass",
+  "reach",
+  "specifications"
+ ],
+ "mountain.height|mountain.prominence": [
+  "how tall",
+  "tallness",
+  "altitude",
+  "stature",
+  "rise",
+  "peak size"
+ ]
+}

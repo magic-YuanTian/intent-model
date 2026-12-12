@@ -1,0 +1,61 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "candidate.support_rate",
+   "candidate.consider_rate",
+   "candidate.oppose_rate",
+   "candidate.unsure_rate"
+  ],
+  "entity": "a candidate's polling response breakdown in a poll",
+  "phrases": [
+   "poll results",
+   "public opinion",
+   "survey response",
+   "standing in the poll",
+   "voter sentiment"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.height",
+   "people.weight"
+  ],
+  "entity": "a person's physical characteristics",
+  "phrases": [
+   "physical stats",
+   "body measurements",
+   "build",
+   "size",
+   "physique"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "candidate.poll_source",
+   "candidate.date"
+  ],
+  "entity": "candidate poll entry",
+  "phrases": [
+   "poll details",
+   "survey information",
+   "poll metadata",
+   "source and timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.sex",
+   "people.date_of_birth"
+  ],
+  "entity": "person",
+  "phrases": [
+   "demographics",
+   "personal details",
+   "background information"
+  ]
+ }
+]

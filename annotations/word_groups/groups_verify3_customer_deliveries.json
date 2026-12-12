@@ -1,0 +1,100 @@
+{
+ "addresses.city|addresses.country|addresses.state_province_county|addresses.zip_postcode": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "address"
+ },
+ "customer_addresses.date_from|customer_addresses.date_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "period"
+ },
+ "customers.customer_email|customers.customer_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "contact"
+ },
+ "delivery_route_locations.location_address_id|delivery_route_locations.location_code|delivery_route_locations.location_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.72,
+  "word": "location"
+ },
+ "employees.employee_name|employees.employee_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.69,
+  "word": "contact"
+ },
+ "order_deliveries.driver_employee_id|order_deliveries.truck_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "delivery resource"
+ },
+ "products.product_description|products.product_price": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "product info"
+ },
+ "actual_orders|regular_orders": {
+  "duplicates": 0.08,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "orders"
+ },
+ "actual_order_products|regular_order_products": {
+  "duplicates": 0.1,
+  "alternatives": 0.74,
+  "parts": 0.02,
+  "different": 0.14,
+  "word": "order products"
+ },
+ "addresses.address_details|addresses.city|addresses.country|addresses.state_province_county|addresses.zip_postcode": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.01,
+  "word": "address"
+ },
+ "customers.customer_email|customers.customer_name|customers.customer_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.79,
+  "different": 0.02,
+  "word": "contact details"
+ },
+ "delivery_routes.other_route_details|delivery_routes.route_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.72,
+  "word": "route"
+ },
+ "trucks.truck_details|trucks.truck_licence_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.03,
+  "different": 0.82,
+  "word": "truck info"
+ },
+ "addresses|customer_addresses": {
+  "duplicates": 0.03,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.87,
+  "word": "customer address"
+ }
+}

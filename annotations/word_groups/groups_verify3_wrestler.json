@@ -1,0 +1,16 @@
+{
+ "elimination.eliminated_by|elimination.elimination_move": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.72,
+  "word": "elimination details"
+ },
+ "wrestler.event|wrestler.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.07,
+  "different": 0.8,
+  "word": "where/occasion"
+ }
+}

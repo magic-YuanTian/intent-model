@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "frpm",
+   "satscores"
+  ],
+  "entity": "schools",
+  "phrases": [
+   "enrollment"
+  ],
+  "source": "siblings"
+ }
+]

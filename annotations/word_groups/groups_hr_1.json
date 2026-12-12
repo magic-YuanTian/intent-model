@@ -1,0 +1,263 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "employees.first_name",
+   "employees.last_name"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "name",
+   "full name",
+   "employee name",
+   "what they're called"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employees.email",
+   "employees.phone_number"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "contact",
+   "contact info",
+   "how to reach them",
+   "contact details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employees.salary",
+   "employees.commission_pct"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "pay",
+   "compensation",
+   "earnings",
+   "how much they make"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "departments.manager_id",
+   "departments.location_id"
+  ],
+  "entity": "department",
+  "phrases": [
+   "department details",
+   "department info",
+   "about the department",
+   "department setup"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "locations.street_address",
+   "locations.postal_code",
+   "locations.city",
+   "locations.state_province",
+   "locations.country_id"
+  ],
+  "entity": "location",
+  "phrases": [
+   "address",
+   "location",
+   "where it is",
+   "place"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "locations.city",
+   "locations.state_province",
+   "locations.country_id"
+  ],
+  "entity": "location",
+  "phrases": [
+   "region",
+   "area",
+   "where",
+   "geographic area"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "jobs.min_salary",
+   "jobs.max_salary"
+  ],
+  "entity": "job",
+  "phrases": [
+   "pay range",
+   "salary range",
+   "compensation range",
+   "how much the role pays"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "job_history.start_date",
+   "job_history.end_date"
+  ],
+  "entity": "job history entry",
+  "phrases": [
+   "dates",
+   "time period",
+   "when",
+   "employment period"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "employees",
+   "job_history"
+  ],
+  "entity": "employee job assignments",
+  "phrases": [
+   "jobs",
+   "roles",
+   "positions",
+   "work assignments"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "countries",
+   "regions"
+  ],
+  "entity": "geographic classification",
+  "phrases": [
+   "location",
+   "area",
+   "place",
+   "geographic grouping"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "countries.country_id",
+   "countries.country_name"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country",
+   "country info",
+   "country details",
+   "nation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "departments.department_name",
+   "departments.manager_id",
+   "departments.location_id"
+  ],
+  "entity": "department",
+  "phrases": [
+   "department",
+   "department record",
+   "department profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employees.hire_date",
+   "employees.job_id",
+   "employees.manager_id",
+   "employees.department_id"
+  ],
+  "entity": "employment",
+  "phrases": [
+   "job details",
+   "work info",
+   "employment details",
+   "role info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "job_history.start_date",
+   "job_history.end_date",
+   "job_history.job_id",
+   "job_history.department_id"
+  ],
+  "entity": "job history entry",
+  "phrases": [
+   "past job details",
+   "job history details",
+   "previous assignment",
+   "work history entry"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "jobs.job_title",
+   "jobs.min_salary",
+   "jobs.max_salary"
+  ],
+  "entity": "job",
+  "phrases": [
+   "job details",
+   "role details",
+   "position details",
+   "job info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "locations.city",
+   "locations.state_province"
+  ],
+  "entity": "location",
+  "phrases": [
+   "state and city",
+   "local area",
+   "city and state"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "locations.postal_code",
+   "locations.city",
+   "locations.state_province",
+   "locations.country_id"
+  ],
+  "entity": "location",
+  "phrases": [
+   "geographic details",
+   "place details",
+   "area details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "regions.region_id",
+   "regions.region_name"
+  ],
+  "entity": "region",
+  "phrases": [
+   "region",
+   "region info",
+   "region details",
+   "area"
+  ]
+ }
+]

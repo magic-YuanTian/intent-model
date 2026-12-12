@@ -1,0 +1,36 @@
+{
+ "raw": [
+  {
+   "kind": "tables",
+   "members": [
+    "guest",
+    "patron"
+   ],
+   "entity": "museum visitors / people who visit or are recorded as visitors",
+   "phrases": [
+    "visitor",
+    "guest",
+    "person",
+    "attendee",
+    "member"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "tables",
+   "members": [
+    "guest",
+    "patron"
+   ],
+   "entity": "museum visitors / people who visit or are recorded as visitors",
+   "phrases": [
+    "visitor",
+    "guest",
+    "person",
+    "attendee",
+    "member"
+   ]
+  }
+ ]
+}

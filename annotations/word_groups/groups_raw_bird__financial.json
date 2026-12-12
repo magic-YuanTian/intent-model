@@ -1,0 +1,404 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "loan.date",
+    "loan.duration"
+   ],
+   "entity": "loan",
+   "phrases": [
+    "term timing",
+    "when the loan runs",
+    "loan period"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "loan.amount",
+    "loan.payments"
+   ],
+   "entity": "loan",
+   "phrases": [
+    "how much money",
+    "loan size",
+    "money owed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trans.type",
+    "trans.operation",
+    "trans.k_symbol"
+   ],
+   "entity": "transaction",
+   "phrases": [
+    "kind of transaction",
+    "transaction category",
+    "what the payment was for"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trans.bank",
+    "trans.account"
+   ],
+   "entity": "transaction counterparty",
+   "phrases": [
+    "other party",
+    "where the money went or came from",
+    "counterparty"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "order.bank_to",
+    "order.account_to"
+   ],
+   "entity": "order",
+   "phrases": [
+    "recipient",
+    "payee",
+    "destination of the payment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a2",
+    "district.a3"
+   ],
+   "entity": "district",
+   "phrases": [
+    "region",
+    "area",
+    "where it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a12",
+    "district.a13"
+   ],
+   "entity": "district",
+   "phrases": [
+    "unemployment",
+    "joblessness rate",
+    "jobs situation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a15",
+    "district.a16"
+   ],
+   "entity": "district",
+   "phrases": [
+    "crime",
+    "offences committed",
+    "crime count"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a5",
+    "district.a6",
+    "district.a7",
+    "district.a8"
+   ],
+   "entity": "district",
+   "phrases": [
+    "municipalities",
+    "number of towns",
+    "settlements by size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "card.type",
+    "disp.type"
+   ],
+   "entity": "cardholder",
+   "phrases": [
+    "kind",
+    "category",
+    "class of holder"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "loan",
+    "order",
+    "trans"
+   ],
+   "entity": "account money movement",
+   "phrases": [
+    "payment",
+    "money movement",
+    "financial activity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a4",
+    "district.a10"
+   ],
+   "entity": "district",
+   "phrases": [
+    "population",
+    "number of inhabitants",
+    "how many people live there"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a11",
+    "district.a14"
+   ],
+   "entity": "district",
+   "phrases": [
+    "economic situation",
+    "income and business activity",
+    "how well off the area is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "client.gender",
+    "client.birth_date"
+   ],
+   "entity": "client",
+   "phrases": [
+    "client demographics",
+    "personal details",
+    "age and sex"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trans.amount",
+    "trans.balance"
+   ],
+   "entity": "transaction",
+   "phrases": [
+    "money",
+    "how much",
+    "sum of the transaction"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "loan.date",
+    "loan.duration"
+   ],
+   "entity": "loan",
+   "phrases": [
+    "term timing",
+    "when the loan runs",
+    "loan period"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "loan.amount",
+    "loan.payments"
+   ],
+   "entity": "loan",
+   "phrases": [
+    "how much money",
+    "loan size",
+    "money owed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trans.type",
+    "trans.operation",
+    "trans.k_symbol"
+   ],
+   "entity": "transaction",
+   "phrases": [
+    "kind of transaction",
+    "transaction category",
+    "what the payment was for"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trans.bank",
+    "trans.account"
+   ],
+   "entity": "transaction counterparty",
+   "phrases": [
+    "other party",
+    "where the money went or came from",
+    "counterparty"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "order.bank_to",
+    "order.account_to"
+   ],
+   "entity": "order",
+   "phrases": [
+    "recipient",
+    "payee",
+    "destination of the payment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a2",
+    "district.a3"
+   ],
+   "entity": "district",
+   "phrases": [
+    "region",
+    "area",
+    "where it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a12",
+    "district.a13"
+   ],
+   "entity": "district",
+   "phrases": [
+    "unemployment",
+    "joblessness rate",
+    "jobs situation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a15",
+    "district.a16"
+   ],
+   "entity": "district",
+   "phrases": [
+    "crime",
+    "offences committed",
+    "crime count"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a5",
+    "district.a6",
+    "district.a7",
+    "district.a8"
+   ],
+   "entity": "district",
+   "phrases": [
+    "municipalities",
+    "number of towns",
+    "settlements by size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "card.type",
+    "disp.type"
+   ],
+   "entity": "cardholder",
+   "phrases": [
+    "kind",
+    "category",
+    "class of holder"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "loan",
+    "order",
+    "trans"
+   ],
+   "entity": "account money movement",
+   "phrases": [
+    "payment",
+    "money movement",
+    "financial activity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a4",
+    "district.a10"
+   ],
+   "entity": "district",
+   "phrases": [
+    "population",
+    "number of inhabitants",
+    "how many people live there"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.a11",
+    "district.a14"
+   ],
+   "entity": "district",
+   "phrases": [
+    "economic situation",
+    "income and business activity",
+    "how well off the area is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "client.gender",
+    "client.birth_date"
+   ],
+   "entity": "client",
+   "phrases": [
+    "client demographics",
+    "personal details",
+    "age and sex"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trans.amount",
+    "trans.balance"
+   ],
+   "entity": "transaction",
+   "phrases": [
+    "money",
+    "how much",
+    "sum of the transaction"
+   ]
+  }
+ ]
+}

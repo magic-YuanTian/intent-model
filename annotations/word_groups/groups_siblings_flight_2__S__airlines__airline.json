@@ -1,0 +1,27 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "airlines",
+   "airports"
+  ],
+  "entity": "flights",
+  "phrases": [
+   "country",
+   "name"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "airlines_airline",
+   "airports"
+  ],
+  "entity": "flights",
+  "phrases": [
+   "name"
+  ],
+  "source": "siblings"
+ }
+]

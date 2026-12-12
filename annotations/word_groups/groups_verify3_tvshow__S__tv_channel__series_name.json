@@ -1,0 +1,170 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.06,
+  "different": 0.15,
+  "word": "creator"
+ },
+ "tv_channel.country|tv_channel.language": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "channel details"
+ },
+ "tv_channel.hight_definition_tv|tv_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.69,
+  "word": "technical specs"
+ },
+ "tv_channel.hight_definition_tv|tv_channel.package_option|tv_channel.pay_per_view_ppv": {
+  "duplicates": 0.0,
+  "alternatives": 0.34,
+  "parts": 0.06,
+  "different": 0.6,
+  "word": "channel options"
+ },
+ "tv_channel.package_option|tv_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.46,
+  "parts": 0.04,
+  "different": 0.49,
+  "word": "subscription"
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.8200000000000001,
+  "parts": 0.10000000000000002,
+  "different": 0.08000000000000002,
+  "word": "ratings"
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share": {
+  "duplicates": 0.0,
+  "alternatives": 0.84,
+  "parts": 0.1,
+  "different": 0.06,
+  "word": "ratings"
+ },
+ "tv_series.rating|tv_series.viewers_m": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.04,
+  "different": 0.24,
+  "word": "audience"
+ },
+ "tv_series.18_49_rating_share|tv_series.share": {
+  "duplicates": 0.0,
+  "alternatives": 0.76,
+  "parts": 0.14,
+  "different": 0.1,
+  "word": "share"
+ },
+ "tv_series.share|tv_series.viewers_m": {
+  "duplicates": 0.0,
+  "alternatives": 0.74,
+  "parts": 0.04,
+  "different": 0.22,
+  "word": "audience"
+ },
+ "tv_series.viewers_m|tv_series.weekly_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "performance"
+ },
+ "tv_channel|tv_channel_series_name": {
+  "duplicates": 0.94,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "tv channel"
+ },
+ "cartoon.original_air_date|cartoon.title": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.74,
+  "word": "episode info"
+ },
+ "cartoon.production_code|cartoon.title": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.05,
+  "different": 0.77,
+  "word": "episode identifier"
+ },
+ "cartoon.original_air_date|cartoon.production_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.16,
+  "parts": 0.08,
+  "different": 0.76,
+  "word": "release info"
+ },
+ "tv_channel.content|tv_channel.country|tv_channel.language": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.7,
+  "word": "channel details"
+ },
+ "tv_channel.hight_definition_tv|tv_channel.pay_per_view_ppv": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.04,
+  "different": 0.54,
+  "word": "channel options"
+ },
+ "tv_channel.hight_definition_tv|tv_channel.package_option": {
+  "duplicates": 0.0,
+  "alternatives": 0.34,
+  "parts": 0.04,
+  "different": 0.62,
+  "word": "channel package"
+ },
+ "tv_channel.content|tv_channel.country|tv_channel.hight_definition_tv|tv_channel.language|tv_channel.package_option|tv_channel.pay_per_view_ppv|tv_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.7,
+  "word": "channel details"
+ },
+ "tv_series.air_date|tv_series.episode": {
+  "duplicates": 0.0,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.10000000000000002,
+  "word": "episode info"
+ },
+ "tv_series.18_49_rating_share|tv_series.episode|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.62,
+  "different": 0.1,
+  "word": "episode performance"
+ },
+ "tv_series.18_49_rating_share|tv_series.air_date|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.58,
+  "different": 0.2,
+  "word": "broadcast performance"
+ },
+ "tv_series.18_49_rating_share|tv_series.air_date|tv_series.episode|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.83,
+  "different": 0.05,
+  "word": "episode details"
+ },
+ "tv_channel.series_name|tv_channel_series_name.series_name": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "series name"
+ }
+}

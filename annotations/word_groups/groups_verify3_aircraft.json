@@ -1,0 +1,65 @@
+{
+ "airport.domestic_passengers|airport.international_passengers|airport.transit_passengers": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.06,
+  "different": 0.03,
+  "word": "passengers"
+ },
+ "airport.domestic_passengers|airport.international_passengers|airport.total_passengers|airport.transit_passengers": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "passengers"
+ },
+ "aircraft.max_disk_loading|aircraft.max_gross_weight|aircraft.total_disk_area": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "specifications"
+ },
+ "match.fastest_qualifying|match.winning_pilot": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.0,
+  "different": 0.65,
+  "word": "winner"
+ },
+ "match.country|match.location": {
+  "duplicates": 0.020000000000000004,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.08000000000000002,
+  "word": "location"
+ },
+ "aircraft|pilot": {
+  "duplicates": 0.0,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 1.0,
+  "word": "aircraft"
+ },
+ "airport.aircraft_movements|airport.freight_metric_tonnes|airport.total_passengers": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.03,
+  "different": 0.25,
+  "word": "traffic"
+ },
+ "airport.aircraft_movements|airport.domestic_passengers|airport.freight_metric_tonnes|airport.international_passengers|airport.total_passengers|airport.transit_passengers": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.15,
+  "different": 0.5,
+  "word": "airport traffic"
+ },
+ "match.fastest_qualifying|match.winning_aircraft|match.winning_pilot": {
+  "duplicates": 0.0,
+  "alternatives": 0.78,
+  "parts": 0.0,
+  "different": 0.22,
+  "word": "winner"
+ }
+}

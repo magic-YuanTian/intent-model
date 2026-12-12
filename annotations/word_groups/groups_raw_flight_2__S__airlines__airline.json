@@ -1,0 +1,146 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.airline",
+    "airlines.abbreviation"
+   ],
+   "entity": "an airline",
+   "phrases": [
+    "name",
+    "what it's called",
+    "airline label",
+    "carrier identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.airportname"
+   ],
+   "entity": "an airport",
+   "phrases": [
+    "location name",
+    "place",
+    "where it is",
+    "airport identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.country",
+    "airports.countryabbrev"
+   ],
+   "entity": "an airport",
+   "phrases": [
+    "country",
+    "nation",
+    "where it's located internationally",
+    "home country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "flights.sourceairport",
+    "flights.destairport"
+   ],
+   "entity": "a flight",
+   "phrases": [
+    "airport",
+    "endpoint",
+    "location",
+    "where it goes or comes from"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airlines_airline"
+   ],
+   "entity": "airlines",
+   "phrases": [
+    "airline",
+    "carrier",
+    "airline information",
+    "carrier details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.airline",
+    "airlines.abbreviation"
+   ],
+   "entity": "an airline",
+   "phrases": [
+    "name",
+    "what it's called",
+    "airline label",
+    "carrier identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.airportname"
+   ],
+   "entity": "an airport",
+   "phrases": [
+    "location name",
+    "place",
+    "where it is",
+    "airport identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.country",
+    "airports.countryabbrev"
+   ],
+   "entity": "an airport",
+   "phrases": [
+    "country",
+    "nation",
+    "where it's located internationally",
+    "home country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "flights.sourceairport",
+    "flights.destairport"
+   ],
+   "entity": "a flight",
+   "phrases": [
+    "airport",
+    "endpoint",
+    "location",
+    "where it goes or comes from"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airlines_airline"
+   ],
+   "entity": "airlines",
+   "phrases": [
+    "airline",
+    "carrier",
+    "airline information",
+    "carrier details"
+   ]
+  }
+ ]
+}

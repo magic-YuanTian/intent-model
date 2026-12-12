@@ -1,0 +1,209 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "restaurant.address",
+   "restaurant.rating"
+  ],
+  "entity": "restaurant",
+  "phrases": [
+   "details",
+   "information",
+   "profile",
+   "about it"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "restaurant_type.restypename",
+   "restaurant_type.restypedescription"
+  ],
+  "entity": "restaurant type",
+  "phrases": [
+   "type details",
+   "category information",
+   "kind of food",
+   "description of the type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.lname",
+   "student.fname"
+  ],
+  "entity": "student",
+  "phrases": [
+   "name",
+   "student name",
+   "what they are called",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex"
+  ],
+  "entity": "student",
+  "phrases": [
+   "demographics",
+   "personal details",
+   "basic info",
+   "student characteristics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "academic information",
+   "school details",
+   "program information",
+   "study details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "restaurant",
+   "restaurant_type"
+  ],
+  "entity": "restaurant-related entities",
+  "phrases": [
+   "restaurant info",
+   "dining category",
+   "place or kind",
+   "restaurant details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "restaurant.resname",
+   "restaurant.address"
+  ],
+  "entity": "restaurant",
+  "phrases": [
+   "restaurant identity",
+   "place information",
+   "restaurant details",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.fname",
+   "student.lname",
+   "student.sex"
+  ],
+  "entity": "student",
+  "phrases": [
+   "personal information",
+   "student identity",
+   "basic personal details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.fname",
+   "student.lname",
+   "student.age"
+  ],
+  "entity": "student",
+  "phrases": [
+   "personal information",
+   "student identity",
+   "basic personal details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "background information",
+   "student profile",
+   "basic details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student record",
+   "student information",
+   "school and background details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visits_restaurant.time",
+   "visits_restaurant.spent"
+  ],
+  "entity": "restaurant visit",
+  "phrases": [
+   "visit details",
+   "dining activity",
+   "visit information",
+   "outing details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "restaurant",
+   "visits_restaurant"
+  ],
+  "entity": "restaurant activity",
+  "phrases": [
+   "restaurant information",
+   "dining records",
+   "restaurant-related details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "student",
+   "visits_restaurant"
+  ],
+  "entity": "student dining activity",
+  "phrases": [
+   "student activity",
+   "student restaurant records",
+   "dining history"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "restaurant_type",
+   "type_of_restaurant"
+  ],
+  "entity": "restaurant category",
+  "phrases": [
+   "restaurant type information",
+   "category mapping",
+   "kind of restaurant"
+  ]
+ }
+]

@@ -1,0 +1,100 @@
+{
+ "car_makers.fullname|car_makers.maker": [
+  "called",
+  "title",
+  "label",
+  "marque",
+  "identity"
+ ],
+ "car_names.make|car_names.model": [
+  "called",
+  "title",
+  "label",
+  "badge",
+  "identity"
+ ],
+ "cars_data.accelerate|cars_data.mpg": [
+  "efficiency",
+  "speed",
+  "pickup",
+  "how it runs",
+  "stats"
+ ],
+ "cars_data.edispl|cars_data.horsepower": [
+  "output",
+  "size",
+  "motor",
+  "power plant",
+  "under the hood"
+ ],
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": [
+  "output",
+  "size",
+  "motor",
+  "power plant",
+  "under the hood"
+ ],
+ "cars_data.accelerate|cars_data.weight": [
+  "heaviness",
+  "pickup",
+  "handling",
+  "build",
+  "how it moves"
+ ],
+ "car_makers|model_list": [
+  "marque",
+  "make",
+  "carmaker",
+  "producer",
+  "who builds it"
+ ],
+ "car_names|model_list": [
+  "type",
+  "line",
+  "version",
+  "kind",
+  "car type"
+ ],
+ "continents|countries": [
+  "where from",
+  "nationality",
+  "territory",
+  "area",
+  "home"
+ ],
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": [
+  "stats",
+  "efficiency",
+  "performance",
+  "how it runs",
+  "figures"
+ ],
+ "continents.continent|countries.countryname": [
+  "nationality",
+  "homeland",
+  "area",
+  "native",
+  "territory"
+ ],
+ "car_makers.country|car_makers.fullname|car_makers.maker": [
+  "marque",
+  "made by",
+  "who builds it",
+  "nationality",
+  "profile"
+ ],
+ "car_names.make|car_names.makeid|car_names.model": [
+  "called",
+  "label",
+  "ID",
+  "identity",
+  "badge"
+ ],
+ "cars_data.id|cars_data.year": [
+  "listing",
+  "entry",
+  "model year",
+  "vintage",
+  "record"
+ ]
+}

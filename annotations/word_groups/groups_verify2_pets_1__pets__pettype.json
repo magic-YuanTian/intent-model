@@ -1,0 +1,15 @@
+{
+ "pets.kind|pets.type": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What kind is the pet?",
+   "What kind is the pet?",
+   "What kind is the pet?"
+  ],
+  "strength": 0.98
+ }
+}

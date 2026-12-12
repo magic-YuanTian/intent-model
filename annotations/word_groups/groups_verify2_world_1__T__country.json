@@ -1,0 +1,431 @@
+{
+ "city.district|city.name": {
+  "votes": [
+   0.25,
+   0.55,
+   0.62
+  ],
+  "questions": [
+   "What is the city's name?",
+   "What is the city's name?",
+   "What is the city's name?"
+  ],
+  "strength": 0.47333333333333333
+ },
+ "nation.localname|nation.name": {
+  "votes": [
+   0.93,
+   0.92,
+   0.92
+  ],
+  "questions": [
+   "What is the country's name?",
+   "What is the country's name?",
+   "What is the country's name?"
+  ],
+  "strength": 0.9233333333333333
+ },
+ "nation.population|nation.surfacearea": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "nation.lifeexpectancy|nation.population": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "nation.gnp|nation.gnpold": {
+  "votes": [
+   0.9,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the country's GNP?",
+   "What is the country's GNP?",
+   "What is the country's GNP?"
+  ],
+  "strength": 0.9333333333333332
+ },
+ "nation.governmentform|nation.headofstate": {
+  "votes": [
+   0.35,
+   0.22,
+   0.18
+  ],
+  "questions": [
+   "Who runs the country?",
+   "Who runs the country?",
+   "Who runs the country?"
+  ],
+  "strength": 0.25
+ },
+ "state.localname|state.name": {
+  "votes": [
+   0.93,
+   0.92,
+   0.92
+  ],
+  "questions": [
+   "What is the country's name?",
+   "What is the country's name?",
+   "What is the country's name?"
+  ],
+  "strength": 0.9233333333333333
+ },
+ "state.population|state.surfacearea": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "state.lifeexpectancy|state.population": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "state.gnp|state.gnpold": {
+  "votes": [
+   0.9,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the country's GNP?",
+   "What is the country's GNP?",
+   "What is the country's GNP?"
+  ],
+  "strength": 0.9333333333333332
+ },
+ "state.governmentform|state.headofstate": {
+  "votes": [
+   0.35,
+   0.22,
+   0.18
+  ],
+  "questions": [
+   "Who runs the country?",
+   "Who runs the country?",
+   "Who runs the country?"
+  ],
+  "strength": 0.25
+ },
+ "nation|state": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "Can you show me the country?",
+   "Can you show me the country?",
+   "Can you show me the country?"
+  ],
+  "strength": 0.98
+ },
+ "nation.continent|nation.region": {
+  "votes": [
+   0.62,
+   0.62,
+   0.72
+  ],
+  "questions": [
+   "What region is the country in?",
+   "What region is the country in?",
+   "What part of the world is the country in?"
+  ],
+  "strength": 0.6533333333333333
+ },
+ "state.continent|state.region": {
+  "votes": [
+   0.62,
+   0.62,
+   0.72
+  ],
+  "questions": [
+   "What region is the country in?",
+   "What region is the country in?",
+   "What part of the world is the country in?"
+  ],
+  "strength": 0.6533333333333333
+ },
+ "countrylanguage.isofficial|countrylanguage.language|countrylanguage.percentage": {
+  "votes": [
+   0.28,
+   0.28,
+   0.35
+  ],
+  "questions": [
+   "What languages are spoken in the country?",
+   "What languages are spoken there?",
+   "What languages are spoken there?"
+  ],
+  "strength": 0.30333333333333334
+ },
+ "nation.code|nation.code2": {
+  "votes": [
+   0.96,
+   0.96,
+   0.97
+  ],
+  "questions": [
+   "What is the country's code?",
+   "What is the country's code?",
+   "What is the country's code?"
+  ],
+  "strength": 0.9633333333333333
+ },
+ "state.code|state.code2": {
+  "votes": [
+   0.96,
+   0.96,
+   0.97
+  ],
+  "questions": [
+   "What is the country's code?",
+   "What is the country's code?",
+   "What is the country's code?"
+  ],
+  "strength": 0.9633333333333333
+ },
+ "countrylanguage|nation": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "countrylanguage|state": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "city|countrylanguage": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "nation.name|state.name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's name?",
+   "What is the country's name?",
+   "What is the country's name?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.continent|state.continent": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What continent is the country in?",
+   "What continent is the country in?",
+   "What continent is the country in?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.region|state.region": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What region is the country in?",
+   "What region is the country in?",
+   "What region is the country in?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.surfacearea|state.surfacearea": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's area?",
+   "What is the country's area?",
+   "What is the country's area?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.indepyear|state.indepyear": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "When did the country become independent?",
+   "When did the country become independent?",
+   "When did the country become independent?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.population|state.population": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's population?",
+   "What is the country's population?",
+   "What is the country's population?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.lifeexpectancy|state.lifeexpectancy": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's life expectancy?",
+   "What is the country's life expectancy?",
+   "What is the country's life expectancy?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.gnp|state.gnp": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's GNP?",
+   "What is the country's GNP?",
+   "What is the country's GNP?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.gnpold|state.gnpold": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's old GNP?",
+   "What is the country's old GNP?",
+   "What is the country's old GNP?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.localname|state.localname": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's local name?",
+   "What is the country's local name?",
+   "What is the country's local name?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.governmentform|state.governmentform": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's government form?",
+   "What is the country's form of government?",
+   "What is the country's form of government?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.headofstate|state.headofstate": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "Who is the country's head of state?",
+   "Who is the country's head of state?",
+   "Who is the country's head of state?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "nation.code2|state.code2": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's two-letter code?",
+   "What is the country's two-letter code?",
+   "What is the country's two-letter code?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "death.injured|death.killed": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "battle|battle_name": {
+  "alone": [
+   9.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.0
+ },
+ "battle.name|battle_name.name": {
+  "alone": [
+   9.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.0
+ }
+}

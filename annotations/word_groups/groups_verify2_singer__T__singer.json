@@ -1,0 +1,67 @@
+{
+ "musician|vocalist": {
+  "votes": [
+   0.96,
+   0.97,
+   0.98
+  ],
+  "questions": [
+   "What are the singers?",
+   "Which singers are in the database?",
+   "Who are the singers?"
+  ],
+  "strength": 0.9700000000000001
+ },
+ "musician.name|vocalist.name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What are the singers' names?",
+   "What are the singers' names?",
+   "What are the singers' names?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "musician.birth_year|vocalist.birth_year": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What are the singers' birth years?",
+   "What are the singers' birth years?",
+   "What are the singers' birth years?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "musician.net_worth_millions|vocalist.net_worth_millions": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What are the singers' net worths?",
+   "What are the singers' net worths?",
+   "What are the singers' net worths?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "musician.citizenship|vocalist.citizenship": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What are the singers' citizenships?",
+   "What are the singers' citizenships?",
+   "What are the singers' citizenships?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

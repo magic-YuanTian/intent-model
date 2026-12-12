@@ -1,0 +1,342 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "cinema.openning_year",
+    "cinema.capacity"
+   ],
+   "entity": "cinema",
+   "phrases": [
+    "details",
+    "specifications",
+    "basic information",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.rank_in_series",
+    "film.number_in_season"
+   ],
+   "entity": "film",
+   "phrases": [
+    "position",
+    "numbering",
+    "placement",
+    "order"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.directed_by",
+    "film.production_code"
+   ],
+   "entity": "film",
+   "phrases": [
+    "production details",
+    "making-of information",
+    "creation details",
+    "behind-the-scenes info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.original_air_date",
+    "film.production_code"
+   ],
+   "entity": "film",
+   "phrases": [
+    "release details",
+    "publication information",
+    "broadcast details",
+    "production details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schedule.date",
+    "schedule.show_times_per_day"
+   ],
+   "entity": "schedule entry",
+   "phrases": [
+    "showing information",
+    "screening details",
+    "when it's on",
+    "schedule details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schedule.show_times_per_day",
+    "schedule.price"
+   ],
+   "entity": "schedule entry",
+   "phrases": [
+    "showing details",
+    "ticket information",
+    "screening information",
+    "availability details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cinema.name",
+    "cinema.location"
+   ],
+   "entity": "cinema",
+   "phrases": [
+    "identity and location",
+    "venue details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cinema.openning_year",
+    "cinema.location"
+   ],
+   "entity": "cinema",
+   "phrases": [
+    "background details",
+    "venue profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.original_air_date"
+   ],
+   "entity": "film",
+   "phrases": [
+    "release information",
+    "broadcast identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.directed_by"
+   ],
+   "entity": "film",
+   "phrases": [
+    "film details",
+    "title and creator"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.production_code"
+   ],
+   "entity": "film",
+   "phrases": [
+    "identifying details",
+    "catalog information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.directed_by",
+    "film.original_air_date"
+   ],
+   "entity": "film",
+   "phrases": [
+    "release and production details",
+    "broadcast credits"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schedule.date",
+    "schedule.price"
+   ],
+   "entity": "schedule",
+   "phrases": [
+    "showing details",
+    "screening information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "cinema.openning_year",
+    "cinema.capacity"
+   ],
+   "entity": "cinema",
+   "phrases": [
+    "details",
+    "specifications",
+    "basic information",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.rank_in_series",
+    "film.number_in_season"
+   ],
+   "entity": "film",
+   "phrases": [
+    "position",
+    "numbering",
+    "placement",
+    "order"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.directed_by",
+    "film.production_code"
+   ],
+   "entity": "film",
+   "phrases": [
+    "production details",
+    "making-of information",
+    "creation details",
+    "behind-the-scenes info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.original_air_date",
+    "film.production_code"
+   ],
+   "entity": "film",
+   "phrases": [
+    "release details",
+    "publication information",
+    "broadcast details",
+    "production details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schedule.date",
+    "schedule.show_times_per_day"
+   ],
+   "entity": "schedule entry",
+   "phrases": [
+    "showing information",
+    "screening details",
+    "when it's on",
+    "schedule details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schedule.show_times_per_day",
+    "schedule.price"
+   ],
+   "entity": "schedule entry",
+   "phrases": [
+    "showing details",
+    "ticket information",
+    "screening information",
+    "availability details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cinema.name",
+    "cinema.location"
+   ],
+   "entity": "cinema",
+   "phrases": [
+    "identity and location",
+    "venue details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cinema.openning_year",
+    "cinema.location"
+   ],
+   "entity": "cinema",
+   "phrases": [
+    "background details",
+    "venue profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.original_air_date"
+   ],
+   "entity": "film",
+   "phrases": [
+    "release information",
+    "broadcast identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.directed_by"
+   ],
+   "entity": "film",
+   "phrases": [
+    "film details",
+    "title and creator"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.production_code"
+   ],
+   "entity": "film",
+   "phrases": [
+    "identifying details",
+    "catalog information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.directed_by",
+    "film.original_air_date"
+   ],
+   "entity": "film",
+   "phrases": [
+    "release and production details",
+    "broadcast credits"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schedule.date",
+    "schedule.price"
+   ],
+   "entity": "schedule",
+   "phrases": [
+    "showing details",
+    "screening information"
+   ]
+  }
+ ]
+}

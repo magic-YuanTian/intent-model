@@ -1,0 +1,106 @@
+{
+ "individuals|person": {
+  "votes": [
+   0.98,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What people are in the database?",
+   "What people are in the database?",
+   "What people are in the database?"
+  ],
+  "strength": 0.96
+ },
+ "individuals.birth_date|individuals.height|individuals.name|individuals.nationality": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "person.birth_date|person.height|person.name|person.nationality": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "poker_player.best_finish|poker_player.earnings|poker_player.final_table_made|poker_player.money_rank": {
+  "votes": [
+   0.88,
+   0.88,
+   0.88
+  ],
+  "questions": [
+   "What are this poker player's stats?",
+   "What are this poker player's stats?",
+   "What are this poker player's stats?"
+  ],
+  "strength": 0.88
+ },
+ "individuals.nationality|person.nationality": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is their nationality?",
+   "What is their nationality?",
+   "What is their nationality?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "individuals.name|person.name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is their name?",
+   "What is their name?",
+   "What is their name?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "individuals.birth_date|person.birth_date": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is their birth date?",
+   "What is their birth date?",
+   "What is their birth date?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "individuals.height|person.height": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is their height?",
+   "What is their height?",
+   "What is their height?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

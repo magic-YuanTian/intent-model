@@ -1,0 +1,88 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "entrepreneur.company",
+    "entrepreneur.investor"
+   ],
+   "entity": "the business venture / deal in an entrepreneur record",
+   "phrases": [
+    "business side",
+    "venture details",
+    "deal information",
+    "commercial parties"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.height",
+    "people.weight"
+   ],
+   "entity": "a person's physical characteristics",
+   "phrases": [
+    "physical stats",
+    "body measurements",
+    "build",
+    "appearance details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.date_of_birth"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal details",
+    "biographical information",
+    "identity details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "entrepreneur.company",
+    "entrepreneur.investor"
+   ],
+   "entity": "the business venture / deal in an entrepreneur record",
+   "phrases": [
+    "business side",
+    "venture details",
+    "deal information",
+    "commercial parties"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.height",
+    "people.weight"
+   ],
+   "entity": "a person's physical characteristics",
+   "phrases": [
+    "physical stats",
+    "body measurements",
+    "build",
+    "appearance details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.date_of_birth"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal details",
+    "biographical information",
+    "identity details"
+   ]
+  }
+ ]
+}

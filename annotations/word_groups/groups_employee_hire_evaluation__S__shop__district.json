@@ -1,0 +1,109 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "shop.location",
+   "shop.district"
+  ],
+  "entity": "shop",
+  "phrases": [
+   "location",
+   "where it is",
+   "place",
+   "area"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "shop",
+   "shop_district"
+  ],
+  "entity": "shop/place information for a shop",
+  "phrases": [
+   "location",
+   "area",
+   "district info",
+   "place details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employee.name",
+   "employee.age",
+   "employee.city"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "employee details",
+   "person info",
+   "staff information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "shop.name",
+   "shop.manager_name"
+  ],
+  "entity": "shop",
+  "phrases": [
+   "shop details",
+   "store information",
+   "shop info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "shop.name",
+   "shop.number_products"
+  ],
+  "entity": "shop",
+  "phrases": [
+   "shop details",
+   "store information",
+   "shop info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "shop.manager_name",
+   "shop.number_products"
+  ],
+  "entity": "shop",
+  "phrases": [
+   "shop details",
+   "store information",
+   "shop info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "evaluation.year_awarded",
+   "evaluation.bonus"
+  ],
+  "entity": "evaluation",
+  "phrases": [
+   "evaluation details",
+   "award information",
+   "bonus record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "hiring.start_from",
+   "hiring.is_full_time"
+  ],
+  "entity": "hiring",
+  "phrases": [
+   "employment details",
+   "hiring information",
+   "job status"
+  ]
+ }
+]

@@ -1,0 +1,352 @@
+{
+ "broadcasting_channel.country|broadcasting_channel.language": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "channel details"
+ },
+ "broadcasting_channel.content|broadcasting_channel.package_option": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "channel details"
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.08,
+  "different": 0.57,
+  "word": "video format"
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.42,
+  "parts": 0.04,
+  "different": 0.53,
+  "word": "channel features"
+ },
+ "broadcasting_channel.package_option|broadcasting_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.05,
+  "different": 0.66,
+  "word": "subscription"
+ },
+ "cartoon.directed_by|cartoon.written_by": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.25,
+  "word": "creator"
+ },
+ "cartoon.original_air_date|cartoon.production_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "episode details"
+ },
+ "television_channel.country|television_channel.language": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "channel details"
+ },
+ "television_channel.content|television_channel.package_option": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "channel details"
+ },
+ "television_channel.hight_definition_tv|television_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.08,
+  "different": 0.57,
+  "word": "video format"
+ },
+ "television_channel.hight_definition_tv|television_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.42,
+  "parts": 0.04,
+  "different": 0.53,
+  "word": "channel features"
+ },
+ "television_channel.package_option|television_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.05,
+  "different": 0.66,
+  "word": "subscription"
+ },
+ "tv_series.air_date|tv_series.weekly_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "performance"
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.8300000000000001,
+  "parts": 0.060000000000000005,
+  "different": 0.10000000000000002,
+  "word": "ratings"
+ },
+ "broadcasting_channel|television_channel": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "channel"
+ },
+ "broadcasting_channel.content|broadcasting_channel.country|broadcasting_channel.language": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.08,
+  "different": 0.75,
+  "word": "channel details"
+ },
+ "broadcasting_channel.content|broadcasting_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "channel details"
+ },
+ "broadcasting_channel.content|broadcasting_channel.hight_definition_tv": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.02,
+  "different": 0.87,
+  "word": "channel details"
+ },
+ "broadcasting_channel.content|broadcasting_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.02,
+  "different": 0.87,
+  "word": "channel details"
+ },
+ "broadcasting_channel.pay_per_view_ppv|broadcasting_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "broadcast format"
+ },
+ "broadcasting_channel.package_option|broadcasting_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "channel options"
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.package_option": {
+  "duplicates": 0.01,
+  "alternatives": 0.2,
+  "parts": 0.03,
+  "different": 0.76,
+  "word": "channel options"
+ },
+ "cartoon.original_air_date|cartoon.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.18,
+  "different": 0.75,
+  "word": "episode"
+ },
+ "cartoon.production_code|cartoon.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "episode identifier"
+ },
+ "cartoon.directed_by|cartoon.production_code|cartoon.written_by": {
+  "duplicates": 0.01,
+  "alternatives": 0.46,
+  "parts": 0.03,
+  "different": 0.5,
+  "word": "credits"
+ },
+ "television_channel.content|television_channel.country|television_channel.language": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "channel details"
+ },
+ "television_channel.content|television_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "channel details"
+ },
+ "television_channel.content|television_channel.hight_definition_tv": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.86,
+  "word": "channel details"
+ },
+ "television_channel.content|television_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.86,
+  "word": "channel details"
+ },
+ "television_channel.pay_per_view_ppv|television_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "channel details"
+ },
+ "television_channel.package_option|television_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "channel details"
+ },
+ "television_channel.hight_definition_tv|television_channel.package_option": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "channel package"
+ },
+ "tv_series.air_date|tv_series.rating": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "episode stats"
+ },
+ "tv_series.air_date|tv_series.share": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "episode stats"
+ },
+ "tv_series.18_49_rating_share|tv_series.air_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "episode stats"
+ },
+ "tv_series.air_date|tv_series.viewers_m": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "episode stats"
+ },
+ "tv_series.rating|tv_series.share": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.2,
+  "word": "ratings"
+ },
+ "tv_series.18_49_rating_share|tv_series.rating": {
+  "duplicates": 0.05,
+  "alternatives": 0.7,
+  "parts": 0.15,
+  "different": 0.1,
+  "word": "rating"
+ },
+ "tv_series.rating|tv_series.viewers_m": {
+  "duplicates": 0.02,
+  "alternatives": 0.55,
+  "parts": 0.03,
+  "different": 0.4,
+  "word": "audience"
+ },
+ "tv_series.18_49_rating_share|tv_series.share": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.08,
+  "different": 0.12,
+  "word": "ratings"
+ },
+ "tv_series.share|tv_series.viewers_m": {
+  "duplicates": 0.02,
+  "alternatives": 0.7,
+  "parts": 0.04,
+  "different": 0.24,
+  "word": "audience"
+ },
+ "tv_series.18_49_rating_share|tv_series.viewers_m": {
+  "duplicates": 0.02,
+  "alternatives": 0.68,
+  "parts": 0.05,
+  "different": 0.25,
+  "word": "audience metrics"
+ },
+ "broadcasting_channel.series_name|television_channel.series_name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "series name"
+ },
+ "broadcasting_channel.country|television_channel.country": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "country"
+ },
+ "broadcasting_channel.language|television_channel.language": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "language"
+ },
+ "broadcasting_channel.content|television_channel.content": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "content"
+ },
+ "broadcasting_channel.pixel_aspect_ratio_par|television_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "pixel aspect ratio"
+ },
+ "broadcasting_channel.hight_definition_tv|television_channel.hight_definition_tv": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "HD"
+ },
+ "broadcasting_channel.pay_per_view_ppv|television_channel.pay_per_view_ppv": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "pay per view"
+ },
+ "broadcasting_channel.package_option|television_channel.package_option": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "package option"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "benefits_overpayments|business_rates|council_tax|parking_fines|rent_arrears": [
+  "bills",
+  "dues",
+  "money owed",
+  "obligations",
+  "payments",
+  "amounts due",
+  "balance",
+  "levy"
+ ],
+ "benefits_overpayments|parking_fines": [
+  "tickets",
+  "citation",
+  "repayment",
+  "clawback",
+  "demand",
+  "money to repay",
+  "sanction",
+  "violation"
+ ],
+ "business_rates|council_tax": [
+  "levy",
+  "property tax",
+  "rates",
+  "duty",
+  "assessment",
+  "dues",
+  "local taxes",
+  "bill"
+ ],
+ "benefits_overpayments|rent_arrears": [
+  "owed",
+  "unpaid",
+  "overdue",
+  "outstanding",
+  "repayments",
+  "back payments",
+  "shortfall",
+  "recoveries"
+ ]
+}

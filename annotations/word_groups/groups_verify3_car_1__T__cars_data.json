@@ -1,0 +1,79 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "duplicates": 0.7,
+  "alternatives": 0.2,
+  "parts": 0.05,
+  "different": 0.05,
+  "word": "maker name"
+ },
+ "car_names.make|car_names.model": {
+  "duplicates": 0.14999999999999997,
+  "alternatives": 0.5499999999999999,
+  "parts": 0.19999999999999996,
+  "different": 0.09999999999999998,
+  "word": "car name"
+ },
+ "auto_data|vehicle_data": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "car data"
+ },
+ "auto_data.id|vehicle_data.id": {
+  "duplicates": 0.95,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "id"
+ },
+ "auto_data.mpg|vehicle_data.mpg": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "mpg"
+ },
+ "auto_data.cylinders|vehicle_data.cylinders": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "cylinders"
+ },
+ "auto_data.edispl|vehicle_data.edispl": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "engine displacement"
+ },
+ "auto_data.horsepower|vehicle_data.horsepower": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "horsepower"
+ },
+ "auto_data.weight|vehicle_data.weight": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "weight"
+ },
+ "auto_data.accelerate|vehicle_data.accelerate": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "acceleration"
+ },
+ "auto_data.year|vehicle_data.year": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "year"
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "buildings.height",
+    "buildings.stories"
+   ],
+   "entity": "building",
+   "phrases": [
+    "size",
+    "scale",
+    "how big it is",
+    "building specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "companies.sales_billion",
+    "companies.profits_billion",
+    "companies.assets_billion",
+    "companies.market_value_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financials",
+    "company value",
+    "business metrics",
+    "money figures",
+    "financial performance"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "buildings",
+    "companies"
+   ],
+   "entity": "office location assignment record",
+   "phrases": [
+    "office side",
+    "party involved",
+    "who or what is assigned",
+    "entity in the office relationship"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "buildings.name",
+    "buildings.city"
+   ],
+   "entity": "building",
+   "phrases": [
+    "building identity",
+    "which building",
+    "building details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "buildings.height",
+    "buildings.stories",
+    "buildings.status"
+   ],
+   "entity": "building",
+   "phrases": [
+    "building profile",
+    "project details",
+    "tower details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "companies.name",
+    "companies.headquarters",
+    "companies.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company details",
+    "company profile",
+    "business identity"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "buildings.height",
+    "buildings.stories"
+   ],
+   "entity": "building",
+   "phrases": [
+    "size",
+    "scale",
+    "how big it is",
+    "building specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "companies.sales_billion",
+    "companies.profits_billion",
+    "companies.assets_billion",
+    "companies.market_value_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financials",
+    "company value",
+    "business metrics",
+    "money figures",
+    "financial performance"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "buildings",
+    "companies"
+   ],
+   "entity": "office location assignment record",
+   "phrases": [
+    "office side",
+    "party involved",
+    "who or what is assigned",
+    "entity in the office relationship"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "buildings.name",
+    "buildings.city"
+   ],
+   "entity": "building",
+   "phrases": [
+    "building identity",
+    "which building",
+    "building details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "buildings.height",
+    "buildings.stories",
+    "buildings.status"
+   ],
+   "entity": "building",
+   "phrases": [
+    "building profile",
+    "project details",
+    "tower details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "companies.name",
+    "companies.headquarters",
+    "companies.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company details",
+    "company profile",
+    "business identity"
+   ]
+  }
+ ]
+}

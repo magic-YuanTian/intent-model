@@ -1,0 +1,56 @@
+{
+ "city.district|city.name": {
+  "alone": [
+   1.0,
+   9.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "country.localname|country.name": {
+  "alone": [
+   6.0,
+   1.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "country.continent|country.region": {
+  "alone": [
+   3.0,
+   7.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "country.citizen_count|country.headcount": {
+  "alone": [
+   9.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "country.gnp|country.gnpold": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "country.code|country.code2": {
+  "alone": [
+   6.0,
+   1.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

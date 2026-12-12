@@ -1,0 +1,51 @@
+{
+ "problem_log.log_entry_description|problem_log.log_entry_fix|problem_log.other_log_details": {
+  "duplicates": 0.03,
+  "alternatives": 0.27,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "log details"
+ },
+ "problems.date_problem_closed|problems.date_problem_reported": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.22,
+  "different": 0.03,
+  "word": "date"
+ },
+ "problems.other_problem_details|problems.problem_description": {
+  "duplicates": 0.04,
+  "alternatives": 0.21,
+  "parts": 0.08,
+  "different": 0.67,
+  "word": "problem details"
+ },
+ "staff.staff_first_name|staff.staff_last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.97,
+  "different": 0.01,
+  "word": "name"
+ },
+ "product.product_details|product.product_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.74,
+  "word": "product info"
+ },
+ "problem_category_codes.problem_category_code|problem_category_codes.problem_category_description": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.78,
+  "word": "category"
+ },
+ "problem_status_codes.problem_status_code|problem_status_codes.problem_status_description": {
+  "duplicates": 0.72,
+  "alternatives": 0.16,
+  "parts": 0.01,
+  "different": 0.11,
+  "word": "status"
+ }
+}

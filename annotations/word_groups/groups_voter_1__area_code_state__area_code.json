@@ -1,0 +1,31 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "area_code_state.zip_code",
+   "area_code_state.postal_code"
+  ],
+  "entity": "the geographic code for an area/state entry",
+  "phrases": [
+   "area code",
+   "zip",
+   "postal code",
+   "location code",
+   "regional code"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "votes.phone_number",
+   "votes.state"
+  ],
+  "entity": "vote origin",
+  "phrases": [
+   "caller location",
+   "voter location",
+   "origin",
+   "source location"
+  ]
+ }
+]

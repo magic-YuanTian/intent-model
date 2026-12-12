@@ -1,0 +1,172 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document info",
+    "document details",
+    "about the document",
+    "document description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to"
+   ],
+   "entity": "template",
+   "phrases": [
+    "effective period",
+    "validity dates",
+    "when it applies",
+    "active dates"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "templates",
+    "templates_version_number"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template record",
+    "template info",
+    "template details",
+    "template version info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.template_type_code",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template info",
+    "template details",
+    "template specification",
+    "template type and details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.template_id",
+    "templates.version_number"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template version",
+    "template identifier and version",
+    "template reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates_version_number.template_id",
+    "templates_version_number.version_number"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template version",
+    "template identifier and version",
+    "template reference"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document info",
+    "document details",
+    "about the document",
+    "document description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to"
+   ],
+   "entity": "template",
+   "phrases": [
+    "effective period",
+    "validity dates",
+    "when it applies",
+    "active dates"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "templates",
+    "templates_version_number"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template record",
+    "template info",
+    "template details",
+    "template version info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.template_type_code",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template info",
+    "template details",
+    "template specification",
+    "template type and details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.template_id",
+    "templates.version_number"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template version",
+    "template identifier and version",
+    "template reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates_version_number.template_id",
+    "templates_version_number.version_number"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template version",
+    "template identifier and version",
+    "template reference"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "restaurant.address|restaurant.rating": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "restaurant details"
+ },
+ "restaurant_type.restypedescription|restaurant_type.restypename": {
+  "duplicates": 0.04,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.16,
+  "word": "restaurant type"
+ },
+ "student.fname|student.lname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "student.age|student.sex": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.74,
+  "word": "demographics"
+ },
+ "student.advisor|student.major": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "student info"
+ },
+ "restaurant|restaurant_type": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.88,
+  "word": "restaurant"
+ },
+ "restaurant.address|restaurant.resname": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.91,
+  "different": 0.0,
+  "word": "restaurant"
+ },
+ "student.fname|student.lname|student.sex": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "student identity"
+ },
+ "student.age|student.fname|student.lname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.22,
+  "different": 0.73,
+  "word": "student info"
+ },
+ "student.age|student.city_code|student.sex": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "student demographics"
+ },
+ "student.advisor|student.city_code|student.major": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.83,
+  "word": "student info"
+ },
+ "visits_restaurant.spent|visits_restaurant.time": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.81,
+  "word": "visit details"
+ },
+ "restaurant|visits_restaurant": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "restaurant visits"
+ },
+ "student|visits_restaurant": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "student visits"
+ },
+ "restaurant_type|type_of_restaurant": {
+  "duplicates": 0.08,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.86,
+  "word": "restaurant type"
+ }
+}

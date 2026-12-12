@@ -1,0 +1,58 @@
+{
+ "individuals|person": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "people"
+ },
+ "individuals.birth_date|individuals.height|individuals.name|individuals.nationality": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "personal details"
+ },
+ "person.birth_date|person.height|person.name|person.nationality": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "personal details"
+ },
+ "poker_player.best_finish|poker_player.earnings|poker_player.final_table_made|poker_player.money_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.0,
+  "different": 0.38,
+  "word": "poker results"
+ },
+ "individuals.nationality|person.nationality": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "nationality"
+ },
+ "individuals.name|person.name": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ },
+ "individuals.birth_date|person.birth_date": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "birth date"
+ },
+ "individuals.height|person.height": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "height"
+ }
+}

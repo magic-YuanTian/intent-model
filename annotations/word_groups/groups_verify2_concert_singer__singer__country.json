@@ -1,0 +1,28 @@
+{
+ "singer.citizenship|singer.nationality": {
+  "votes": [
+   0.95,
+   0.97,
+   0.96
+  ],
+  "questions": [
+   "What is the singer's nationality?",
+   "What is the singer's nationality?",
+   "What is the singer's nationality?"
+  ],
+  "strength": 0.96
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "votes": [
+   0.88,
+   0.88,
+   0.88
+  ],
+  "questions": [
+   "What is the stadium's attendance?",
+   "What is the stadium attendance?",
+   "What is the stadium's attendance?"
+  ],
+  "strength": 0.88
+ }
+}

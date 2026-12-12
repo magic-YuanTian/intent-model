@@ -1,0 +1,42 @@
+{
+ "basketball_match.acc_percent|basketball_match.acc_regular_season": [
+  "wins and losses",
+  "win rate",
+  "league record",
+  "how they did in the league",
+  "tally",
+  "conference showing",
+  "ratio",
+  "form"
+ ],
+ "basketball_match.acc_home|basketball_match.acc_road": [
+  "home and away",
+  "home versus road",
+  "on the road",
+  "at home",
+  "venue split",
+  "away form",
+  "splits",
+  "where they won"
+ ],
+ "basketball_match.all_games|basketball_match.all_games_percent": [
+  "win rate",
+  "wins and losses",
+  "season record",
+  "tally",
+  "form",
+  "success rate",
+  "total record",
+  "ratio"
+ ],
+ "basketball_match.all_home|basketball_match.all_neutral|basketball_match.all_road": [
+  "home and away",
+  "neutral court",
+  "venue split",
+  "away form",
+  "splits",
+  "where they won",
+  "court",
+  "wins by location"
+ ]
+}

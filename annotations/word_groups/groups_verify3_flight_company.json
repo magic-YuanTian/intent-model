@@ -1,0 +1,142 @@
+{
+ "airport.city|airport.country": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.8,
+  "different": 0.05,
+  "word": "location"
+ },
+ "airport.iata|airport.icao": {
+  "duplicates": 0.08,
+  "alternatives": 0.87,
+  "parts": 0.02,
+  "different": 0.03,
+  "word": "airport code"
+ },
+ "airport.iata|airport.icao|airport.name": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.2,
+  "word": "airport identifier"
+ },
+ "flight.altitude|flight.velocity": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.73,
+  "word": "flight stats"
+ },
+ "operate_company.principal_activities|operate_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.06,
+  "different": 0.71,
+  "word": "company profile"
+ },
+ "operate_company.group_equity_shareholding|operate_company.incorporated_in": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "company details"
+ },
+ "airport|operate_company": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "entity"
+ },
+ "flight.date|flight.vehicle_flight_number": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.97,
+  "word": "flight details"
+ },
+ "flight.date|flight.pilot": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.97,
+  "word": "flight details"
+ },
+ "operate_company.name|operate_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.04,
+  "different": 0.77,
+  "word": "company"
+ },
+ "operate_company.name|operate_company.principal_activities": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.03,
+  "different": 0.8,
+  "word": "company"
+ },
+ "operate_company.incorporated_in|operate_company.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.03,
+  "different": 0.91,
+  "word": "company"
+ },
+ "operate_company.group_equity_shareholding|operate_company.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "company"
+ },
+ "operate_company.incorporated_in|operate_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "company details"
+ },
+ "operate_company.incorporated_in|operate_company.principal_activities": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "company details"
+ },
+ "operate_company.incorporated_in|operate_company.principal_activities|operate_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.08,
+  "different": 0.79,
+  "word": "company profile"
+ },
+ "operate_company.name|operate_company.principal_activities|operate_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.1,
+  "different": 0.75,
+  "word": "company profile"
+ },
+ "operate_company.incorporated_in|operate_company.name|operate_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.09,
+  "different": 0.82,
+  "word": "company profile"
+ },
+ "operate_company.incorporated_in|operate_company.name|operate_company.principal_activities": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.09,
+  "different": 0.82,
+  "word": "company profile"
+ },
+ "operate_company.incorporated_in|operate_company.name|operate_company.principal_activities|operate_company.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.16,
+  "different": 0.75,
+  "word": "company profile"
+ }
+}

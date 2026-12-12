@@ -1,0 +1,41 @@
+{
+ "residents_services.date_provided|residents_services.date_requested": [
+  "turnaround",
+  "how long it took",
+  "waiting time",
+  "response time",
+  "calendar",
+  "lead time",
+  "wait"
+ ],
+ "timed_locations_of_things|timed_status_of_things": [
+  "tracking",
+  "logs",
+  "history",
+  "updates",
+  "movements",
+  "status log",
+  "audit trail",
+  "whereabouts"
+ ],
+ "things.service_type_code|things.type_of_thing_code": [
+  "kind",
+  "category",
+  "sort",
+  "class",
+  "nature",
+  "label",
+  "type of work",
+  "bucket"
+ ],
+ "residents_services|services": [
+  "jobs",
+  "support",
+  "assistance",
+  "requests",
+  "errands",
+  "help",
+  "work",
+  "provision"
+ ]
+}

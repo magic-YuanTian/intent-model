@@ -1,0 +1,184 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "duplicates": 0.03,
+  "alternatives": 0.67,
+  "parts": 0.05,
+  "different": 0.25,
+  "word": "departure date"
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "duplicates": 0.009999999999999998,
+  "alternatives": 0.33999999999999997,
+  "parts": 0.5499999999999999,
+  "different": 0.09999999999999998,
+  "word": "dates"
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "duplicates": 0.18,
+  "alternatives": 0.62,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "age"
+ },
+ "dogs.abandoned_yn|dogs.gender": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.01,
+  "different": 0.8,
+  "word": "status"
+ },
+ "dogs.size_code|dogs.weight": {
+  "duplicates": 0.06,
+  "alternatives": 0.62,
+  "parts": 0.02,
+  "different": 0.3,
+  "word": "size"
+ },
+ "owners.first_name|owners.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.98,
+  "different": 0.01,
+  "word": "address"
+ },
+ "owners.cell_number|owners.email_address|owners.home_phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "contact"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.98,
+  "different": 0.01,
+  "word": "address"
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "contact"
+ },
+ "treatments.doctor_id|treatments.vet_id": {
+  "duplicates": 0.88,
+  "alternatives": 0.07,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "vet"
+ },
+ "owners|professionals": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.0,
+  "different": 0.26,
+  "word": "people"
+ },
+ "dogs.breed_code|dogs.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "dog info"
+ },
+ "dogs.gender|dogs.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "dog info"
+ },
+ "dogs.breed_code|dogs.gender|dogs.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "dog info"
+ },
+ "owners.city|owners.state": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.68,
+  "different": 0.04,
+  "word": "location"
+ },
+ "professionals.city|professionals.state": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.68,
+  "different": 0.04,
+  "word": "location"
+ },
+ "professionals.first_name|professionals.last_name|professionals.role_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "professional"
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone|professionals.role_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "contact"
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.94,
+  "word": "treatment details"
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment|treatments.treatment_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "treatment details"
+ },
+ "charges.charge_amount|charges.charge_type": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "charge"
+ },
+ "breeds|sizes": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.0,
+  "different": 0.58,
+  "word": "classification"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.96,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "phone"
+ },
+ "charges|treatment_types": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.03,
+  "different": 0.87,
+  "word": "type"
+ }
+}

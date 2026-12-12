@@ -1,0 +1,15 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "comments",
+   "posthistory"
+  ],
+  "entity": "posts",
+  "phrases": [
+   "edit",
+   "text"
+  ],
+  "source": "siblings"
+ }
+]

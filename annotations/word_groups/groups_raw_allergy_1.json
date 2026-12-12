@@ -1,0 +1,176 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "person's name",
+    "full name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.age",
+    "student.sex"
+   ],
+   "entity": "student",
+   "phrases": [
+    "demographics",
+    "personal details",
+    "basic info",
+    "student profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor"
+   ],
+   "entity": "student",
+   "phrases": [
+    "academic information",
+    "school details",
+    "program information",
+    "academic profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "allergy_type",
+    "has_allergy"
+   ],
+   "entity": "allergy",
+   "phrases": [
+    "allergy information",
+    "allergy details",
+    "allergy records",
+    "allergy data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname",
+    "student.age",
+    "student.sex"
+   ],
+   "entity": "student",
+   "phrases": [
+    "personal information",
+    "student details",
+    "student information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor",
+    "student.city_code"
+   ],
+   "entity": "student",
+   "phrases": [
+    "student record",
+    "student details",
+    "school record"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "person's name",
+    "full name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.age",
+    "student.sex"
+   ],
+   "entity": "student",
+   "phrases": [
+    "demographics",
+    "personal details",
+    "basic info",
+    "student profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor"
+   ],
+   "entity": "student",
+   "phrases": [
+    "academic information",
+    "school details",
+    "program information",
+    "academic profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "allergy_type",
+    "has_allergy"
+   ],
+   "entity": "allergy",
+   "phrases": [
+    "allergy information",
+    "allergy details",
+    "allergy records",
+    "allergy data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname",
+    "student.age",
+    "student.sex"
+   ],
+   "entity": "student",
+   "phrases": [
+    "personal information",
+    "student details",
+    "student information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor",
+    "student.city_code"
+   ],
+   "entity": "student",
+   "phrases": [
+    "student record",
+    "student details",
+    "school record"
+   ]
+  }
+ ]
+}

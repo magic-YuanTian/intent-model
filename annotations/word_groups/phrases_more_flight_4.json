@@ -1,0 +1,52 @@
+{
+ "airlines.iata|airlines.icao": [
+  "short code",
+  "ID",
+  "letters",
+  "designator",
+  "tag",
+  "symbol",
+  "ticket code",
+  "abbreviation letters"
+ ],
+ "airlines.callsign|airlines.name": [
+  "called",
+  "named",
+  "brand",
+  "carrier name",
+  "how it's known",
+  "radio name",
+  "handle",
+  "title"
+ ],
+ "airports.iata|airports.icao": [
+  "short code",
+  "ID",
+  "letters",
+  "designator",
+  "tag",
+  "symbol",
+  "three letters",
+  "ticket code"
+ ],
+ "routes.dst_ap|routes.src_ap": [
+  "from and to",
+  "ends of route",
+  "leaving and arriving",
+  "origin and destination",
+  "connects",
+  "travel between",
+  "terminals",
+  "journey ends"
+ ],
+ "routes.dst_apid|routes.src_apid": [
+  "from and to",
+  "ends of route",
+  "leaving and arriving",
+  "origin and destination",
+  "connects",
+  "travel between",
+  "terminals",
+  "journey ends"
+ ]
+}

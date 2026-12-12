@@ -1,0 +1,66 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "review.rating",
+    "review.rank"
+   ],
+   "entity": "a review/opinion entry",
+   "phrases": [
+    "score",
+    "evaluation",
+    "assessment",
+    "how good it was",
+    "review measure"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "review",
+    "trust"
+   ],
+   "entity": "user-contributed judgments about people or items",
+   "phrases": [
+    "opinion",
+    "rating",
+    "evaluation",
+    "feedback",
+    "judgment"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "review.rating",
+    "review.rank"
+   ],
+   "entity": "a review/opinion entry",
+   "phrases": [
+    "score",
+    "evaluation",
+    "assessment",
+    "how good it was",
+    "review measure"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "review",
+    "trust"
+   ],
+   "entity": "user-contributed judgments about people or items",
+   "phrases": [
+    "opinion",
+    "rating",
+    "evaluation",
+    "feedback",
+    "judgment"
+   ]
+  }
+ ]
+}

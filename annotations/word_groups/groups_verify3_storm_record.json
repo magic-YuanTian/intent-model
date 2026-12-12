@@ -1,0 +1,51 @@
+{
+ "storm.damage_millions_usd|storm.max_speed|storm.number_deaths": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.22,
+  "word": "impact"
+ },
+ "storm.damage_millions_usd|storm.number_deaths": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.04,
+  "different": 0.17,
+  "word": "losses"
+ },
+ "region.region_code|region.region_name": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.52,
+  "different": 0.18,
+  "word": "region"
+ },
+ "affected_region|region": {
+  "duplicates": 0.02,
+  "alternatives": 0.06,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "region"
+ },
+ "storm.dates_active|storm.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "storm details"
+ },
+ "storm.dates_active|storm.max_speed": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "storm details"
+ },
+ "affected_region.number_city_affected|affected_region.storm_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.94,
+  "word": "affected region record"
+ }
+}

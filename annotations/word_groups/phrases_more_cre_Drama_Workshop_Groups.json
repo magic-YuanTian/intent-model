@@ -1,0 +1,157 @@
+{
+ "bookings.actual_delivery_date|bookings.order_date|bookings.planned_delivery_date": [
+  "calendar",
+  "timeline",
+  "day",
+  "chronology",
+  "timestamps",
+  "when placed and delivered",
+  "turnaround"
+ ],
+ "clients.customer_email_address|clients.customer_name|clients.customer_phone": [
+  "reach",
+  "get in touch",
+  "get hold of",
+  "name and number",
+  "call or write",
+  "communication",
+  "address book"
+ ],
+ "customer_orders.actual_delivery_date|customer_orders.order_date|customer_orders.planned_delivery_date": [
+  "calendar",
+  "timeline",
+  "day",
+  "chronology",
+  "timestamps",
+  "when placed and delivered",
+  "turnaround"
+ ],
+ "customers.customer_email_address|customers.customer_name|customers.customer_phone": [
+  "reach",
+  "get in touch",
+  "get hold of",
+  "name and number",
+  "call or write",
+  "communication",
+  "address book"
+ ],
+ "drama_workshop_groups.store_email_address|drama_workshop_groups.store_name|drama_workshop_groups.store_phone": [
+  "business card",
+  "reach",
+  "get in touch",
+  "name and number",
+  "call or write",
+  "address book",
+  "listing"
+ ],
+ "performers.customer_email_address|performers.customer_name|performers.customer_phone": [
+  "reach",
+  "get in touch",
+  "get hold of",
+  "name and number",
+  "call or write",
+  "communication",
+  "address book"
+ ],
+ "stores.store_email_address|stores.store_name|stores.store_phone": [
+  "business card",
+  "reach",
+  "get in touch",
+  "name and number",
+  "call or write",
+  "address book",
+  "listing"
+ ],
+ "clients|customers": [
+  "patrons",
+  "shoppers",
+  "consumers",
+  "purchasers",
+  "accounts",
+  "guests",
+  "users"
+ ],
+ "products|services": [
+  "goods",
+  "catalog",
+  "menu",
+  "wares",
+  "what's for sale",
+  "merchandise",
+  "provisions",
+  "packages"
+ ],
+ "bookings|customer_orders": [
+  "reservations",
+  "sales",
+  "requests",
+  "deals",
+  "checkouts",
+  "orders placed",
+  "sign-ups"
+ ],
+ "drama_workshop_groups|stores": [
+  "outlet",
+  "vendor",
+  "seller",
+  "premises",
+  "establishment",
+  "supplier",
+  "merchant"
+ ],
+ "invoice_items|order_items": [
+  "what was bought",
+  "contents",
+  "basket",
+  "breakdown",
+  "itemized list",
+  "goods bought",
+  "entries"
+ ],
+ "customers.customer_email_address|customers.customer_name|customers.customer_phone|customers.other_details": [
+  "account",
+  "who they are",
+  "file",
+  "entry",
+  "full record",
+  "card",
+  "dossier"
+ ],
+ "performers.customer_email_address|performers.customer_name|performers.customer_phone|performers.other_details": [
+  "entry",
+  "full record",
+  "dossier",
+  "file",
+  "who they are",
+  "card",
+  "bio"
+ ],
+ "clients|performers": [
+  "folks",
+  "humans",
+  "people",
+  "names",
+  "entries",
+  "those involved",
+  "associates"
+ ],
+ "customers|performers": [
+  "folks",
+  "humans",
+  "people",
+  "names",
+  "entries",
+  "those involved",
+  "associates"
+ ],
+ "products|ref_service_types|services": [
+  "catalog",
+  "menu",
+  "range",
+  "lines of business",
+  "what's offered",
+  "goods and services",
+  "kinds of work",
+  "portfolio"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "election.vote_percent|election.votes": [
+  "turnout",
+  "popularity",
+  "ballots",
+  "polling",
+  "how many voted for",
+  "share",
+  "showing",
+  "strength"
+ ]
+}

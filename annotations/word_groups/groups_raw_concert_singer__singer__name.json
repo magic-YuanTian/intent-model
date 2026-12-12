@@ -1,0 +1,350 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "concert.concert_name",
+    "concert.theme"
+   ],
+   "entity": "concert",
+   "phrases": [
+    "concert details",
+    "program",
+    "show information",
+    "what it's about"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.artist_name",
+    "singer.performer_name"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "name",
+    "stage name",
+    "performer identity",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.artist_name",
+    "singer.song_name"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "music information",
+    "what they perform",
+    "artist details",
+    "act information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.country",
+    "singer.age",
+    "singer.is_male"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "personal details",
+    "background",
+    "profile",
+    "basic information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.location",
+    "stadium.name"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue",
+    "place",
+    "where it is",
+    "stadium details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.highest",
+    "stadium.lowest",
+    "stadium.average"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "attendance",
+    "crowd figures",
+    "turnout",
+    "audience statistics"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "concert",
+    "stadium"
+   ],
+   "entity": "event venue context",
+   "phrases": [
+    "venue",
+    "place",
+    "location",
+    "where the event happened"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "concert.concert_name",
+    "concert.year"
+   ],
+   "entity": "concert",
+   "phrases": [
+    "concert information",
+    "show details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "concert.theme",
+    "concert.year"
+   ],
+   "entity": "concert",
+   "phrases": [
+    "program details",
+    "event information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.song_name",
+    "singer.song_release_year"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.capacity",
+    "stadium.highest"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue size",
+    "attendance capacity and peak"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.capacity",
+    "stadium.lowest"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue size",
+    "capacity and minimum attendance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.capacity",
+    "stadium.average"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue size",
+    "capacity and average attendance"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "concert.concert_name",
+    "concert.theme"
+   ],
+   "entity": "concert",
+   "phrases": [
+    "concert details",
+    "program",
+    "show information",
+    "what it's about"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.artist_name",
+    "singer.performer_name"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "name",
+    "stage name",
+    "performer identity",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.artist_name",
+    "singer.song_name"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "music information",
+    "what they perform",
+    "artist details",
+    "act information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.country",
+    "singer.age",
+    "singer.is_male"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "personal details",
+    "background",
+    "profile",
+    "basic information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.location",
+    "stadium.name"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue",
+    "place",
+    "where it is",
+    "stadium details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.highest",
+    "stadium.lowest",
+    "stadium.average"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "attendance",
+    "crowd figures",
+    "turnout",
+    "audience statistics"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "concert",
+    "stadium"
+   ],
+   "entity": "event venue context",
+   "phrases": [
+    "venue",
+    "place",
+    "location",
+    "where the event happened"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "concert.concert_name",
+    "concert.year"
+   ],
+   "entity": "concert",
+   "phrases": [
+    "concert information",
+    "show details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "concert.theme",
+    "concert.year"
+   ],
+   "entity": "concert",
+   "phrases": [
+    "program details",
+    "event information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "singer.song_name",
+    "singer.song_release_year"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.capacity",
+    "stadium.highest"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue size",
+    "attendance capacity and peak"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.capacity",
+    "stadium.lowest"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue size",
+    "capacity and minimum attendance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.capacity",
+    "stadium.average"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue size",
+    "capacity and average attendance"
+   ]
+  }
+ ]
+}

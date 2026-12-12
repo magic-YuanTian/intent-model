@@ -1,0 +1,106 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "votes": [
+   0.9,
+   0.92,
+   0.93
+  ],
+  "questions": [
+   "Who made the cartoon?",
+   "Who made the cartoon?",
+   "Who made this cartoon?"
+  ],
+  "strength": 0.9166666666666666
+ },
+ "tv_channel.country|tv_channel.language": {
+  "votes": [
+   0.55,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What is the channel in?",
+   "",
+   ""
+  ],
+  "strength": 0.18333333333333335
+ },
+ "tv_channel.subscription_option|tv_channel.tv_service_option": {
+  "votes": [
+   0.95,
+   0.94,
+   0.96
+  ],
+  "questions": [
+   "What package is the channel on?",
+   "What package does this channel have?",
+   "What package is this channel on?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.86,
+   0.74,
+   0.88
+  ],
+  "questions": [
+   "How did the episode do?",
+   "What were the ratings for this episode?",
+   "What are this episode's ratings?"
+  ],
+  "strength": 0.8266666666666667
+ },
+ "cartoon|tv_series": {
+  "votes": [
+   0.6,
+   0.52,
+   0.58
+  ],
+  "questions": [
+   "What show is it?",
+   "Can you show me the show?",
+   "What show is this?"
+  ],
+  "strength": 0.5666666666666668
+ },
+ "cartoon.original_air_date|cartoon.production_code|cartoon.title": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_channel.content|tv_channel.hight_definition_tv|tv_channel.pay_per_view_ppv|tv_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.0,
+   0.46,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What are the channel specs?",
+   ""
+  ],
+  "strength": 0.15333333333333335
+ },
+ "tv_series.air_date|tv_series.episode": {
+  "votes": [
+   0.25,
+   0.18,
+   0.18
+  ],
+  "questions": [
+   "When was it on?",
+   "When was the episode on?",
+   "When did this air?"
+  ],
+  "strength": 0.20333333333333334
+ }
+}

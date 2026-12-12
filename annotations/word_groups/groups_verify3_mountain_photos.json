@@ -1,0 +1,30 @@
+{
+ "camera_lens.brand|camera_lens.name": {
+  "duplicates": 0.08,
+  "alternatives": 0.62,
+  "parts": 0.12,
+  "different": 0.18,
+  "word": "lens name"
+ },
+ "camera_lens.focal_length_mm|camera_lens.max_aperture": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.19,
+  "word": "lens specs"
+ },
+ "mountain.height|mountain.prominence": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.03,
+  "different": 0.17,
+  "word": "mountain height"
+ },
+ "mountain.country|mountain.range": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.18,
+  "different": 0.47,
+  "word": "location"
+ }
+}

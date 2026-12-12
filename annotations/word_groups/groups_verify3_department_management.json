@@ -1,0 +1,121 @@
+{
+ "department.creation|department.ranking": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "department details"
+ },
+ "department.budget_in_billions|department.num_employees": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.21,
+  "word": "department size"
+ },
+ "head.age|head.born_state": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "head details"
+ },
+ "department|head": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "organization entities"
+ },
+ "department.creation|department.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "department details"
+ },
+ "department.name|department.ranking": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.75,
+  "word": "department identifier"
+ },
+ "department.budget_in_billions|department.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "department info"
+ },
+ "department.name|department.num_employees": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "department size"
+ },
+ "department.budget_in_billions|department.creation": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "department details"
+ },
+ "department.creation|department.num_employees": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "department details"
+ },
+ "department.budget_in_billions|department.ranking": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.02,
+  "different": 0.69,
+  "word": "department standing"
+ },
+ "department.num_employees|department.ranking": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.75,
+  "word": "department size"
+ },
+ "head.born_state|head.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "head details"
+ },
+ "head.age|head.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "head details"
+ },
+ "management.department_id|management.head_id": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "management link ids"
+ },
+ "management.department_id|management.temporary_acting": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "management details"
+ },
+ "management.head_id|management.temporary_acting": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "management details"
+ }
+}

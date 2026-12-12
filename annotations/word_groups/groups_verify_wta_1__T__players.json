@@ -1,0 +1,78 @@
+{
+ "athletes|competitors": {
+  "strength": 0.95,
+  "word": "players"
+ },
+ "matches.loser_age|matches.winner_age": {
+  "strength": 0.9,
+  "word": "age"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "strength": 0.85,
+  "word": "entry status"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "strength": 0.95,
+  "word": "playing hand"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "strength": 0.95,
+  "word": "height"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "strength": 0.75,
+  "word": "country"
+ },
+ "matches.loser_name|matches.winner_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "strength": 0.9,
+  "word": "ranking"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "strength": 0.85,
+  "word": "ranking points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "strength": 0.9,
+  "word": "seed"
+ },
+ "athletes.first_name|athletes.last_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "competitors.first_name|competitors.last_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "athletes.birth_date|athletes.country_code|athletes.hand": {
+  "strength": 0.0,
+  "word": "profile"
+ },
+ "competitors.birth_date|competitors.country_code|competitors.hand": {
+  "strength": 0.0,
+  "word": "profile"
+ },
+ "athletes.first_name|competitors.first_name": {
+  "strength": 0.0,
+  "word": "first name"
+ },
+ "athletes.last_name|competitors.last_name": {
+  "strength": 0.0,
+  "word": "last name"
+ },
+ "athletes.hand|competitors.hand": {
+  "strength": 0.0,
+  "word": "hand"
+ },
+ "athletes.birth_date|competitors.birth_date": {
+  "strength": 0.0,
+  "word": "birth date"
+ },
+ "athletes.country_code|competitors.country_code": {
+  "strength": 0.0,
+  "word": "country code"
+ }
+}

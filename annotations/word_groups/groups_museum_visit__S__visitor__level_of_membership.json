@@ -1,0 +1,138 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "museum.num_of_staff",
+   "museum.open_year"
+  ],
+  "entity": "museum",
+  "phrases": [
+   "details",
+   "background",
+   "information about it",
+   "museum facts"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visit.num_of_ticket",
+   "visit.total_spent"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "purchase details",
+   "visit amount",
+   "transaction info",
+   "what they bought",
+   "visit totals"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visitor.level_of_membership",
+   "visitor.age"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "personal details",
+   "visitor information",
+   "profile",
+   "member details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "visitor",
+   "visitor_level_of_membership"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "member",
+   "visitor info",
+   "person records",
+   "membership records",
+   "visitor details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "museum.name",
+   "museum.open_year"
+  ],
+  "entity": "museum",
+  "phrases": [
+   "museum identity",
+   "museum overview",
+   "basic museum info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "museum.name",
+   "museum.num_of_staff"
+  ],
+  "entity": "museum",
+  "phrases": [
+   "museum overview",
+   "basic museum info",
+   "museum profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visit.visitor_id",
+   "visit.num_of_ticket"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "visit record",
+   "booking info",
+   "attendance details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visit.visitor_id",
+   "visit.total_spent"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "visit record",
+   "customer transaction",
+   "spender details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visitor.name",
+   "visitor.age"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "personal info",
+   "visitor profile",
+   "basic details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visitor.name",
+   "visitor.level_of_membership"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "member profile",
+   "visitor identity",
+   "membership info"
+  ]
+ }
+]

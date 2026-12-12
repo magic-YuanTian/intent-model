@@ -1,0 +1,314 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "votes": [
+   0.89,
+   0.94,
+   0.92
+  ],
+  "questions": [
+   "Who is the creator?",
+   "Who made the cartoon?",
+   "Who made this episode?"
+  ],
+  "strength": 0.9166666666666666
+ },
+ "tv_channel.country|tv_channel.language": {
+  "votes": [
+   0.0,
+   0.0,
+   0.12
+  ],
+  "questions": [
+   "",
+   "",
+   "What is this channel's background?"
+  ],
+  "strength": 0.04
+ },
+ "tv_channel.hight_definition_tv|tv_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.47,
+   0.58,
+   0.58
+  ],
+  "questions": [
+   "What is the format?",
+   "What format is the channel in?",
+   "What format is this channel in?"
+  ],
+  "strength": 0.5433333333333333
+ },
+ "tv_channel.hight_definition_tv|tv_channel.package_option|tv_channel.pay_per_view_ppv": {
+  "votes": [
+   0.42,
+   0.46,
+   0.0
+  ],
+  "questions": [
+   "What are the service options?",
+   "What options does the channel have?",
+   ""
+  ],
+  "strength": 0.29333333333333333
+ },
+ "tv_channel.package_option|tv_channel.pay_per_view_ppv": {
+  "votes": [
+   0.56,
+   0.62,
+   0.46
+  ],
+  "questions": [
+   "What subscription option does it have?",
+   "What subscription option does the channel have?",
+   "What subscription option does this channel have?"
+  ],
+  "strength": 0.5466666666666667
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.62,
+   0.82,
+   0.94
+  ],
+  "questions": [
+   "What are the ratings?",
+   "What are the episode's ratings?",
+   "What were this episode's ratings?"
+  ],
+  "strength": 0.7933333333333333
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share": {
+  "votes": [
+   0.86,
+   0.92,
+   0.97
+  ],
+  "questions": [
+   "What is the rating?",
+   "What are the episode's ratings?",
+   "What were this episode's ratings?"
+  ],
+  "strength": 0.9166666666666666
+ },
+ "tv_series.rating|tv_series.viewers_m": {
+  "votes": [
+   0.18,
+   0.44,
+   0.45
+  ],
+  "questions": [
+   "How did it do?",
+   "How did the episode do?",
+   "How did this episode perform?"
+  ],
+  "strength": 0.3566666666666667
+ },
+ "tv_series.18_49_rating_share|tv_series.share": {
+  "votes": [
+   0.92,
+   0.83,
+   0.88
+  ],
+  "questions": [
+   "What is the share?",
+   "What was the episode's share?",
+   "What was this episode's share?"
+  ],
+  "strength": 0.8766666666666666
+ },
+ "tv_series.share|tv_series.viewers_m": {
+  "votes": [
+   0.52,
+   0.56,
+   0.52
+  ],
+  "questions": [
+   "What is the audience?",
+   "How big was the episode's audience?",
+   "How big was this episode's audience?"
+  ],
+  "strength": 0.5333333333333333
+ },
+ "tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.44,
+   0.48,
+   0.34
+  ],
+  "questions": [
+   "How popular was it?",
+   "How well did the episode perform?",
+   "How well did this episode do?"
+  ],
+  "strength": 0.42
+ },
+ "tv_channel|tv_channel_series_name": {
+  "votes": [
+   0.94,
+   0.97,
+   0.22
+  ],
+  "questions": [
+   "Which channel is it on?",
+   "What is the channel?",
+   "Which channel is it on?"
+  ],
+  "strength": 0.71
+ },
+ "cartoon.original_air_date|cartoon.title": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "cartoon.production_code|cartoon.title": {
+  "votes": [
+   0.43,
+   0.52,
+   0.48
+  ],
+  "questions": [
+   "What is its name?",
+   "What is the cartoon's identifier?",
+   "What is the episode code?"
+  ],
+  "strength": 0.4766666666666666
+ },
+ "cartoon.original_air_date|cartoon.production_code": {
+  "votes": [
+   0.1,
+   0.0,
+   0.41
+  ],
+  "questions": [
+   "What is its code?",
+   "",
+   "When was this episode released?"
+  ],
+  "strength": 0.17
+ },
+ "tv_channel.content|tv_channel.country|tv_channel.language": {
+  "votes": [
+   0.28,
+   0.24,
+   0.14
+  ],
+  "questions": [
+   "What is the channel profile?",
+   "What is the channel's profile?",
+   "What is this channel's profile?"
+  ],
+  "strength": 0.22
+ },
+ "tv_channel.hight_definition_tv|tv_channel.pay_per_view_ppv": {
+  "votes": [
+   0.38,
+   0.51,
+   0.33
+  ],
+  "questions": [
+   "What viewing option does it have?",
+   "What special service does the channel have?",
+   "Is this channel premium?"
+  ],
+  "strength": 0.4066666666666667
+ },
+ "tv_channel.hight_definition_tv|tv_channel.package_option": {
+  "votes": [
+   0.34,
+   0.42,
+   0.22
+  ],
+  "questions": [
+   "What service tier is it?",
+   "What package feature does the channel have?",
+   "What service level is this channel?"
+  ],
+  "strength": 0.32666666666666666
+ },
+ "tv_channel.content|tv_channel.country|tv_channel.hight_definition_tv|tv_channel.language|tv_channel.package_option|tv_channel.pay_per_view_ppv|tv_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.0,
+   0.18,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What are the channel's specs?",
+   ""
+  ],
+  "strength": 0.06
+ },
+ "tv_series.air_date|tv_series.episode": {
+  "votes": [
+   0.41,
+   0.41,
+   0.18
+  ],
+  "questions": [
+   "Which episode is it?",
+   "What episode is it?",
+   "Which installment is it?"
+  ],
+  "strength": 0.3333333333333333
+ },
+ "tv_series.18_49_rating_share|tv_series.episode|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.33,
+   0.08,
+   0.08
+  ],
+  "questions": [
+   "How did the episode perform?",
+   "What are the episode details?",
+   "What happened with this episode?"
+  ],
+  "strength": 0.16333333333333336
+ },
+ "tv_series.18_49_rating_share|tv_series.air_date|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.22,
+   0.28,
+   0.18
+  ],
+  "questions": [
+   "How did it perform?",
+   "How did the episode perform?",
+   "How did this episode do that week?"
+  ],
+  "strength": 0.22666666666666666
+ },
+ "tv_series.18_49_rating_share|tv_series.air_date|tv_series.episode|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.29,
+   0.12,
+   0.03
+  ],
+  "questions": [
+   "What are the episode results?",
+   "What happened with the episode?",
+   "What are this episode's details?"
+  ],
+  "strength": 0.14666666666666664
+ },
+ "tv_channel.series_name|tv_channel_series_name.series_name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the channel name?",
+   "What is the series name?",
+   "What is the series name?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

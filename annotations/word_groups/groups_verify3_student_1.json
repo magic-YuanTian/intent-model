@@ -1,0 +1,37 @@
+{
+ "list.firstname|list.lastname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "teachers.firstname|teachers.lastname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "list|teachers": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "people"
+ },
+ "list.classroom|list.grade": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "student info"
+ },
+ "teachers.classroom|teachers.firstname|teachers.lastname": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.18,
+  "different": 0.76,
+  "word": "teacher info"
+ }
+}

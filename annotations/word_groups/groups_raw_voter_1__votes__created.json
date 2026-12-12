@@ -1,0 +1,150 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "votes.generated",
+    "votes.produced"
+   ],
+   "entity": "a vote record",
+   "phrases": [
+    "time",
+    "timestamp",
+    "when it happened",
+    "recorded time",
+    "event time"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "area_code_state",
+    "votes"
+   ],
+   "entity": "state-related information tied to voting",
+   "phrases": [
+    "state info",
+    "location data",
+    "regional information",
+    "where it's from",
+    "state details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "votes.phone_number",
+    "votes.state"
+   ],
+   "entity": "caller",
+   "phrases": [
+    "caller information",
+    "voter details",
+    "who called",
+    "caller identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "area_code_state.area_code",
+    "area_code_state.state"
+   ],
+   "entity": "region",
+   "phrases": [
+    "region",
+    "area code mapping",
+    "calling region",
+    "location mapping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "contestants.contestant_number",
+    "contestants.contestant_name"
+   ],
+   "entity": "contestant",
+   "phrases": [
+    "contestant",
+    "candidate",
+    "performer",
+    "entrant"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "votes.generated",
+    "votes.produced"
+   ],
+   "entity": "a vote record",
+   "phrases": [
+    "time",
+    "timestamp",
+    "when it happened",
+    "recorded time",
+    "event time"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "area_code_state",
+    "votes"
+   ],
+   "entity": "state-related information tied to voting",
+   "phrases": [
+    "state info",
+    "location data",
+    "regional information",
+    "where it's from",
+    "state details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "votes.phone_number",
+    "votes.state"
+   ],
+   "entity": "caller",
+   "phrases": [
+    "caller information",
+    "voter details",
+    "who called",
+    "caller identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "area_code_state.area_code",
+    "area_code_state.state"
+   ],
+   "entity": "region",
+   "phrases": [
+    "region",
+    "area code mapping",
+    "calling region",
+    "location mapping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "contestants.contestant_number",
+    "contestants.contestant_name"
+   ],
+   "entity": "contestant",
+   "phrases": [
+    "contestant",
+    "candidate",
+    "performer",
+    "entrant"
+   ]
+  }
+ ]
+}

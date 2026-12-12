@@ -1,0 +1,42 @@
+{
+ "images.image_alt_text|images.image_name": [
+  "description",
+  "tag",
+  "heading",
+  "title",
+  "identifier",
+  "handle"
+ ],
+ "users.user_login|users.user_name": [
+  "sign-in",
+  "handle",
+  "credentials",
+  "screen name",
+  "profile",
+  "user ID"
+ ],
+ "document_structures|functional_areas": [
+  "hierarchy",
+  "taxonomy",
+  "breakdown",
+  "layout",
+  "parts",
+  "area"
+ ],
+ "images.image_name|images.image_url": [
+  "link",
+  "file",
+  "web address",
+  "path",
+  "source",
+  "where to find it"
+ ],
+ "document_sections.section_code|document_sections.section_title": [
+  "name",
+  "identifier",
+  "chapter",
+  "tag",
+  "chapter title",
+  "ID"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "airlines.abbreviation|airlines.airline": [
+  "brand",
+  "short name",
+  "called",
+  "operator",
+  "tag",
+  "handle",
+  "label"
+ ],
+ "airports.city|airports.country|airports.countryabbrev": [
+  "whereabouts",
+  "situated",
+  "region",
+  "address",
+  "spot",
+  "nation",
+  "town"
+ ],
+ "airports.aerodrome_name|airports.aviation_terminal": [
+  "called",
+  "named",
+  "title",
+  "label",
+  "handle",
+  "terminal",
+  "field"
+ ],
+ "airlines|airports": [
+  "airlines and airports",
+  "aviation",
+  "operators",
+  "providers",
+  "organizations",
+  "travel firms",
+  "hubs"
+ ],
+ "airports.aerodrome_name|airports.airportcode|airports.aviation_terminal": [
+  "code",
+  "tag",
+  "label",
+  "called",
+  "named",
+  "handle",
+  "short name"
+ ],
+ "airports.airportcode|airports.city|airports.country|airports.countryabbrev": [
+  "whereabouts",
+  "situated",
+  "address",
+  "spot",
+  "town",
+  "tag",
+  "base"
+ ]
+}

@@ -1,0 +1,17 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "museum.establishment_year",
+   "museum.foundation_year"
+  ],
+  "entity": "museum",
+  "phrases": [
+   "when it started",
+   "opening year",
+   "start year",
+   "year it began",
+   "founding date"
+  ]
+ }
+]

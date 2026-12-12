@@ -1,0 +1,122 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "teacher.years_old",
+    "teacher.dob"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "age",
+    "how old",
+    "years",
+    "birth details",
+    "personal age info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "course",
+    "teacher"
+   ],
+   "entity": "participants in course arrangements",
+   "phrases": [
+    "education info",
+    "school records",
+    "class-related details",
+    "academic entities",
+    "teaching setup"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teacher.name",
+    "teacher.hometown"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "teacher details",
+    "personal details",
+    "teacher profile",
+    "person info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "course.staring_date",
+    "course.course"
+   ],
+   "entity": "course",
+   "phrases": [
+    "course details",
+    "class info",
+    "course info",
+    "class details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "teacher.years_old",
+    "teacher.dob"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "age",
+    "how old",
+    "years",
+    "birth details",
+    "personal age info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "course",
+    "teacher"
+   ],
+   "entity": "participants in course arrangements",
+   "phrases": [
+    "education info",
+    "school records",
+    "class-related details",
+    "academic entities",
+    "teaching setup"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teacher.name",
+    "teacher.hometown"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "teacher details",
+    "personal details",
+    "teacher profile",
+    "person info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "course.staring_date",
+    "course.course"
+   ],
+   "entity": "course",
+   "phrases": [
+    "course details",
+    "class info",
+    "course info",
+    "class details"
+   ]
+  }
+ ]
+}

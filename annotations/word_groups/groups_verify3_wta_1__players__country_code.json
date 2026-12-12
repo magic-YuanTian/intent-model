@@ -1,0 +1,93 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "age"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "entry"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "hand"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "height"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "country"
+ },
+ "matches.loser_name|matches.winner_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.94,
+  "parts": 0.01,
+  "different": 0.04,
+  "word": "player"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "rank"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "ranking points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "seed"
+ },
+ "players.country_id|players.nationality_code": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "country code"
+ },
+ "players|rankings": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "player info"
+ },
+ "players.first_name|players.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "matches.loser_id|matches.winner_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.94,
+  "parts": 0.01,
+  "different": 0.04,
+  "word": "player"
+ }
+}

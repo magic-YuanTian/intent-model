@@ -1,0 +1,30 @@
+{
+ "teacher.dob|teacher.years_old": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.020000000000000004,
+  "different": 0.08000000000000002,
+  "word": "age"
+ },
+ "course|teacher": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "records"
+ },
+ "teacher.hometown|teacher.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "details"
+ },
+ "course.course|course.staring_date": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.12,
+  "different": 0.85,
+  "word": "course info"
+ }
+}

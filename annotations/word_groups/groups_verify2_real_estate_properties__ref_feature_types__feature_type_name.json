@@ -1,0 +1,145 @@
+{
+ "properties.date_on_market|properties.date_sold": {
+  "votes": [
+   0.94,
+   0.9,
+   0.92
+  ],
+  "questions": [
+   "What is the property's date?",
+   "What is the property's date?",
+   "What is the date for this property?"
+  ],
+  "strength": 0.9199999999999999
+ },
+ "properties.agreed_selling_price|properties.buyer_offered_price|properties.vendor_requested_price": {
+  "votes": [
+   0.97,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the property's price?",
+   "What is the price of the property?",
+   "What is the price for this property?"
+  ],
+  "strength": 0.9566666666666667
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3": {
+  "votes": [
+   0.92,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are the apartment features?",
+   "What are the apartment features?",
+   "What are the apartment features?"
+  ],
+  "strength": 0.96
+ },
+ "properties.fld_feature_1|properties.fld_feature_2|properties.fld_feature_3": {
+  "votes": [
+   0.92,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are the field features?",
+   "What are the field features?",
+   "What are the field features?"
+  ],
+  "strength": 0.96
+ },
+ "properties.hse_feature_1|properties.hse_feature_2|properties.hse_feature_3": {
+  "votes": [
+   0.92,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are the house features?",
+   "What are the house features?",
+   "What are the house features?"
+  ],
+  "strength": 0.96
+ },
+ "properties.oth_feature_1|properties.oth_feature_2|properties.oth_feature_3": {
+  "votes": [
+   0.9,
+   0.98,
+   0.96
+  ],
+  "questions": [
+   "What are the other property features?",
+   "What are the other property features?",
+   "What are the other-property features?"
+  ],
+  "strength": 0.9466666666666667
+ },
+ "properties.shp_feature_1|properties.shp_feature_2|properties.shp_feature_3": {
+  "votes": [
+   0.92,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are the shop features?",
+   "What are the shop features?",
+   "What are the shop features?"
+  ],
+  "strength": 0.96
+ },
+ "ref_feature_types.category_name|ref_feature_types.type_name": {
+  "votes": [
+   0.88,
+   0.85,
+   0.88
+  ],
+  "questions": [
+   "What is the feature type name?",
+   "What is the feature type name?",
+   "What is the feature type name?"
+  ],
+  "strength": 0.87
+ },
+ "other_available_features|other_property_features": {
+  "votes": [
+   0.46,
+   0.45,
+   0.24
+  ],
+  "questions": [
+   "What are the property features?",
+   "What are the property features?",
+   "What are the property features?"
+  ],
+  "strength": 0.3833333333333333
+ },
+ "properties.property_address|properties.property_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.12
+  ],
+  "questions": [
+   "",
+   "",
+   "What is the property name?"
+  ],
+  "strength": 0.04
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "votes": [
+   0.62,
+   0.75,
+   0.1
+  ],
+  "questions": [
+   "What is the feature?",
+   "What is the feature?",
+   "What is the feature name?"
+  ],
+  "strength": 0.49000000000000005
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "manufacturer.num_of_factories|manufacturer.num_of_shops": [
+  "premises",
+  "footprint",
+  "operations",
+  "network",
+  "branches",
+  "buildings"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.08,
+  "different": 0.32,
+  "word": "details"
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "effective period"
+ },
+ "templates|templates_version_number": {
+  "duplicates": 0.72,
+  "alternatives": 0.06,
+  "parts": 0.12,
+  "different": 0.1,
+  "word": "template version"
+ },
+ "templates.template_details|templates.template_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.04,
+  "different": 0.77,
+  "word": "template info"
+ },
+ "templates.template_id|templates.version_number": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.78,
+  "different": 0.12,
+  "word": "template version"
+ },
+ "templates_version_number.template_id|templates_version_number.version_number": {
+  "duplicates": 0.020000000000000004,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.08000000000000002,
+  "word": "template version"
+ }
+}

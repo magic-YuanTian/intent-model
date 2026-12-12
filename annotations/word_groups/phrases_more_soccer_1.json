@@ -1,0 +1,166 @@
+{
+ "player.height|player.weight": [
+  "dimensions",
+  "stature",
+  "frame",
+  "physique",
+  "vital stats",
+  "figure",
+  "how big",
+  "proportions"
+ ],
+ "player_attributes.overall_rating|player_attributes.potential": [
+  "rating",
+  "skill",
+  "caliber",
+  "talent",
+  "promise",
+  "skill level",
+  "worth",
+  "grade"
+ ],
+ "player_attributes.attacking_work_rate|player_attributes.defensive_work_rate|player_attributes.preferred_foot": [
+  "preferences",
+  "traits",
+  "characteristics",
+  "persona",
+  "type of player",
+  "attributes",
+  "habits",
+  "how they play"
+ ],
+ "player_attributes.ball_control|player_attributes.crossing|player_attributes.curve|player_attributes.dribbling|player_attributes.finishing|player_attributes.free_kick_accuracy|player_attributes.heading_accuracy|player_attributes.long_passing|player_attributes.short_passing|player_attributes.volleys": [
+  "skills",
+  "touch",
+  "flair",
+  "craft",
+  "finesse",
+  "skillset",
+  "footwork",
+  "passing and dribbling"
+ ],
+ "player_attributes.acceleration|player_attributes.agility|player_attributes.balance|player_attributes.jumping|player_attributes.reactions|player_attributes.sprint_speed|player_attributes.stamina|player_attributes.strength": [
+  "athletic",
+  "body",
+  "conditioning",
+  "physicality",
+  "physique",
+  "power",
+  "explosiveness"
+ ],
+ "player_attributes.long_shots|player_attributes.penalties|player_attributes.positioning|player_attributes.shot_power|player_attributes.vision": [
+  "scoring",
+  "attack",
+  "offence",
+  "goal threat",
+  "creativity",
+  "final third play",
+  "goal scoring"
+ ],
+ "player_attributes.aggression|player_attributes.interceptions|player_attributes.marking|player_attributes.sliding_tackle|player_attributes.standing_tackle": [
+  "tackling",
+  "guarding",
+  "stopping attacks",
+  "toughness",
+  "grit",
+  "defence",
+  "shielding",
+  "protection"
+ ],
+ "player_attributes.gk_diving|player_attributes.gk_handling|player_attributes.gk_kicking|player_attributes.gk_positioning|player_attributes.gk_reflexes": [
+  "keeping",
+  "shot stopping",
+  "saves",
+  "in net",
+  "between the posts",
+  "gloves",
+  "net minding",
+  "stopper"
+ ],
+ "team.team_long_name|team.team_short_name": [
+  "called",
+  "named",
+  "moniker",
+  "label",
+  "handle",
+  "known as",
+  "tag",
+  "title"
+ ],
+ "team_attributes.buildupplaydribbling|team_attributes.buildupplaypassing|team_attributes.buildupplaypositioningclass|team_attributes.buildupplayspeed": [
+  "tactics",
+  "game plan",
+  "approach",
+  "tempo",
+  "pattern",
+  "playbook",
+  "philosophy",
+  "strategy"
+ ],
+ "team_attributes.chancecreationcrossing|team_attributes.chancecreationpassing|team_attributes.chancecreationpositioningclass|team_attributes.chancecreationshooting": [
+  "tactics",
+  "strategy",
+  "game plan",
+  "playbook",
+  "creativity",
+  "final third",
+  "offence",
+  "approach in attack"
+ ],
+ "team_attributes.defenceaggression|team_attributes.defencedefenderlineclass|team_attributes.defencepressure|team_attributes.defenceteamwidth": [
+  "tactics",
+  "strategy",
+  "game plan",
+  "playbook",
+  "shape",
+  "defence",
+  "organization"
+ ],
+ "team.team_api_id|team.team_fifa_api_id": [
+  "codes",
+  "reference numbers",
+  "keys",
+  "lookup numbers",
+  "tags",
+  "handles",
+  "serials",
+  "registry numbers"
+ ],
+ "player.player_api_id|player.player_fifa_api_id": [
+  "codes",
+  "reference numbers",
+  "keys",
+  "lookup numbers",
+  "tags",
+  "handles",
+  "serials",
+  "registry numbers"
+ ],
+ "team_attributes.buildupplayspeed|team_attributes.buildupplayspeedclass": [
+  "pace",
+  "rhythm",
+  "velocity",
+  "how quick",
+  "fast or slow",
+  "rate"
+ ],
+ "team_attributes.buildupplaydribbling|team_attributes.buildupplaydribblingclass": [
+  "ball carrying",
+  "running with the ball",
+  "take-ons",
+  "how much they carry",
+  "carrying",
+  "flair",
+  "taking players on"
+ ],
+ "team_attributes.buildupplaypassing|team_attributes.buildupplaypassingclass": [
+  "passing",
+  "distribution",
+  "short or long",
+  "directness",
+  "pass style",
+  "ball movement",
+  "how they pass",
+  "passing approach"
+ ]
+}

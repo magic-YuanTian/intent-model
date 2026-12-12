@@ -1,0 +1,30 @@
+{
+ "airlines.abbreviation|airlines.airline": {
+  "strength": 0.72,
+  "word": "airline name"
+ },
+ "airports.airportname|airports.city": {
+  "strength": 0.0,
+  "word": "location"
+ },
+ "airports.country|airports.countryabbrev": {
+  "strength": 0.93,
+  "word": "country"
+ },
+ "journeys|routes": {
+  "strength": 0.18,
+  "word": "flight"
+ },
+ "journeys.flightno|routes.flightno": {
+  "strength": 0.0,
+  "word": "flight number"
+ },
+ "journeys.sourceairport|routes.sourceairport": {
+  "strength": 0.0,
+  "word": "source airport"
+ },
+ "journeys.destairport|routes.destairport": {
+  "strength": 0.0,
+  "word": "destination airport"
+ }
+}

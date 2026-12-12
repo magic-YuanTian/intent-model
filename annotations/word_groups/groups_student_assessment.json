@@ -1,0 +1,239 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1",
+   "addresses.line_2"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "address",
+   "street address",
+   "mailing address",
+   "location details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.city",
+   "addresses.state_province_county",
+   "addresses.country"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "location",
+   "place",
+   "region",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "candidate_assessments.qualification",
+   "candidate_assessments.asessment_outcome_code"
+  ],
+  "entity": "a candidate assessment",
+  "phrases": [
+   "result",
+   "assessment details",
+   "evaluation",
+   "outcome information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "courses.course_name",
+   "courses.course_description"
+  ],
+  "entity": "a course",
+  "phrases": [
+   "course info",
+   "details",
+   "description",
+   "about the course"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.first_name",
+   "people.middle_name",
+   "people.last_name"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "name",
+   "full name",
+   "person's name",
+   "who they are"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.cell_mobile_number",
+   "people.email_address"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "contact",
+   "contact details",
+   "how to reach them",
+   "contact information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.student_details",
+   "candidates.candidate_details"
+  ],
+  "entity": "a student/candidate person record",
+  "phrases": [
+   "details",
+   "profile",
+   "person info",
+   "student information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "student_course_attendance",
+   "student_course_registrations"
+  ],
+  "entity": "a student's involvement with a course",
+  "phrases": [
+   "course record",
+   "course activity",
+   "course participation",
+   "enrollment information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "students",
+   "candidates"
+  ],
+  "entity": "a person in the assessment system",
+  "phrases": [
+   "person",
+   "learner",
+   "participant",
+   "student record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.zip_postcode",
+   "addresses.state_province_county",
+   "addresses.country"
+  ],
+  "entity": "addresses",
+  "phrases": [
+   "postal location",
+   "regional address details",
+   "area information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "candidate_assessments.qualification",
+   "candidate_assessments.assessment_date"
+  ],
+  "entity": "candidate_assessments",
+  "phrases": [
+   "assessment info",
+   "qualification record",
+   "exam details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "candidate_assessments.assessment_date",
+   "candidate_assessments.asessment_outcome_code"
+  ],
+  "entity": "candidate_assessments",
+  "phrases": [
+   "assessment result",
+   "test outcome details",
+   "evaluation record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.cell_mobile_number",
+   "people.email_address",
+   "people.login_name"
+  ],
+  "entity": "people",
+  "phrases": [
+   "contact and login",
+   "account contact details",
+   "how to reach or identify them"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.login_name",
+   "people.password"
+  ],
+  "entity": "people",
+  "phrases": [
+   "login credentials",
+   "account details",
+   "sign-in information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student_course_attendance.student_id",
+   "student_course_attendance.course_id",
+   "student_course_attendance.date_of_attendance"
+  ],
+  "entity": "student_course_attendance",
+  "phrases": [
+   "attendance record",
+   "course attendance entry",
+   "class participation record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student_course_registrations.student_id",
+   "student_course_registrations.course_id",
+   "student_course_registrations.registration_date"
+  ],
+  "entity": "student_course_registrations",
+  "phrases": [
+   "registration record",
+   "course enrollment entry",
+   "sign-up record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "student_course_attendance",
+   "student_course_registrations",
+   "candidate_assessments"
+  ],
+  "entity": "student academic activity",
+  "phrases": [
+   "academic record",
+   "student activity",
+   "education record"
+  ]
+ }
+]

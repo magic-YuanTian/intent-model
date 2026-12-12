@@ -1,0 +1,119 @@
+{
+ "boutique.district|boutique.location": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "store.district|store.location": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "boutique|store": {
+  "alone": [
+   2.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.4
+ },
+ "boutique.manager_name|boutique.name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "store.manager_name|store.name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "employee.city|employee.name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "evaluation.bonus|evaluation.year_awarded": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "hiring.is_full_time|hiring.start_from": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "boutique.name|store.name": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "boutique.location|store.location": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "boutique.district|store.district": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "boutique.number_products|store.number_products": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "boutique.manager_name|store.manager_name": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

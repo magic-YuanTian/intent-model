@@ -1,0 +1,275 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "examination.acl igg",
+   "examination.acl igm",
+   "examination.acl iga"
+  ],
+  "entity": "anti-cardiolipin antibody result",
+  "phrases": [
+   "anticardiolipin level",
+   "antibody level",
+   "immune test result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "examination.kct",
+   "examination.rvvt",
+   "examination.lac"
+  ],
+  "entity": "lupus anticoagulant test",
+  "phrases": [
+   "coagulation test",
+   "clotting test result",
+   "anticoagulant test"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "examination.diagnosis",
+   "examination.symptoms",
+   "examination.thrombosis"
+  ],
+  "entity": "examination clinical findings",
+  "phrases": [
+   "condition",
+   "medical problem",
+   "clinical finding",
+   "health issue"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.got",
+   "laboratory.gpt",
+   "laboratory.ldh",
+   "laboratory.alp",
+   "laboratory.t-bil"
+  ],
+  "entity": "liver function",
+  "phrases": [
+   "liver test",
+   "liver enzymes",
+   "liver function"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.un",
+   "laboratory.cre",
+   "laboratory.ua"
+  ],
+  "entity": "kidney function",
+  "phrases": [
+   "kidney test",
+   "renal function",
+   "kidney values"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.wbc",
+   "laboratory.rbc",
+   "laboratory.hgb",
+   "laboratory.hct",
+   "laboratory.plt"
+  ],
+  "entity": "blood count",
+  "phrases": [
+   "blood count",
+   "blood cell values",
+   "blood test"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.t-cho",
+   "laboratory.tg"
+  ],
+  "entity": "blood lipids",
+  "phrases": [
+   "cholesterol",
+   "lipid level",
+   "fat in blood"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.pt",
+   "laboratory.aptt",
+   "laboratory.fg",
+   "laboratory.pic",
+   "laboratory.tat",
+   "laboratory.tat2"
+  ],
+  "entity": "coagulation",
+  "phrases": [
+   "clotting measure",
+   "coagulation test",
+   "clotting time"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.igg",
+   "laboratory.iga",
+   "laboratory.igm"
+  ],
+  "entity": "immunoglobulin level",
+  "phrases": [
+   "immunoglobulin",
+   "antibody level",
+   "immune globulin"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.c3",
+   "laboratory.c4",
+   "laboratory.crp"
+  ],
+  "entity": "inflammation markers",
+  "phrases": [
+   "inflammation level",
+   "complement level",
+   "inflammation test"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.rnp",
+   "laboratory.sm",
+   "laboratory.sc170",
+   "laboratory.ssa",
+   "laboratory.ssb",
+   "laboratory.centromea",
+   "laboratory.dna",
+   "laboratory.dna-ii"
+  ],
+  "entity": "autoantibody test",
+  "phrases": [
+   "autoantibody",
+   "antibody test",
+   "autoimmune marker"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "patient.birthday",
+   "patient.description",
+   "patient.first date"
+  ],
+  "entity": "patient dates",
+  "phrases": [
+   "date",
+   "when",
+   "patient timeline"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "examination.examination date",
+   "laboratory.date"
+  ],
+  "entity": "test date",
+  "phrases": [
+   "test date",
+   "when tested",
+   "visit date"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "patient.diagnosis",
+   "examination.diagnosis"
+  ],
+  "entity": "diagnosis",
+  "phrases": [
+   "disease",
+   "condition",
+   "what the patient has"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "examination",
+   "laboratory"
+  ],
+  "entity": "patient test results",
+  "phrases": [
+   "tests",
+   "medical results",
+   "checkup",
+   "test results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "examination.ana",
+   "examination.ana pattern"
+  ],
+  "entity": "examination",
+  "phrases": [
+   "antinuclear antibody test",
+   "ANA result",
+   "antinuclear antibodies"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.ra",
+   "laboratory.rf"
+  ],
+  "entity": "laboratory",
+  "phrases": [
+   "rheumatoid arthritis test",
+   "rheumatoid markers",
+   "rheumatoid factor"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "laboratory.tp",
+   "laboratory.alb",
+   "laboratory.u-pro"
+  ],
+  "entity": "laboratory",
+  "phrases": [
+   "protein level",
+   "protein in blood or urine",
+   "albumin and protein"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "patient.sex",
+   "patient.birthday"
+  ],
+  "entity": "patient",
+  "phrases": [
+   "patient demographics",
+   "gender and age",
+   "personal details"
+  ]
+ }
+]

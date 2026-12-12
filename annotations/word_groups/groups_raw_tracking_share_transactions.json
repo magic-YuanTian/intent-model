@@ -1,0 +1,176 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "transactions.amount_of_transaction",
+    "transactions.share_count"
+   ],
+   "entity": "a transaction",
+   "phrases": [
+    "size",
+    "quantity",
+    "how much",
+    "transaction volume"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "purchases",
+    "sales"
+   ],
+   "entity": "share transaction subtype",
+   "phrases": [
+    "transaction type",
+    "trade",
+    "share movement",
+    "deal"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "transactions.date_of_transaction",
+    "transactions.other_details"
+   ],
+   "entity": "transactions",
+   "phrases": [
+    "transaction details",
+    "transaction info",
+    "transaction record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "lots.investor_id",
+    "lots.lot_details"
+   ],
+   "entity": "lots",
+   "phrases": [
+    "lot information",
+    "lot details",
+    "lot record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "investors.investor_details"
+   ],
+   "entity": "investors",
+   "phrases": [
+    "investor information",
+    "investor details",
+    "investor profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "purchases.purchase_details"
+   ],
+   "entity": "purchases",
+   "phrases": [
+    "purchase information",
+    "purchase details",
+    "purchase record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "sales.sales_details"
+   ],
+   "entity": "sales",
+   "phrases": [
+    "sale information",
+    "sale details",
+    "sale record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_transaction_types.transaction_type_code",
+    "ref_transaction_types.transaction_type_description"
+   ],
+   "entity": "ref_transaction_types",
+   "phrases": [
+    "transaction type",
+    "type of transaction",
+    "trade type"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "transactions.amount_of_transaction",
+    "transactions.share_count"
+   ],
+   "entity": "a transaction",
+   "phrases": [
+    "size",
+    "quantity",
+    "how much",
+    "transaction volume"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "purchases",
+    "sales"
+   ],
+   "entity": "share transaction subtype",
+   "phrases": [
+    "transaction type",
+    "trade",
+    "share movement",
+    "deal"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "transactions.date_of_transaction",
+    "transactions.other_details"
+   ],
+   "entity": "transactions",
+   "phrases": [
+    "transaction details",
+    "transaction info",
+    "transaction record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "lots.investor_id",
+    "lots.lot_details"
+   ],
+   "entity": "lots",
+   "phrases": [
+    "lot information",
+    "lot details",
+    "lot record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_transaction_types.transaction_type_code",
+    "ref_transaction_types.transaction_type_description"
+   ],
+   "entity": "ref_transaction_types",
+   "phrases": [
+    "transaction type",
+    "type of transaction",
+    "trade type"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "properties.vendor_requested_price",
+   "properties.buyer_offered_price",
+   "properties.agreed_selling_price"
+  ],
+  "entity": "property",
+  "phrases": [
+   "price",
+   "cost",
+   "how much",
+   "asking amount",
+   "value"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "properties.date_on_market",
+   "properties.date_sold"
+  ],
+  "entity": "property",
+  "phrases": [
+   "date",
+   "when",
+   "timing",
+   "listing time"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "properties.property_name",
+   "properties.property_address"
+  ],
+  "entity": "property",
+  "phrases": [
+   "where it is",
+   "location",
+   "place",
+   "how to identify it"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "properties.apt_feature_1",
+   "properties.apt_feature_2",
+   "properties.apt_feature_3",
+   "properties.fld_feature_1",
+   "properties.hse_feature_1",
+   "properties.oth_feature_1",
+   "properties.shp_feature_1"
+  ],
+  "entity": "property",
+  "phrases": [
+   "amenities",
+   "features",
+   "characteristics",
+   "highlights"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "other_available_features.feature_name",
+   "other_available_features.feature_description"
+  ],
+  "entity": "available feature",
+  "phrases": [
+   "amenity",
+   "what it offers",
+   "perk",
+   "facility"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "other_available_features",
+   "other_property_features"
+  ],
+  "entity": "property features",
+  "phrases": [
+   "amenities",
+   "extras",
+   "facilities",
+   "what the property has"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "properties.property_type_code",
+   "properties.room_count"
+  ],
+  "entity": "property",
+  "phrases": [
+   "kind and size",
+   "type of home",
+   "layout"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "other_available_features.feature_type_code",
+   "other_available_features.feature_name"
+  ],
+  "entity": "feature",
+  "phrases": [
+   "feature category",
+   "amenity type",
+   "kind of feature"
+  ]
+ }
+]

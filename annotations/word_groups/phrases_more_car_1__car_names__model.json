@@ -1,0 +1,170 @@
+{
+ "car_makers.fullname|car_makers.maker": [
+  "marque",
+  "called",
+  "title",
+  "label",
+  "identity"
+ ],
+ "car_names.designation|car_names.vehicle_model": [
+  "marque",
+  "badge",
+  "label",
+  "type",
+  "called"
+ ],
+ "car_names.designation|car_names.make": [
+  "title",
+  "label",
+  "badge",
+  "called",
+  "identity"
+ ],
+ "car_names.designation|car_names.make|car_names.vehicle_model": [
+  "title",
+  "label",
+  "badge",
+  "called",
+  "identity"
+ ],
+ "cars_data.horsepower|cars_data.mpg": [
+  "economy",
+  "efficiency",
+  "power",
+  "stats",
+  "how it runs"
+ ],
+ "cars_data.edispl|cars_data.horsepower": [
+  "output",
+  "size",
+  "motor",
+  "power plant",
+  "under the hood"
+ ],
+ "cars_data.accelerate|cars_data.weight": [
+  "pickup",
+  "handling",
+  "heaviness",
+  "speed",
+  "how it moves"
+ ],
+ "car_makers|countries": [
+  "nationality",
+  "homeland",
+  "native",
+  "made in",
+  "territory"
+ ],
+ "car_makers|continents": [
+  "area",
+  "homeland",
+  "native",
+  "made in",
+  "territory"
+ ],
+ "continents|countries": [
+  "area",
+  "territory",
+  "geography",
+  "where",
+  "zone"
+ ],
+ "car_names|model_list": [
+  "type",
+  "line",
+  "version",
+  "kind",
+  "car type"
+ ],
+ "car_makers.country|car_makers.maker": [
+  "made in",
+  "nationality",
+  "homeland",
+  "native",
+  "who builds it"
+ ],
+ "car_makers.country|car_makers.fullname": [
+  "made in",
+  "nationality",
+  "company",
+  "homeland",
+  "who builds it"
+ ],
+ "car_makers.country|car_makers.fullname|car_makers.maker": [
+  "make-up",
+  "company",
+  "made in",
+  "who builds it",
+  "profile"
+ ],
+ "cars_data.accelerate|cars_data.mpg": [
+  "economy",
+  "speed",
+  "pickup",
+  "how it runs",
+  "stats"
+ ],
+ "cars_data.edispl|cars_data.weight": [
+  "bulk",
+  "heft",
+  "size",
+  "build",
+  "big or small"
+ ],
+ "cars_data.accelerate|cars_data.edispl": [
+  "pickup",
+  "speed",
+  "power",
+  "size",
+  "responsiveness"
+ ],
+ "cars_data.horsepower|cars_data.weight": [
+  "strength",
+  "heft",
+  "build",
+  "power-to-weight",
+  "muscle"
+ ],
+ "cars_data.cylinders|cars_data.edispl": [
+  "engine size",
+  "layout",
+  "motor",
+  "build",
+  "configuration"
+ ],
+ "cars_data.cylinders|cars_data.horsepower": [
+  "output",
+  "strength",
+  "motor",
+  "muscle",
+  "engine"
+ ],
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": [
+  "engine",
+  "motor",
+  "build",
+  "output",
+  "layout"
+ ],
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": [
+  "stats",
+  "economy",
+  "performance",
+  "how it runs",
+  "figures"
+ ],
+ "countries.continent|countries.countryname": [
+  "place",
+  "nation",
+  "where",
+  "area",
+  "territory"
+ ],
+ "car_makers|model_list": [
+  "lineup",
+  "brands",
+  "catalog",
+  "range",
+  "directory"
+ ]
+}

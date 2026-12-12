@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "appellations.county",
+   "appellations.state",
+   "appellations.area"
+  ],
+  "entity": "an appellation",
+  "phrases": [
+   "location",
+   "region",
+   "where it is",
+   "place"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wine.winery",
+   "wine.name"
+  ],
+  "entity": "a wine",
+  "phrases": [
+   "label",
+   "what it's called",
+   "title",
+   "designation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wine.appelation",
+   "wine.state"
+  ],
+  "entity": "a wine",
+  "phrases": [
+   "origin",
+   "where it's from",
+   "region",
+   "location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wine.price",
+   "wine.score"
+  ],
+  "entity": "a wine",
+  "phrases": [
+   "rating",
+   "value",
+   "how good it is",
+   "quality measure"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wine.year",
+   "wine.drink"
+  ],
+  "entity": "a wine",
+  "phrases": [
+   "timing",
+   "when",
+   "age information",
+   "drinking window"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "appellations",
+   "wine"
+  ],
+  "entity": "wine-related records tied to the same grape-linked entries",
+  "phrases": [
+   "wine region info",
+   "wine details",
+   "wine record",
+   "wine information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "appellations.appelation",
+   "appellations.isava"
+  ],
+  "entity": "appellation status",
+  "phrases": [
+   "appellation classification",
+   "ava status",
+   "type of appellation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wine.grape",
+   "wine.year"
+  ],
+  "entity": "wine varietal/vintage",
+  "phrases": [
+   "vintage",
+   "what kind of wine",
+   "wine type and year"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wine.score",
+   "wine.drink"
+  ],
+  "entity": "readiness",
+  "phrases": [
+   "drinkability",
+   "when it's best",
+   "how ready it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wine.price",
+   "wine.cases"
+  ],
+  "entity": "market profile",
+  "phrases": [
+   "availability and price",
+   "production and price",
+   "how much and how many"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "appellations",
+   "grapes"
+  ],
+  "entity": "wine classification reference",
+  "phrases": [
+   "wine characteristics",
+   "wine categories",
+   "reference information"
+  ]
+ }
+]

@@ -1,0 +1,15 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "examination",
+   "laboratory"
+  ],
+  "entity": "patient",
+  "phrases": [
+   "test results",
+   "tests"
+  ],
+  "source": "siblings"
+ }
+]

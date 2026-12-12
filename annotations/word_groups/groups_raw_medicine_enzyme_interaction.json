@@ -1,0 +1,120 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "medicine.name",
+    "medicine.trade_name"
+   ],
+   "entity": "medicine",
+   "phrases": [
+    "medicine name",
+    "drug name",
+    "what it's called",
+    "title",
+    "label"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "enzyme",
+    "medicine"
+   ],
+   "entity": "biomedical entities involved in an interaction",
+   "phrases": [
+    "thing involved",
+    "participant",
+    "agent",
+    "item",
+    "component"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "enzyme.location",
+    "enzyme.chromosome"
+   ],
+   "entity": "enzyme",
+   "phrases": [
+    "where it is",
+    "where it's found",
+    "location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "enzyme.product",
+    "enzyme.porphyria"
+   ],
+   "entity": "enzyme",
+   "phrases": [
+    "what it leads to",
+    "result",
+    "outcome",
+    "effect"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "medicine.name",
+    "medicine.trade_name"
+   ],
+   "entity": "medicine",
+   "phrases": [
+    "medicine name",
+    "drug name",
+    "what it's called",
+    "title",
+    "label"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "enzyme",
+    "medicine"
+   ],
+   "entity": "biomedical entities involved in an interaction",
+   "phrases": [
+    "thing involved",
+    "participant",
+    "agent",
+    "item",
+    "component"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "enzyme.location",
+    "enzyme.chromosome"
+   ],
+   "entity": "enzyme",
+   "phrases": [
+    "where it is",
+    "where it's found",
+    "location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "enzyme.product",
+    "enzyme.porphyria"
+   ],
+   "entity": "enzyme",
+   "phrases": [
+    "what it leads to",
+    "result",
+    "outcome",
+    "effect"
+   ]
+  }
+ ]
+}

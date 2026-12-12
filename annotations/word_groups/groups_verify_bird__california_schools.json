@@ -1,0 +1,98 @@
+{
+ "frpm|satscores": {
+  "strength": 0.1,
+  "word": "enrollment"
+ },
+ "schools.city|schools.county|schools.latitude|schools.longitude|schools.street|schools.zip": {
+  "strength": 0.3,
+  "word": "location"
+ },
+ "schools.city|schools.mailcity|schools.mailstreet|schools.mailzip|schools.street|schools.zip": {
+  "strength": 0.6,
+  "word": "address"
+ },
+ "schools.admemail1|schools.admemail2|schools.admemail3|schools.admfname1|schools.admfname2|schools.admfname3|schools.admlname1|schools.admlname2|schools.admlname3": {
+  "strength": 0.6,
+  "word": "administrator"
+ },
+ "schools.admemail1|schools.ext|schools.phone|schools.website": {
+  "strength": 0.55,
+  "word": "contact details"
+ },
+ "schools.closeddate|schools.lastupdate|schools.opendate": {
+  "strength": 0.15,
+  "word": "date"
+ },
+ "schools.doctype|schools.edopsname|schools.eilname|schools.soctype": {
+  "strength": 0.45,
+  "word": "type of school"
+ },
+ "frpm.high grade|frpm.low grade|schools.gsoffered|schools.gsserved": {
+  "strength": 0.6,
+  "word": "grade levels"
+ },
+ "satscores.avgscrmath|satscores.avgscrread|satscores.avgscrwrite": {
+  "strength": 0.8,
+  "word": "average SAT score"
+ },
+ "frpm.enrollment (ages 5-17)|frpm.enrollment (k-12)|satscores.enroll12": {
+  "strength": 0.8,
+  "word": "enrollment"
+ },
+ "frpm.free meal count (ages 5-17)|frpm.free meal count (k-12)|frpm.frpm count (ages 5-17)|frpm.frpm count (k-12)": {
+  "strength": 0.5,
+  "word": "students getting free meals"
+ },
+ "frpm.percent (%) eligible free (ages 5-17)|frpm.percent (%) eligible free (k-12)|frpm.percent (%) eligible frpm (ages 5-17)|frpm.percent (%) eligible frpm (k-12)": {
+  "strength": 0.6,
+  "word": "eligibility rate"
+ },
+ "satscores.numge1500|satscores.numtsttakr": {
+  "strength": 0.2,
+  "word": "number of students"
+ },
+ "frpm.charter funding type|frpm.charter school number|schools.charternum|schools.fundingtype": {
+  "strength": 0.2,
+  "word": "charter status"
+ },
+ "satscores.cname|satscores.dname|satscores.sname": {
+  "strength": 0.1,
+  "word": "name"
+ },
+ "schools.county|schools.district|schools.school": {
+  "strength": 0.1,
+  "word": "name"
+ },
+ "frpm.school name|satscores.sname|schools.school": {
+  "strength": 0.9,
+  "word": "school name"
+ },
+ "frpm.district name|satscores.dname|schools.district": {
+  "strength": 0.85,
+  "word": "district name"
+ },
+ "frpm.county code|frpm.county name|satscores.cname|schools.county": {
+  "strength": 0.8,
+  "word": "county"
+ },
+ "frpm.charter school (y/n)|schools.charter": {
+  "strength": 0.9,
+  "word": "charter school"
+ },
+ "frpm.educational option type|schools.edopscode|schools.edopsname": {
+  "strength": 0.5,
+  "word": "educational option"
+ },
+ "frpm.district type|frpm.school type|schools.doctype|schools.soctype": {
+  "strength": 0.4,
+  "word": "school type"
+ },
+ "schools.eilcode|schools.eilname|schools.gsoffered|schools.gsserved": {
+  "strength": 0.4,
+  "word": "school level"
+ },
+ "schools.magnet|schools.virtual": {
+  "strength": 0.1,
+  "word": "school format"
+ }
+}

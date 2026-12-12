@@ -1,0 +1,696 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "company.headquarters",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "background",
+    "basic details",
+    "what kind of company it is",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.profits_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financial performance",
+    "earnings",
+    "money made",
+    "business results",
+    "financial results"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.assets_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financial size",
+    "financials",
+    "company finances",
+    "business scale",
+    "financial standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.market_value_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company worth",
+    "value",
+    "size",
+    "financial stature",
+    "market standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.assets_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financial strength",
+    "financials",
+    "company finances",
+    "business health",
+    "financial position"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.market_value_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company worth",
+    "financial success",
+    "value",
+    "business performance",
+    "financial standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.assets_in_billion",
+    "company.market_value_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company worth",
+    "valuation",
+    "size",
+    "financial value",
+    "overall value"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.age",
+    "people.nationality"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal background",
+    "bio",
+    "personal details",
+    "about the person",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.age",
+    "people.graduation_college"
+   ],
+   "entity": "person",
+   "phrases": [
+    "background",
+    "bio",
+    "personal history",
+    "profile",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.nationality",
+    "people.graduation_college"
+   ],
+   "entity": "person",
+   "phrases": [
+    "background",
+    "bio",
+    "personal history",
+    "profile",
+    "education and origin"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.headquarters",
+    "company.name"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company identity",
+    "company details",
+    "basic company information",
+    "company profile",
+    "who the company is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.industry",
+    "company.name"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company identity",
+    "company description",
+    "company profile",
+    "what the company is",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.assets_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "business overview",
+    "company standing",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.assets_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "company overview",
+    "business background",
+    "company details",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.market_value_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "business overview",
+    "market standing",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.market_value_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "company overview",
+    "market profile",
+    "company details",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "business performance",
+    "company profile",
+    "financial profile",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "financial profile",
+    "business overview",
+    "company details",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "business profile",
+    "company performance",
+    "company overview",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "business overview",
+    "company details",
+    "basic company information",
+    "company snapshot"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.age",
+    "people.name"
+   ],
+   "entity": "people",
+   "phrases": [
+    "personal profile",
+    "basic personal information",
+    "who the person is",
+    "person details",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.nationality"
+   ],
+   "entity": "people",
+   "phrases": [
+    "personal profile",
+    "identity",
+    "basic personal information",
+    "who the person is",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.graduation_college",
+    "people.name"
+   ],
+   "entity": "people",
+   "phrases": [
+    "personal profile",
+    "bio",
+    "basic personal information",
+    "person details",
+    "educational background"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "company.headquarters",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "background",
+    "basic details",
+    "what kind of company it is",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.profits_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financial performance",
+    "earnings",
+    "money made",
+    "business results",
+    "financial results"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.assets_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financial size",
+    "financials",
+    "company finances",
+    "business scale",
+    "financial standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.market_value_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company worth",
+    "value",
+    "size",
+    "financial stature",
+    "market standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.assets_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "financial strength",
+    "financials",
+    "company finances",
+    "business health",
+    "financial position"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.market_value_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company worth",
+    "financial success",
+    "value",
+    "business performance",
+    "financial standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.assets_in_billion",
+    "company.market_value_in_billion"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company worth",
+    "valuation",
+    "size",
+    "financial value",
+    "overall value"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.age",
+    "people.nationality"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal background",
+    "bio",
+    "personal details",
+    "about the person",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.age",
+    "people.graduation_college"
+   ],
+   "entity": "person",
+   "phrases": [
+    "background",
+    "bio",
+    "personal history",
+    "profile",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.nationality",
+    "people.graduation_college"
+   ],
+   "entity": "person",
+   "phrases": [
+    "background",
+    "bio",
+    "personal history",
+    "profile",
+    "education and origin"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.headquarters",
+    "company.name"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company identity",
+    "company details",
+    "basic company information",
+    "company profile",
+    "who the company is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.industry",
+    "company.name"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company identity",
+    "company description",
+    "company profile",
+    "what the company is",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.assets_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "business overview",
+    "company standing",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.assets_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "company overview",
+    "business background",
+    "company details",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.market_value_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "business overview",
+    "market standing",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.market_value_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "company overview",
+    "market profile",
+    "company details",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "business performance",
+    "company profile",
+    "financial profile",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.profits_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "financial profile",
+    "business overview",
+    "company details",
+    "basic company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.industry"
+   ],
+   "entity": "company",
+   "phrases": [
+    "business profile",
+    "company performance",
+    "company overview",
+    "company background",
+    "what kind of company it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "company.sales_in_billion",
+    "company.headquarters"
+   ],
+   "entity": "company",
+   "phrases": [
+    "company profile",
+    "business overview",
+    "company details",
+    "basic company information",
+    "company snapshot"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.age",
+    "people.name"
+   ],
+   "entity": "people",
+   "phrases": [
+    "personal profile",
+    "basic personal information",
+    "who the person is",
+    "person details",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.nationality"
+   ],
+   "entity": "people",
+   "phrases": [
+    "personal profile",
+    "identity",
+    "basic personal information",
+    "who the person is",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.graduation_college",
+    "people.name"
+   ],
+   "entity": "people",
+   "phrases": [
+    "personal profile",
+    "bio",
+    "basic personal information",
+    "person details",
+    "educational background"
+   ]
+  }
+ ]
+}

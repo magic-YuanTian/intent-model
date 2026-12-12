@@ -1,0 +1,454 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.year_join"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "background",
+    "profile",
+    "history",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.age"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "personal details",
+    "background",
+    "profile",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.year_join",
+    "artist.age"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "career timeline",
+    "history",
+    "profile",
+    "artist details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.year",
+    "exhibition.theme"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "details",
+    "about the exhibition",
+    "event information",
+    "show description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.year",
+    "exhibition.ticket_price"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event details",
+    "show information",
+    "exhibition info",
+    "listing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.theme",
+    "exhibition.ticket_price"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event details",
+    "show information",
+    "exhibition info",
+    "listing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition_record.date",
+    "exhibition_record.attendance"
+   ],
+   "entity": "exhibition record",
+   "phrases": [
+    "event record",
+    "show stats",
+    "occurrence details",
+    "performance details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "exhibition",
+    "exhibition_record"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event information",
+    "show details",
+    "exhibition data",
+    "event record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.name",
+    "artist.country"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist identity",
+    "artist overview",
+    "about the artist",
+    "artist profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.name",
+    "artist.year_join"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist profile",
+    "artist history",
+    "career overview",
+    "artist details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.name",
+    "artist.age"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist profile",
+    "about the artist",
+    "artist details",
+    "personal information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.year",
+    "exhibition.artist_id"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "exhibition details",
+    "show information",
+    "event listing",
+    "exhibition info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.theme",
+    "exhibition.artist_id"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "show details",
+    "exhibition information",
+    "event description",
+    "exhibit listing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.ticket_price",
+    "exhibition.artist_id"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event details",
+    "show information",
+    "booking information",
+    "exhibition listing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition_record.date",
+    "exhibition_record.exhibition_id"
+   ],
+   "entity": "exhibition record",
+   "phrases": [
+    "event occurrence",
+    "show instance",
+    "record details",
+    "schedule entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition_record.attendance",
+    "exhibition_record.exhibition_id"
+   ],
+   "entity": "exhibition record",
+   "phrases": [
+    "event record",
+    "show stats",
+    "performance record",
+    "attendance entry"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.year_join"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "background",
+    "profile",
+    "history",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.age"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "personal details",
+    "background",
+    "profile",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.year_join",
+    "artist.age"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "career timeline",
+    "history",
+    "profile",
+    "artist details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.year",
+    "exhibition.theme"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "details",
+    "about the exhibition",
+    "event information",
+    "show description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.year",
+    "exhibition.ticket_price"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event details",
+    "show information",
+    "exhibition info",
+    "listing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.theme",
+    "exhibition.ticket_price"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event details",
+    "show information",
+    "exhibition info",
+    "listing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition_record.date",
+    "exhibition_record.attendance"
+   ],
+   "entity": "exhibition record",
+   "phrases": [
+    "event record",
+    "show stats",
+    "occurrence details",
+    "performance details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "exhibition",
+    "exhibition_record"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event information",
+    "show details",
+    "exhibition data",
+    "event record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.name",
+    "artist.country"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist identity",
+    "artist overview",
+    "about the artist",
+    "artist profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.name",
+    "artist.year_join"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist profile",
+    "artist history",
+    "career overview",
+    "artist details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.name",
+    "artist.age"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist profile",
+    "about the artist",
+    "artist details",
+    "personal information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.year",
+    "exhibition.artist_id"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "exhibition details",
+    "show information",
+    "event listing",
+    "exhibition info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.theme",
+    "exhibition.artist_id"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "show details",
+    "exhibition information",
+    "event description",
+    "exhibit listing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition.ticket_price",
+    "exhibition.artist_id"
+   ],
+   "entity": "exhibition",
+   "phrases": [
+    "event details",
+    "show information",
+    "booking information",
+    "exhibition listing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition_record.date",
+    "exhibition_record.exhibition_id"
+   ],
+   "entity": "exhibition record",
+   "phrases": [
+    "event occurrence",
+    "show instance",
+    "record details",
+    "schedule entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "exhibition_record.attendance",
+    "exhibition_record.exhibition_id"
+   ],
+   "entity": "exhibition record",
+   "phrases": [
+    "event record",
+    "show stats",
+    "performance record",
+    "attendance entry"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "city.district|city.name": {
+  "alone": [
+   2.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "nation.localname|nation.name": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "nation.population|nation.surfacearea": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.lifeexpectancy|nation.population": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "nation.gnp|nation.gnpold": {
+  "alone": [
+   4.0,
+   1.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.governmentform|nation.headofstate": {
+  "alone": [
+   3.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "state.localname|state.name": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "state.population|state.surfacearea": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "state.lifeexpectancy|state.population": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "state.gnp|state.gnpold": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "state.governmentform|state.headofstate": {
+  "alone": [
+   2.0,
+   3.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "nation|state": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "nation.continent|nation.region": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "state.continent|state.region": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "countrylanguage.isofficial|countrylanguage.language|countrylanguage.percentage": {
+  "alone": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "nation.code|nation.code2": {
+  "alone": [
+   5.0,
+   2.0
+  ],
+  "all": 2.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "state.code|state.code2": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "countrylanguage|nation": {
+  "alone": [
+   9.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.0
+ },
+ "countrylanguage|state": {
+  "alone": [
+   9.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.0
+ },
+ "city|countrylanguage": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 10.0,
+  "strength": 0.0
+ },
+ "nation.name|state.name": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.continent|state.continent": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.region|state.region": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.surfacearea|state.surfacearea": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.indepyear|state.indepyear": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.population|state.population": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.lifeexpectancy|state.lifeexpectancy": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.gnp|state.gnp": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.gnpold|state.gnpold": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.localname|state.localname": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.governmentform|state.governmentform": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.headofstate|state.headofstate": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "nation.code2|state.code2": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

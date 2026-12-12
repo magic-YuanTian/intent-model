@@ -1,0 +1,32 @@
+{
+ "club_rank.bronze|club_rank.gold|club_rank.silver|club_rank.total": [
+  "tally",
+  "podium finishes",
+  "trophies",
+  "haul",
+  "achievements",
+  "winnings",
+  "honours",
+  "scoreboard"
+ ],
+ "competition_result.club_id_1|competition_result.club_id_2": [
+  "opponents",
+  "contenders",
+  "competitors",
+  "matchup",
+  "rivals",
+  "who played",
+  "entrants",
+  "parties"
+ ],
+ "player.apps|player.goals|player.points|player.tries": [
+  "figures",
+  "numbers",
+  "tallies",
+  "form",
+  "output",
+  "contribution",
+  "track record",
+  "season numbers"
+ ]
+}

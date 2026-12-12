@@ -1,0 +1,30 @@
+{
+ "candidate.consider_rate|candidate.oppose_rate|candidate.support_rate|candidate.unsure_rate": {
+  "duplicates": 0.01,
+  "alternatives": 0.88,
+  "parts": 0.06,
+  "different": 0.05,
+  "word": "poll rating"
+ },
+ "people.height|people.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.7,
+  "word": "measurements"
+ },
+ "candidate.date|candidate.poll_source": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.12,
+  "different": 0.85,
+  "word": "poll details"
+ },
+ "people.date_of_birth|people.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.88,
+  "word": "demographics"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "airlines.abbreviation|airlines.airline": {
+  "votes": [
+   0.74,
+   0.92,
+   0.84
+  ],
+  "questions": [
+   "What is the airline name?",
+   "What is the airline's name?",
+   "What is the airline's name?"
+  ],
+  "strength": 0.8333333333333334
+ },
+ "airports.airportname|airports.city": {
+  "votes": [
+   0.58,
+   0.58,
+   0.21
+  ],
+  "questions": [
+   "What is the airport name?",
+   "What airport is it?",
+   "What airport is it?"
+  ],
+  "strength": 0.4566666666666666
+ },
+ "airports.country|airports.countryabbrev": {
+  "votes": [
+   0.84,
+   0.95,
+   0.54
+  ],
+  "questions": [
+   "What is the country code?",
+   "What country is the airport in?",
+   "What is the country code?"
+  ],
+  "strength": 0.7766666666666667
+ },
+ "flights.destairport|flights.sourceairport": {
+  "votes": [
+   0.9,
+   0.88,
+   0.89
+  ],
+  "questions": [
+   "What is the airport?",
+   "What airport is involved?",
+   "What airport is this flight's airport?"
+  ],
+  "strength": 0.89
+ },
+ "airlines|airlines_airline": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "airlines.airline|airlines_airline.airline": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the airline?",
+   "What is the airline?",
+   "What is the airline?"
+  ],
+  "strength": 0.98
+ }
+}

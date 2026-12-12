@@ -1,0 +1,144 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "branch.address_road",
+   "branch.city"
+  ],
+  "entity": "branch",
+  "phrases": [
+   "location",
+   "address",
+   "where it is",
+   "place"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "member.name",
+   "member.hometown"
+  ],
+  "entity": "member",
+  "phrases": [
+   "personal details",
+   "background",
+   "who they are",
+   "identity"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "membership_register_branch",
+   "purchase"
+  ],
+  "entity": "member-branch activity/relationship",
+  "phrases": [
+   "member records",
+   "branch interactions",
+   "member activity",
+   "history with a branch"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "branch.name",
+   "branch.open_year"
+  ],
+  "entity": "branch",
+  "phrases": [
+   "branch details",
+   "store profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "branch.name",
+   "branch.open_year",
+   "branch.membership_amount"
+  ],
+  "entity": "branch",
+  "phrases": [
+   "branch information",
+   "branch details",
+   "store profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "branch.open_year",
+   "branch.membership_amount"
+  ],
+  "entity": "branch",
+  "phrases": [
+   "branch stats",
+   "branch facts"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "member.card_number",
+   "member.level"
+  ],
+  "entity": "member",
+  "phrases": [
+   "membership details",
+   "member status"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "member.name",
+   "member.card_number",
+   "member.level"
+  ],
+  "entity": "member",
+  "phrases": [
+   "member details",
+   "membership profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "membership_register_branch.branch_id",
+   "membership_register_branch.register_year"
+  ],
+  "entity": "membership_register_branch",
+  "phrases": [
+   "registration details",
+   "branch registration"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "purchase.branch_id",
+   "purchase.year",
+   "purchase.total_pounds"
+  ],
+  "entity": "purchase",
+  "phrases": [
+   "purchase details",
+   "transaction record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "purchase.year",
+   "purchase.total_pounds"
+  ],
+  "entity": "purchase",
+  "phrases": [
+   "purchase summary",
+   "transaction details"
+  ]
+ }
+]

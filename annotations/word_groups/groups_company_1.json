@@ -1,0 +1,171 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "department.dname",
+   "department.dnumber"
+  ],
+  "entity": "department",
+  "phrases": [
+   "department",
+   "division",
+   "unit",
+   "branch"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.mgr_ssn",
+   "department.mgr_start_date"
+  ],
+  "entity": "department management",
+  "phrases": [
+   "manager details",
+   "management info",
+   "leadership information",
+   "boss information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dependent.sex",
+   "dependent.bdate"
+  ],
+  "entity": "dependent person",
+  "phrases": [
+   "personal details",
+   "basic information",
+   "demographics",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employee.fname",
+   "employee.minit",
+   "employee.lname"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "name",
+   "full name",
+   "employee name",
+   "person's name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employee.bdate",
+   "employee.sex"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "personal details",
+   "basic information",
+   "demographics",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "project.pname",
+   "project.plocation"
+  ],
+  "entity": "project",
+  "phrases": [
+   "project details",
+   "project information",
+   "about the project",
+   "project profile"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "dependent",
+   "employee"
+  ],
+  "entity": "person related to the company",
+  "phrases": [
+   "person",
+   "people",
+   "individual",
+   "human record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dependent.dependent_name",
+   "dependent.relationship"
+  ],
+  "entity": "dependent",
+  "phrases": [
+   "dependent details",
+   "family details",
+   "relationship information",
+   "dependent profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employee.address",
+   "employee.dno"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "work location",
+   "organizational placement",
+   "department and address",
+   "employee location details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "project.pnumber",
+   "project.plocation"
+  ],
+  "entity": "project",
+  "phrases": [
+   "project identification and location",
+   "project assignment details",
+   "project reference",
+   "project info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "works_on.pno",
+   "works_on.hours"
+  ],
+  "entity": "work assignment",
+  "phrases": [
+   "assignment details",
+   "work details",
+   "project work",
+   "allocation"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "department",
+   "project"
+  ],
+  "entity": "organizational unit",
+  "phrases": [
+   "business unit",
+   "organization component",
+   "company activity",
+   "work unit"
+  ]
+ }
+]

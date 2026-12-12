@@ -1,0 +1,10 @@
+{
+ "poker_player.cash_ranking|poker_player.financial_position": {
+  "strength": 0.98,
+  "word": "ranking"
+ },
+ "poker_player.best_finish|poker_player.final_table_made": {
+  "strength": 0.0,
+  "word": "results"
+ }
+}

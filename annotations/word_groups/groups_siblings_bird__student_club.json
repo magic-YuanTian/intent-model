@@ -1,0 +1,17 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "expense",
+   "income"
+  ],
+  "entity": "member",
+  "phrases": [
+   "money",
+   "transactions",
+   "payments",
+   "finances"
+  ],
+  "source": "siblings"
+ }
+]

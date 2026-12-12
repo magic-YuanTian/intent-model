@@ -1,0 +1,37 @@
+{
+ "highschooler|highschooler_grade": {
+  "duplicates": 0.96,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "students"
+ },
+ "friend.friend_id|friend.student_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.01,
+  "different": 0.08,
+  "word": "student"
+ },
+ "likes.liked_id|likes.student_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.91,
+  "parts": 0.01,
+  "different": 0.07,
+  "word": "student"
+ },
+ "highschooler.grade|highschooler_grade.grade": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "grade"
+ },
+ "friend|likes": {
+  "duplicates": 0.01,
+  "alternatives": 0.2,
+  "parts": 0.04,
+  "different": 0.75,
+  "word": "connections"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "city.city|city.hanyu_pinyin|city.hanzi": [
+  "called",
+  "named",
+  "title",
+  "spelling",
+  "how it's written",
+  "label",
+  "in Chinese",
+  "version"
+ ],
+ "match.result|match.score": [
+  "who won",
+  "final",
+  "scoreline",
+  "end result",
+  "finished",
+  "tally",
+  "ended up",
+  "win or lose"
+ ]
+}

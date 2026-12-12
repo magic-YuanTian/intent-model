@@ -1,0 +1,353 @@
+{
+ "addresses.line_1|addresses.line_2|addresses.line_3": {
+  "votes": [
+   0.96,
+   0.91,
+   0.96
+  ],
+  "questions": [
+   "What is the student's address?",
+   "What is the student's street address?",
+   "What is the student's address?"
+  ],
+  "strength": 0.9433333333333334
+ },
+ "addresses.city|addresses.country|addresses.state_province_county|addresses.zip_postcode": {
+  "votes": [
+   0.62,
+   0.88,
+   0.69
+  ],
+  "questions": [
+   "What is the student's location?",
+   "What is the student's address?",
+   "What is the student's location?"
+  ],
+  "strength": 0.73
+ },
+ "courses.course_description|courses.course_name|courses.other_details": {
+  "votes": [
+   0.0,
+   0.44,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the course description?",
+   ""
+  ],
+  "strength": 0.14666666666666667
+ },
+ "degree_programs.degree_summary_description|degree_programs.degree_summary_name|degree_programs.other_details": {
+  "votes": [
+   0.0,
+   0.46,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the degree program description?",
+   ""
+  ],
+  "strength": 0.15333333333333335
+ },
+ "departments.department_description|departments.department_name|departments.other_details": {
+  "votes": [
+   0.0,
+   0.46,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the department description?",
+   ""
+  ],
+  "strength": 0.15333333333333335
+ },
+ "sections.other_details|sections.section_description|sections.section_name": {
+  "votes": [
+   0.0,
+   0.46,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the section description?",
+   ""
+  ],
+  "strength": 0.15333333333333335
+ },
+ "semesters.other_details|semesters.semester_description|semesters.semester_name": {
+  "votes": [
+   0.0,
+   0.46,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the semester description?",
+   ""
+  ],
+  "strength": 0.15333333333333335
+ },
+ "students.first_name|students.last_name|students.middle_name": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the student's name?",
+   "What is the student's name?",
+   "What is the student's name?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "students.cell_mobile_number|students.email_address": {
+  "votes": [
+   0.72,
+   0.83,
+   0.72
+  ],
+  "questions": [
+   "What is the student's contact information?",
+   "What is the student's contact information?",
+   "What is the student's contact information?"
+  ],
+  "strength": 0.7566666666666665
+ },
+ "students.date_first_registered|students.date_left": {
+  "votes": [
+   0.56,
+   0.55,
+   0.52
+  ],
+  "questions": [
+   "When was the student enrolled?",
+   "What is the student's enrollment date?",
+   "What are the student's dates?"
+  ],
+  "strength": 0.5433333333333333
+ },
+ "transcripts.other_details|transcripts.transcript_date": {
+  "votes": [
+   0.0,
+   0.22,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the transcript information?",
+   ""
+  ],
+  "strength": 0.07333333333333333
+ },
+ "students|students_first_name": {
+  "votes": [
+   0.86,
+   0.08,
+   0.88
+  ],
+  "questions": [
+   "What are the students?",
+   "What are the students' first names?",
+   "Which students are in the database?"
+  ],
+  "strength": 0.6066666666666666
+ },
+ "addresses|students": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "courses|sections": {
+  "votes": [
+   0.58,
+   0.62,
+   0.58
+  ],
+  "questions": [
+   "What are the courses?",
+   "What courses are offered?",
+   "What classes are offered?"
+  ],
+  "strength": 0.5933333333333333
+ },
+ "degree_programs|departments": {
+  "votes": [
+   0.18,
+   0.28,
+   0.22
+  ],
+  "questions": [
+   "What are the departments?",
+   "What academic programs are there?",
+   "What departments are there?"
+  ],
+  "strength": 0.22666666666666668
+ },
+ "transcript_contents|transcripts": {
+  "votes": [
+   0.77,
+   0.58,
+   0.63
+  ],
+  "questions": [
+   "What is the transcript?",
+   "What is on the transcript?",
+   "What is on the transcript?"
+  ],
+  "strength": 0.66
+ },
+ "student_enrolment|student_enrolment_courses": {
+  "votes": [
+   0.74,
+   0.18,
+   0.55
+  ],
+  "questions": [
+   "What are the enrollments?",
+   "What courses is the student enrolled in?",
+   "What are the student's enrollments?"
+  ],
+  "strength": 0.49
+ },
+ "addresses.city|addresses.country|addresses.line_1|addresses.line_2|addresses.line_3|addresses.other_address_details|addresses.state_province_county|addresses.zip_postcode": {
+  "votes": [
+   0.93,
+   0.93,
+   0.9
+  ],
+  "questions": [
+   "What is the student's address?",
+   "What is the student's address?",
+   "What is the student's address?"
+  ],
+  "strength": 0.92
+ },
+ "student_enrolment.degree_program_id|student_enrolment.other_details|student_enrolment.semester_id|student_enrolment.student_id": {
+  "votes": [
+   0.0,
+   0.12,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What are the enrollment details?",
+   ""
+  ],
+  "strength": 0.04
+ },
+ "students.current_address_id|students.permanent_address_id": {
+  "votes": [
+   0.97,
+   0.94,
+   0.94
+  ],
+  "questions": [
+   "What is the student's address?",
+   "What is the student's address?",
+   "What is the student's address?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "addresses|students|students_first_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "courses|sections|student_enrolment_courses": {
+  "votes": [
+   0.42,
+   0.53,
+   0.67
+  ],
+  "questions": [
+   "What are the course records?",
+   "What courses is the student taking?",
+   "What courses is the student taking?"
+  ],
+  "strength": 0.54
+ },
+ "semesters|student_enrolment": {
+  "votes": [
+   0.22,
+   0.16,
+   0.2
+  ],
+  "questions": [
+   "What semester is the student enrolled in?",
+   "What semester is the student enrolled in?",
+   "What semester is the student enrolled in?"
+  ],
+  "strength": 0.19333333333333336
+ },
+ "degree_programs|student_enrolment": {
+  "votes": [
+   0.24,
+   0.17,
+   0.2
+  ],
+  "questions": [
+   "What program is the student enrolled in?",
+   "What program is the student enrolled in?",
+   "What program is the student enrolled in?"
+  ],
+  "strength": 0.20333333333333337
+ },
+ "student_enrolment|students": {
+  "votes": [
+   0.2,
+   0.16,
+   0.24
+  ],
+  "questions": [
+   "Which students are enrolled?",
+   "Which students are enrolled?",
+   "Which students are enrolled?"
+  ],
+  "strength": 0.19999999999999998
+ },
+ "student_enrolment_courses|transcript_contents|transcripts": {
+  "votes": [
+   0.55,
+   0.43,
+   0.71
+  ],
+  "questions": [
+   "What is on the transcript?",
+   "What courses appear on the transcript?",
+   "What is on the student's transcript?"
+  ],
+  "strength": 0.5633333333333334
+ },
+ "students.first_name|students_first_name.first_name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's first name?",
+   "What is the student's first name?",
+   "What is the student's first name?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

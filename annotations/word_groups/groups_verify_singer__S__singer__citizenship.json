@@ -1,0 +1,46 @@
+{
+ "singer.birth_year|singer.citizenship": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.birth_year|singer.net_worth_millions": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.citizenship|singer.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "song.highest_position|song.sales": {
+  "strength": 0.7,
+  "word": "performance"
+ },
+ "singer|singer_citizenship": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.birth_year|singer.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.name|singer.net_worth_millions": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "song.sales|song.title": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "song.highest_position|song.title": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer|song": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.citizenship|singer_citizenship.citizenship": {
+  "strength": 1.0,
+  "word": "citizenship"
+ }
+}

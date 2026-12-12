@@ -1,0 +1,11 @@
+{
+ "student.first_name|student.given_name": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

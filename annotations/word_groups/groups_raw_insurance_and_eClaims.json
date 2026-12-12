@@ -1,0 +1,328 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "claim_headers.claim_status_code",
+    "claim_headers.claim_type_code"
+   ],
+   "entity": "claim header / claim",
+   "phrases": [
+    "claim details",
+    "claim information",
+    "claim classification",
+    "claim description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claim_headers.date_of_claim",
+    "claim_headers.date_of_settlement"
+   ],
+   "entity": "claim header / claim",
+   "phrases": [
+    "claim dates",
+    "timeline",
+    "when it happened",
+    "important dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claim_headers.amount_claimed",
+    "claim_headers.amount_piad"
+   ],
+   "entity": "claim header / claim",
+   "phrases": [
+    "claim amount",
+    "money involved",
+    "payment amount",
+    "financial details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_processing.claim_outcome_code",
+    "claims_processing.claim_stage_id"
+   ],
+   "entity": "claim processing record",
+   "phrases": [
+    "processing status",
+    "progress",
+    "handling stage",
+    "review status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_processing_stages.claim_status_name",
+    "claims_processing_stages.claim_status_description"
+   ],
+   "entity": "claim processing stage",
+   "phrases": [
+    "stage details",
+    "status information",
+    "stage description",
+    "processing status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "policies.start_date",
+    "policies.end_date"
+   ],
+   "entity": "policy",
+   "phrases": [
+    "policy dates",
+    "coverage period",
+    "term",
+    "active period"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "claims_documents",
+    "claims_processing"
+   ],
+   "entity": "claim",
+   "phrases": [
+    "claim records",
+    "claim activity",
+    "claim information",
+    "claim details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_documents.document_type_code",
+    "claims_documents.created_date"
+   ],
+   "entity": "claims_documents",
+   "phrases": [
+    "document details",
+    "document information",
+    "attachment details",
+    "document metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_processing_stages.claim_stage_id",
+    "claims_processing_stages.next_claim_stage_id"
+   ],
+   "entity": "claims_processing_stages",
+   "phrases": [
+    "stage flow",
+    "workflow step",
+    "stage sequence",
+    "process flow"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_id",
+    "customers.customer_details"
+   ],
+   "entity": "customers",
+   "phrases": [
+    "customer",
+    "customer record",
+    "customer information",
+    "customer details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.staff_id",
+    "staff.staff_details"
+   ],
+   "entity": "staff",
+   "phrases": [
+    "staff",
+    "staff member",
+    "employee",
+    "staff information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "staff"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "persons",
+    "individuals",
+    "names"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "claim_headers.claim_status_code",
+    "claim_headers.claim_type_code"
+   ],
+   "entity": "claim header / claim",
+   "phrases": [
+    "claim details",
+    "claim information",
+    "claim classification",
+    "claim description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claim_headers.date_of_claim",
+    "claim_headers.date_of_settlement"
+   ],
+   "entity": "claim header / claim",
+   "phrases": [
+    "claim dates",
+    "timeline",
+    "when it happened",
+    "important dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claim_headers.amount_claimed",
+    "claim_headers.amount_piad"
+   ],
+   "entity": "claim header / claim",
+   "phrases": [
+    "claim amount",
+    "money involved",
+    "payment amount",
+    "financial details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_processing.claim_outcome_code",
+    "claims_processing.claim_stage_id"
+   ],
+   "entity": "claim processing record",
+   "phrases": [
+    "processing status",
+    "progress",
+    "handling stage",
+    "review status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_processing_stages.claim_status_name",
+    "claims_processing_stages.claim_status_description"
+   ],
+   "entity": "claim processing stage",
+   "phrases": [
+    "stage details",
+    "status information",
+    "stage description",
+    "processing status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "policies.start_date",
+    "policies.end_date"
+   ],
+   "entity": "policy",
+   "phrases": [
+    "policy dates",
+    "coverage period",
+    "term",
+    "active period"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "claims_documents",
+    "claims_processing"
+   ],
+   "entity": "claim",
+   "phrases": [
+    "claim records",
+    "claim activity",
+    "claim information",
+    "claim details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_documents.document_type_code",
+    "claims_documents.created_date"
+   ],
+   "entity": "claims_documents",
+   "phrases": [
+    "document details",
+    "document information",
+    "attachment details",
+    "document metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "claims_processing_stages.claim_stage_id",
+    "claims_processing_stages.next_claim_stage_id"
+   ],
+   "entity": "claims_processing_stages",
+   "phrases": [
+    "stage flow",
+    "workflow step",
+    "stage sequence",
+    "process flow"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_id",
+    "customers.customer_details"
+   ],
+   "entity": "customers",
+   "phrases": [
+    "customer",
+    "customer record",
+    "customer information",
+    "customer details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.staff_id",
+    "staff.staff_details"
+   ],
+   "entity": "staff",
+   "phrases": [
+    "staff",
+    "staff member",
+    "employee",
+    "staff information"
+   ]
+  }
+ ]
+}

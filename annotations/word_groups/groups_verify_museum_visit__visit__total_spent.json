@@ -1,0 +1,46 @@
+{
+ "museum.num_of_staff|museum.open_year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "visit.expenditure_total|visit.num_of_ticket": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "visit.num_of_ticket|visit.total_paid": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "visit.expenditure_total|visit.total_paid": {
+  "strength": 0.95,
+  "word": "amount spent"
+ },
+ "visitor.age|visitor.level_of_membership": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "museum.name|museum.open_year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "museum.name|museum.num_of_staff": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "visit.expenditure_total|visit.num_of_ticket|visit.total_paid": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "visitor.age|visitor.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "visitor.level_of_membership|visitor.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "visitor.age|visitor.level_of_membership|visitor.name": {
+  "strength": 0.0,
+  "word": ""
+ }
+}

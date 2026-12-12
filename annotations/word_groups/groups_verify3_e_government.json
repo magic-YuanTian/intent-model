@@ -1,0 +1,114 @@
+{
+ "addresses.country|addresses.line_1_number_building|addresses.state_province_county|addresses.town_city|addresses.zip_postcode": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.94,
+  "different": 0.02,
+  "word": "address"
+ },
+ "forms.form_description|forms.form_name|forms.form_number": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.62,
+  "word": "form details"
+ },
+ "individuals.individual_email|individuals.inidividual_phone": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "individuals.individual_first_name|individuals.individual_last_name|individuals.individual_middle_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "organization_contact_individuals.date_contact_from|organization_contact_individuals.date_contact_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.03,
+  "word": "contact period"
+ },
+ "organizations.date_formed|organizations.organization_name|organizations.uk_vat_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.06,
+  "different": 0.9,
+  "word": "organization details"
+ },
+ "parties.party_email|parties.party_phone": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "party_addresses.date_address_from|party_addresses.date_address_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.03,
+  "word": "address period"
+ },
+ "party_forms.date_completion_started|party_forms.date_fully_completed": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.86,
+  "different": 0.03,
+  "word": "completion period"
+ },
+ "party_services.booking_made_date|party_services.service_datetime": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.19,
+  "word": "date"
+ },
+ "services.service_descriptio|services.service_name|services.service_type_code": {
+  "duplicates": 0.18,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.52,
+  "word": "service"
+ },
+ "individuals|organizations": {
+  "duplicates": 0.02,
+  "alternatives": 0.68,
+  "parts": 0.02,
+  "different": 0.28,
+  "word": "party"
+ },
+ "addresses.country|addresses.line_1_number_building|addresses.state_province_county|addresses.town_city|addresses.zip_postcode|party_addresses.address_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.9,
+  "different": 0.03,
+  "word": "address"
+ },
+ "party_forms.date_completion_started|party_forms.date_fully_completed|party_forms.form_status_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.69,
+  "word": "form status"
+ },
+ "party_services.service_datetime|services.service_descriptio|services.service_name|services.service_type_code": {
+  "duplicates": 0.02,
+  "alternatives": 0.14,
+  "parts": 0.04,
+  "different": 0.8,
+  "word": "service"
+ },
+ "party_forms|party_services": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.75,
+  "word": "activity"
+ }
+}

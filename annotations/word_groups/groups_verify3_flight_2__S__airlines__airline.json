@@ -1,0 +1,58 @@
+{
+ "airlines.abbreviation|airlines.airline": {
+  "duplicates": 0.08,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "airline"
+ },
+ "airports.airportname|airports.city": {
+  "duplicates": 0.05,
+  "alternatives": 0.7,
+  "parts": 0.1,
+  "different": 0.15,
+  "word": "airport"
+ },
+ "airports.country|airports.countryabbrev": {
+  "duplicates": 0.82,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.04,
+  "word": "country"
+ },
+ "flights.destairport|flights.sourceairport": {
+  "duplicates": 0.01,
+  "alternatives": 0.84,
+  "parts": 0.03,
+  "different": 0.12,
+  "word": "airport"
+ },
+ "airlines|airlines_airline": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "airlines"
+ },
+ "airlines.airline|airlines_airline.airline": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "airline"
+ },
+ "airlines|airports": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "country"
+ },
+ "airlines_airline|airports": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.02,
+  "different": 0.88,
+  "word": "name"
+ }
+}

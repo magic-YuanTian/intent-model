@@ -1,0 +1,102 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "driver.home_city",
+   "driver.party"
+  ],
+  "entity": "driver",
+  "phrases": [
+   "background",
+   "profile",
+   "personal details",
+   "about the driver"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.grade",
+   "school.type"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school details",
+   "school information",
+   "school profile",
+   "about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.school",
+   "school.location"
+  ],
+  "entity": "school",
+  "phrases": [
+   "place",
+   "campus details",
+   "where it is",
+   "school identity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_bus.years_working",
+   "school_bus.if_full_time"
+  ],
+  "entity": "school bus assignment",
+  "phrases": [
+   "job details",
+   "work status",
+   "employment details",
+   "assignment information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "driver",
+   "school"
+  ],
+  "entity": "party connected by a school bus assignment",
+  "phrases": [
+   "side",
+   "party involved",
+   "participant",
+   "who is connected"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "driver.name",
+   "driver.age"
+  ],
+  "entity": "driver",
+  "phrases": [
+   "driver identity",
+   "basic info",
+   "personal information",
+   "who the driver is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.grade",
+   "school.type",
+   "school.school",
+   "school.location"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school profile",
+   "school information",
+   "school details",
+   "about the school"
+  ]
+ }
+]

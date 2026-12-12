@@ -1,0 +1,342 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_age",
+    "matches.loser_age"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "age",
+    "how old the players are",
+    "player age",
+    "ages in the match"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_entry",
+    "matches.loser_entry"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "entry status",
+    "how they got into the tournament",
+    "qualification status",
+    "draw entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_hand",
+    "matches.loser_hand"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "playing hand",
+    "dominant hand",
+    "left- or right-handed",
+    "handedness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ht",
+    "matches.loser_ht"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "height",
+    "how tall the players are",
+    "player height",
+    "physical stature"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ioc",
+    "matches.loser_ioc"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "country",
+    "nationality",
+    "home nation",
+    "country code"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_name",
+    "matches.loser_name"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "player",
+    "player name",
+    "who played",
+    "competitor"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank",
+    "matches.loser_rank"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "ranking",
+    "world ranking",
+    "player rank",
+    "standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank_points",
+    "matches.loser_rank_points"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "ranking points",
+    "points total",
+    "tour points",
+    "standing points"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_seed",
+    "matches.loser_seed"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "seed",
+    "seeding",
+    "tournament seed",
+    "draw position among seeded players"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.nationality_code",
+    "players.country_id"
+   ],
+   "entity": "a player",
+   "phrases": [
+    "country",
+    "nationality",
+    "home nation",
+    "country code"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "players",
+    "rankings"
+   ],
+   "entity": "tennis players",
+   "phrases": [
+    "player information",
+    "player details",
+    "player records",
+    "information about players"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.first_name",
+    "players.last_name"
+   ],
+   "entity": "player name",
+   "phrases": [
+    "name",
+    "full name",
+    "player name",
+    "person's name"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_age",
+    "matches.loser_age"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "age",
+    "how old the players are",
+    "player age",
+    "ages in the match"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_entry",
+    "matches.loser_entry"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "entry status",
+    "how they got into the tournament",
+    "qualification status",
+    "draw entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_hand",
+    "matches.loser_hand"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "playing hand",
+    "dominant hand",
+    "left- or right-handed",
+    "handedness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ht",
+    "matches.loser_ht"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "height",
+    "how tall the players are",
+    "player height",
+    "physical stature"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ioc",
+    "matches.loser_ioc"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "country",
+    "nationality",
+    "home nation",
+    "country code"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_name",
+    "matches.loser_name"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "player",
+    "player name",
+    "who played",
+    "competitor"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank",
+    "matches.loser_rank"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "ranking",
+    "world ranking",
+    "player rank",
+    "standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank_points",
+    "matches.loser_rank_points"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "ranking points",
+    "points total",
+    "tour points",
+    "standing points"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_seed",
+    "matches.loser_seed"
+   ],
+   "entity": "the players in a match",
+   "phrases": [
+    "seed",
+    "seeding",
+    "tournament seed",
+    "draw position among seeded players"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.nationality_code",
+    "players.country_id"
+   ],
+   "entity": "a player",
+   "phrases": [
+    "country",
+    "nationality",
+    "home nation",
+    "country code"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "players",
+    "rankings"
+   ],
+   "entity": "tennis players",
+   "phrases": [
+    "player information",
+    "player details",
+    "player records",
+    "information about players"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.first_name",
+    "players.last_name"
+   ],
+   "entity": "player name",
+   "phrases": [
+    "name",
+    "full name",
+    "player name",
+    "person's name"
+   ]
+  }
+ ]
+}

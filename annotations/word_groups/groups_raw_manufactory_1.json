@@ -1,0 +1,232 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.headquarter",
+    "manufacturers.founder"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "background",
+    "company details",
+    "about the company",
+    "company profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.headquarter",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company details",
+    "business profile",
+    "about the company",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.founder",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company details",
+    "business profile",
+    "about the company",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.name",
+    "manufacturers.headquarter"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company identity",
+    "company profile",
+    "company information",
+    "about the company"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.name",
+    "manufacturers.founder"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company identity",
+    "company profile",
+    "about the company",
+    "company details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.name",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company profile",
+    "business profile",
+    "company information",
+    "company details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.headquarter",
+    "manufacturers.founder",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company profile",
+    "company details",
+    "about the company",
+    "business profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.name",
+    "products.price"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product details",
+    "product information",
+    "item details",
+    "product profile"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.headquarter",
+    "manufacturers.founder"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "background",
+    "company details",
+    "about the company",
+    "company profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.headquarter",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company details",
+    "business profile",
+    "about the company",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.founder",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company details",
+    "business profile",
+    "about the company",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.name",
+    "manufacturers.headquarter"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company identity",
+    "company profile",
+    "company information",
+    "about the company"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.name",
+    "manufacturers.founder"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company identity",
+    "company profile",
+    "about the company",
+    "company details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.name",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company profile",
+    "business profile",
+    "company information",
+    "company details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturers.headquarter",
+    "manufacturers.founder",
+    "manufacturers.revenue"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company profile",
+    "company details",
+    "about the company",
+    "business profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.name",
+    "products.price"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product details",
+    "product information",
+    "item details",
+    "product profile"
+   ]
+  }
+ ]
+}

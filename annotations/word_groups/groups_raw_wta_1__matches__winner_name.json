@@ -1,0 +1,465 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_age",
+    "matches.loser_age"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "age",
+    "how old the players were",
+    "player age",
+    "competitor age"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_entry",
+    "matches.loser_entry"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "entry status",
+    "how they got into the tournament",
+    "qualification status",
+    "entry type"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_hand",
+    "matches.loser_hand"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "playing hand",
+    "dominant hand",
+    "left- or right-handedness",
+    "handedness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ht",
+    "matches.loser_ht"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "height",
+    "how tall the players were",
+    "player height",
+    "competitor height"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ioc",
+    "matches.loser_ioc"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "country",
+    "nationality",
+    "nation represented",
+    "home country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank",
+    "matches.loser_rank"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "ranking",
+    "world ranking",
+    "player rank",
+    "standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank_points",
+    "matches.loser_rank_points"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "ranking points",
+    "points total",
+    "ranking total",
+    "standings points"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_seed",
+    "matches.loser_seed"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "seed",
+    "seeding",
+    "tournament seed",
+    "seed number"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winning_player_name",
+    "matches.victorious_player_name"
+   ],
+   "entity": "the winner of a match",
+   "phrases": [
+    "winner",
+    "who won",
+    "victor",
+    "winning player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.first_name",
+    "players.last_name"
+   ],
+   "entity": "a player",
+   "phrases": [
+    "name",
+    "player name",
+    "full name",
+    "what the player is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rankings.ranking",
+    "rankings.ranking_points"
+   ],
+   "entity": "a player's ranking record on a date",
+   "phrases": [
+    "ranking",
+    "standing",
+    "rank information",
+    "position and points"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_id",
+    "matches.loser_id"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player",
+    "competitor",
+    "participant",
+    "which player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_name",
+    "matches.winning_player_name",
+    "matches.victorious_player_name"
+   ],
+   "entity": "winner",
+   "phrases": [
+    "winner name",
+    "name of the winner",
+    "who won",
+    "winning player's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.tourney_id",
+    "matches.tourney_name"
+   ],
+   "entity": "tournament",
+   "phrases": [
+    "tournament",
+    "event",
+    "which tournament",
+    "competition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.first_name",
+    "players.last_name",
+    "players.birth_date",
+    "players.country_code",
+    "players.hand"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player details",
+    "player profile",
+    "player information",
+    "about the player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rankings.ranking_date",
+    "rankings.ranking",
+    "rankings.ranking_points",
+    "rankings.tours"
+   ],
+   "entity": "ranking record",
+   "phrases": [
+    "ranking record",
+    "ranking details",
+    "ranking entry",
+    "ranking information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "matches.winner_id -> players",
+    "matches.loser_id -> players"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player",
+    "competitor",
+    "participant",
+    "person"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_age",
+    "matches.loser_age"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "age",
+    "how old the players were",
+    "player age",
+    "competitor age"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_entry",
+    "matches.loser_entry"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "entry status",
+    "how they got into the tournament",
+    "qualification status",
+    "entry type"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_hand",
+    "matches.loser_hand"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "playing hand",
+    "dominant hand",
+    "left- or right-handedness",
+    "handedness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ht",
+    "matches.loser_ht"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "height",
+    "how tall the players were",
+    "player height",
+    "competitor height"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_ioc",
+    "matches.loser_ioc"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "country",
+    "nationality",
+    "nation represented",
+    "home country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank",
+    "matches.loser_rank"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "ranking",
+    "world ranking",
+    "player rank",
+    "standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_rank_points",
+    "matches.loser_rank_points"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "ranking points",
+    "points total",
+    "ranking total",
+    "standings points"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_seed",
+    "matches.loser_seed"
+   ],
+   "entity": "match participants in a match",
+   "phrases": [
+    "seed",
+    "seeding",
+    "tournament seed",
+    "seed number"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winning_player_name",
+    "matches.victorious_player_name"
+   ],
+   "entity": "the winner of a match",
+   "phrases": [
+    "winner",
+    "who won",
+    "victor",
+    "winning player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.first_name",
+    "players.last_name"
+   ],
+   "entity": "a player",
+   "phrases": [
+    "name",
+    "player name",
+    "full name",
+    "what the player is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rankings.ranking",
+    "rankings.ranking_points"
+   ],
+   "entity": "a player's ranking record on a date",
+   "phrases": [
+    "ranking",
+    "standing",
+    "rank information",
+    "position and points"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.winner_id",
+    "matches.loser_id"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player",
+    "competitor",
+    "participant",
+    "which player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "matches.tourney_id",
+    "matches.tourney_name"
+   ],
+   "entity": "tournament",
+   "phrases": [
+    "tournament",
+    "event",
+    "which tournament",
+    "competition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "players.first_name",
+    "players.last_name",
+    "players.birth_date",
+    "players.country_code",
+    "players.hand"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player details",
+    "player profile",
+    "player information",
+    "about the player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rankings.ranking_date",
+    "rankings.ranking",
+    "rankings.ranking_points",
+    "rankings.tours"
+   ],
+   "entity": "ranking record",
+   "phrases": [
+    "ranking record",
+    "ranking details",
+    "ranking entry",
+    "ranking information"
+   ]
+  }
+ ]
+}

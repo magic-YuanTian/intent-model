@@ -1,0 +1,232 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "department.creation",
+   "department.ranking"
+  ],
+  "entity": "department",
+  "phrases": [
+   "status",
+   "standing",
+   "profile",
+   "background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.budget_in_billions",
+   "department.num_employees"
+  ],
+  "entity": "department",
+  "phrases": [
+   "size",
+   "scale",
+   "resources",
+   "capacity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "head.born_state",
+   "head.age"
+  ],
+  "entity": "head",
+  "phrases": [
+   "background",
+   "personal details",
+   "bio",
+   "about the person"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "department",
+   "head"
+  ],
+  "entity": "government administration participants",
+  "phrases": [
+   "office",
+   "leadership",
+   "administration",
+   "government side"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.name",
+   "department.creation"
+  ],
+  "entity": "department",
+  "phrases": [
+   "identity",
+   "overview",
+   "basic details",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.name",
+   "department.ranking"
+  ],
+  "entity": "department",
+  "phrases": [
+   "standing",
+   "position",
+   "profile",
+   "overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.name",
+   "department.budget_in_billions"
+  ],
+  "entity": "department",
+  "phrases": [
+   "profile",
+   "overview",
+   "department details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.name",
+   "department.num_employees"
+  ],
+  "entity": "department",
+  "phrases": [
+   "profile",
+   "overview",
+   "department details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.creation",
+   "department.budget_in_billions"
+  ],
+  "entity": "department",
+  "phrases": [
+   "profile",
+   "overview",
+   "department details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.creation",
+   "department.num_employees"
+  ],
+  "entity": "department",
+  "phrases": [
+   "profile",
+   "overview",
+   "department details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.ranking",
+   "department.budget_in_billions"
+  ],
+  "entity": "department",
+  "phrases": [
+   "standing and scale",
+   "department profile",
+   "overall status"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.ranking",
+   "department.num_employees"
+  ],
+  "entity": "department",
+  "phrases": [
+   "standing and scale",
+   "department profile",
+   "overall status"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "head.name",
+   "head.born_state"
+  ],
+  "entity": "head",
+  "phrases": [
+   "personal details",
+   "bio",
+   "about the person",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "head.name",
+   "head.age"
+  ],
+  "entity": "head",
+  "phrases": [
+   "personal details",
+   "bio",
+   "about the person",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "management.department_id",
+   "management.head_id"
+  ],
+  "entity": "management",
+  "phrases": [
+   "assignment",
+   "match",
+   "pairing",
+   "link"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "management.department_id",
+   "management.temporary_acting"
+  ],
+  "entity": "management",
+  "phrases": [
+   "appointment",
+   "assignment details",
+   "posting"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "management.head_id",
+   "management.temporary_acting"
+  ],
+  "entity": "management",
+  "phrases": [
+   "appointment",
+   "assignment details",
+   "role status"
+  ]
+ }
+]

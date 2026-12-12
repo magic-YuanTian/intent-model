@@ -1,0 +1,198 @@
+{
+ "bookings.booking_end_date|bookings.booking_start_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "booking period"
+ },
+ "bookings.amount_of_refund|bookings.amount_outstanding|bookings.amount_payable": {
+  "duplicates": 0.01,
+  "alternatives": 0.88,
+  "parts": 0.03,
+  "different": 0.08,
+  "word": "amount"
+ },
+ "bookings.amount_of_discount|bookings.amount_payable": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.02,
+  "different": 0.07,
+  "word": "amount"
+ },
+ "bookings.returned_damaged_yn|products_booked.returned_late_yn": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.05,
+  "different": 0.32,
+  "word": "return status"
+ },
+ "customers.first_name|customers.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.96,
+  "different": 0.01,
+  "word": "name"
+ },
+ "customers.date_became_customer|customers.date_last_hire": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.03,
+  "different": 0.18,
+  "word": "customer date"
+ },
+ "payments.amount_due|payments.amount_paid": {
+  "duplicates": 0.02,
+  "alternatives": 0.86,
+  "parts": 0.03,
+  "different": 0.09,
+  "word": "payment amount"
+ },
+ "products_booked.returned_late_yn|products_booked.returned_yn": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.22,
+  "word": "return status"
+ },
+ "products_booked.booked_amount|products_booked.booked_count": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "booking amount"
+ },
+ "products_for_hire.product_description|products_for_hire.product_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.72,
+  "word": "product details"
+ },
+ "bookings|payments": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "transaction"
+ },
+ "products_booked|view_product_availability": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "product booking status"
+ },
+ "bookings.booking_status_code|bookings.count_hired": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "booking info"
+ },
+ "customers.date_became_customer|customers.good_or_bad_customer": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "customer info"
+ },
+ "customers.date_last_hire|customers.good_or_bad_customer": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "customer info"
+ },
+ "discount_coupons.coupon_amount|discount_coupons.date_issued": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.73,
+  "word": "coupon"
+ },
+ "payments.payment_date|payments.payment_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "payment info"
+ },
+ "payments.amount_paid_in_full_yn|payments.payment_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.74,
+  "word": "payment status"
+ },
+ "payments.amount_paid_in_full_yn|payments.payment_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "payment status"
+ },
+ "products_for_hire.product_name|products_for_hire.product_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.05,
+  "different": 0.72,
+  "word": "product"
+ },
+ "products_for_hire.product_description|products_for_hire.product_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.04,
+  "different": 0.83,
+  "word": "product details"
+ },
+ "products_for_hire.daily_hire_cost|products_for_hire.product_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "product info"
+ },
+ "products_for_hire.daily_hire_cost|products_for_hire.product_description": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "product info"
+ },
+ "view_product_availability.available_yn|view_product_availability.status_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.2,
+  "parts": 0.12,
+  "different": 0.67,
+  "word": "availability status"
+ },
+ "bookings|products_booked": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "booking"
+ },
+ "bookings|view_product_availability": {
+  "duplicates": 0.08,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.68,
+  "word": "availability"
+ },
+ "customers|discount_coupons": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.05,
+  "different": 0.7,
+  "word": "customer discount"
+ },
+ "products_booked|products_for_hire": {
+  "duplicates": 0.06,
+  "alternatives": 0.14,
+  "parts": 0.08,
+  "different": 0.72,
+  "word": "product"
+ }
+}

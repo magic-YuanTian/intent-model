@@ -1,0 +1,296 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "charges.amount",
+    "charges.fee"
+   ],
+   "entity": "a charge",
+   "phrases": [
+    "cost",
+    "price",
+    "amount charged",
+    "fee"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.date_adopted",
+    "dogs.date_departed"
+   ],
+   "entity": "a dog at the kennel",
+   "phrases": [
+    "when it left",
+    "leaving date",
+    "exit date",
+    "when it was taken away"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.home_phone",
+    "owners.cell_number"
+   ],
+   "entity": "an owner",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "telephone",
+    "how to call them"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.home_phone",
+    "professionals.cell_number"
+   ],
+   "entity": "a professional",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "telephone",
+    "how to call them"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "owners",
+    "professionals"
+   ],
+   "entity": "people associated with dogs and treatments",
+   "phrases": [
+    "person",
+    "people",
+    "contact",
+    "individual",
+    "party involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.date_arrived",
+    "dogs.date_adopted",
+    "dogs.date_departed"
+   ],
+   "entity": "dogs",
+   "phrases": [
+    "date",
+    "important date",
+    "timeline",
+    "when it was at the kennel"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.first_name",
+    "owners.last_name"
+   ],
+   "entity": "owners",
+   "phrases": [
+    "name",
+    "full name",
+    "owner name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.first_name",
+    "professionals.last_name"
+   ],
+   "entity": "professionals",
+   "phrases": [
+    "name",
+    "full name",
+    "professional name",
+    "staff name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.street",
+    "owners.city",
+    "owners.state",
+    "owners.zip_code"
+   ],
+   "entity": "owners",
+   "phrases": [
+    "address",
+    "location",
+    "mailing address",
+    "where they live"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.street",
+    "professionals.city",
+    "professionals.state",
+    "professionals.zip_code"
+   ],
+   "entity": "professionals",
+   "phrases": [
+    "address",
+    "location",
+    "mailing address",
+    "where they are located"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "charges.amount",
+    "charges.fee"
+   ],
+   "entity": "a charge",
+   "phrases": [
+    "cost",
+    "price",
+    "amount charged",
+    "fee"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.date_adopted",
+    "dogs.date_departed"
+   ],
+   "entity": "a dog at the kennel",
+   "phrases": [
+    "when it left",
+    "leaving date",
+    "exit date",
+    "when it was taken away"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.home_phone",
+    "owners.cell_number"
+   ],
+   "entity": "an owner",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "telephone",
+    "how to call them"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.home_phone",
+    "professionals.cell_number"
+   ],
+   "entity": "a professional",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "telephone",
+    "how to call them"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "owners",
+    "professionals"
+   ],
+   "entity": "people associated with dogs and treatments",
+   "phrases": [
+    "person",
+    "people",
+    "contact",
+    "individual",
+    "party involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.date_arrived",
+    "dogs.date_adopted",
+    "dogs.date_departed"
+   ],
+   "entity": "dogs",
+   "phrases": [
+    "date",
+    "important date",
+    "timeline",
+    "when it was at the kennel"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.first_name",
+    "owners.last_name"
+   ],
+   "entity": "owners",
+   "phrases": [
+    "name",
+    "full name",
+    "owner name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.first_name",
+    "professionals.last_name"
+   ],
+   "entity": "professionals",
+   "phrases": [
+    "name",
+    "full name",
+    "professional name",
+    "staff name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.street",
+    "owners.city",
+    "owners.state",
+    "owners.zip_code"
+   ],
+   "entity": "owners",
+   "phrases": [
+    "address",
+    "location",
+    "mailing address",
+    "where they live"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.street",
+    "professionals.city",
+    "professionals.state",
+    "professionals.zip_code"
+   ],
+   "entity": "professionals",
+   "phrases": [
+    "address",
+    "location",
+    "mailing address",
+    "where they are located"
+   ]
+  }
+ ]
+}

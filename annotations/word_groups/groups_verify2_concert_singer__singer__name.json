@@ -1,0 +1,171 @@
+{
+ "concert.concert_name|concert.theme": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.artist_name|singer.performer_name": {
+  "votes": [
+   0.96,
+   0.96,
+   0.97
+  ],
+  "questions": [
+   "What is the singer's name?",
+   "What is the singer's name?",
+   "What is the singer's name?"
+  ],
+  "strength": 0.9633333333333333
+ },
+ "singer.artist_name|singer.song_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.age|singer.country|singer.is_male": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.location|stadium.name": {
+  "votes": [
+   0.88,
+   0.83,
+   0.84
+  ],
+  "questions": [
+   "What is the stadium's name?",
+   "What is the stadium's name?",
+   "What is the stadium's name?"
+  ],
+  "strength": 0.85
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "votes": [
+   0.84,
+   0.88,
+   0.88
+  ],
+  "questions": [
+   "What is the stadium's attendance?",
+   "What is the stadium attendance?",
+   "What is the stadium attendance?"
+  ],
+  "strength": 0.8666666666666667
+ },
+ "concert|stadium": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "concert.concert_name|concert.year": {
+  "votes": [
+   0.0,
+   0.06,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the concert info?",
+   ""
+  ],
+  "strength": 0.02
+ },
+ "concert.theme|concert.year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.song_name|singer.song_release_year": {
+  "votes": [
+   0.0,
+   0.58,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the song?",
+   ""
+  ],
+  "strength": 0.19333333333333333
+ },
+ "stadium.capacity|stadium.highest": {
+  "votes": [
+   0.62,
+   0.72,
+   0.62
+  ],
+  "questions": [
+   "What is the stadium attendance?",
+   "What is the stadium attendance?",
+   "What is the stadium attendance?"
+  ],
+  "strength": 0.6533333333333333
+ },
+ "stadium.capacity|stadium.lowest": {
+  "votes": [
+   0.56,
+   0.69,
+   0.58
+  ],
+  "questions": [
+   "What is the stadium attendance?",
+   "What is the stadium attendance?",
+   "What is the stadium attendance?"
+  ],
+  "strength": 0.61
+ },
+ "stadium.average|stadium.capacity": {
+  "votes": [
+   0.6,
+   0.7,
+   0.6
+  ],
+  "questions": [
+   "What is the stadium attendance?",
+   "What is the stadium attendance?",
+   "What is the stadium attendance?"
+  ],
+  "strength": 0.6333333333333333
+ }
+}

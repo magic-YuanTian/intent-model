@@ -1,0 +1,51 @@
+{
+ "student.fname|student.lname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "student.age|student.sex": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.05,
+  "different": 0.32,
+  "word": "demographics"
+ },
+ "student.advisor|student.major": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "student info"
+ },
+ "allergy_type|has_allergy": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.88,
+  "word": "allergy records"
+ },
+ "student.age|student.fname|student.lname|student.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.7,
+  "word": "student details"
+ },
+ "student.advisor|student.city_code|student.major": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "student details"
+ },
+ "allergy_type.allergy|has_allergy.allergy": {
+  "duplicates": 0.9,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.06,
+  "word": "allergy"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "addresses.city|addresses.country|addresses.line_1|addresses.line_2|addresses.line_3|addresses.state_province_county|addresses.zip_postcode": {
+  "strength": 0.2,
+  "word": "location"
+ },
+ "addresses.city|addresses.country|addresses.state_province_county": {
+  "strength": 0.3,
+  "word": "location"
+ },
+ "students.first_name|students.last_name|students.middle_name": {
+  "strength": 0.15,
+  "word": "name"
+ },
+ "students.cell_mobile_number|students.email_address": {
+  "strength": 0.7,
+  "word": "contact"
+ },
+ "students.date_first_registered|students.date_left": {
+  "strength": 0.1,
+  "word": "dates"
+ },
+ "students.current_address_id|students.permanent_address_id": {
+  "strength": 0.75,
+  "word": "address"
+ },
+ "courses.course_description|courses.course_name": {
+  "strength": 0.1,
+  "word": "course info"
+ },
+ "departments.department_description|departments.department_name": {
+  "strength": 0.1,
+  "word": "department info"
+ },
+ "degree_programs.degree_summary_description|degree_programs.degree_summary_name": {
+  "strength": 0.1,
+  "word": "degree"
+ },
+ "sections.section_description|sections.section_name": {
+  "strength": 0.1,
+  "word": "section info"
+ },
+ "semesters.semester_description|semesters.semester_name": {
+  "strength": 0.1,
+  "word": "term"
+ },
+ "courses|sections": {
+  "strength": 0.15,
+  "word": "class"
+ },
+ "degree_programs|departments": {
+  "strength": 0.2,
+  "word": "major"
+ },
+ "semesters|transcripts": {
+  "strength": 0.03,
+  "word": "term"
+ },
+ "addresses.line_1|addresses.line_2|addresses.line_3": {
+  "strength": 0.1,
+  "word": "street address"
+ },
+ "addresses.city|addresses.zip_postcode": {
+  "strength": 0.1,
+  "word": "locality"
+ },
+ "students.cell_mobile_number|students.current_address_id|students.email_address|students.permanent_address_id": {
+  "strength": 0.5,
+  "word": "contact info"
+ },
+ "students.first_name|students.last_name|students.middle_name|students.ssn": {
+  "strength": 0.1,
+  "word": "identity"
+ },
+ "student_enrolment|student_enrolment_courses": {
+  "strength": 0.1,
+  "word": "enrollment"
+ },
+ "transcript_contents|transcripts": {
+  "strength": 0.1,
+  "word": "transcript"
+ },
+ "courses|degree_programs|departments": {
+  "strength": 0.1,
+  "word": "subject"
+ },
+ "courses|semesters": {
+  "strength": 0.0,
+  "word": "schedule"
+ }
+}

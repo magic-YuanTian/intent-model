@@ -1,0 +1,93 @@
+{
+ "votes.phone_number|votes.state": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "candidates|participants": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "Who are the contestants?",
+   "Can you show me the contestants?",
+   "Can you show me the contestants?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "area_code_state.area_code|area_code_state.state": {
+  "votes": [
+   0.88,
+   0.7,
+   0.86
+  ],
+  "questions": [
+   "What is the code?",
+   "What is the code?",
+   "What is the code?"
+  ],
+  "strength": 0.8133333333333334
+ },
+ "candidates.contestant_name|candidates.contestant_number": {
+  "votes": [
+   0.65,
+   0.46,
+   0.72
+  ],
+  "questions": [
+   "What is the contestant's identifier?",
+   "What is the contestant's identifier?",
+   "What is the contestant's identifier?"
+  ],
+  "strength": 0.61
+ },
+ "participants.contestant_name|participants.contestant_number": {
+  "votes": [
+   0.65,
+   0.46,
+   0.72
+  ],
+  "questions": [
+   "What is the contestant's identifier?",
+   "What is the participant's identifier?",
+   "What is the contestant's identifier?"
+  ],
+  "strength": 0.61
+ },
+ "candidates.contestant_name|participants.contestant_name": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What are the contestants' names?",
+   "What is the contestant's name?",
+   "What are the contestant names?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "candidates.contestant_number|participants.contestant_number": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What are the contestants' numbers?",
+   "What is the contestant number?",
+   "What are the contestant numbers?"
+  ],
+  "strength": 0.9766666666666666
+ }
+}

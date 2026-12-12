@@ -1,0 +1,339 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "information about the document",
+    "document details",
+    "description",
+    "write-up",
+    "notes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_document_types.document_type_name",
+    "ref_document_types.document_type_description"
+   ],
+   "entity": "document type",
+   "phrases": [
+    "type details",
+    "information about the type",
+    "description",
+    "labeling",
+    "type info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_budget_codes.budget_type_description",
+    "documents_with_expenses.document_details"
+   ],
+   "entity": "budget/expense classification for a document with expenses",
+   "phrases": [
+    "budget details",
+    "funding information",
+    "expense category info",
+    "classification details",
+    "support details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "documents",
+    "statements"
+   ],
+   "entity": "project-related record/document entry tied to the same identifier",
+   "phrases": [
+    "record",
+    "file",
+    "paperwork",
+    "entry",
+    "document"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "ref_document_types",
+    "ref_budget_codes"
+   ],
+   "entity": "reference code lists used to classify records",
+   "phrases": [
+    "code list",
+    "lookup table",
+    "reference data",
+    "classification list",
+    "categories"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accounts.statement_id",
+    "accounts.account_details"
+   ],
+   "entity": "account",
+   "phrases": [
+    "account information",
+    "account details",
+    "account record",
+    "account data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_date",
+    "documents.document_name"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document info",
+    "document summary",
+    "document record",
+    "document metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "projects.project_id",
+    "projects.project_details"
+   ],
+   "entity": "project",
+   "phrases": [
+    "project information",
+    "project details",
+    "project record",
+    "project data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "statements.statement_id",
+    "statements.statement_details"
+   ],
+   "entity": "statement",
+   "phrases": [
+    "statement information",
+    "statement details",
+    "statement record",
+    "statement data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_budget_codes.budget_type_code",
+    "ref_budget_codes.budget_type_description"
+   ],
+   "entity": "budget type",
+   "phrases": [
+    "budget type information",
+    "budget type details",
+    "funding type info",
+    "budget category details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_document_types.document_type_code",
+    "ref_document_types.document_type_name"
+   ],
+   "entity": "document type",
+   "phrases": [
+    "document type information",
+    "document type label",
+    "type name and code",
+    "document type details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "accounts",
+    "statements"
+   ],
+   "entity": "financial/project record",
+   "phrases": [
+    "accounting records",
+    "financial paperwork",
+    "project records",
+    "administrative records"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "information about the document",
+    "document details",
+    "description",
+    "write-up",
+    "notes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_document_types.document_type_name",
+    "ref_document_types.document_type_description"
+   ],
+   "entity": "document type",
+   "phrases": [
+    "type details",
+    "information about the type",
+    "description",
+    "labeling",
+    "type info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_budget_codes.budget_type_description",
+    "documents_with_expenses.document_details"
+   ],
+   "entity": "budget/expense classification for a document with expenses",
+   "phrases": [
+    "budget details",
+    "funding information",
+    "expense category info",
+    "classification details",
+    "support details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "documents",
+    "statements"
+   ],
+   "entity": "project-related record/document entry tied to the same identifier",
+   "phrases": [
+    "record",
+    "file",
+    "paperwork",
+    "entry",
+    "document"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accounts.statement_id",
+    "accounts.account_details"
+   ],
+   "entity": "account",
+   "phrases": [
+    "account information",
+    "account details",
+    "account record",
+    "account data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_date",
+    "documents.document_name"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document info",
+    "document summary",
+    "document record",
+    "document metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "projects.project_id",
+    "projects.project_details"
+   ],
+   "entity": "project",
+   "phrases": [
+    "project information",
+    "project details",
+    "project record",
+    "project data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "statements.statement_id",
+    "statements.statement_details"
+   ],
+   "entity": "statement",
+   "phrases": [
+    "statement information",
+    "statement details",
+    "statement record",
+    "statement data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_budget_codes.budget_type_code",
+    "ref_budget_codes.budget_type_description"
+   ],
+   "entity": "budget type",
+   "phrases": [
+    "budget type information",
+    "budget type details",
+    "funding type info",
+    "budget category details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_document_types.document_type_code",
+    "ref_document_types.document_type_name"
+   ],
+   "entity": "document type",
+   "phrases": [
+    "document type information",
+    "document type label",
+    "type name and code",
+    "document type details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "accounts",
+    "statements"
+   ],
+   "entity": "financial/project record",
+   "phrases": [
+    "accounting records",
+    "financial paperwork",
+    "project records",
+    "administrative records"
+   ]
+  }
+ ]
+}

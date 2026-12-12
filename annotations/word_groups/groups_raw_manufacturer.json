@@ -1,0 +1,146 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturer.num_of_factories",
+    "manufacturer.num_of_shops"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "facilities",
+    "locations",
+    "sites",
+    "places they operate",
+    "physical presence"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "furniture",
+    "manufacturer"
+   ],
+   "entity": "things involved in furniture production and sale",
+   "phrases": [
+    "items",
+    "products or companies",
+    "things in the business",
+    "entities",
+    "records"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "furniture.num_of_component",
+    "furniture.market_rate"
+   ],
+   "entity": "furniture",
+   "phrases": [
+    "specifications",
+    "details",
+    "product attributes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturer.open_year",
+    "manufacturer.num_of_factories",
+    "manufacturer.num_of_shops"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company profile",
+    "business details",
+    "company attributes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "furniture_manufacte.manufacturer_id",
+    "furniture_manufacte.price_in_dollar"
+   ],
+   "entity": "furniture_manufacte",
+   "phrases": [
+    "manufacturer offering",
+    "listing details",
+    "sale information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturer.num_of_factories",
+    "manufacturer.num_of_shops"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "facilities",
+    "locations",
+    "sites",
+    "places they operate",
+    "physical presence"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "furniture",
+    "manufacturer"
+   ],
+   "entity": "things involved in furniture production and sale",
+   "phrases": [
+    "items",
+    "products or companies",
+    "things in the business",
+    "entities",
+    "records"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "furniture.num_of_component",
+    "furniture.market_rate"
+   ],
+   "entity": "furniture",
+   "phrases": [
+    "specifications",
+    "details",
+    "product attributes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manufacturer.open_year",
+    "manufacturer.num_of_factories",
+    "manufacturer.num_of_shops"
+   ],
+   "entity": "manufacturer",
+   "phrases": [
+    "company profile",
+    "business details",
+    "company attributes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "furniture_manufacte.manufacturer_id",
+    "furniture_manufacte.price_in_dollar"
+   ],
+   "entity": "furniture_manufacte",
+   "phrases": [
+    "manufacturer offering",
+    "listing details",
+    "sale information"
+   ]
+  }
+ ]
+}

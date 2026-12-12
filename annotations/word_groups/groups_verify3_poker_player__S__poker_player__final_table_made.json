@@ -1,0 +1,51 @@
+{
+ "poker_player.best_finish|poker_player.final_table_made": {
+  "duplicates": 0.02,
+  "alternatives": 0.7,
+  "parts": 0.08,
+  "different": 0.2,
+  "word": "results"
+ },
+ "poker_player.earnings|poker_player.money_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.04,
+  "different": 0.23,
+  "word": "success"
+ },
+ "poker_player|poker_player_final_table_made": {
+  "duplicates": 0.78,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.13,
+  "word": "poker player"
+ },
+ "people.birth_date|people.height|people.nationality": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "personal details"
+ },
+ "people.birth_date|people.height|people.name|people.nationality": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.07,
+  "different": 0.9,
+  "word": "personal details"
+ },
+ "poker_player.best_finish|poker_player.earnings|poker_player.money_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "performance"
+ },
+ "poker_player.final_table_made|poker_player_final_table_made.final_table_made": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "final tables made"
+ }
+}

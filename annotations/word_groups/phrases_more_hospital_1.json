@@ -1,0 +1,84 @@
+{
+ "appointment.physician|appointment.prepnurse": [
+  "doctor and nurse",
+  "caregivers",
+  "practitioners",
+  "who attended",
+  "attendants",
+  "healthcare workers",
+  "team"
+ ],
+ "medication.brand|medication.name": [
+  "drug",
+  "medicine",
+  "pill",
+  "product",
+  "pharmaceutical",
+  "meds",
+  "labeling"
+ ],
+ "undergoes.assistingnurse|undergoes.physician": [
+  "operating team",
+  "caregivers",
+  "practitioners",
+  "who assisted",
+  "who was there",
+  "healthcare workers",
+  "theatre staff"
+ ],
+ "nurse|physician": [
+  "healthcare workers",
+  "caregivers",
+  "practitioners",
+  "workforce",
+  "professionals",
+  "carers",
+  "employees",
+  "team"
+ ],
+ "appointment|stay": [
+  "check-in",
+  "admission",
+  "consultation",
+  "session",
+  "hospitalization",
+  "time in care",
+  "booking"
+ ],
+ "medication|procedures": [
+  "remedy",
+  "cure",
+  "medical care",
+  "healing",
+  "medical help",
+  "what's done to patients",
+  "care plan"
+ ],
+ "patient|physician": [
+  "folks",
+  "humans",
+  "everyone",
+  "hospital folks",
+  "names",
+  "members",
+  "those involved"
+ ],
+ "nurse|patient": [
+  "folks",
+  "humans",
+  "everyone",
+  "hospital folks",
+  "names",
+  "members",
+  "those involved"
+ ],
+ "nurse|patient|physician": [
+  "folks",
+  "humans",
+  "everyone",
+  "hospital folks",
+  "names",
+  "members",
+  "those involved"
+ ]
+}

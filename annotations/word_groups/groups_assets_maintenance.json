@@ -1,0 +1,445 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "assets.asset_make",
+   "assets.asset_model"
+  ],
+  "entity": "asset",
+  "phrases": [
+   "specification",
+   "product details",
+   "what kind it is",
+   "equipment type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "assets.asset_acquired_date",
+   "assets.asset_disposed_date"
+  ],
+  "entity": "asset",
+  "phrases": [
+   "lifecycle date",
+   "ownership timeline",
+   "when it was in service",
+   "asset dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "engineer_visits.visit_start_datetime",
+   "engineer_visits.visit_end_datetime"
+  ],
+  "entity": "engineer visit",
+  "phrases": [
+   "visit time",
+   "appointment timing",
+   "when the visit happened",
+   "service window"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fault_log.fault_log_entry_datetime",
+   "fault_log.fault_description"
+  ],
+  "entity": "fault log entry",
+  "phrases": [
+   "fault report",
+   "issue record",
+   "problem details",
+   "incident entry"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "maintenance_contracts.contract_start_date",
+   "maintenance_contracts.contract_end_date"
+  ],
+  "entity": "maintenance contract",
+  "phrases": [
+   "contract period",
+   "coverage dates",
+   "agreement timeline",
+   "contract dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "maintenance_engineers.first_name",
+   "maintenance_engineers.last_name"
+  ],
+  "entity": "maintenance engineer",
+  "phrases": [
+   "name",
+   "engineer identity",
+   "who the engineer is",
+   "person's name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "part_faults.fault_short_name",
+   "part_faults.fault_description"
+  ],
+  "entity": "part fault",
+  "phrases": [
+   "fault label",
+   "issue description",
+   "problem name",
+   "fault details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "parts.chargeable_yn",
+   "parts.chargeable_amount"
+  ],
+  "entity": "part",
+  "phrases": [
+   "cost",
+   "billing",
+   "charge information",
+   "price details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "skills.skill_code",
+   "skills.skill_description"
+  ],
+  "entity": "skill",
+  "phrases": [
+   "skill details",
+   "qualification",
+   "capability",
+   "expertise type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "third_party_companies.company_name",
+   "third_party_companies.company_address"
+  ],
+  "entity": "third-party company",
+  "phrases": [
+   "company details",
+   "business information",
+   "vendor details",
+   "organization info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "engineer_skills",
+   "skills_required_to_fix"
+  ],
+  "entity": "skill requirements or associations",
+  "phrases": [
+   "skills",
+   "required expertise",
+   "technical qualifications",
+   "needed capabilities"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "maintenance_engineers",
+   "staff"
+  ],
+  "entity": "people involved in maintenance operations",
+  "phrases": [
+   "person",
+   "worker",
+   "employee",
+   "staff member"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "fault_log",
+   "engineer_visits"
+  ],
+  "entity": "maintenance incident activity",
+  "phrases": [
+   "service record",
+   "repair activity",
+   "issue handling",
+   "maintenance event"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "part_faults",
+   "parts"
+  ],
+  "entity": "part-related information",
+  "phrases": [
+   "part details",
+   "component information",
+   "hardware issue",
+   "component record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "assets",
+   "parts"
+  ],
+  "entity": "physical equipment items",
+  "phrases": [
+   "equipment",
+   "item",
+   "hardware",
+   "physical asset"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "maintenance_contracts",
+   "third_party_companies"
+  ],
+  "entity": "external maintenance providers or arrangements",
+  "phrases": [
+   "service provider",
+   "vendor arrangement",
+   "outside support",
+   "contractor info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "assets.asset_details",
+   "assets.other_asset_details"
+  ],
+  "entity": "assets",
+  "phrases": [
+   "asset details",
+   "asset description",
+   "equipment details",
+   "item notes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "engineer_visits.fault_status",
+   "engineer_visits.other_visit_details"
+  ],
+  "entity": "engineer_visits",
+  "phrases": [
+   "visit outcome",
+   "service visit details",
+   "repair status notes",
+   "visit record details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fault_log.fault_description",
+   "fault_log.other_fault_details"
+  ],
+  "entity": "fault_log",
+  "phrases": [
+   "fault details",
+   "issue notes",
+   "problem description",
+   "incident details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "maintenance_contracts.contract_start_date",
+   "maintenance_contracts.contract_end_date",
+   "maintenance_contracts.other_contract_details"
+  ],
+  "entity": "maintenance_contracts",
+  "phrases": [
+   "contract details",
+   "agreement information",
+   "coverage details",
+   "contract record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "maintenance_engineers.first_name",
+   "maintenance_engineers.last_name",
+   "maintenance_engineers.other_details"
+  ],
+  "entity": "maintenance_engineers",
+  "phrases": [
+   "engineer details",
+   "person details",
+   "engineer profile",
+   "worker information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "part_faults.fault_short_name",
+   "part_faults.fault_description",
+   "part_faults.other_fault_details"
+  ],
+  "entity": "part_faults",
+  "phrases": [
+   "fault details",
+   "issue details",
+   "problem information",
+   "fault record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "parts.part_name",
+   "parts.other_part_details"
+  ],
+  "entity": "parts",
+  "phrases": [
+   "part details",
+   "component description",
+   "part information",
+   "component details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "parts.chargeable_yn",
+   "parts.chargeable_amount",
+   "parts.other_part_details"
+  ],
+  "entity": "parts",
+  "phrases": [
+   "part billing details",
+   "charge information",
+   "cost details",
+   "pricing notes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff.staff_name",
+   "staff.gender",
+   "staff.other_staff_details"
+  ],
+  "entity": "staff",
+  "phrases": [
+   "staff details",
+   "person information",
+   "employee profile",
+   "worker details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "third_party_companies.company_type",
+   "third_party_companies.company_name",
+   "third_party_companies.company_address",
+   "third_party_companies.other_company_details"
+  ],
+  "entity": "third_party_companies",
+  "phrases": [
+   "company details",
+   "organization profile",
+   "vendor information",
+   "business details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "asset_parts",
+   "fault_log_parts"
+  ],
+  "entity": "parts linked to another record",
+  "phrases": [
+   "part linkage",
+   "component association",
+   "parts involved",
+   "related parts"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "asset_parts",
+   "fault_log_parts",
+   "skills_required_to_fix"
+  ],
+  "entity": "association records",
+  "phrases": [
+   "link table",
+   "mapping table",
+   "relationship record",
+   "cross-reference"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "maintenance_engineers",
+   "third_party_companies"
+  ],
+  "entity": "service provider",
+  "phrases": [
+   "contractor",
+   "outside service team",
+   "vendor personnel",
+   "support provider"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "fault_log",
+   "fault_log_parts",
+   "part_faults"
+  ],
+  "entity": "fault information",
+  "phrases": [
+   "issue details",
+   "fault record",
+   "problem tracking",
+   "defect information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "assets",
+   "asset_parts"
+  ],
+  "entity": "asset and its components",
+  "phrases": [
+   "equipment breakdown",
+   "asset composition",
+   "what parts an asset has",
+   "component structure"
+  ]
+ }
+]

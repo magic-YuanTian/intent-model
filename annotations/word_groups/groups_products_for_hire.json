@@ -1,0 +1,395 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "bookings.booking_start_date",
+   "bookings.booking_end_date"
+  ],
+  "entity": "a booking",
+  "phrases": [
+   "booking period",
+   "rental dates",
+   "when the hire happens",
+   "timeframe"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "bookings.amount_payable",
+   "bookings.amount_outstanding",
+   "bookings.amount_of_refund"
+  ],
+  "entity": "a booking's financial settlement",
+  "phrases": [
+   "amount",
+   "money owed",
+   "charges and credits",
+   "payment balance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "bookings.amount_payable",
+   "bookings.amount_of_discount"
+  ],
+  "entity": "a booking's pricing",
+  "phrases": [
+   "price",
+   "cost details",
+   "what it costs",
+   "charges"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "bookings.returned_damaged_yn",
+   "products_booked.returned_late_yn"
+  ],
+  "entity": "the return condition/timeliness of hired items",
+  "phrases": [
+   "return status",
+   "how it was returned",
+   "item return details",
+   "problems with the return"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.first_name",
+   "customers.last_name"
+  ],
+  "entity": "a customer",
+  "phrases": [
+   "name",
+   "customer name",
+   "who they are",
+   "person's name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.date_became_customer",
+   "customers.date_last_hire"
+  ],
+  "entity": "a customer's history with the business",
+  "phrases": [
+   "customer dates",
+   "relationship timeline",
+   "activity dates",
+   "history with us"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "payments.amount_due",
+   "payments.amount_paid"
+  ],
+  "entity": "a payment for a booking",
+  "phrases": [
+   "payment amount",
+   "money for the booking",
+   "billing amount",
+   "what was owed and paid"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products_booked.returned_yn",
+   "products_booked.returned_late_yn"
+  ],
+  "entity": "a booked product's return",
+  "phrases": [
+   "return status",
+   "return details",
+   "whether it came back",
+   "how the return went"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products_booked.booked_count",
+   "products_booked.booked_amount"
+  ],
+  "entity": "a product line within a booking",
+  "phrases": [
+   "booking details",
+   "line item details",
+   "quantity and cost",
+   "what was booked"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products_for_hire.product_name",
+   "products_for_hire.product_description"
+  ],
+  "entity": "a hire product",
+  "phrases": [
+   "product details",
+   "what it is",
+   "item information",
+   "description"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "bookings",
+   "payments"
+  ],
+  "entity": "financial/transaction records for a hire",
+  "phrases": [
+   "transaction",
+   "order records",
+   "payment information",
+   "booking finances"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "products_booked",
+   "view_product_availability"
+  ],
+  "entity": "product status in relation to bookings",
+  "phrases": [
+   "product booking status",
+   "item availability",
+   "rental item status",
+   "whether an item can be hired"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "bookings.booking_status_code",
+   "bookings.count_hired"
+  ],
+  "entity": "bookings",
+  "phrases": [
+   "booking summary",
+   "hire details",
+   "rental overview",
+   "status and quantity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.good_or_bad_customer",
+   "customers.date_became_customer"
+  ],
+  "entity": "customers",
+  "phrases": [
+   "customer standing",
+   "customer profile",
+   "relationship status",
+   "customer history"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.good_or_bad_customer",
+   "customers.date_last_hire"
+  ],
+  "entity": "customers",
+  "phrases": [
+   "customer activity status",
+   "customer profile",
+   "recent customer history",
+   "customer standing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "discount_coupons.date_issued",
+   "discount_coupons.coupon_amount"
+  ],
+  "entity": "discount_coupons",
+  "phrases": [
+   "coupon details",
+   "discount information",
+   "offer details",
+   "coupon info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "payments.payment_type_code",
+   "payments.payment_date"
+  ],
+  "entity": "payments",
+  "phrases": [
+   "payment details",
+   "payment info",
+   "how and when they paid",
+   "payment record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "payments.payment_type_code",
+   "payments.amount_paid_in_full_yn"
+  ],
+  "entity": "payments",
+  "phrases": [
+   "payment status",
+   "payment details",
+   "how payment was made",
+   "settlement info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "payments.payment_date",
+   "payments.amount_paid_in_full_yn"
+  ],
+  "entity": "payments",
+  "phrases": [
+   "payment status",
+   "payment timing",
+   "when it was paid and whether it was settled",
+   "payment record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products_for_hire.product_type_code",
+   "products_for_hire.product_name"
+  ],
+  "entity": "products_for_hire",
+  "phrases": [
+   "product identity",
+   "item details",
+   "what product it is",
+   "product info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products_for_hire.product_type_code",
+   "products_for_hire.product_description"
+  ],
+  "entity": "products_for_hire",
+  "phrases": [
+   "product details",
+   "item information",
+   "product classification and description",
+   "what kind of item it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products_for_hire.daily_hire_cost",
+   "products_for_hire.product_name"
+  ],
+  "entity": "products_for_hire",
+  "phrases": [
+   "product pricing",
+   "item details",
+   "what it costs",
+   "hire item info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products_for_hire.daily_hire_cost",
+   "products_for_hire.product_description"
+  ],
+  "entity": "products_for_hire",
+  "phrases": [
+   "product pricing",
+   "item details",
+   "cost and description",
+   "hire item info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "view_product_availability.status_date",
+   "view_product_availability.available_yn"
+  ],
+  "entity": "view_product_availability",
+  "phrases": [
+   "availability status",
+   "availability details",
+   "when it was available",
+   "item status"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "bookings",
+   "products_booked"
+  ],
+  "entity": "rental records",
+  "phrases": [
+   "booking records",
+   "rental details",
+   "hire records",
+   "what was booked"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "bookings",
+   "view_product_availability"
+  ],
+  "entity": "rental status",
+  "phrases": [
+   "booking availability",
+   "hire status",
+   "rental scheduling",
+   "whether a booking can happen"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customers",
+   "discount_coupons"
+  ],
+  "entity": "customer offers",
+  "phrases": [
+   "customer discounts",
+   "promotions",
+   "coupon information",
+   "offers for customers"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "products_booked",
+   "products_for_hire"
+  ],
+  "entity": "products",
+  "phrases": [
+   "product details",
+   "items booked",
+   "hire items",
+   "what products were involved"
+  ]
+ }
+]

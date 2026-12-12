@@ -1,0 +1,106 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "strength": 0.62,
+  "word": "leaving date"
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "strength": 0.0,
+  "word": "dates"
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "strength": 0.18,
+  "word": "how old"
+ },
+ "dogs.abandoned_yn|dogs.gender": {
+  "strength": 0.0,
+  "word": "status"
+ },
+ "dogs.size_code|dogs.weight": {
+  "strength": 0.28,
+  "word": "size"
+ },
+ "owners.first_name|owners.last_name": {
+  "strength": 0.96,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "strength": 0.95,
+  "word": "address"
+ },
+ "owners.cell_number|owners.email_address|owners.home_phone": {
+  "strength": 0.9,
+  "word": "contact info"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "strength": 0.96,
+  "word": "name"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "strength": 0.95,
+  "word": "address"
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone": {
+  "strength": 0.9,
+  "word": "contact info"
+ },
+ "treatments.doctor_id|treatments.vet_id": {
+  "strength": 0.88,
+  "word": "doctor"
+ },
+ "owners|professionals": {
+  "strength": 0.0,
+  "word": "people"
+ },
+ "dogs.breed_code|dogs.name": {
+  "strength": 0.0,
+  "word": "dog identity"
+ },
+ "dogs.gender|dogs.name": {
+  "strength": 0.0,
+  "word": "dog details"
+ },
+ "dogs.breed_code|dogs.gender|dogs.name": {
+  "strength": 0.0,
+  "word": "dog description"
+ },
+ "owners.city|owners.state": {
+  "strength": 0.35,
+  "word": "location"
+ },
+ "professionals.city|professionals.state": {
+  "strength": 0.35,
+  "word": "location"
+ },
+ "professionals.first_name|professionals.last_name|professionals.role_code": {
+  "strength": 0.0,
+  "word": "staff member"
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone|professionals.role_code": {
+  "strength": 0.0,
+  "word": "staff contact"
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment": {
+  "strength": 0.0,
+  "word": "visit details"
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment|treatments.treatment_type_code": {
+  "strength": 0.0,
+  "word": "treatment info"
+ },
+ "charges.charge_amount|charges.charge_type": {
+  "strength": 0.0,
+  "word": "billing item"
+ },
+ "breeds|sizes": {
+  "strength": 0.0,
+  "word": "classification"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "strength": 0.78,
+  "word": "phone number"
+ },
+ "charges|treatment_types": {
+  "strength": 0.1,
+  "word": "type"
+ }
+}

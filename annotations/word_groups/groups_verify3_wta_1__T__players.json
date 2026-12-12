@@ -1,0 +1,135 @@
+{
+ "athletes|competitors": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "players"
+ },
+ "matches.loser_age|matches.winner_age": {
+  "duplicates": 0.0,
+  "alternatives": 0.97,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "age"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "duplicates": 0.0,
+  "alternatives": 0.96,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "entry"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "duplicates": 0.0,
+  "alternatives": 0.96,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "hand"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "duplicates": 0.0,
+  "alternatives": 0.96,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "height"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "duplicates": 0.0,
+  "alternatives": 0.96,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "country"
+ },
+ "matches.loser_name|matches.winner_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.97,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "name"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.97,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "rank"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "duplicates": 0.0,
+  "alternatives": 0.97,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "rank points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "duplicates": 0.0,
+  "alternatives": 0.97,
+  "parts": 0.0,
+  "different": 0.03,
+  "word": "seed"
+ },
+ "athletes.first_name|athletes.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.97,
+  "different": 0.01,
+  "word": "name"
+ },
+ "competitors.first_name|competitors.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.97,
+  "different": 0.01,
+  "word": "name"
+ },
+ "athletes.birth_date|athletes.country_code|athletes.hand": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.94,
+  "word": "player details"
+ },
+ "competitors.birth_date|competitors.country_code|competitors.hand": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.94,
+  "word": "player details"
+ },
+ "athletes.first_name|competitors.first_name": {
+  "duplicates": 0.98,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "first name"
+ },
+ "athletes.last_name|competitors.last_name": {
+  "duplicates": 0.98,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "last name"
+ },
+ "athletes.hand|competitors.hand": {
+  "duplicates": 0.98,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "hand"
+ },
+ "athletes.birth_date|competitors.birth_date": {
+  "duplicates": 0.98,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "birth date"
+ },
+ "athletes.country_code|competitors.country_code": {
+  "duplicates": 0.98,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "country code"
+ }
+}

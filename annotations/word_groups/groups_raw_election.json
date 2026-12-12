@@ -1,0 +1,262 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "county.county_name",
+    "county.zip_code"
+   ],
+   "entity": "county",
+   "phrases": [
+    "location",
+    "area",
+    "place",
+    "region",
+    "where it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.counties_represented",
+    "election.district"
+   ],
+   "entity": "election district/representation",
+   "phrases": [
+    "area represented",
+    "region",
+    "constituency",
+    "coverage",
+    "district area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.delegate",
+    "election.party"
+   ],
+   "entity": "elected representative",
+   "phrases": [
+    "political affiliation",
+    "side",
+    "ticket",
+    "representation",
+    "who they are with"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "party.governor",
+    "party.lieutenant_governor",
+    "party.comptroller",
+    "party.attorney_general",
+    "party.us_senate"
+   ],
+   "entity": "party election slate for a year",
+   "phrases": [
+    "candidates",
+    "ticket",
+    "slate",
+    "offices on the ballot",
+    "party lineup"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "county.population",
+    "county.zip_code"
+   ],
+   "entity": "county",
+   "phrases": [
+    "county profile",
+    "area details",
+    "local area info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.delegate",
+    "election.committee"
+   ],
+   "entity": "election",
+   "phrases": [
+    "officeholder details",
+    "representative profile",
+    "delegate information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.first_elected",
+    "election.committee"
+   ],
+   "entity": "election",
+   "phrases": [
+    "career details",
+    "service record",
+    "legislative background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.delegate",
+    "election.first_elected",
+    "election.committee"
+   ],
+   "entity": "election",
+   "phrases": [
+    "representative profile",
+    "legislator details",
+    "officeholder background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "party.governor",
+    "party.lieutenant_governor"
+   ],
+   "entity": "party",
+   "phrases": [
+    "executive ticket",
+    "top statewide ticket"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "county.county_name",
+    "county.zip_code"
+   ],
+   "entity": "county",
+   "phrases": [
+    "location",
+    "area",
+    "place",
+    "region",
+    "where it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.counties_represented",
+    "election.district"
+   ],
+   "entity": "election district/representation",
+   "phrases": [
+    "area represented",
+    "region",
+    "constituency",
+    "coverage",
+    "district area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.delegate",
+    "election.party"
+   ],
+   "entity": "elected representative",
+   "phrases": [
+    "political affiliation",
+    "side",
+    "ticket",
+    "representation",
+    "who they are with"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "party.governor",
+    "party.lieutenant_governor",
+    "party.comptroller",
+    "party.attorney_general",
+    "party.us_senate"
+   ],
+   "entity": "party election slate for a year",
+   "phrases": [
+    "candidates",
+    "ticket",
+    "slate",
+    "offices on the ballot",
+    "party lineup"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "county.population",
+    "county.zip_code"
+   ],
+   "entity": "county",
+   "phrases": [
+    "county profile",
+    "area details",
+    "local area info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.delegate",
+    "election.committee"
+   ],
+   "entity": "election",
+   "phrases": [
+    "officeholder details",
+    "representative profile",
+    "delegate information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.first_elected",
+    "election.committee"
+   ],
+   "entity": "election",
+   "phrases": [
+    "career details",
+    "service record",
+    "legislative background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.delegate",
+    "election.first_elected",
+    "election.committee"
+   ],
+   "entity": "election",
+   "phrases": [
+    "representative profile",
+    "legislator details",
+    "officeholder background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "party.governor",
+    "party.lieutenant_governor"
+   ],
+   "entity": "party",
+   "phrases": [
+    "executive ticket",
+    "top statewide ticket"
+   ]
+  }
+ ]
+}

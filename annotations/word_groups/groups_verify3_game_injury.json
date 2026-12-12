@@ -1,0 +1,310 @@
+{
+ "game.away_team|game.home_team": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.06,
+  "different": 0.03,
+  "word": "team"
+ },
+ "injury_accident.injury|injury_accident.player": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "injury details"
+ },
+ "stadium.average_attendance|stadium.total_attendance": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.08,
+  "different": 0.12,
+  "word": "attendance"
+ },
+ "stadium.capacity_percentage|stadium.total_attendance": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "stadium attendance"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.76,
+  "word": "stadium attendance"
+ },
+ "game|injury_accident": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.08,
+  "different": 0.9,
+  "word": "game info"
+ },
+ "game.competition|game.date|game.season": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.76,
+  "word": "game details"
+ },
+ "game.date|game.season": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.68,
+  "different": 0.1,
+  "word": "date"
+ },
+ "game.competition|game.date": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "game details"
+ },
+ "game.competition|game.season": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.03,
+  "different": 0.55,
+  "word": "competition"
+ },
+ "stadium.average_attendance|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "stadium info"
+ },
+ "stadium.name|stadium.total_attendance": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "stadium info"
+ },
+ "stadium.capacity_percentage|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "stadium info"
+ },
+ "stadium.average_attendance|stadium.home_games": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.76,
+  "word": "stadium usage"
+ },
+ "stadium.home_games|stadium.total_attendance": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.68,
+  "word": "stadium usage"
+ },
+ "stadium.capacity_percentage|stadium.home_games": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "stadium usage"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.total_attendance": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.15,
+  "word": "attendance"
+ },
+ "stadium.average_attendance|stadium.home_games|stadium.total_attendance": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.62,
+  "different": 0.1,
+  "word": "attendance"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.home_games": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.74,
+  "word": "stadium usage"
+ },
+ "stadium.capacity_percentage|stadium.home_games|stadium.total_attendance": {
+  "duplicates": 0.0,
+  "alternatives": 0.16,
+  "parts": 0.08,
+  "different": 0.76,
+  "word": "stadium usage"
+ },
+ "stadium.home_games|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.02,
+  "different": 0.96,
+  "word": "stadium info"
+ },
+ "stadium.average_attendance|stadium.home_games|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.03,
+  "different": 0.94,
+  "word": "stadium info"
+ },
+ "stadium.home_games|stadium.name|stadium.total_attendance": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.03,
+  "different": 0.94,
+  "word": "stadium info"
+ },
+ "stadium.capacity_percentage|stadium.home_games|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.03,
+  "different": 0.94,
+  "word": "stadium info"
+ },
+ "stadium.average_attendance|stadium.name|stadium.total_attendance": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.78,
+  "different": 0.04,
+  "word": "stadium attendance"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "stadium details"
+ },
+ "stadium.capacity_percentage|stadium.name|stadium.total_attendance": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "stadium details"
+ },
+ "stadium.average_attendance|stadium.home_games|stadium.name|stadium.total_attendance": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "stadium details"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.home_games|stadium.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "stadium details"
+ },
+ "stadium.capacity_percentage|stadium.home_games|stadium.name|stadium.total_attendance": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "stadium details"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.name|stadium.total_attendance": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.15,
+  "different": 0.65,
+  "word": "attendance"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.home_games|stadium.total_attendance": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.45,
+  "different": 0.3,
+  "word": "attendance stats"
+ },
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.home_games|stadium.name|stadium.total_attendance": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.16,
+  "different": 0.75,
+  "word": "stadium stats"
+ },
+ "injury_accident.injury|injury_accident.number_of_matches": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.14,
+  "different": 0.8,
+  "word": "injury record"
+ },
+ "injury_accident.number_of_matches|injury_accident.player": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.1,
+  "different": 0.84,
+  "word": "injury record"
+ },
+ "injury_accident.player|injury_accident.source": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.06,
+  "different": 0.89,
+  "word": "injury record"
+ },
+ "injury_accident.injury|injury_accident.source": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.08,
+  "different": 0.87,
+  "word": "injury record"
+ },
+ "injury_accident.number_of_matches|injury_accident.source": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.07,
+  "different": 0.86,
+  "word": "injury record"
+ },
+ "injury_accident.injury|injury_accident.number_of_matches|injury_accident.player": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.32,
+  "different": 0.64,
+  "word": "injury record"
+ },
+ "injury_accident.injury|injury_accident.player|injury_accident.source": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.24,
+  "different": 0.72,
+  "word": "injury report"
+ },
+ "injury_accident.number_of_matches|injury_accident.player|injury_accident.source": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.2,
+  "different": 0.76,
+  "word": "injury record"
+ },
+ "injury_accident.injury|injury_accident.number_of_matches|injury_accident.source": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.22,
+  "different": 0.74,
+  "word": "injury report"
+ },
+ "injury_accident.injury|injury_accident.number_of_matches|injury_accident.player|injury_accident.source": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.58,
+  "different": 0.39,
+  "word": "injury report"
+ },
+ "game|stadium": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "game venue"
+ }
+}

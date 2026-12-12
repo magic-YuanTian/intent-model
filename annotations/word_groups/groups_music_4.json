@@ -1,0 +1,213 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "artist.famous_title",
+   "artist.famous_release_date"
+  ],
+  "entity": "artist's notable work",
+  "phrases": [
+   "famous work",
+   "notable release",
+   "well-known record",
+   "signature piece"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "music_festival.date_of_ceremony",
+   "music_festival.category",
+   "music_festival.result"
+  ],
+  "entity": "festival recognition event",
+  "phrases": [
+   "award details",
+   "ceremony info",
+   "recognition record",
+   "festival outcome"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "volume.volume_issue",
+   "volume.issue_date"
+  ],
+  "entity": "volume publication",
+  "phrases": [
+   "issue details",
+   "publication info",
+   "release info",
+   "edition record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "volume.issue_date",
+   "volume.weeks_on_top"
+  ],
+  "entity": "volume chart run",
+  "phrases": [
+   "chart performance",
+   "run details",
+   "time on chart",
+   "chart history"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "volume.song",
+   "volume.artist_id"
+  ],
+  "entity": "song entry",
+  "phrases": [
+   "track info",
+   "song details",
+   "recording entry",
+   "music entry"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "music_festival",
+   "volume"
+  ],
+  "entity": "music-related records tied to artists",
+  "phrases": [
+   "music record",
+   "music entry",
+   "music listing",
+   "artist-related record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "artist.artist",
+   "artist.age"
+  ],
+  "entity": "artist",
+  "phrases": [
+   "artist profile",
+   "performer details",
+   "artist info",
+   "musician record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "music_festival.music_festival",
+   "music_festival.date_of_ceremony"
+  ],
+  "entity": "music festival",
+  "phrases": [
+   "festival details",
+   "ceremony info",
+   "event details",
+   "award event"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "music_festival.music_festival",
+   "music_festival.category"
+  ],
+  "entity": "music festival",
+  "phrases": [
+   "award category entry",
+   "festival category record",
+   "recognition category",
+   "event category"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "music_festival.music_festival",
+   "music_festival.result"
+  ],
+  "entity": "music festival",
+  "phrases": [
+   "award result",
+   "festival outcome",
+   "recognition result",
+   "event result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "music_festival.date_of_ceremony",
+   "music_festival.volume"
+  ],
+  "entity": "music festival",
+  "phrases": [
+   "ceremony edition",
+   "award edition",
+   "festival installment",
+   "event edition"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "music_festival.category",
+   "music_festival.result"
+  ],
+  "entity": "music festival",
+  "phrases": [
+   "award outcome",
+   "recognition details",
+   "category result",
+   "judging result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "volume.volume_issue",
+   "volume.song"
+  ],
+  "entity": "volume",
+  "phrases": [
+   "chart entry",
+   "issue listing",
+   "record entry",
+   "music listing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "volume.weeks_on_top",
+   "volume.song"
+  ],
+  "entity": "volume",
+  "phrases": [
+   "chart performance",
+   "song performance",
+   "hit run",
+   "chart record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "volume.weeks_on_top",
+   "volume.artist_id"
+  ],
+  "entity": "volume",
+  "phrases": [
+   "artist chart performance",
+   "performer chart record",
+   "artist run",
+   "charting artist entry"
+  ]
+ }
+]

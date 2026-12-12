@@ -1,0 +1,135 @@
+{
+ "account|client": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "customer"
+ },
+ "loan|order": {
+  "duplicates": 0.0,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.7,
+  "word": "payment"
+ },
+ "loan|trans": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "transaction"
+ },
+ "order|trans": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "payment"
+ },
+ "loan.date|loan.duration": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.35,
+  "different": 0.5,
+  "word": "loan period"
+ },
+ "loan.amount|loan.payments": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.1,
+  "different": 0.3,
+  "word": "loan amount"
+ },
+ "trans.k_symbol|trans.operation|trans.type": {
+  "duplicates": 0.05,
+  "alternatives": 0.55,
+  "parts": 0.0,
+  "different": 0.4,
+  "word": "transaction type"
+ },
+ "trans.account|trans.bank": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.7,
+  "different": 0.2,
+  "word": "counterparty account"
+ },
+ "order.account_to|order.bank_to": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.7,
+  "different": 0.2,
+  "word": "recipient account"
+ },
+ "district.a2|district.a3": {
+  "duplicates": 0.0,
+  "alternatives": 0.55,
+  "parts": 0.2,
+  "different": 0.25,
+  "word": "region"
+ },
+ "district.a12|district.a13": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.1,
+  "different": 0.3,
+  "word": "unemployment rate"
+ },
+ "district.a15|district.a16": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.05,
+  "different": 0.35,
+  "word": "number of crimes"
+ },
+ "district.a5|district.a6|district.a7|district.a8": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.1,
+  "different": 0.5,
+  "word": "number of municipalities"
+ },
+ "card.type|disp.type": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "type"
+ },
+ "loan|order|trans": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.0,
+  "different": 0.65,
+  "word": "transactions"
+ },
+ "district.a10|district.a4": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "population"
+ },
+ "district.a11|district.a14": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.0,
+  "different": 0.85,
+  "word": "salary"
+ },
+ "client.birth_date|client.gender": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.15,
+  "different": 0.8,
+  "word": "demographics"
+ },
+ "trans.amount|trans.balance": {
+  "duplicates": 0.0,
+  "alternatives": 0.45,
+  "parts": 0.0,
+  "different": 0.55,
+  "word": "amount"
+ }
+}

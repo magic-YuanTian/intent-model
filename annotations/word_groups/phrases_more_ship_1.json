@@ -1,0 +1,22 @@
+{
+ "captain.class|captain.rank": [
+  "grade",
+  "tier",
+  "title",
+  "seniority",
+  "station",
+  "post",
+  "designation",
+  "ranking"
+ ],
+ "ship.class|ship.type": [
+  "sort",
+  "model",
+  "variety",
+  "style",
+  "make",
+  "classification",
+  "description",
+  "breed"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "school.year_entered_competition|school_performance.school_year": [
+  "when",
+  "calendar",
+  "date",
+  "era",
+  "timeframe",
+  "cycle",
+  "vintage"
+ ],
+ "school.school_colors|school_details.colors": [
+  "palette",
+  "hues",
+  "shades",
+  "tones",
+  "livery",
+  "uniform",
+  "kit",
+  "theme"
+ ],
+ "school.school|school_details.nickname": [
+  "called",
+  "moniker",
+  "label",
+  "handle",
+  "title",
+  "brand",
+  "known as",
+  "tag"
+ ],
+ "school_details.class|school_details.division": [
+  "tier",
+  "grade",
+  "bracket",
+  "category",
+  "group",
+  "rank",
+  "bucket"
+ ],
+ "school_performance.class_a|school_performance.class_aa": [
+  "winners",
+  "champions",
+  "top schools",
+  "best performers",
+  "tier",
+  "bracket",
+  "grade"
+ ],
+ "school.founded|school.year_entered_competition": [
+  "dates",
+  "when it started",
+  "origins",
+  "background",
+  "heritage",
+  "age",
+  "past",
+  "how old"
+ ],
+ "school_details.division|school_details.league": [
+  "tier",
+  "bracket",
+  "category",
+  "group",
+  "circuit",
+  "conference",
+  "rank",
+  "grade"
+ ],
+ "school_details.class|school_details.division|school_details.league": [
+  "tier",
+  "bracket",
+  "circuit",
+  "conference",
+  "grouping",
+  "rank",
+  "grade"
+ ]
+}

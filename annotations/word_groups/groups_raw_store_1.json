@@ -1,0 +1,551 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "customers.first_name",
+    "customers.last_name"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "name",
+    "customer name",
+    "who they are",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.address",
+    "customers.city",
+    "customers.state",
+    "customers.country",
+    "customers.postal_code"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "location",
+    "address details",
+    "where they live",
+    "place",
+    "contact address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.phone",
+    "customers.fax",
+    "customers.email"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact info",
+    "how to reach them",
+    "contact details",
+    "communication method"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.first_name",
+    "employees.last_name"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "name",
+    "employee name",
+    "who they are",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.address",
+    "employees.city",
+    "employees.state",
+    "employees.country",
+    "employees.postal_code"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "location",
+    "address details",
+    "where they live",
+    "place",
+    "contact address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.phone",
+    "employees.fax",
+    "employees.email"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "contact info",
+    "how to reach them",
+    "contact details",
+    "communication method"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.birth_date",
+    "employees.hire_date"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "date",
+    "important date",
+    "timeline",
+    "when"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoices.billing_address",
+    "invoices.billing_city",
+    "invoices.billing_state",
+    "invoices.billing_country",
+    "invoices.billing_postal_code"
+   ],
+   "entity": "invoice",
+   "phrases": [
+    "billing location",
+    "billing address",
+    "where it was billed",
+    "billing details",
+    "destination"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tracks.milliseconds",
+    "tracks.bytes"
+   ],
+   "entity": "track",
+   "phrases": [
+    "size",
+    "length or size",
+    "file details",
+    "track specs"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "employees"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "person",
+    "individuals",
+    "contacts",
+    "who"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "albums",
+    "playlists"
+   ],
+   "entity": "track collection",
+   "phrases": [
+    "collection",
+    "grouping",
+    "set of tracks",
+    "music grouping"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "genres",
+    "media_types"
+   ],
+   "entity": "track classification",
+   "phrases": [
+    "category",
+    "type",
+    "classification",
+    "kind",
+    "label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.company",
+    "customers.support_rep_id"
+   ],
+   "entity": "customer account",
+   "phrases": [
+    "account details",
+    "customer account",
+    "business relationship"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.title",
+    "employees.reports_to"
+   ],
+   "entity": "employee role",
+   "phrases": [
+    "job details",
+    "role information",
+    "position in the company",
+    "org role"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoice_lines.unit_price",
+    "invoice_lines.quantity"
+   ],
+   "entity": "line item purchase",
+   "phrases": [
+    "purchase details",
+    "item details",
+    "order line",
+    "line item info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoices.invoice_date",
+    "invoices.total"
+   ],
+   "entity": "invoice summary",
+   "phrases": [
+    "invoice details",
+    "purchase summary",
+    "billing summary",
+    "transaction summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tracks.name",
+    "tracks.composer"
+   ],
+   "entity": "track identity",
+   "phrases": [
+    "song details",
+    "track info",
+    "music details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tracks.media_type_id",
+    "tracks.genre_id"
+   ],
+   "entity": "track classification",
+   "phrases": [
+    "track category",
+    "classification",
+    "type of track",
+    "music classification"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "employees"
+   ],
+   "entity": "account holder / staff",
+   "phrases": [
+    "people records",
+    "person entries",
+    "human contacts"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "customers.first_name",
+    "customers.last_name"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "name",
+    "customer name",
+    "who they are",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.address",
+    "customers.city",
+    "customers.state",
+    "customers.country",
+    "customers.postal_code"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "location",
+    "address details",
+    "where they live",
+    "place",
+    "contact address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.phone",
+    "customers.fax",
+    "customers.email"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact info",
+    "how to reach them",
+    "contact details",
+    "communication method"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.first_name",
+    "employees.last_name"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "name",
+    "employee name",
+    "who they are",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.address",
+    "employees.city",
+    "employees.state",
+    "employees.country",
+    "employees.postal_code"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "location",
+    "address details",
+    "where they live",
+    "place",
+    "contact address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.phone",
+    "employees.fax",
+    "employees.email"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "contact info",
+    "how to reach them",
+    "contact details",
+    "communication method"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.birth_date",
+    "employees.hire_date"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "date",
+    "important date",
+    "timeline",
+    "when"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoices.billing_address",
+    "invoices.billing_city",
+    "invoices.billing_state",
+    "invoices.billing_country",
+    "invoices.billing_postal_code"
+   ],
+   "entity": "invoice",
+   "phrases": [
+    "billing location",
+    "billing address",
+    "where it was billed",
+    "billing details",
+    "destination"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tracks.milliseconds",
+    "tracks.bytes"
+   ],
+   "entity": "track",
+   "phrases": [
+    "size",
+    "length or size",
+    "file details",
+    "track specs"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "employees"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "person",
+    "individuals",
+    "contacts",
+    "who"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "albums",
+    "playlists"
+   ],
+   "entity": "track collection",
+   "phrases": [
+    "collection",
+    "grouping",
+    "set of tracks",
+    "music grouping"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "genres",
+    "media_types"
+   ],
+   "entity": "track classification",
+   "phrases": [
+    "category",
+    "type",
+    "classification",
+    "kind",
+    "label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.company",
+    "customers.support_rep_id"
+   ],
+   "entity": "customer account",
+   "phrases": [
+    "account details",
+    "customer account",
+    "business relationship"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.title",
+    "employees.reports_to"
+   ],
+   "entity": "employee role",
+   "phrases": [
+    "job details",
+    "role information",
+    "position in the company",
+    "org role"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoice_lines.unit_price",
+    "invoice_lines.quantity"
+   ],
+   "entity": "line item purchase",
+   "phrases": [
+    "purchase details",
+    "item details",
+    "order line",
+    "line item info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoices.invoice_date",
+    "invoices.total"
+   ],
+   "entity": "invoice summary",
+   "phrases": [
+    "invoice details",
+    "purchase summary",
+    "billing summary",
+    "transaction summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tracks.name",
+    "tracks.composer"
+   ],
+   "entity": "track identity",
+   "phrases": [
+    "song details",
+    "track info",
+    "music details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tracks.media_type_id",
+    "tracks.genre_id"
+   ],
+   "entity": "track classification",
+   "phrases": [
+    "track category",
+    "classification",
+    "type of track",
+    "music classification"
+   ]
+  }
+ ]
+}

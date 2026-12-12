@@ -1,0 +1,38 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "strength": 0.7,
+  "word": "commander"
+ },
+ "death.injured|death.killed": {
+  "strength": 0.6,
+  "word": "casualties"
+ },
+ "navy|vessel": {
+  "strength": 0.98,
+  "word": "ship"
+ },
+ "navy.name|vessel.name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "navy.tonnage|vessel.tonnage": {
+  "strength": 0.95,
+  "word": "tonnage"
+ },
+ "navy.ship_type|vessel.ship_type": {
+  "strength": 0.95,
+  "word": "type"
+ },
+ "navy.location|vessel.location": {
+  "strength": 0.95,
+  "word": "location"
+ },
+ "navy.disposition_of_ship|vessel.disposition_of_ship": {
+  "strength": 0.9,
+  "word": "fate"
+ },
+ "navy.lost_in_battle|vessel.lost_in_battle": {
+  "strength": 0.85,
+  "word": "battle"
+ }
+}

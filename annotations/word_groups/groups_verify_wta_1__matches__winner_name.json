@@ -1,0 +1,62 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "strength": 0.9,
+  "word": "age"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "strength": 0.75,
+  "word": "entry status"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "strength": 0.85,
+  "word": "handedness"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "strength": 0.9,
+  "word": "height"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "strength": 0.7,
+  "word": "country"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "strength": 0.8,
+  "word": "ranking"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "strength": 0.85,
+  "word": "ranking points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "strength": 0.85,
+  "word": "seed"
+ },
+ "matches.victorious_player_name|matches.winning_player_name": {
+  "strength": 1.0,
+  "word": "winner"
+ },
+ "players.first_name|players.last_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "rankings.ranking|rankings.ranking_points": {
+  "strength": 0.0,
+  "word": "ranking"
+ },
+ "matches.loser_id|matches.winner_id": {
+  "strength": 0.0,
+  "word": "player"
+ },
+ "matches.tourney_id|matches.tourney_name": {
+  "strength": 0.0,
+  "word": "tournament"
+ },
+ "players.birth_date|players.country_code|players.first_name|players.hand|players.last_name": {
+  "strength": 0.0,
+  "word": "player details"
+ },
+ "rankings.ranking|rankings.ranking_date|rankings.ranking_points|rankings.tours": {
+  "strength": 0.0,
+  "word": "ranking record"
+ }
+}

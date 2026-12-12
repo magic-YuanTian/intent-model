@@ -1,0 +1,334 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.directed_by",
+    "cartoon.written_by"
+   ],
+   "entity": "cartoon episode",
+   "phrases": [
+    "creator",
+    "who made it",
+    "production staff",
+    "creative team"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.original_air_date",
+    "cartoon.production_code"
+   ],
+   "entity": "cartoon episode",
+   "phrases": [
+    "release details",
+    "broadcast info",
+    "episode details",
+    "publication info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.country",
+    "tv_channel.language"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "origin",
+    "background",
+    "regional identity",
+    "where it's from"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.show_name",
+    "tv_channel.program_name"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "name",
+    "title",
+    "what it's called",
+    "channel name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pixel_aspect_ratio_par",
+    "tv_channel.hight_definition_tv"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "picture format",
+    "screen format",
+    "video format",
+    "display specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pay_per_view_ppv",
+    "tv_channel.package_option"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "availability",
+    "access terms",
+    "subscription info",
+    "how you get it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.rating",
+    "tv_series.share",
+    "tv_series.18_49_rating_share",
+    "tv_series.viewers_m",
+    "tv_series.weekly_rank"
+   ],
+   "entity": "tv series episode",
+   "phrases": [
+    "performance",
+    "audience numbers",
+    "viewing stats",
+    "ratings info",
+    "popularity"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "cartoon",
+    "tv_series"
+   ],
+   "entity": "television episodes",
+   "phrases": [
+    "episode",
+    "show entry",
+    "broadcast installment",
+    "program episode"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.title",
+    "cartoon.channel"
+   ],
+   "entity": "cartoon",
+   "phrases": [
+    "broadcast identity",
+    "listing info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.content",
+    "tv_channel.package_option"
+   ],
+   "entity": "tv_channel",
+   "phrases": [
+    "service offering",
+    "channel offering"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.episode",
+    "tv_series.air_date"
+   ],
+   "entity": "tv_series",
+   "phrases": [
+    "episode details",
+    "broadcast details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.air_date",
+    "tv_series.weekly_rank"
+   ],
+   "entity": "tv_series",
+   "phrases": [
+    "schedule performance",
+    "broadcast results"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.directed_by",
+    "cartoon.written_by"
+   ],
+   "entity": "cartoon episode",
+   "phrases": [
+    "creator",
+    "who made it",
+    "production staff",
+    "creative team"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.original_air_date",
+    "cartoon.production_code"
+   ],
+   "entity": "cartoon episode",
+   "phrases": [
+    "release details",
+    "broadcast info",
+    "episode details",
+    "publication info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.country",
+    "tv_channel.language"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "origin",
+    "background",
+    "regional identity",
+    "where it's from"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.show_name",
+    "tv_channel.program_name"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "name",
+    "title",
+    "what it's called",
+    "channel name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pixel_aspect_ratio_par",
+    "tv_channel.hight_definition_tv"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "picture format",
+    "screen format",
+    "video format",
+    "display specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pay_per_view_ppv",
+    "tv_channel.package_option"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "availability",
+    "access terms",
+    "subscription info",
+    "how you get it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.rating",
+    "tv_series.share",
+    "tv_series.18_49_rating_share",
+    "tv_series.viewers_m",
+    "tv_series.weekly_rank"
+   ],
+   "entity": "tv series episode",
+   "phrases": [
+    "performance",
+    "audience numbers",
+    "viewing stats",
+    "ratings info",
+    "popularity"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "cartoon",
+    "tv_series"
+   ],
+   "entity": "television episodes",
+   "phrases": [
+    "episode",
+    "show entry",
+    "broadcast installment",
+    "program episode"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.title",
+    "cartoon.channel"
+   ],
+   "entity": "cartoon",
+   "phrases": [
+    "broadcast identity",
+    "listing info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.content",
+    "tv_channel.package_option"
+   ],
+   "entity": "tv_channel",
+   "phrases": [
+    "service offering",
+    "channel offering"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.episode",
+    "tv_series.air_date"
+   ],
+   "entity": "tv_series",
+   "phrases": [
+    "episode details",
+    "broadcast details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.air_date",
+    "tv_series.weekly_rank"
+   ],
+   "entity": "tv_series",
+   "phrases": [
+    "schedule performance",
+    "broadcast results"
+   ]
+  }
+ ]
+}

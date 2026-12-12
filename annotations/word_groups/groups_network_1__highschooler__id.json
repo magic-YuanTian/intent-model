@@ -1,0 +1,56 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "friend",
+   "likes"
+  ],
+  "entity": "relationships between high school students",
+  "phrases": [
+   "connections",
+   "relationships",
+   "social ties",
+   "student links",
+   "how students relate"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "highschooler.student_id",
+   "highschooler.enrollment_id"
+  ],
+  "entity": "highschooler",
+  "phrases": [
+   "student identifier",
+   "student ID",
+   "student number"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "likes.student_id",
+   "likes.liked_id"
+  ],
+  "entity": "likes",
+  "phrases": [
+   "students in a like relationship",
+   "people in the like",
+   "participants in the like"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "friend.student_id",
+   "friend.friend_id"
+  ],
+  "entity": "friend",
+  "phrases": [
+   "students in a friendship",
+   "people in the friendship",
+   "participants in the friendship"
+  ]
+ }
+]

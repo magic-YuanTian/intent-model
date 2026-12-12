@@ -1,0 +1,34 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "strength": 0.72,
+  "word": "creator"
+ },
+ "tv_channel.country|tv_channel.language": {
+  "strength": 0.0,
+  "word": "origin"
+ },
+ "tv_channel.subscription_option|tv_channel.tv_service_option": {
+  "strength": 0.95,
+  "word": "package"
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "strength": 0.58,
+  "word": "ratings"
+ },
+ "cartoon|tv_series": {
+  "strength": 0.0,
+  "word": "show"
+ },
+ "cartoon.original_air_date|cartoon.production_code|cartoon.title": {
+  "strength": 0.0,
+  "word": "episode info"
+ },
+ "tv_channel.content|tv_channel.hight_definition_tv|tv_channel.pay_per_view_ppv|tv_channel.pixel_aspect_ratio_par": {
+  "strength": 0.0,
+  "word": "channel features"
+ },
+ "tv_series.air_date|tv_series.episode": {
+  "strength": 0.0,
+  "word": "episode info"
+ }
+}

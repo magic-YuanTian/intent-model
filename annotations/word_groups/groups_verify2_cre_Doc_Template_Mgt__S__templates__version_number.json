@@ -1,0 +1,80 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the effective date of the template?",
+   "What is the effective date of the template?",
+   "What is the effective date of the template?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "templates|templates_version_number": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "templates.template_details|templates.template_type_code": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "templates.template_id|templates.version_number": {
+  "votes": [
+   0.0,
+   0.68,
+   0.84
+  ],
+  "questions": [
+   "",
+   "What is the template number?",
+   "What is the template number?"
+  ],
+  "strength": 0.5066666666666667
+ },
+ "templates_version_number.template_id|templates_version_number.version_number": {
+  "votes": [
+   0.0,
+   0.7,
+   0.84
+  ],
+  "questions": [
+   "",
+   "What is the template number?",
+   "What is the template number?"
+  ],
+  "strength": 0.5133333333333333
+ }
+}

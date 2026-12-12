@@ -1,0 +1,16 @@
+{
+ "highschooler.class_grade|highschooler.level": {
+  "duplicates": 0.93,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "grade"
+ },
+ "friend|likes": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.25,
+  "word": "relationship"
+ }
+}

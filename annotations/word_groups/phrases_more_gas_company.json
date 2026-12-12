@@ -1,0 +1,32 @@
+{
+ "company.assets_billion|company.market_value|company.profits_billion|company.sales_billion": [
+  "earnings",
+  "bottom line",
+  "worth",
+  "wealth",
+  "how rich",
+  "size",
+  "strength",
+  "net worth"
+ ],
+ "gas_station.manager_name|gas_station.representative_name|gas_station.vice_manager_name": [
+  "bosses",
+  "supervisors",
+  "workers",
+  "who runs it",
+  "those in charge",
+  "employees",
+  "team",
+  "heads"
+ ],
+ "company.headquarters|gas_station.location": [
+  "address",
+  "based",
+  "located",
+  "situated",
+  "base",
+  "whereabouts",
+  "position",
+  "spot"
+ ]
+}

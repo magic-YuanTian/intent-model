@@ -1,0 +1,119 @@
+{
+ "shop.district|shop.location": {
+  "votes": [
+   0.64,
+   0.84,
+   0.89
+  ],
+  "questions": [
+   "What area is the shop in?",
+   "What area is the shop in?",
+   "What area is the shop in?"
+  ],
+  "strength": 0.79
+ },
+ "shop|shop_district": {
+  "votes": [
+   0.18,
+   0.86,
+   0.84
+  ],
+  "questions": [
+   "Which district is the shop in?",
+   "What district is the shop in?",
+   "What district is the shop in?"
+  ],
+  "strength": 0.6266666666666666
+ },
+ "employee.age|employee.city|employee.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.manager_name|shop.name": {
+  "votes": [
+   0.87,
+   0.64,
+   0.58
+  ],
+  "questions": [
+   "What is the shop's name?",
+   "What is the shop's name?",
+   "What is the shop's name?"
+  ],
+  "strength": 0.6966666666666667
+ },
+ "shop.name|shop.number_products": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.manager_name|shop.number_products": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "evaluation.bonus|evaluation.year_awarded": {
+  "votes": [
+   0.52,
+   0.46,
+   0.48
+  ],
+  "questions": [
+   "What was the employee's award?",
+   "What was the employee's award?",
+   "What was the employee's award?"
+  ],
+  "strength": 0.48666666666666664
+ },
+ "hiring.is_full_time|hiring.start_from": {
+  "votes": [
+   0.28,
+   0.48,
+   0.53
+  ],
+  "questions": [
+   "What is the employee's hiring status?",
+   "What is the employee's hiring status?",
+   "What are the hiring terms for the employee?"
+  ],
+  "strength": 0.43
+ },
+ "shop.district|shop_district.district": {
+  "votes": [
+   0.98,
+   0.97,
+   0.98
+  ],
+  "questions": [
+   "What is the shop's district?",
+   "What district is the shop in?",
+   "What district is the shop in?"
+  ],
+  "strength": 0.9766666666666666
+ }
+}

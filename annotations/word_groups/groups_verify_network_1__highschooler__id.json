@@ -1,0 +1,18 @@
+{
+ "friend|likes": {
+  "strength": 0.0,
+  "word": "relationships"
+ },
+ "highschooler.enrollment_id|highschooler.student_id": {
+  "strength": 0.95,
+  "word": "student ID"
+ },
+ "likes.liked_id|likes.student_id": {
+  "strength": 0.0,
+  "word": "students"
+ },
+ "friend.friend_id|friend.student_id": {
+  "strength": 0.0,
+  "word": "students"
+ }
+}

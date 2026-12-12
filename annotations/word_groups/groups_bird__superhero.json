@@ -1,0 +1,45 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "superhero.superhero_name",
+   "superhero.full_name"
+  ],
+  "entity": "superhero",
+  "phrases": [
+   "name",
+   "who they are",
+   "what they are called",
+   "identity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "superhero.eye_colour_id",
+   "superhero.hair_colour_id",
+   "superhero.skin_colour_id"
+  ],
+  "entity": "superhero",
+  "phrases": [
+   "colour",
+   "complexion",
+   "looks",
+   "appearance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "superhero.height_cm",
+   "superhero.weight_kg"
+  ],
+  "entity": "superhero",
+  "phrases": [
+   "size",
+   "build",
+   "physical measurements",
+   "how big"
+  ]
+ }
+]

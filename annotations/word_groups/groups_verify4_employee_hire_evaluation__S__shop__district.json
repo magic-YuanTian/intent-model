@@ -1,0 +1,84 @@
+{
+ "shop.district|shop.location": {
+  "alone": [
+   3.0,
+   7.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "shop|shop_district": {
+  "alone": [
+   6.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "employee.age|employee.city|employee.name": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "shop.manager_name|shop.name": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "shop.name|shop.number_products": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "shop.manager_name|shop.number_products": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "evaluation.bonus|evaluation.year_awarded": {
+  "alone": [
+   1.0,
+   3.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "hiring.is_full_time|hiring.start_from": {
+  "alone": [
+   1.0,
+   3.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "shop.district|shop_district.district": {
+  "alone": [
+   9.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ }
+}

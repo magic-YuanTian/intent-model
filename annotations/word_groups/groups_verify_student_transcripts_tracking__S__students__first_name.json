@@ -1,0 +1,110 @@
+{
+ "addresses.line_1|addresses.line_2|addresses.line_3": {
+  "strength": 0.9,
+  "word": "address"
+ },
+ "addresses.city|addresses.country|addresses.state_province_county|addresses.zip_postcode": {
+  "strength": 0.15,
+  "word": "location"
+ },
+ "courses.course_description|courses.course_name|courses.other_details": {
+  "strength": 0.0,
+  "word": "course description"
+ },
+ "degree_programs.degree_summary_description|degree_programs.degree_summary_name|degree_programs.other_details": {
+  "strength": 0.0,
+  "word": "program description"
+ },
+ "departments.department_description|departments.department_name|departments.other_details": {
+  "strength": 0.0,
+  "word": "department description"
+ },
+ "sections.other_details|sections.section_description|sections.section_name": {
+  "strength": 0.0,
+  "word": "section description"
+ },
+ "semesters.other_details|semesters.semester_description|semesters.semester_name": {
+  "strength": 0.0,
+  "word": "semester description"
+ },
+ "students.first_name|students.last_name|students.middle_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "students.cell_mobile_number|students.email_address": {
+  "strength": 0.75,
+  "word": "contact"
+ },
+ "students.date_first_registered|students.date_left": {
+  "strength": 0.35,
+  "word": "enrollment period"
+ },
+ "transcripts.other_details|transcripts.transcript_date": {
+  "strength": 0.0,
+  "word": "transcript details"
+ },
+ "students|students_first_name": {
+  "strength": 0.0,
+  "word": "student"
+ },
+ "addresses|students": {
+  "strength": 0.0,
+  "word": "address"
+ },
+ "courses|sections": {
+  "strength": 0.2,
+  "word": "class"
+ },
+ "degree_programs|departments": {
+  "strength": 0.0,
+  "word": "program"
+ },
+ "transcript_contents|transcripts": {
+  "strength": 0.0,
+  "word": "transcript"
+ },
+ "student_enrolment|student_enrolment_courses": {
+  "strength": 0.0,
+  "word": "enrollment"
+ },
+ "addresses.city|addresses.country|addresses.line_1|addresses.line_2|addresses.line_3|addresses.other_address_details|addresses.state_province_county|addresses.zip_postcode": {
+  "strength": 0.95,
+  "word": "address"
+ },
+ "student_enrolment.degree_program_id|student_enrolment.other_details|student_enrolment.semester_id|student_enrolment.student_id": {
+  "strength": 0.0,
+  "word": "enrollment details"
+ },
+ "students.current_address_id|students.permanent_address_id": {
+  "strength": 0.7,
+  "word": "address"
+ },
+ "addresses|students|students_first_name": {
+  "strength": 0.0,
+  "word": "student information"
+ },
+ "courses|sections|student_enrolment_courses": {
+  "strength": 0.0,
+  "word": "course registrations"
+ },
+ "semesters|student_enrolment": {
+  "strength": 0.0,
+  "word": "semester registration"
+ },
+ "degree_programs|student_enrolment": {
+  "strength": 0.0,
+  "word": "program enrollment"
+ },
+ "student_enrolment|students": {
+  "strength": 0.0,
+  "word": "student registration"
+ },
+ "student_enrolment_courses|transcript_contents|transcripts": {
+  "strength": 0.0,
+  "word": "transcript entries"
+ },
+ "students.first_name|students_first_name.first_name": {
+  "strength": 1.0,
+  "word": "first name"
+ }
+}

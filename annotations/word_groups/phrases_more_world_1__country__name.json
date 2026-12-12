@@ -1,0 +1,139 @@
+{
+ "city.district|city.name": [
+  "town",
+  "situated",
+  "region",
+  "whereabouts",
+  "address",
+  "spot",
+  "province"
+ ],
+ "country.localname|country.nation|country.title": [
+  "called",
+  "named",
+  "label",
+  "handle",
+  "title",
+  "known as",
+  "nation"
+ ],
+ "country.population|country.surfacearea": [
+  "big",
+  "large",
+  "scale",
+  "magnitude",
+  "dimensions",
+  "numbers",
+  "bigger"
+ ],
+ "country.lifeexpectancy|country.population": [
+  "people",
+  "residents",
+  "health",
+  "living",
+  "citizens",
+  "society",
+  "lifespan"
+ ],
+ "country.gnp|country.gnpold": [
+  "wealth",
+  "income",
+  "GDP",
+  "rich",
+  "output",
+  "finances",
+  "prosperity",
+  "earnings"
+ ],
+ "country.governmentform|country.headofstate": [
+  "ruler",
+  "governed",
+  "regime",
+  "president",
+  "administration",
+  "politicians",
+  "who runs it",
+  "state"
+ ],
+ "city|countrylanguage": [
+  "facts",
+  "profile",
+  "nation info",
+  "about it",
+  "features",
+  "what it has",
+  "stats"
+ ],
+ "country.continent|country.region": [
+  "area",
+  "zone",
+  "located",
+  "where",
+  "territory",
+  "corner",
+  "whereabouts"
+ ],
+ "country.code|country.code2": [
+  "abbreviation",
+  "tag",
+  "ISO",
+  "initials",
+  "label",
+  "ID",
+  "short form"
+ ],
+ "country.localname|country.nation": [
+  "called",
+  "named",
+  "known as",
+  "label",
+  "handle",
+  "native",
+  "title"
+ ],
+ "country.gnp|country.gnpold|country.population": [
+  "numbers",
+  "figures",
+  "indicators",
+  "scale",
+  "performance",
+  "size",
+  "rankings"
+ ],
+ "country.governmentform|country.headofstate|country.indepyear": [
+  "history",
+  "rule",
+  "regime",
+  "state",
+  "who rules",
+  "politics",
+  "background"
+ ],
+ "countrylanguage.isofficial|countrylanguage.language|countrylanguage.percentage": [
+  "spoken",
+  "tongue",
+  "speakers",
+  "official",
+  "used",
+  "languages",
+  "how common"
+ ],
+ "city|country": [
+  "towns",
+  "settlements",
+  "regions",
+  "spots",
+  "territories",
+  "areas",
+  "whereabouts"
+ ],
+ "country.nation|country.title": [
+  "called",
+  "named",
+  "label",
+  "handle",
+  "title",
+  "known as",
+  "nation"
+ ]
+}

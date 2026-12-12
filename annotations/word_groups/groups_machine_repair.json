@@ -1,0 +1,110 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "machine.making_year",
+   "machine.machine_series"
+  ],
+  "entity": "machine",
+  "phrases": [
+   "model details",
+   "machine specs",
+   "what kind it is",
+   "build information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "machine.value_points",
+   "machine.quality_rank"
+  ],
+  "entity": "machine",
+  "phrases": [
+   "rating",
+   "score",
+   "performance measure",
+   "standing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "technician.starting_year",
+   "technician.age"
+  ],
+  "entity": "technician",
+  "phrases": [
+   "experience and age",
+   "background",
+   "career profile",
+   "personal details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "machine",
+   "technician"
+  ],
+  "entity": "participants in a repair assignment",
+  "phrases": [
+   "party involved",
+   "who is assigned",
+   "participant",
+   "side in the assignment"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "machine.class",
+   "machine.team"
+  ],
+  "entity": "machine",
+  "phrases": [
+   "category and affiliation",
+   "machine profile",
+   "type and team"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "repair.name",
+   "repair.launch_date"
+  ],
+  "entity": "repair",
+  "phrases": [
+   "repair identity",
+   "repair details",
+   "repair record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "repair.launch_date",
+   "repair.notes"
+  ],
+  "entity": "repair",
+  "phrases": [
+   "repair outcome details",
+   "event summary",
+   "repair history"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "technician.name",
+   "technician.team"
+  ],
+  "entity": "technician",
+  "phrases": [
+   "technician identity",
+   "staff profile",
+   "person and team"
+  ]
+ }
+]

@@ -1,0 +1,113 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "submission.author",
+   "submission.college"
+  ],
+  "entity": "a submission and its origin/creator information",
+  "phrases": [
+   "source",
+   "who it came from",
+   "origin",
+   "submitter details",
+   "background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "workshop.date",
+   "workshop.venue"
+  ],
+  "entity": "a workshop and its event details",
+  "phrases": [
+   "schedule",
+   "event details",
+   "when and where",
+   "session info",
+   "arrangements"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "submission",
+   "workshop"
+  ],
+  "entity": "items connected by an acceptance record in the paper-review process",
+  "phrases": [
+   "entry",
+   "record",
+   "item",
+   "thing involved",
+   "paper process entity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "submission.scores",
+   "submission.author"
+  ],
+  "entity": "submission",
+  "phrases": [
+   "submission details",
+   "paper info",
+   "entry details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "submission.scores",
+   "submission.college"
+  ],
+  "entity": "submission",
+  "phrases": [
+   "submission details",
+   "paper info",
+   "entry details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "workshop.name",
+   "workshop.date"
+  ],
+  "entity": "workshop",
+  "phrases": [
+   "event details",
+   "workshop info",
+   "conference details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "workshop.name",
+   "workshop.venue"
+  ],
+  "entity": "workshop",
+  "phrases": [
+   "event details",
+   "workshop info",
+   "conference details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "workshop.name",
+   "workshop.date",
+   "workshop.venue"
+  ],
+  "entity": "workshop",
+  "phrases": [
+   "event details",
+   "workshop information",
+   "conference info"
+  ]
+ }
+]

@@ -1,0 +1,37 @@
+{
+ "shop.location|shop.region|shop.territory": {
+  "duplicates": 0.08,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "place"
+ },
+ "employee|shop": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "entity"
+ },
+ "employee.name|shop.manager_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "name"
+ },
+ "employee.city|shop.location": {
+  "duplicates": 0.03,
+  "alternatives": 0.67,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "location"
+ },
+ "shop.region|shop.territory": {
+  "duplicates": 0.9,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "place"
+ }
+}

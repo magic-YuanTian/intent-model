@@ -1,0 +1,30 @@
+{
+ "poker_player.best_finish|poker_player.final_table_made": {
+  "strength": 0.18,
+  "word": "results"
+ },
+ "poker_player.earnings|poker_player.money_rank": {
+  "strength": 0.28,
+  "word": "winnings"
+ },
+ "poker_player|poker_player_final_table_made": {
+  "strength": 0.12,
+  "word": "player record"
+ },
+ "people.birth_date|people.height|people.nationality": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "people.birth_date|people.height|people.name|people.nationality": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "poker_player.best_finish|poker_player.earnings|poker_player.money_rank": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "poker_player.final_table_made|poker_player_final_table_made.final_table_made": {
+  "strength": 0.98,
+  "word": "final tables made"
+ }
+}

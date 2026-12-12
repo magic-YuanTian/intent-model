@@ -1,0 +1,107 @@
+{
+ "artist.famous_release_date|artist.famous_title": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.09000000000000001,
+  "parts": 0.8200000000000001,
+  "different": 0.08000000000000002,
+  "word": "release"
+ },
+ "music_festival.category|music_festival.date_of_ceremony|music_festival.result": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "festival details"
+ },
+ "volume.issue_date|volume.volume_issue": {
+  "duplicates": 0.03,
+  "alternatives": 0.12,
+  "parts": 0.72,
+  "different": 0.13,
+  "word": "issue"
+ },
+ "volume.issue_date|volume.weeks_on_top": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "chart info"
+ },
+ "volume.artist_id|volume.song": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "song info"
+ },
+ "music_festival|volume": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "music record"
+ },
+ "artist.age|artist.artist": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "artist info"
+ },
+ "music_festival.date_of_ceremony|music_festival.music_festival": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.73,
+  "different": 0.12,
+  "word": "festival"
+ },
+ "music_festival.category|music_festival.music_festival": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "festival"
+ },
+ "music_festival.music_festival|music_festival.result": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.84,
+  "word": "festival result"
+ },
+ "music_festival.date_of_ceremony|music_festival.volume": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.03,
+  "different": 0.92,
+  "word": "festival info"
+ },
+ "music_festival.category|music_festival.result": {
+  "duplicates": 0.0,
+  "alternatives": 0.34,
+  "parts": 0.03,
+  "different": 0.63,
+  "word": "award info"
+ },
+ "volume.song|volume.volume_issue": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.86,
+  "word": "issue"
+ },
+ "volume.song|volume.weeks_on_top": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "song chart info"
+ },
+ "volume.artist_id|volume.weeks_on_top": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "artist chart info"
+ }
+}

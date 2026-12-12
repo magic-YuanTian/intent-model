@@ -1,0 +1,256 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1_number_building",
+   "addresses.town_city",
+   "addresses.zip_postcode",
+   "addresses.state_province_county",
+   "addresses.country"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "location",
+   "where it is",
+   "place",
+   "mailing location",
+   "address details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "forms.form_number",
+   "forms.form_name",
+   "forms.form_description"
+  ],
+  "entity": "a form",
+  "phrases": [
+   "form details",
+   "document information",
+   "paperwork info",
+   "application details",
+   "record details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "individuals.inidividual_phone",
+   "individuals.individual_email"
+  ],
+  "entity": "an individual",
+  "phrases": [
+   "contact details",
+   "how to reach them",
+   "contact information",
+   "communication info",
+   "reach them"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "individuals.individual_first_name",
+   "individuals.individual_middle_name",
+   "individuals.individual_last_name"
+  ],
+  "entity": "an individual",
+  "phrases": [
+   "name",
+   "full name",
+   "person's name",
+   "what they are called",
+   "identity details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "organization_contact_individuals.date_contact_from",
+   "organization_contact_individuals.date_contact_to"
+  ],
+  "entity": "an individual's contact period with an organization",
+  "phrases": [
+   "contact period",
+   "time span",
+   "dates involved",
+   "when they were the contact",
+   "duration"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "organizations.date_formed",
+   "organizations.organization_name",
+   "organizations.uk_vat_number"
+  ],
+  "entity": "an organization",
+  "phrases": [
+   "organization details",
+   "company information",
+   "party details",
+   "business details",
+   "entity information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "parties.party_phone",
+   "parties.party_email"
+  ],
+  "entity": "a party",
+  "phrases": [
+   "contact details",
+   "how to reach them",
+   "contact information",
+   "communication info",
+   "reach them"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party_addresses.date_address_from",
+   "party_addresses.date_address_to"
+  ],
+  "entity": "a party's address assignment",
+  "phrases": [
+   "address period",
+   "time at that location",
+   "dates for the address",
+   "when it applied",
+   "duration"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party_forms.date_completion_started",
+   "party_forms.date_fully_completed"
+  ],
+  "entity": "a party's form completion",
+  "phrases": [
+   "completion dates",
+   "timeline",
+   "when it was done",
+   "progress dates",
+   "form timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party_services.service_datetime",
+   "party_services.booking_made_date"
+  ],
+  "entity": "a service booking",
+  "phrases": [
+   "booking dates",
+   "appointment timing",
+   "schedule information",
+   "when it was booked or held",
+   "service timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "services.service_type_code",
+   "services.service_name",
+   "services.service_descriptio"
+  ],
+  "entity": "a service",
+  "phrases": [
+   "service details",
+   "offering information",
+   "program details",
+   "what it is",
+   "service information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "individuals",
+   "organizations"
+  ],
+  "entity": "parties or actors involved in the system",
+  "phrases": [
+   "people or groups",
+   "participants",
+   "entities involved",
+   "who is involved",
+   "contacts or organizations"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party_addresses.address_type_code",
+   "addresses.line_1_number_building",
+   "addresses.town_city",
+   "addresses.zip_postcode",
+   "addresses.state_province_county",
+   "addresses.country"
+  ],
+  "entity": "address",
+  "phrases": [
+   "address information",
+   "address details",
+   "location details",
+   "where they live or receive mail",
+   "mailing address info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party_forms.form_status_code",
+   "party_forms.date_completion_started",
+   "party_forms.date_fully_completed"
+  ],
+  "entity": "form progress",
+  "phrases": [
+   "form status",
+   "application progress",
+   "completion progress",
+   "where they are in the form",
+   "form progress details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party_services.service_datetime",
+   "services.service_type_code",
+   "services.service_name",
+   "services.service_descriptio"
+  ],
+  "entity": "service",
+  "phrases": [
+   "service information",
+   "appointment details",
+   "what service was booked",
+   "service booked",
+   "booking service details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "party_forms",
+   "party_services"
+  ],
+  "entity": "party activity records",
+  "phrases": [
+   "things a party did",
+   "party transactions",
+   "party records",
+   "party interactions",
+   "activity history"
+  ]
+ }
+]

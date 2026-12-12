@@ -1,0 +1,46 @@
+{
+ "charges.amount|charges.fee": {
+  "strength": 0.98,
+  "word": "fee"
+ },
+ "dogs.date_adopted|dogs.date_departed": {
+  "strength": 0.18,
+  "word": "departure date"
+ },
+ "owners.cell_number|owners.home_phone": {
+  "strength": 0.95,
+  "word": "phone number"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "strength": 0.95,
+  "word": "phone number"
+ },
+ "owners|professionals": {
+  "strength": 0.0,
+  "word": "person"
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "strength": 0.0,
+  "word": "date"
+ },
+ "owners.first_name|owners.last_name": {
+  "strength": 0.92,
+  "word": "name"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "strength": 0.92,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "strength": 0.96,
+  "word": "address"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "strength": 0.96,
+  "word": "address"
+ },
+ "breeds|sizes": {
+  "strength": 0.25,
+  "word": "type of dog"
+ }
+}

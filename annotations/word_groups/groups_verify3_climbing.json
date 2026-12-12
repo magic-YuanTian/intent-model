@@ -1,0 +1,23 @@
+{
+ "climber.points|climber.time": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.34,
+  "word": "score"
+ },
+ "mountain.height|mountain.prominence": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.03,
+  "different": 0.17,
+  "word": "elevation"
+ },
+ "mountain.country|mountain.name|mountain.range": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.74,
+  "word": "location"
+ }
+}

@@ -1,0 +1,199 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "customer_addresses.date_address_from",
+   "customer_addresses.date_address_to"
+  ],
+  "entity": "a customer address record",
+  "phrases": [
+   "address dates",
+   "when the address was valid",
+   "address timeframe",
+   "address period"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_orders.order_placed_datetime",
+   "customer_orders.order_delivered_datetime"
+  ],
+  "entity": "an order",
+  "phrases": [
+   "order dates",
+   "when the order happened",
+   "order timeline",
+   "order timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_orders.order_status_code",
+   "customer_orders.shipping_method_code"
+  ],
+  "entity": "an order",
+  "phrases": [
+   "delivery details",
+   "fulfillment info",
+   "how the order was handled",
+   "shipping details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_phone",
+   "customers.customer_email",
+   "customers.customer_address"
+  ],
+  "entity": "a customer",
+  "phrases": [
+   "contact details",
+   "contact info",
+   "how to reach the customer",
+   "customer details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mailshot_campaigns.mailshot_start_date",
+   "mailshot_campaigns.mailshot_end_date"
+  ],
+  "entity": "a mailshot campaign",
+  "phrases": [
+   "campaign dates",
+   "when the campaign ran",
+   "campaign period",
+   "campaign timeframe"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "order_items.order_item_status_code",
+   "order_items.item_status_code"
+  ],
+  "entity": "an order item",
+  "phrases": [
+   "item status",
+   "condition or status",
+   "state of the item",
+   "item details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "order_items.item_delivered_datetime",
+   "order_items.item_order_quantity"
+  ],
+  "entity": "an order item",
+  "phrases": [
+   "item details",
+   "order item info",
+   "item specifics",
+   "line item details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customer_addresses",
+   "premises"
+  ],
+  "entity": "places associated with customers",
+  "phrases": [
+   "locations",
+   "addresses",
+   "places",
+   "where someone is"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customer_orders",
+   "order_items"
+  ],
+  "entity": "purchases made by customers",
+  "phrases": [
+   "orders",
+   "purchases",
+   "things bought",
+   "purchase records"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "mailshot_campaigns",
+   "mailshot_customers"
+  ],
+  "entity": "marketing outreach to customers",
+  "phrases": [
+   "campaigns",
+   "mailings",
+   "promotions",
+   "marketing activity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_login",
+   "customers.customer_password"
+  ],
+  "entity": "account credentials",
+  "phrases": [
+   "login details",
+   "account credentials",
+   "sign-in information",
+   "account access"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mailshot_campaigns.mailshot_name",
+   "mailshot_campaigns.product_category"
+  ],
+  "entity": "campaign details",
+  "phrases": [
+   "campaign details",
+   "mailshot information",
+   "promotion details",
+   "campaign specifics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mailshot_customers.outcome_code",
+   "mailshot_customers.mailshot_customer_date"
+  ],
+  "entity": "campaign response",
+  "phrases": [
+   "response details",
+   "campaign response",
+   "mailshot outcome",
+   "customer response"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_category",
+   "products.product_name"
+  ],
+  "entity": "product details",
+  "phrases": [
+   "product details",
+   "product information",
+   "item details",
+   "what the product is"
+  ]
+ }
+]

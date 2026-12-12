@@ -1,0 +1,79 @@
+{
+ "district.city_area|district.city_population|district.headquartered_city": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.76,
+  "different": 0.15,
+  "word": "city details"
+ },
+ "product.dimensions|product.max_page_size": {
+  "duplicates": 0.06,
+  "alternatives": 0.62,
+  "parts": 0.12,
+  "different": 0.2,
+  "word": "size"
+ },
+ "product.dpi|product.pages_per_minute_color": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.03,
+  "different": 0.24,
+  "word": "performance"
+ },
+ "store.area_size|store.number_of_product_category|store.ranking|store.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.18,
+  "different": 0.71,
+  "word": "store details"
+ },
+ "store.area_size|store.number_of_product_category": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.5800000000000001,
+  "parts": 0.060000000000000005,
+  "different": 0.35000000000000003,
+  "word": "store size"
+ },
+ "store_district|store_product": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "mapping table"
+ },
+ "district.district_name|district.headquartered_city": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.1,
+  "different": 0.71,
+  "word": "location"
+ },
+ "product.dimensions|product.dpi|product.interface|product.max_page_size|product.pages_per_minute_color|product.product": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.14,
+  "different": 0.8,
+  "word": "product details"
+ },
+ "product.dimensions|product.interface|product.max_page_size": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.7,
+  "word": "specifications"
+ },
+ "store.store_name|store.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.69,
+  "word": "store"
+ },
+ "store.area_size|store.number_of_product_category|store.ranking|store.store_name|store.type": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.16,
+  "different": 0.79,
+  "word": "store details"
+ }
+}

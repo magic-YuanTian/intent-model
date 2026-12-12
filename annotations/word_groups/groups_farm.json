@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "city.official_name",
+   "city.status"
+  ],
+  "entity": "city",
+  "phrases": [
+   "place",
+   "municipality",
+   "community",
+   "town info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.area_km_2",
+   "city.population",
+   "city.census_ranking"
+  ],
+  "entity": "city",
+  "phrases": [
+   "size",
+   "city stats",
+   "community profile",
+   "municipality details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "farm.total_horses",
+   "farm.working_horses"
+  ],
+  "entity": "farm record for a year",
+  "phrases": [
+   "horses",
+   "horse numbers",
+   "horse count",
+   "equine totals"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "farm.total_cattle",
+   "farm.oxen",
+   "farm.bulls",
+   "farm.cows"
+  ],
+  "entity": "farm record for a year",
+  "phrases": [
+   "cattle",
+   "cow-related livestock",
+   "bovine numbers",
+   "cattle count"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "farm.total_horses",
+   "farm.total_cattle",
+   "farm.pigs",
+   "farm.sheep_and_goats"
+  ],
+  "entity": "farm record for a year",
+  "phrases": [
+   "livestock",
+   "animals",
+   "farm animals",
+   "animal totals"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "farm.oxen",
+   "farm.bulls",
+   "farm.cows",
+   "farm.pigs",
+   "farm.sheep_and_goats"
+  ],
+  "entity": "farm record for a year",
+  "phrases": [
+   "animal types",
+   "kinds of livestock",
+   "farm animals",
+   "livestock categories"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "farm_competition.year",
+   "farm_competition.theme",
+   "farm_competition.hosts"
+  ],
+  "entity": "farm competition",
+  "phrases": [
+   "event details",
+   "competition info",
+   "show details",
+   "program information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "competition_record.competition_id",
+   "competition_record.rank"
+  ],
+  "entity": "competition result record",
+  "phrases": [
+   "placement",
+   "result",
+   "standing",
+   "competition outcome"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "farm",
+   "competition_record"
+  ],
+  "entity": "farm in relation to competitions",
+  "phrases": [
+   "farm results",
+   "farm competition info",
+   "farm performance",
+   "farm records"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "farm.year",
+   "farm.total_horses",
+   "farm.working_horses",
+   "farm.total_cattle",
+   "farm.oxen",
+   "farm.bulls",
+   "farm.cows",
+   "farm.pigs",
+   "farm.sheep_and_goats"
+  ],
+  "entity": "farm",
+  "phrases": [
+   "farm statistics",
+   "farm data",
+   "yearly farm figures",
+   "agricultural totals"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "farm_competition.year",
+   "farm_competition.theme",
+   "farm_competition.host_city_id",
+   "farm_competition.hosts"
+  ],
+  "entity": "farm_competition",
+  "phrases": [
+   "competition details",
+   "event information",
+   "contest details",
+   "competition profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "competition_record.farm_id",
+   "competition_record.rank"
+  ],
+  "entity": "competition_record",
+  "phrases": [
+   "farm placement",
+   "farm ranking",
+   "farm result",
+   "entrant outcome"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "farm_competition",
+   "competition_record"
+  ],
+  "entity": "competition",
+  "phrases": [
+   "competition data",
+   "contest records",
+   "event results",
+   "competition information"
+  ]
+ }
+]

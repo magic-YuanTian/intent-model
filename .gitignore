@@ -1,9 +1,10 @@
-# caches, downloaded data sets (AMBROSIA must not be re-uploaded), checkpoints and large training files stay local
+# caches, downloaded data sets (AMBROSIA must not be re-uploaded) and checkpoints stay local; checkpoints go to a model hub
 .cache/
 data/
-train_data/
+train_data/xenc_train.pkl
 checkpoints/*.pt
 *.pt
 *.pkl
+!train_data/inputs/*.pkl
 __pycache__/
 .claude/scheduled_tasks.lock

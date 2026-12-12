@@ -1,0 +1,1214 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.gender"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "background",
+    "personal details",
+    "profile",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "files.file_size",
+    "files.duration",
+    "files.formats"
+   ],
+   "entity": "file",
+   "phrases": [
+    "file details",
+    "media properties",
+    "technical info",
+    "specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "genre.rating",
+    "genre.most_popular_in"
+   ],
+   "entity": "genre",
+   "phrases": [
+    "genre popularity",
+    "genre status",
+    "how well-known it is",
+    "genre overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages"
+   ],
+   "entity": "song",
+   "phrases": [
+    "origin",
+    "background",
+    "where it's from",
+    "cultural details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "quality",
+    "score or quality",
+    "how good it is",
+    "performance details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "release info",
+    "song details",
+    "record information",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "release and format details",
+    "media details",
+    "technical and release info",
+    "song specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.rating",
+    "song.languages",
+    "song.releasedate",
+    "song.resolution",
+    "song.country"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "song information",
+    "track info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "artist",
+    "song"
+   ],
+   "entity": "musical work / performer information around a track",
+   "phrases": [
+    "music info",
+    "artist or song",
+    "record details",
+    "music entry"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "artist",
+    "files"
+   ],
+   "entity": "performer-related information",
+   "phrases": [
+    "artist material",
+    "performer info",
+    "music asset",
+    "artist-related data"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "genre",
+    "song"
+   ],
+   "entity": "musical category information",
+   "phrases": [
+    "music type",
+    "style info",
+    "category",
+    "genre-related data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.preferred_genre"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist background",
+    "artist identity",
+    "artist profile",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.gender",
+    "artist.preferred_genre"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist profile",
+    "artist characteristics",
+    "performer details",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.gender",
+    "artist.preferred_genre"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist details",
+    "artist profile",
+    "performer information",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "genre.rating",
+    "genre.most_popular_in",
+    "genre.g_name"
+   ],
+   "entity": "genre",
+   "phrases": [
+    "genre details",
+    "genre profile",
+    "style overview",
+    "about the genre"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.country"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song identity",
+    "track background",
+    "song profile",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.languages"
+   ],
+   "entity": "song",
+   "phrases": [
+    "track details",
+    "song identity",
+    "song profile",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track information",
+    "release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track overview",
+    "song profile",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "track specs",
+    "song details",
+    "media details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.country",
+    "song.languages",
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track details",
+    "song overview",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song background",
+    "track details",
+    "origin and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track information",
+    "language and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track details",
+    "language and score",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "track specs",
+    "song details",
+    "language and format info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song background",
+    "track profile",
+    "cultural and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track overview",
+    "background and score",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song specs",
+    "track profile",
+    "background and format details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track details",
+    "origin and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track specs",
+    "origin and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song quality details",
+    "track overview",
+    "score and format info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track details",
+    "language and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song specs",
+    "track details",
+    "language and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song quality profile",
+    "track specs",
+    "language and quality details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track specs",
+    "release and quality details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track overview",
+    "background and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track specs",
+    "background and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song quality profile",
+    "track details",
+    "background and quality info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track specs",
+    "release and quality details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track overview",
+    "language release and quality info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "files",
+    "song"
+   ],
+   "entity": "music item",
+   "phrases": [
+    "track data",
+    "media entry",
+    "song file info",
+    "audio record"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.gender"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "background",
+    "personal details",
+    "profile",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "files.file_size",
+    "files.duration",
+    "files.formats"
+   ],
+   "entity": "file",
+   "phrases": [
+    "file details",
+    "media properties",
+    "technical info",
+    "specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "genre.rating",
+    "genre.most_popular_in"
+   ],
+   "entity": "genre",
+   "phrases": [
+    "genre popularity",
+    "genre status",
+    "how well-known it is",
+    "genre overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages"
+   ],
+   "entity": "song",
+   "phrases": [
+    "origin",
+    "background",
+    "where it's from",
+    "cultural details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "quality",
+    "score or quality",
+    "how good it is",
+    "performance details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "release info",
+    "song details",
+    "record information",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "release and format details",
+    "media details",
+    "technical and release info",
+    "song specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.rating",
+    "song.languages",
+    "song.releasedate",
+    "song.resolution",
+    "song.country"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "song information",
+    "track info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "artist",
+    "song"
+   ],
+   "entity": "musical work / performer information around a track",
+   "phrases": [
+    "music info",
+    "artist or song",
+    "record details",
+    "music entry"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "artist",
+    "files"
+   ],
+   "entity": "performer-related information",
+   "phrases": [
+    "artist material",
+    "performer info",
+    "music asset",
+    "artist-related data"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "genre",
+    "song"
+   ],
+   "entity": "musical category information",
+   "phrases": [
+    "music type",
+    "style info",
+    "category",
+    "genre-related data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.preferred_genre"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist background",
+    "artist identity",
+    "artist profile",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.gender",
+    "artist.preferred_genre"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist profile",
+    "artist characteristics",
+    "performer details",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "artist.country",
+    "artist.gender",
+    "artist.preferred_genre"
+   ],
+   "entity": "artist",
+   "phrases": [
+    "artist details",
+    "artist profile",
+    "performer information",
+    "about the artist"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "genre.rating",
+    "genre.most_popular_in",
+    "genre.g_name"
+   ],
+   "entity": "genre",
+   "phrases": [
+    "genre details",
+    "genre profile",
+    "style overview",
+    "about the genre"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.country"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song identity",
+    "track background",
+    "song profile",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.languages"
+   ],
+   "entity": "song",
+   "phrases": [
+    "track details",
+    "song identity",
+    "song profile",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track information",
+    "release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track overview",
+    "song profile",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "track specs",
+    "song details",
+    "media details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.song_name",
+    "song.country",
+    "song.languages",
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track details",
+    "song overview",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song background",
+    "track details",
+    "origin and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track information",
+    "language and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track details",
+    "language and score",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "track specs",
+    "song details",
+    "language and format info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.releasedate"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song background",
+    "track profile",
+    "cultural and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track overview",
+    "background and score",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song specs",
+    "track profile",
+    "background and format details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track details",
+    "origin and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track specs",
+    "origin and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song quality details",
+    "track overview",
+    "score and format info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track details",
+    "language and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song specs",
+    "track details",
+    "language and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song quality profile",
+    "track specs",
+    "language and quality details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track specs",
+    "release and quality details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.releasedate",
+    "song.rating"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song profile",
+    "track overview",
+    "background and release details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.releasedate",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track specs",
+    "background and release info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.languages",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song quality profile",
+    "track details",
+    "background and quality info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.country",
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song overview",
+    "track specs",
+    "release and quality details",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "song.languages",
+    "song.releasedate",
+    "song.rating",
+    "song.resolution"
+   ],
+   "entity": "song",
+   "phrases": [
+    "song details",
+    "track overview",
+    "language release and quality info",
+    "about the song"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "files",
+    "song"
+   ],
+   "entity": "music item",
+   "phrases": [
+    "track data",
+    "media entry",
+    "song file info",
+    "audio record"
+   ]
+  }
+ ]
+}

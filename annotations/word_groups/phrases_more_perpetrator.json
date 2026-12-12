@@ -1,0 +1,18 @@
+{
+ "people.height|people.weight": [
+  "stature",
+  "frame",
+  "physique",
+  "proportions",
+  "bulk",
+  "how big"
+ ],
+ "perpetrator.injured|perpetrator.killed": [
+  "toll",
+  "human cost",
+  "fallout",
+  "hurt",
+  "fatalities and injuries",
+  "devastation"
+ ]
+}

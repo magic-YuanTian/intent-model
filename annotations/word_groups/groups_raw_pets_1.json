@@ -1,0 +1,148 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "who",
+    "student name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor"
+   ],
+   "entity": "student",
+   "phrases": [
+    "academic affiliation",
+    "department",
+    "program",
+    "faculty"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pets.pet_age",
+    "pets.weight"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "size",
+    "how big",
+    "physical stats",
+    "development"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.age",
+    "student.sex",
+    "student.city_code"
+   ],
+   "entity": "student",
+   "phrases": [
+    "demographics",
+    "personal details",
+    "background",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pets.pettype",
+    "pets.pet_age",
+    "pets.weight"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "pet details",
+    "description of the pet",
+    "characteristics"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "who",
+    "student name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor"
+   ],
+   "entity": "student",
+   "phrases": [
+    "academic affiliation",
+    "department",
+    "program",
+    "faculty"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pets.pet_age",
+    "pets.weight"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "size",
+    "how big",
+    "physical stats",
+    "development"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.age",
+    "student.sex",
+    "student.city_code"
+   ],
+   "entity": "student",
+   "phrases": [
+    "demographics",
+    "personal details",
+    "background",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pets.pettype",
+    "pets.pet_age",
+    "pets.weight"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "pet details",
+    "description of the pet",
+    "characteristics"
+   ]
+  }
+ ]
+}

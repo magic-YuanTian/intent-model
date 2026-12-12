@@ -1,0 +1,79 @@
+{
+ "person.age|person.gender": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "demographics"
+ },
+ "person.city|person.job": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "details"
+ },
+ "person.age|person.job": {
+  "duplicates": 0.01,
+  "alternatives": 0.07,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "details"
+ },
+ "person.age|person.city|person.gender|person.job": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.08,
+  "different": 0.8,
+  "word": "profile"
+ },
+ "personfriend.friend|personfriend.name": {
+  "duplicates": 0.02,
+  "alternatives": 0.22,
+  "parts": 0.06,
+  "different": 0.7,
+  "word": "person"
+ },
+ "person|personfriend": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "people"
+ },
+ "person.city|person.gender": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.03,
+  "different": 0.8,
+  "word": "demographics"
+ },
+ "person.gender|person.job": {
+  "duplicates": 0.01,
+  "alternatives": 0.2,
+  "parts": 0.02,
+  "different": 0.77,
+  "word": "demographics"
+ },
+ "personfriend.name|personfriend.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.08,
+  "different": 0.89,
+  "word": "friendship"
+ },
+ "personfriend.friend|personfriend.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.08,
+  "different": 0.89,
+  "word": "friendship"
+ },
+ "personfriend.friend|personfriend.name|personfriend.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.3,
+  "different": 0.68,
+  "word": "friendship"
+ }
+}

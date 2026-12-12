@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "student.given_name",
+   "student.first_name"
+  ],
+  "entity": "student",
+  "phrases": [
+   "name",
+   "personal name",
+   "forename",
+   "what the student is called"
+  ]
+ }
+]

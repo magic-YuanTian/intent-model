@@ -1,0 +1,30 @@
+{
+ "device.applications|device.package_version": {
+  "duplicates": 0.2,
+  "alternatives": 0.55,
+  "parts": 0.05,
+  "different": 0.2,
+  "word": "version"
+ },
+ "shop|stock": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "shop inventory"
+ },
+ "shop.location|shop.open_date|shop.open_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.15,
+  "different": 0.8,
+  "word": "shop details"
+ },
+ "shop.open_date|shop.open_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.95,
+  "different": 0.0,
+  "word": "opening date"
+ }
+}

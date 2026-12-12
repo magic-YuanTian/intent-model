@@ -1,0 +1,107 @@
+{
+ "properties.date_on_market|properties.date_sold": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "properties.agreed_selling_price|properties.buyer_offered_price|properties.vendor_requested_price": {
+  "alone": [
+   4.0,
+   1.0,
+   2.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "properties.fld_feature_1|properties.fld_feature_2|properties.fld_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "properties.hse_feature_1|properties.hse_feature_2|properties.hse_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "properties.oth_feature_1|properties.oth_feature_2|properties.oth_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 2.0,
+  "strength": 0.0
+ },
+ "properties.shp_feature_1|properties.shp_feature_2|properties.shp_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 2.0,
+  "strength": 0.0
+ },
+ "ref_feature_types.category_name|ref_feature_types.type_name": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 2.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "other_available_features|other_property_features": {
+  "alone": [
+   2.0,
+   5.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "properties.property_address|properties.property_name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "student|teenager": {
+  "alone": [
+   7.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "student.name|teenager.name": {
+  "alone": [
+   7.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "student.grade|teenager.grade": {
+  "alone": [
+   7.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

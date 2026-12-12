@@ -1,0 +1,238 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1_number_building",
+    "addresses.city",
+    "addresses.zip_postcode",
+    "addresses.state_province_county",
+    "addresses.country"
+   ],
+   "entity": "an address",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "address details",
+    "mailing location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "contacts.first_name",
+    "contacts.last_name"
+   ],
+   "entity": "a contact person",
+   "phrases": [
+    "name",
+    "full name",
+    "person's name",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_address",
+    "customers.customer_phone",
+    "customers.customer_email"
+   ],
+   "entity": "a customer",
+   "phrases": [
+    "contact details",
+    "how to reach them",
+    "contact information",
+    "customer details",
+    "reach them"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "contacts",
+    "customers"
+   ],
+   "entity": "people or organizations associated with buying",
+   "phrases": [
+    "customer",
+    "client",
+    "buyer",
+    "account",
+    "person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "contacts.gender",
+    "contacts.contact_phone"
+   ],
+   "entity": "contact",
+   "phrases": [
+    "contact info",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_address_history.date_from",
+    "customer_address_history.date_to"
+   ],
+   "entity": "address history record",
+   "phrases": [
+    "date range",
+    "time period",
+    "when it was valid",
+    "address period"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_date",
+    "customer_orders.order_status_code"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order details",
+    "order info",
+    "purchase details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_type_code",
+    "products.product_name",
+    "products.product_price"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product details",
+    "item info",
+    "product information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1_number_building",
+    "addresses.city",
+    "addresses.zip_postcode",
+    "addresses.state_province_county",
+    "addresses.country"
+   ],
+   "entity": "an address",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "address details",
+    "mailing location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "contacts.first_name",
+    "contacts.last_name"
+   ],
+   "entity": "a contact person",
+   "phrases": [
+    "name",
+    "full name",
+    "person's name",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_address",
+    "customers.customer_phone",
+    "customers.customer_email"
+   ],
+   "entity": "a customer",
+   "phrases": [
+    "contact details",
+    "how to reach them",
+    "contact information",
+    "customer details",
+    "reach them"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "contacts",
+    "customers"
+   ],
+   "entity": "people or organizations associated with buying",
+   "phrases": [
+    "customer",
+    "client",
+    "buyer",
+    "account",
+    "person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "contacts.gender",
+    "contacts.contact_phone"
+   ],
+   "entity": "contact",
+   "phrases": [
+    "contact info",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_address_history.date_from",
+    "customer_address_history.date_to"
+   ],
+   "entity": "address history record",
+   "phrases": [
+    "date range",
+    "time period",
+    "when it was valid",
+    "address period"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_date",
+    "customer_orders.order_status_code"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order details",
+    "order info",
+    "purchase details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_type_code",
+    "products.product_name",
+    "products.product_price"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product details",
+    "item info",
+    "product information"
+   ]
+  }
+ ]
+}

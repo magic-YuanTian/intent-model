@@ -1,0 +1,156 @@
+{
+ "customers.customer_address|customers.customer_email|customers.customer_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.15,
+  "word": "contact information"
+ },
+ "department_stores.store_address|department_stores.store_email|department_stores.store_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.15,
+  "word": "contact information"
+ },
+ "suppliers.supplier_name|suppliers.supplier_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.58,
+  "parts": 0.08,
+  "different": 0.33,
+  "word": "supplier contact"
+ },
+ "product_suppliers.date_supplied_from|product_suppliers.date_supplied_to": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.04,
+  "word": "supply period"
+ },
+ "customer_addresses.date_from|customer_addresses.date_to": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.04,
+  "word": "address period"
+ },
+ "supplier_addresses.date_from|supplier_addresses.date_to": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.04,
+  "word": "address period"
+ },
+ "staff_department_assignments.date_assigned_from|staff_department_assignments.date_assigned_to": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.04,
+  "word": "assignment period"
+ },
+ "product_suppliers.total_amount_purchased|product_suppliers.total_value_purchased": {
+  "duplicates": 0.060000000000000005,
+  "alternatives": 0.6200000000000001,
+  "parts": 0.08000000000000002,
+  "different": 0.24000000000000002,
+  "word": "purchase amount"
+ },
+ "customer_addresses|supplier_addresses": {
+  "duplicates": 0.18,
+  "alternatives": 0.56,
+  "parts": 0.02,
+  "different": 0.24,
+  "word": "address assignments"
+ },
+ "customers.customer_code|customers.customer_name|customers.payment_method_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "customer information"
+ },
+ "department_stores.store_address|department_stores.store_email|department_stores.store_name|department_stores.store_phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.63,
+  "different": 0.15,
+  "word": "store details"
+ },
+ "supplier_addresses.address_id|suppliers.supplier_name|suppliers.supplier_phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.52,
+  "different": 0.3,
+  "word": "supplier details"
+ },
+ "products.product_name|products.product_price|products.product_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.5,
+  "different": 0.3,
+  "word": "product details"
+ },
+ "staff.staff_gender|staff.staff_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.22,
+  "different": 0.6,
+  "word": "staff details"
+ },
+ "staff_department_assignments.department_id|staff_department_assignments.job_title_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.7,
+  "word": "assignment details"
+ },
+ "department_stores.store_address|department_stores.store_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.68,
+  "different": 0.14,
+  "word": "store details"
+ },
+ "departments.department_name|departments.dept_store_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "department"
+ },
+ "customer_orders.order_date|customer_orders.order_status_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.7,
+  "word": "order details"
+ },
+ "supplier_addresses.address_id|supplier_addresses.supplier_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.08,
+  "different": 0.9,
+  "word": "supplier address link"
+ },
+ "customer_addresses.address_id|customer_addresses.customer_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.08,
+  "different": 0.9,
+  "word": "customer address link"
+ },
+ "product_suppliers.product_id|product_suppliers.supplier_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.08,
+  "different": 0.9,
+  "word": "product supplier link"
+ },
+ "addresses.address_details|customers.customer_address": {
+  "duplicates": 0.78,
+  "alternatives": 0.06,
+  "parts": 0.04,
+  "different": 0.12,
+  "word": "customer address"
+ }
+}

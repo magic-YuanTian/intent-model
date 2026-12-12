@@ -1,0 +1,171 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "party.location",
+   "party.first_year",
+   "party.last_year"
+  ],
+  "entity": "party",
+  "phrases": [
+   "when and where",
+   "event details",
+   "party info",
+   "occasion details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.first_year",
+   "party.last_year"
+  ],
+  "entity": "party",
+  "phrases": [
+   "years active",
+   "time period",
+   "run dates",
+   "when it happened"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "host",
+   "party"
+  ],
+  "entity": "party-related participants or units connected through party_host",
+  "phrases": [
+   "party side",
+   "event-related thing",
+   "party entity",
+   "involved item"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "host.name",
+   "host.nationality",
+   "host.age"
+  ],
+  "entity": "host",
+  "phrases": [
+   "host details",
+   "person info",
+   "host profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "host.nationality",
+   "host.age"
+  ],
+  "entity": "host",
+  "phrases": [
+   "personal background",
+   "demographics",
+   "host background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.party_theme",
+   "party.location"
+  ],
+  "entity": "party",
+  "phrases": [
+   "party details",
+   "event info",
+   "occasion details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.party_theme",
+   "party.first_year",
+   "party.last_year"
+  ],
+  "entity": "party",
+  "phrases": [
+   "party history",
+   "event overview",
+   "party info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.party_theme",
+   "party.location",
+   "party.number_of_hosts"
+  ],
+  "entity": "party",
+  "phrases": [
+   "party details",
+   "event summary",
+   "occasion info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.location",
+   "party.number_of_hosts"
+  ],
+  "entity": "party",
+  "phrases": [
+   "event setup",
+   "party details",
+   "occasion info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.first_year",
+   "party.last_year",
+   "party.number_of_hosts"
+  ],
+  "entity": "party",
+  "phrases": [
+   "party history",
+   "event summary",
+   "run details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.party_theme",
+   "party.location",
+   "party.first_year",
+   "party.last_year"
+  ],
+  "entity": "party",
+  "phrases": [
+   "party details",
+   "event overview",
+   "occasion info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.party_theme",
+   "party.location",
+   "party.first_year",
+   "party.last_year",
+   "party.number_of_hosts"
+  ],
+  "entity": "party",
+  "phrases": [
+   "party info",
+   "event details",
+   "occasion summary"
+  ]
+ }
+]

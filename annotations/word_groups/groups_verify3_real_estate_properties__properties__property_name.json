@@ -1,0 +1,135 @@
+{
+ "other_available_features.feature_description|other_available_features.feature_name|other_available_features.feature_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "feature"
+ },
+ "other_property_features.feature_id|other_property_features.property_feature_description": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "feature"
+ },
+ "properties.date_on_market|properties.date_sold": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.15,
+  "word": "date"
+ },
+ "properties.name|properties.title": {
+  "duplicates": 0.9,
+  "alternatives": 0.05,
+  "parts": 0.03,
+  "different": 0.02,
+  "word": "name"
+ },
+ "properties.agreed_selling_price|properties.buyer_offered_price|properties.vendor_requested_price": {
+  "duplicates": 0.02,
+  "alternatives": 0.93,
+  "parts": 0.03,
+  "different": 0.02,
+  "word": "price"
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3": {
+  "duplicates": 0.05,
+  "alternatives": 0.78,
+  "parts": 0.15,
+  "different": 0.02,
+  "word": "apartment feature"
+ },
+ "properties.fld_feature_1|properties.fld_feature_2|properties.fld_feature_3": {
+  "duplicates": 0.05,
+  "alternatives": 0.78,
+  "parts": 0.15,
+  "different": 0.02,
+  "word": "field feature"
+ },
+ "properties.hse_feature_1|properties.hse_feature_2|properties.hse_feature_3": {
+  "duplicates": 0.05,
+  "alternatives": 0.78,
+  "parts": 0.15,
+  "different": 0.02,
+  "word": "house feature"
+ },
+ "properties.oth_feature_1|properties.oth_feature_2|properties.oth_feature_3": {
+  "duplicates": 0.05,
+  "alternatives": 0.78,
+  "parts": 0.15,
+  "different": 0.02,
+  "word": "other feature"
+ },
+ "properties.shp_feature_1|properties.shp_feature_2|properties.shp_feature_3": {
+  "duplicates": 0.05,
+  "alternatives": 0.78,
+  "parts": 0.15,
+  "different": 0.02,
+  "word": "shop feature"
+ },
+ "properties.name|properties.property_address|properties.title": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.72,
+  "word": "property details"
+ },
+ "ref_feature_types.feature_type_code|ref_feature_types.feature_type_name": {
+  "duplicates": 0.15,
+  "alternatives": 0.05,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "feature type"
+ },
+ "ref_property_types.property_type_code|ref_property_types.property_type_description": {
+  "duplicates": 0.15,
+  "alternatives": 0.05,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "property type"
+ },
+ "other_available_features|other_property_features": {
+  "duplicates": 0.02,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.8,
+  "word": "property feature"
+ },
+ "properties.other_property_details|properties.property_id|properties.property_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "property info"
+ },
+ "properties.property_address|properties.room_count": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "property details"
+ },
+ "other_available_features.feature_id|other_available_features.feature_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "feature type"
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "duplicates": 0.05,
+  "alternatives": 0.2,
+  "parts": 0.15,
+  "different": 0.6,
+  "word": "feature"
+ },
+ "other_property_features.feature_id|other_property_features.property_feature_description|other_property_features.property_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.08,
+  "different": 0.86,
+  "word": "property feature info"
+ }
+}

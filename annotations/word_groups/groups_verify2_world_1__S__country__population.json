@@ -1,0 +1,184 @@
+{
+ "country.lifeexpectancy|country.population": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "country.gnp|country.gnpold": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the country's GNP?",
+   "What is the country's GNP?",
+   "What is the country's GNP?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "country.localname|country.name": {
+  "votes": [
+   0.9,
+   0.92,
+   0.92
+  ],
+  "questions": [
+   "What is the country's name?",
+   "What is the country's name?",
+   "What is the country's name?"
+  ],
+  "strength": 0.9133333333333334
+ },
+ "country.code|country.code2": {
+  "votes": [
+   0.95,
+   0.97,
+   0.97
+  ],
+  "questions": [
+   "What is the country's code?",
+   "What is the country's code?",
+   "What is the country's code?"
+  ],
+  "strength": 0.9633333333333333
+ },
+ "country|country_population": {
+  "votes": [
+   0.0,
+   0.0,
+   0.78
+  ],
+  "questions": [
+   "",
+   "",
+   "Which countries are there?"
+  ],
+  "strength": 0.26
+ },
+ "city.district|city.name": {
+  "votes": [
+   0.2,
+   0.45,
+   0.22
+  ],
+  "questions": [
+   "What area is the city in?",
+   "What area is the city in?",
+   "What area is the city in?"
+  ],
+  "strength": 0.29
+ },
+ "country.continent|country.region": {
+  "votes": [
+   0.75,
+   0.72,
+   0.72
+  ],
+  "questions": [
+   "What region is the country in?",
+   "What region is the country in?",
+   "What part of the world is the country in?"
+  ],
+  "strength": 0.73
+ },
+ "country.population|country.surfacearea": {
+  "votes": [
+   0.55,
+   0.52,
+   0.58
+  ],
+  "questions": [
+   "What size is the country?",
+   "What size is the country?",
+   "What is the size of the country?"
+  ],
+  "strength": 0.5499999999999999
+ },
+ "country.governmentform|country.indepyear": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "country.governmentform|country.headofstate": {
+  "votes": [
+   0.45,
+   0.48,
+   0.18
+  ],
+  "questions": [
+   "Who runs the country?",
+   "Who runs the country?",
+   "What is the country's government?"
+  ],
+  "strength": 0.36999999999999994
+ },
+ "countrylanguage.isofficial|countrylanguage.language": {
+  "votes": [
+   0.0,
+   0.0,
+   0.08
+  ],
+  "questions": [
+   "",
+   "",
+   "What is the language's status?"
+  ],
+  "strength": 0.02666666666666667
+ },
+ "city|countrylanguage": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "country.code|country_population.code": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country code?",
+   "What is the country code?",
+   "What is the country code?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "country.population|country_population.population": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the country's population?",
+   "What is the population of the country?",
+   "What is the country's population?"
+  ],
+  "strength": 0.9866666666666667
+ }
+}

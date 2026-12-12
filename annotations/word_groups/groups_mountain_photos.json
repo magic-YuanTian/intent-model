@@ -1,0 +1,58 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "camera_lens.brand",
+   "camera_lens.name"
+  ],
+  "entity": "camera lens",
+  "phrases": [
+   "lens details",
+   "lens information",
+   "what lens it is",
+   "lens identification"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "camera_lens.focal_length_mm",
+   "camera_lens.max_aperture"
+  ],
+  "entity": "camera lens",
+  "phrases": [
+   "lens specs",
+   "optical characteristics",
+   "technical details",
+   "shooting specs"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mountain.height",
+   "mountain.prominence"
+  ],
+  "entity": "mountain",
+  "phrases": [
+   "mountain size",
+   "elevation stats",
+   "how big it is",
+   "mountain measurements"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mountain.range",
+   "mountain.country"
+  ],
+  "entity": "mountain",
+  "phrases": [
+   "location",
+   "where it is",
+   "geographic setting",
+   "place"
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "benefits_overpayments|business_rates|council_tax|parking_fines|rent_arrears": {
+  "duplicates": 0.03,
+  "alternatives": 0.82,
+  "parts": 0.02,
+  "different": 0.13,
+  "word": "accounts"
+ },
+ "council_tax|electoral_register|rent_arrears": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.01,
+  "different": 0.7,
+  "word": "registers"
+ },
+ "benefits_overpayments|parking_fines": {
+  "duplicates": 0.04,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.22,
+  "word": "debts"
+ },
+ "business_rates|council_tax": {
+  "duplicates": 0.02,
+  "alternatives": 0.62,
+  "parts": 0.01,
+  "different": 0.35,
+  "word": "charges"
+ },
+ "benefits_overpayments|rent_arrears": {
+  "duplicates": 0.08,
+  "alternatives": 0.66,
+  "parts": 0.02,
+  "different": 0.24,
+  "word": "arrears"
+ },
+ "cmi_cross_references|customer_master_index": {
+  "duplicates": 0.06,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.82,
+  "word": "customer index"
+ }
+}

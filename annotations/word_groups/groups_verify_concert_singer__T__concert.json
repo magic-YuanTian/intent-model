@@ -1,0 +1,42 @@
+{
+ "gig.concert_name|gig.theme": {
+  "strength": 0.0,
+  "word": "concert"
+ },
+ "performance.concert_name|performance.theme": {
+  "strength": 0.0,
+  "word": "performance"
+ },
+ "stadium.location|stadium.name": {
+  "strength": 0.35,
+  "word": "venue"
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "strength": 0.9,
+  "word": "attendance"
+ },
+ "gig|performance": {
+  "strength": 0.15,
+  "word": "event"
+ },
+ "singer.country|singer.name": {
+  "strength": 0.0,
+  "word": "singer"
+ },
+ "gig.concert_name|performance.concert_name": {
+  "strength": 0.95,
+  "word": "concert name"
+ },
+ "gig.theme|performance.theme": {
+  "strength": 0.95,
+  "word": "theme"
+ },
+ "gig.stadium_id|performance.stadium_id": {
+  "strength": 0.9,
+  "word": "stadium"
+ },
+ "gig.year|performance.year": {
+  "strength": 0.9,
+  "word": "year"
+ }
+}

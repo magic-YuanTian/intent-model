@@ -1,0 +1,15 @@
+{
+ "people.complete_name|people.full_name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.98
+  ],
+  "questions": [
+   "What is the player's name?",
+   "What is their name?",
+   "What is the player's name?"
+  ],
+  "strength": 0.9866666666666667
+ }
+}

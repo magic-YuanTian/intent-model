@@ -1,0 +1,15 @@
+{
+ "singer.country_of_origin|singer.nationality": {
+  "votes": [
+   0.95,
+   0.96,
+   0.95
+  ],
+  "questions": [
+   "What is the singer's country?",
+   "What is the singer's country?",
+   "What is the singer's country?"
+  ],
+  "strength": 0.9533333333333333
+ }
+}

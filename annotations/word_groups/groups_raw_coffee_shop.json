@@ -1,0 +1,566 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "member.membership_card",
+    "member.level_of_membership"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership status",
+    "member tier",
+    "membership details",
+    "member standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.age",
+    "member.address"
+   ],
+   "entity": "member",
+   "phrases": [
+    "personal details",
+    "profile information",
+    "member information",
+    "background details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.time_of_purchase",
+    "member.level_of_membership"
+   ],
+   "entity": "member",
+   "phrases": [
+    "member activity details",
+    "customer profile",
+    "member record",
+    "account details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.address",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "business profile",
+    "location and history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.num_of_staff",
+    "shop.score"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop performance",
+    "store metrics",
+    "business stats",
+    "shop details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.num_of_staff",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "business information",
+    "operating details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.score",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop history and quality",
+    "store profile",
+    "business details",
+    "shop information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "happy_hour.month",
+    "happy_hour.num_of_shaff_in_charge"
+   ],
+   "entity": "happy hour event",
+   "phrases": [
+    "event details",
+    "happy hour information",
+    "promotion details",
+    "session information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "member",
+    "shop"
+   ],
+   "entity": "party involved in happy hour records",
+   "phrases": [
+    "participant",
+    "party",
+    "who was involved",
+    "entity involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.address"
+   ],
+   "entity": "member",
+   "phrases": [
+    "contact details",
+    "member details",
+    "personal information",
+    "profile details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.age"
+   ],
+   "entity": "member",
+   "phrases": [
+    "personal details",
+    "member profile",
+    "basic information",
+    "identity details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.time_of_purchase"
+   ],
+   "entity": "member",
+   "phrases": [
+    "customer activity details",
+    "member record",
+    "purchase profile",
+    "member information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.membership_card"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership details",
+    "member profile",
+    "customer record",
+    "account information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.level_of_membership"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership status",
+    "member standing",
+    "customer profile",
+    "account details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.age",
+    "member.time_of_purchase"
+   ],
+   "entity": "member",
+   "phrases": [
+    "customer behavior",
+    "member activity",
+    "profile details",
+    "customer information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.age",
+    "member.membership_card"
+   ],
+   "entity": "member",
+   "phrases": [
+    "member profile",
+    "membership information",
+    "customer details",
+    "account profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.time_of_purchase",
+    "member.membership_card"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership activity",
+    "customer account details",
+    "member record",
+    "purchase information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.address",
+    "shop.num_of_staff"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "business information",
+    "location and staffing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.address",
+    "shop.score"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "business information",
+    "location and rating"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "happy_hour",
+    "happy_hour_member"
+   ],
+   "entity": "happy hour participation",
+   "phrases": [
+    "happy hour records",
+    "promotion records",
+    "event participation",
+    "happy hour information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "member.membership_card",
+    "member.level_of_membership"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership status",
+    "member tier",
+    "membership details",
+    "member standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.age",
+    "member.address"
+   ],
+   "entity": "member",
+   "phrases": [
+    "personal details",
+    "profile information",
+    "member information",
+    "background details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.time_of_purchase",
+    "member.level_of_membership"
+   ],
+   "entity": "member",
+   "phrases": [
+    "member activity details",
+    "customer profile",
+    "member record",
+    "account details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.address",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store information",
+    "business profile",
+    "location and history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.num_of_staff",
+    "shop.score"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop performance",
+    "store metrics",
+    "business stats",
+    "shop details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.num_of_staff",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "business information",
+    "operating details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.score",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop history and quality",
+    "store profile",
+    "business details",
+    "shop information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "happy_hour.month",
+    "happy_hour.num_of_shaff_in_charge"
+   ],
+   "entity": "happy hour event",
+   "phrases": [
+    "event details",
+    "happy hour information",
+    "promotion details",
+    "session information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "member",
+    "shop"
+   ],
+   "entity": "party involved in happy hour records",
+   "phrases": [
+    "participant",
+    "party",
+    "who was involved",
+    "entity involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.address"
+   ],
+   "entity": "member",
+   "phrases": [
+    "contact details",
+    "member details",
+    "personal information",
+    "profile details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.age"
+   ],
+   "entity": "member",
+   "phrases": [
+    "personal details",
+    "member profile",
+    "basic information",
+    "identity details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.time_of_purchase"
+   ],
+   "entity": "member",
+   "phrases": [
+    "customer activity details",
+    "member record",
+    "purchase profile",
+    "member information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.membership_card"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership details",
+    "member profile",
+    "customer record",
+    "account information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.level_of_membership"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership status",
+    "member standing",
+    "customer profile",
+    "account details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.age",
+    "member.time_of_purchase"
+   ],
+   "entity": "member",
+   "phrases": [
+    "customer behavior",
+    "member activity",
+    "profile details",
+    "customer information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.age",
+    "member.membership_card"
+   ],
+   "entity": "member",
+   "phrases": [
+    "member profile",
+    "membership information",
+    "customer details",
+    "account profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.time_of_purchase",
+    "member.membership_card"
+   ],
+   "entity": "member",
+   "phrases": [
+    "membership activity",
+    "customer account details",
+    "member record",
+    "purchase information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.address",
+    "shop.num_of_staff"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "business information",
+    "location and staffing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.address",
+    "shop.score"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "shop details",
+    "store profile",
+    "business information",
+    "location and rating"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "happy_hour",
+    "happy_hour_member"
+   ],
+   "entity": "happy hour participation",
+   "phrases": [
+    "happy hour records",
+    "promotion records",
+    "event participation",
+    "happy hour information"
+   ]
+  }
+ ]
+}

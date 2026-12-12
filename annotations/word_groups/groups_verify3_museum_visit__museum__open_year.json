@@ -1,0 +1,9 @@
+{
+ "museum.establishment_year|museum.foundation_year": {
+  "duplicates": 0.96,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "year founded"
+ }
+}

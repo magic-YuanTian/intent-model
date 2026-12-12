@@ -1,0 +1,156 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.city",
+    "stadium.country"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "swimmer.meter_100",
+    "swimmer.meter_200",
+    "swimmer.meter_300",
+    "swimmer.meter_400",
+    "swimmer.meter_500",
+    "swimmer.meter_600",
+    "swimmer.meter_700",
+    "swimmer.time"
+   ],
+   "entity": "swimmer",
+   "phrases": [
+    "time",
+    "race split",
+    "performance",
+    "pace",
+    "timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "swimmer.name",
+    "swimmer.nationality"
+   ],
+   "entity": "swimmer",
+   "phrases": [
+    "identity",
+    "profile",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.name",
+    "stadium.capacity",
+    "stadium.opening_year"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue details",
+    "stadium information",
+    "facility profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "event.name",
+    "event.year"
+   ],
+   "entity": "event",
+   "phrases": [
+    "event details",
+    "competition information",
+    "meet info"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.city",
+    "stadium.country"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "swimmer.meter_100",
+    "swimmer.meter_200",
+    "swimmer.meter_300",
+    "swimmer.meter_400",
+    "swimmer.meter_500",
+    "swimmer.meter_600",
+    "swimmer.meter_700",
+    "swimmer.time"
+   ],
+   "entity": "swimmer",
+   "phrases": [
+    "time",
+    "race split",
+    "performance",
+    "pace",
+    "timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "swimmer.name",
+    "swimmer.nationality"
+   ],
+   "entity": "swimmer",
+   "phrases": [
+    "identity",
+    "profile",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.name",
+    "stadium.capacity",
+    "stadium.opening_year"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "venue details",
+    "stadium information",
+    "facility profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "event.name",
+    "event.year"
+   ],
+   "entity": "event",
+   "phrases": [
+    "event details",
+    "competition information",
+    "meet info"
+   ]
+  }
+ ]
+}

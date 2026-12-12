@@ -1,0 +1,239 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "alone": [
+   2.0,
+   7.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "dogs.abandoned_yn|dogs.gender": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 4.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "dogs.size_code|dogs.weight": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 2.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "owners.first_name|owners.last_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "owners.cell_number|owners.email_address|owners.home_phone": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "professionals.first_name|professionals.last_name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "treatments.doctor_id|treatments.vet_id": {
+  "alone": [
+   7.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "owners|professionals": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "dogs.breed_code|dogs.name": {
+  "alone": [
+   1.0,
+   7.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "dogs.gender|dogs.name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "dogs.breed_code|dogs.gender|dogs.name": {
+  "alone": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "owners.city|owners.state": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "professionals.city|professionals.state": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "professionals.first_name|professionals.last_name|professionals.role_code": {
+  "alone": [
+   1.0,
+   3.0,
+   3.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone|professionals.role_code": {
+  "alone": [
+   0.0,
+   1.0,
+   2.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment|treatments.treatment_type_code": {
+  "alone": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "charges.charge_amount|charges.charge_type": {
+  "alone": [
+   3.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "breeds|sizes": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "alone": [
+   2.0,
+   5.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

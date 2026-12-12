@@ -1,0 +1,160 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "person.age",
+   "person.gender"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "demographics",
+   "personal details",
+   "basic information",
+   "profile details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "person.city",
+   "person.job"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "background",
+   "personal details",
+   "about the person",
+   "profile information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "person.age",
+   "person.job"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "background",
+   "personal details",
+   "profile details",
+   "about the person"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "person.age",
+   "person.city",
+   "person.gender",
+   "person.job"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "personal details",
+   "profile",
+   "background",
+   "about the person",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "personfriend.name",
+   "personfriend.friend"
+  ],
+  "entity": "a friendship relationship between people",
+  "phrases": [
+   "people in the relationship",
+   "the pair",
+   "the two people",
+   "who is involved"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "person",
+   "personfriend"
+  ],
+  "entity": "people in the social network",
+  "phrases": [
+   "people",
+   "network members",
+   "social connections data",
+   "person-related information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "person.city",
+   "person.gender"
+  ],
+  "entity": "person",
+  "phrases": [
+   "personal details",
+   "profile details",
+   "about the person",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "person.gender",
+   "person.job"
+  ],
+  "entity": "person",
+  "phrases": [
+   "personal details",
+   "profile details",
+   "about the person",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "personfriend.name",
+   "personfriend.year"
+  ],
+  "entity": "personfriend",
+  "phrases": [
+   "friendship details",
+   "relationship information",
+   "connection details",
+   "tie information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "personfriend.friend",
+   "personfriend.year"
+  ],
+  "entity": "personfriend",
+  "phrases": [
+   "friendship details",
+   "relationship information",
+   "connection details",
+   "tie information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "personfriend.name",
+   "personfriend.friend",
+   "personfriend.year"
+  ],
+  "entity": "personfriend",
+  "phrases": [
+   "friendship",
+   "relationship",
+   "connection",
+   "social tie"
+  ]
+ }
+]

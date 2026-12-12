@@ -1,0 +1,80 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "alone": [
+   3.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "tv_channel.country|tv_channel.language": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "tv_channel.subscription_option|tv_channel.tv_service_option": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "alone": [
+   1.0,
+   0.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "cartoon|tv_series": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 3.0,
+  "strength": 0.6
+ },
+ "cartoon.original_air_date|cartoon.production_code|cartoon.title": {
+  "alone": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "tv_channel.content|tv_channel.hight_definition_tv|tv_channel.pay_per_view_ppv|tv_channel.pixel_aspect_ratio_par": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "tv_series.air_date|tv_series.episode": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

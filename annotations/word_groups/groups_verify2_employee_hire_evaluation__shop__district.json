@@ -1,0 +1,67 @@
+{
+ "shop.location|shop.region|shop.territory": {
+  "votes": [
+   0.83,
+   0.95,
+   0.91
+  ],
+  "questions": [
+   "What area is the shop in?",
+   "What is the shop's location?",
+   "What is the shop's location?"
+  ],
+  "strength": 0.8966666666666666
+ },
+ "employee|shop": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "employee.name|shop.manager_name": {
+  "votes": [
+   0.88,
+   0.65,
+   0.86
+  ],
+  "questions": [
+   "What is the name?",
+   "What is the name?",
+   "What is the name?"
+  ],
+  "strength": 0.7966666666666667
+ },
+ "employee.city|shop.location": {
+  "votes": [
+   0.58,
+   0.55,
+   0.52
+  ],
+  "questions": [
+   "What city is it in?",
+   "What is the location?",
+   "What is the location?"
+  ],
+  "strength": 0.5499999999999999
+ },
+ "shop.region|shop.territory": {
+  "votes": [
+   0.97,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What area is the shop in?",
+   "What is the shop's region?",
+   "What is the shop's region?"
+  ],
+  "strength": 0.9733333333333333
+ }
+}

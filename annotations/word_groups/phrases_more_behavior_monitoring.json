@@ -1,0 +1,49 @@
+{
+ "addresses.line_1|addresses.line_2|addresses.line_3": [
+  "where they live",
+  "residence",
+  "whereabouts",
+  "home",
+  "street info",
+  "postal details"
+ ],
+ "students.cell_mobile_number|students.email_address": [
+  "get in touch",
+  "reach out",
+  "call or email",
+  "ways to reach",
+  "touch",
+  "phone or mail"
+ ],
+ "teachers.cell_mobile_number|teachers.email_address": [
+  "get in touch",
+  "reach out",
+  "call or email",
+  "ways to reach",
+  "touch",
+  "phone or mail"
+ ],
+ "students|teachers": [
+  "folks",
+  "campus people",
+  "someone",
+  "human",
+  "people at school"
+ ],
+ "assessment_notes.student_id|assessment_notes.teacher_id": [
+  "parties",
+  "both sides",
+  "who's mentioned",
+  "persons",
+  "folks",
+  "names"
+ ],
+ "behavior_incident.incident_summary|behavior_incident.recommendations": [
+  "what happened",
+  "advice",
+  "follow-up",
+  "next steps",
+  "conclusion",
+  "suggestions"
+ ]
+}

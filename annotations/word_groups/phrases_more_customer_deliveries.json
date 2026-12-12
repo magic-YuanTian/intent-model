@@ -1,0 +1,30 @@
+{
+ "customers.customer_email|customers.customer_phone": [
+  "reach",
+  "get in touch",
+  "get hold of",
+  "call or write",
+  "communication channels",
+  "ways to contact"
+ ],
+ "actual_orders|regular_orders": [
+  "bookings",
+  "shipments",
+  "sales",
+  "deliveries",
+  "jobs",
+  "commissions",
+  "dispatches",
+  "placed orders"
+ ],
+ "actual_order_products|regular_order_products": [
+  "basket",
+  "cart",
+  "contents",
+  "what was bought",
+  "goods",
+  "merchandise",
+  "itemized",
+  "shopping list"
+ ]
+}

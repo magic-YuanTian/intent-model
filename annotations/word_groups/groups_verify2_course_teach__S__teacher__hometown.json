@@ -1,0 +1,80 @@
+{
+ "teacher.hometown|teacher.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "teacher|teacher_hometown": {
+  "votes": [
+   0.0,
+   0.88,
+   0.2
+  ],
+  "questions": [
+   "",
+   "Can you show me the teachers?",
+   "What are the teachers' hometowns?"
+  ],
+  "strength": 0.36000000000000004
+ },
+ "course.course|course.staring_date": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "teacher.age|teacher.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "teacher.age|teacher.hometown": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "teacher.hometown|teacher_hometown.hometown": {
+  "votes": [
+   0.99,
+   0.98,
+   0.96
+  ],
+  "questions": [
+   "What is the teacher's hometown?",
+   "What is the teacher's hometown?",
+   "What is the teacher's hometown?"
+  ],
+  "strength": 0.9766666666666666
+ }
+}

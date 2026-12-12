@@ -1,0 +1,18 @@
+{
+ "guest|patron": {
+  "strength": 0.98,
+  "word": "visitor"
+ },
+ "guest.name|patron.name": {
+  "strength": 0.99,
+  "word": "name"
+ },
+ "guest.age|patron.age": {
+  "strength": 0.99,
+  "word": "age"
+ },
+ "guest.level_of_membership|patron.level_of_membership": {
+  "strength": 0.92,
+  "word": "membership level"
+ }
+}

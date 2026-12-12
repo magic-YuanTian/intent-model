@@ -1,0 +1,142 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "matches.victorious_player_name|matches.winning_player_name": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "players.first_name|players.last_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "rankings.ranking|rankings.ranking_points": {
+  "alone": [
+   6.0,
+   1.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "matches.loser_id|matches.winner_id": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "matches.tourney_id|matches.tourney_name": {
+  "alone": [
+   2.0,
+   7.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "players.birth_date|players.country_code|players.first_name|players.hand|players.last_name": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "rankings.ranking|rankings.ranking_date|rankings.ranking_points|rankings.tours": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ }
+}

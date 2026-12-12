@@ -1,0 +1,130 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.date_adopted",
+   "dogs.date_departed"
+  ],
+  "entity": "dog lifecycle outcome dates",
+  "phrases": [
+   "when it left",
+   "exit date",
+   "final date",
+   "leaving time"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "owners.home_phone",
+   "owners.cell_number"
+  ],
+  "entity": "owner contact numbers",
+  "phrases": [
+   "phone number",
+   "contact number",
+   "telephone",
+   "how to call them"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.home_phone",
+   "professionals.cell_number"
+  ],
+  "entity": "professional contact numbers",
+  "phrases": [
+   "phone number",
+   "contact number",
+   "telephone",
+   "how to call them"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "procedures",
+   "therapies"
+  ],
+  "entity": "dog treatments performed by professionals",
+  "phrases": [
+   "treatments",
+   "care records",
+   "services performed",
+   "medical or care activities"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "owners.first_name",
+   "owners.last_name"
+  ],
+  "entity": "owners",
+  "phrases": [
+   "name",
+   "owner name",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.first_name",
+   "professionals.last_name"
+  ],
+  "entity": "professionals",
+  "phrases": [
+   "name",
+   "professional name",
+   "staff name",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "owners.street",
+   "owners.city",
+   "owners.state",
+   "owners.zip_code"
+  ],
+  "entity": "owners",
+  "phrases": [
+   "address",
+   "mailing address",
+   "home address",
+   "location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.street",
+   "professionals.city",
+   "professionals.state",
+   "professionals.zip_code"
+  ],
+  "entity": "professionals",
+  "phrases": [
+   "address",
+   "mailing address",
+   "work address",
+   "location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.date_of_birth",
+   "dogs.age"
+  ],
+  "entity": "dogs",
+  "phrases": [
+   "age",
+   "how old",
+   "birth details"
+  ]
+ }
+]

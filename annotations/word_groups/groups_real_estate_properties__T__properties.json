@@ -1,0 +1,284 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "estates.date_on_market",
+   "estates.date_sold"
+  ],
+  "entity": "a property listing in estates",
+  "phrases": [
+   "dates",
+   "timeline",
+   "when it was listed or sold",
+   "listing history",
+   "market timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "estates.vendor_requested_price",
+   "estates.buyer_offered_price",
+   "estates.agreed_selling_price"
+  ],
+  "entity": "a property listing in estates",
+  "phrases": [
+   "price",
+   "amount",
+   "money involved",
+   "sale price details",
+   "pricing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "estates.apt_feature_1",
+   "estates.apt_feature_2",
+   "estates.apt_feature_3"
+  ],
+  "entity": "an apartment property's built-in feature slots in estates",
+  "phrases": [
+   "features",
+   "property features",
+   "apartment details",
+   "amenities",
+   "characteristics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "estates.fld_feature_1",
+   "estates.fld_feature_2",
+   "estates.fld_feature_3"
+  ],
+  "entity": "a field property's built-in feature slots in estates",
+  "phrases": [
+   "features",
+   "property features",
+   "field details",
+   "characteristics",
+   "attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "estates.hse_feature_1",
+   "estates.hse_feature_2",
+   "estates.hse_feature_3"
+  ],
+  "entity": "a house property's built-in feature slots in estates",
+  "phrases": [
+   "features",
+   "property features",
+   "house details",
+   "amenities",
+   "characteristics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "estates.oth_feature_1",
+   "estates.oth_feature_2",
+   "estates.oth_feature_3"
+  ],
+  "entity": "an other-type property's built-in feature slots in estates",
+  "phrases": [
+   "features",
+   "property features",
+   "other property details",
+   "characteristics",
+   "attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "estates.shp_feature_1",
+   "estates.shp_feature_2",
+   "estates.shp_feature_3"
+  ],
+  "entity": "a shop property's built-in feature slots in estates",
+  "phrases": [
+   "features",
+   "property features",
+   "shop details",
+   "amenities",
+   "characteristics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.date_on_market",
+   "real_estate_listings.date_sold"
+  ],
+  "entity": "a property listing in real_estate_listings",
+  "phrases": [
+   "dates",
+   "timeline",
+   "when it was listed or sold",
+   "listing history",
+   "market timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.vendor_requested_price",
+   "real_estate_listings.buyer_offered_price",
+   "real_estate_listings.agreed_selling_price"
+  ],
+  "entity": "a property listing in real_estate_listings",
+  "phrases": [
+   "price",
+   "amount",
+   "money involved",
+   "sale price details",
+   "pricing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.apt_feature_1",
+   "real_estate_listings.apt_feature_2",
+   "real_estate_listings.apt_feature_3"
+  ],
+  "entity": "an apartment property's built-in feature slots in real_estate_listings",
+  "phrases": [
+   "features",
+   "property features",
+   "apartment details",
+   "amenities",
+   "characteristics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.fld_feature_1",
+   "real_estate_listings.fld_feature_2",
+   "real_estate_listings.fld_feature_3"
+  ],
+  "entity": "a field property's built-in feature slots in real_estate_listings",
+  "phrases": [
+   "features",
+   "property features",
+   "field details",
+   "characteristics",
+   "attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.hse_feature_1",
+   "real_estate_listings.hse_feature_2",
+   "real_estate_listings.hse_feature_3"
+  ],
+  "entity": "a house property's built-in feature slots in real_estate_listings",
+  "phrases": [
+   "features",
+   "property features",
+   "house details",
+   "amenities",
+   "characteristics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.oth_feature_1",
+   "real_estate_listings.oth_feature_2",
+   "real_estate_listings.oth_feature_3"
+  ],
+  "entity": "an other-type property's built-in feature slots in real_estate_listings",
+  "phrases": [
+   "features",
+   "property features",
+   "other property details",
+   "characteristics",
+   "attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.shp_feature_1",
+   "real_estate_listings.shp_feature_2",
+   "real_estate_listings.shp_feature_3"
+  ],
+  "entity": "a shop property's built-in feature slots in real_estate_listings",
+  "phrases": [
+   "features",
+   "property features",
+   "shop details",
+   "amenities",
+   "characteristics"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "estates",
+   "real_estate_listings"
+  ],
+  "entity": "property listings / properties",
+  "phrases": [
+   "properties",
+   "listings",
+   "real estate records",
+   "homes and land entries",
+   "property data"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "estates.property_name",
+   "estates.property_address"
+  ],
+  "entity": "estates",
+  "phrases": [
+   "identity",
+   "property details",
+   "listing details",
+   "basic information",
+   "property info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "real_estate_listings.property_name",
+   "real_estate_listings.property_address"
+  ],
+  "entity": "real_estate_listings",
+  "phrases": [
+   "identity",
+   "property details",
+   "listing details",
+   "basic information",
+   "property info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "other_available_features.feature_name",
+   "other_available_features.feature_description"
+  ],
+  "entity": "other_available_features",
+  "phrases": [
+   "feature details",
+   "feature information",
+   "amenity details",
+   "feature info",
+   "description"
+  ]
+ }
+]

@@ -1,0 +1,562 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "building.street_address",
+   "building.years_as_tallest"
+  ],
+  "entity": "building",
+  "phrases": [
+   "history",
+   "background",
+   "details about it",
+   "information about the building"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "building.height_feet",
+   "building.floors"
+  ],
+  "entity": "building",
+  "phrases": [
+   "size",
+   "how big it is",
+   "how tall it is",
+   "building dimensions"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.location",
+   "institution.type"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "profile",
+   "basic details",
+   "information about the school",
+   "about the institution"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.location",
+   "institution.founded"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "background",
+   "history",
+   "basic details",
+   "information about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.location",
+   "institution.enrollment"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school details",
+   "profile",
+   "information about the institution",
+   "about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.location",
+   "institution.team"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school identity",
+   "profile",
+   "information about the school",
+   "about the institution"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.location",
+   "institution.primary_conference"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "athletics information",
+   "school sports details",
+   "sports profile",
+   "athletic affiliation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.founded",
+   "institution.type"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "background",
+   "institution profile",
+   "basic details",
+   "about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.founded",
+   "institution.enrollment"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school statistics",
+   "institution profile",
+   "basic details",
+   "information about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.founded",
+   "institution.team"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school background",
+   "institution profile",
+   "about the school",
+   "school identity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.founded",
+   "institution.primary_conference"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "athletics background",
+   "sports profile",
+   "school sports details",
+   "athletic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.type",
+   "institution.enrollment"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school profile",
+   "institution details",
+   "basic information",
+   "about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.type",
+   "institution.team"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school identity",
+   "institution profile",
+   "about the school",
+   "school details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.type",
+   "institution.primary_conference"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "athletics profile",
+   "sports information",
+   "school sports details",
+   "athletic affiliation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.enrollment",
+   "institution.team"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school details",
+   "institution profile",
+   "about the school",
+   "school information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.enrollment",
+   "institution.primary_conference"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "athletics information",
+   "sports profile",
+   "school sports details",
+   "athletic details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.team",
+   "institution.primary_conference"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "sports",
+   "athletics",
+   "athletic program",
+   "sports details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.common_name",
+   "protein.protein_name"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "name",
+   "what it's called",
+   "designation",
+   "identifier in words"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.divergence_from_human_lineage",
+   "protein.sequence_identity_to_human_protein"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "similarity to humans",
+   "relationship to humans",
+   "how human-like it is",
+   "comparison with humans"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "building.name",
+   "building.street_address"
+  ],
+  "entity": "building",
+  "phrases": [
+   "location",
+   "address and name",
+   "building details",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "building.name",
+   "building.years_as_tallest"
+  ],
+  "entity": "building",
+  "phrases": [
+   "building history",
+   "historical details",
+   "background",
+   "information about the building"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "building.name",
+   "building.height_feet"
+  ],
+  "entity": "building",
+  "phrases": [
+   "building profile",
+   "physical details",
+   "information about the building",
+   "what kind of building it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "building.name",
+   "building.floors"
+  ],
+  "entity": "building",
+  "phrases": [
+   "building profile",
+   "physical details",
+   "information about the building",
+   "what kind of building it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.institution",
+   "institution.location"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school profile",
+   "basic details",
+   "information about the school",
+   "about the institution"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.institution",
+   "institution.founded"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school background",
+   "institution profile",
+   "basic details",
+   "about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.institution",
+   "institution.type"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school profile",
+   "institution details",
+   "basic information",
+   "about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.institution",
+   "institution.enrollment"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school details",
+   "institution profile",
+   "information about the school",
+   "about the institution"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.institution",
+   "institution.team"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "school identity",
+   "institution profile",
+   "about the school",
+   "school details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "institution.institution",
+   "institution.primary_conference"
+  ],
+  "entity": "institution",
+  "phrases": [
+   "athletics profile",
+   "sports information",
+   "school sports details",
+   "athletic affiliation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.common_name",
+   "protein.divergence_from_human_lineage"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein overview",
+   "organism and human comparison",
+   "basic protein details",
+   "about the protein"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.common_name",
+   "protein.accession_number"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein identification",
+   "reference details",
+   "how it is identified",
+   "protein record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.common_name",
+   "protein.sequence_length"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein overview",
+   "basic protein details",
+   "protein characteristics",
+   "about the protein"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.common_name",
+   "protein.sequence_identity_to_human_protein"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein overview",
+   "human comparison",
+   "basic protein details",
+   "about the protein"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.protein_name",
+   "protein.accession_number"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein identification",
+   "designation",
+   "reference details",
+   "how it is identified"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.protein_name",
+   "protein.sequence_length"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein details",
+   "protein characteristics",
+   "basic information",
+   "about the protein"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.protein_name",
+   "protein.sequence_identity_to_human_protein"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein details",
+   "human comparison",
+   "basic information",
+   "about the protein"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.divergence_from_human_lineage",
+   "protein.sequence_length"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein characteristics",
+   "comparative details",
+   "scientific details",
+   "about the protein"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.accession_number",
+   "protein.sequence_length"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein record",
+   "reference details",
+   "protein characteristics",
+   "database details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.accession_number",
+   "protein.sequence_identity_to_human_protein"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein record",
+   "human comparison",
+   "reference details",
+   "database details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "protein.sequence_length",
+   "protein.sequence_identity_to_human_protein"
+  ],
+  "entity": "protein",
+  "phrases": [
+   "protein characteristics",
+   "sequence details",
+   "scientific details",
+   "about the protein"
+  ]
+ }
+]

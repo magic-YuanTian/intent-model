@@ -1,0 +1,37 @@
+{
+ "stadium.city|stadium.country": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "location"
+ },
+ "swimmer.meter_100|swimmer.meter_200|swimmer.meter_300|swimmer.meter_400|swimmer.meter_500|swimmer.meter_600|swimmer.meter_700|swimmer.time": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "time"
+ },
+ "swimmer.name|swimmer.nationality": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.03,
+  "different": 0.92,
+  "word": "details"
+ },
+ "stadium.capacity|stadium.name|stadium.opening_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "stadium details"
+ },
+ "event.name|event.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.08,
+  "different": 0.89,
+  "word": "event"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker",
+   "phrases": [
+    "manufacturer name",
+    "brand",
+    "company",
+    "name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car",
+   "phrases": [
+    "car name",
+    "model name",
+    "vehicle name",
+    "what it is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.mpg",
+    "cars_data.horsepower",
+    "cars_data.accelerate",
+    "cars_data.edispl",
+    "cars_data.cylinders"
+   ],
+   "entity": "car",
+   "phrases": [
+    "performance",
+    "engine",
+    "power",
+    "specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.weight",
+    "cars_data.edispl"
+   ],
+   "entity": "car",
+   "phrases": [
+    "size",
+    "how big",
+    "heaviness"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_names",
+    "model_list"
+   ],
+   "entity": "car models",
+   "phrases": [
+    "model",
+    "car model",
+    "vehicle",
+    "make"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "continents",
+    "countries"
+   ],
+   "entity": "car origin",
+   "phrases": [
+    "origin",
+    "region",
+    "where from",
+    "location"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_makers",
+    "model_list"
+   ],
+   "entity": "car production",
+   "phrases": [
+    "manufacturer",
+    "carmaker",
+    "brand",
+    "producer"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker",
+   "phrases": [
+    "manufacturer name",
+    "brand",
+    "company",
+    "name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car",
+   "phrases": [
+    "car name",
+    "model name",
+    "vehicle name",
+    "what it is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.mpg",
+    "cars_data.horsepower",
+    "cars_data.accelerate",
+    "cars_data.edispl",
+    "cars_data.cylinders"
+   ],
+   "entity": "car",
+   "phrases": [
+    "performance",
+    "engine",
+    "power",
+    "specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.weight",
+    "cars_data.edispl"
+   ],
+   "entity": "car",
+   "phrases": [
+    "size",
+    "how big",
+    "heaviness"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_names",
+    "model_list"
+   ],
+   "entity": "car models",
+   "phrases": [
+    "model",
+    "car model",
+    "vehicle",
+    "make"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "continents",
+    "countries"
+   ],
+   "entity": "car origin",
+   "phrases": [
+    "origin",
+    "region",
+    "where from",
+    "location"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_makers",
+    "model_list"
+   ],
+   "entity": "car production",
+   "phrases": [
+    "manufacturer",
+    "carmaker",
+    "brand",
+    "producer"
+   ]
+  }
+ ]
+}

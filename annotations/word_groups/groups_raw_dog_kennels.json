@@ -1,0 +1,500 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "owners.first_name",
+    "owners.last_name"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "name",
+    "full name",
+    "who",
+    "person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.first_name",
+    "professionals.last_name"
+   ],
+   "entity": "professional",
+   "phrases": [
+    "name",
+    "full name",
+    "who",
+    "person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.street",
+    "owners.city",
+    "owners.state",
+    "owners.zip_code"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.street",
+    "professionals.city",
+    "professionals.state",
+    "professionals.zip_code"
+   ],
+   "entity": "professional",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.home_phone",
+    "owners.cell_number"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "call",
+    "telephone"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.home_phone",
+    "professionals.cell_number"
+   ],
+   "entity": "professional",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "call",
+    "telephone"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.email_address",
+    "owners.home_phone",
+    "owners.cell_number"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "contact",
+    "how to reach them",
+    "contact details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.date_arrived",
+    "dogs.date_adopted",
+    "dogs.date_departed",
+    "dogs.date_of_birth"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "date",
+    "when",
+    "timeline",
+    "key date"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.age",
+    "dogs.date_of_birth"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "how old",
+    "age",
+    "birth information",
+    "years"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.weight",
+    "dogs.size_code"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "size",
+    "how big",
+    "build",
+    "heaviness"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "owners",
+    "professionals"
+   ],
+   "entity": "people in the kennel",
+   "phrases": [
+    "person",
+    "people",
+    "contact",
+    "humans"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "breeds",
+    "sizes"
+   ],
+   "entity": "dog classification",
+   "phrases": [
+    "dog type",
+    "category",
+    "kind of dog",
+    "classification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "charges.charge_type",
+    "charges.charge_amount"
+   ],
+   "entity": "charge",
+   "phrases": [
+    "fee",
+    "price",
+    "what it costs",
+    "service charge"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "treatments.treatment_type_code",
+    "treatments.date_of_treatment",
+    "treatments.cost_of_treatment"
+   ],
+   "entity": "treatment",
+   "phrases": [
+    "treatment details",
+    "care given",
+    "visit",
+    "procedure"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.gender",
+    "dogs.age",
+    "dogs.weight",
+    "dogs.size_code"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "physical characteristics",
+    "description of the dog",
+    "traits"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.abandoned_yn",
+    "dogs.date_adopted",
+    "dogs.date_departed"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "status",
+    "what happened to it",
+    "outcome",
+    "adoption status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "treatments.cost_of_treatment",
+    "charges.charge_amount"
+   ],
+   "entity": "cost",
+   "phrases": [
+    "cost",
+    "price",
+    "fee",
+    "how much"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "owners.first_name",
+    "owners.last_name"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "name",
+    "full name",
+    "who",
+    "person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.first_name",
+    "professionals.last_name"
+   ],
+   "entity": "professional",
+   "phrases": [
+    "name",
+    "full name",
+    "who",
+    "person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.street",
+    "owners.city",
+    "owners.state",
+    "owners.zip_code"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.street",
+    "professionals.city",
+    "professionals.state",
+    "professionals.zip_code"
+   ],
+   "entity": "professional",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.home_phone",
+    "owners.cell_number"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "call",
+    "telephone"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "professionals.home_phone",
+    "professionals.cell_number"
+   ],
+   "entity": "professional",
+   "phrases": [
+    "phone number",
+    "contact number",
+    "call",
+    "telephone"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "owners.email_address",
+    "owners.home_phone",
+    "owners.cell_number"
+   ],
+   "entity": "owner",
+   "phrases": [
+    "contact",
+    "how to reach them",
+    "contact details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.date_arrived",
+    "dogs.date_adopted",
+    "dogs.date_departed",
+    "dogs.date_of_birth"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "date",
+    "when",
+    "timeline",
+    "key date"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.age",
+    "dogs.date_of_birth"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "how old",
+    "age",
+    "birth information",
+    "years"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.weight",
+    "dogs.size_code"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "size",
+    "how big",
+    "build",
+    "heaviness"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "owners",
+    "professionals"
+   ],
+   "entity": "people in the kennel",
+   "phrases": [
+    "person",
+    "people",
+    "contact",
+    "humans"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "breeds",
+    "sizes"
+   ],
+   "entity": "dog classification",
+   "phrases": [
+    "dog type",
+    "category",
+    "kind of dog",
+    "classification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "charges.charge_type",
+    "charges.charge_amount"
+   ],
+   "entity": "charge",
+   "phrases": [
+    "fee",
+    "price",
+    "what it costs",
+    "service charge"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "treatments.treatment_type_code",
+    "treatments.date_of_treatment",
+    "treatments.cost_of_treatment"
+   ],
+   "entity": "treatment",
+   "phrases": [
+    "treatment details",
+    "care given",
+    "visit",
+    "procedure"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.gender",
+    "dogs.age",
+    "dogs.weight",
+    "dogs.size_code"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "physical characteristics",
+    "description of the dog",
+    "traits"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dogs.abandoned_yn",
+    "dogs.date_adopted",
+    "dogs.date_departed"
+   ],
+   "entity": "dog",
+   "phrases": [
+    "status",
+    "what happened to it",
+    "outcome",
+    "adoption status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "treatments.cost_of_treatment",
+    "charges.charge_amount"
+   ],
+   "entity": "cost",
+   "phrases": [
+    "cost",
+    "price",
+    "fee",
+    "how much"
+   ]
+  }
+ ]
+}

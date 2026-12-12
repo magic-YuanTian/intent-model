@@ -1,0 +1,11 @@
+{
+ "singer.country_of_origin|singer.nationality": {
+  "alone": [
+   7.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "match.away_team_goal|match.home_team_goal": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.7,
+  "different": 0.2,
+  "word": "score"
+ },
+ "match.goal|match.shotoff|match.shoton": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "goal events"
+ },
+ "match.card|match.foulcommit": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "discipline"
+ },
+ "match.b365h|match.bsh|match.bwh|match.gbh|match.iwh|match.lbh|match.psh|match.sjh|match.vch|match.whh": {
+  "duplicates": 0.05,
+  "alternatives": 0.9,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "odds"
+ },
+ "match.b365d|match.bsd|match.bwd|match.gbd|match.iwd|match.lbd|match.psd|match.sjd|match.vcd|match.whd": {
+  "duplicates": 0.05,
+  "alternatives": 0.9,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "draw odds"
+ },
+ "match.b365a|match.bsa|match.bwa|match.gba|match.iwa|match.lba|match.psa|match.sja|match.vca|match.wha": {
+  "duplicates": 0.05,
+  "alternatives": 0.9,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "away odds"
+ },
+ "player_attributes.overall_rating|player_attributes.potential": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "rating"
+ },
+ "player_attributes.finishing|player_attributes.long_shots|player_attributes.penalties|player_attributes.shot_power|player_attributes.volleys": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.1,
+  "different": 0.3,
+  "word": "shooting"
+ },
+ "player_attributes.crossing|player_attributes.long_passing|player_attributes.short_passing|player_attributes.vision": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.1,
+  "different": 0.4,
+  "word": "passing"
+ },
+ "player_attributes.acceleration|player_attributes.agility|player_attributes.sprint_speed": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.1,
+  "different": 0.2,
+  "word": "speed"
+ },
+ "player_attributes.interceptions|player_attributes.marking|player_attributes.sliding_tackle|player_attributes.standing_tackle": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.1,
+  "different": 0.3,
+  "word": "defending"
+ },
+ "player_attributes.gk_diving|player_attributes.gk_handling|player_attributes.gk_kicking|player_attributes.gk_positioning|player_attributes.gk_reflexes": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.3,
+  "different": 0.2,
+  "word": "goalkeeping"
+ },
+ "player_attributes.attacking_work_rate|player_attributes.defensive_work_rate": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.2,
+  "different": 0.3,
+  "word": "work rate"
+ },
+ "player_attributes.balance|player_attributes.jumping|player_attributes.stamina|player_attributes.strength": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.1,
+  "different": 0.5,
+  "word": "fitness"
+ },
+ "player.height|player.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.5,
+  "different": 0.4,
+  "word": "build"
+ },
+ "team.team_long_name|team.team_short_name": {
+  "duplicates": 0.05,
+  "alternatives": 0.85,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "team name"
+ },
+ "team_attributes.buildupplaydribbling|team_attributes.buildupplaydribblingclass|team_attributes.buildupplaypassing|team_attributes.buildupplaypassingclass|team_attributes.buildupplaypositioningclass|team_attributes.buildupplayspeed|team_attributes.buildupplayspeedclass": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.5,
+  "different": 0.3,
+  "word": "playing style"
+ },
+ "team_attributes.chancecreationcrossing|team_attributes.chancecreationcrossingclass|team_attributes.chancecreationpassing|team_attributes.chancecreationpassingclass|team_attributes.chancecreationpositioningclass|team_attributes.chancecreationshooting|team_attributes.chancecreationshootingclass": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.5,
+  "different": 0.3,
+  "word": "attacking style"
+ },
+ "team_attributes.defenceaggression|team_attributes.defenceaggressionclass|team_attributes.defencedefenderlineclass|team_attributes.defencepressure|team_attributes.defencepressureclass|team_attributes.defenceteamwidth|team_attributes.defenceteamwidthclass": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.5,
+  "different": 0.3,
+  "word": "defensive style"
+ },
+ "country|league": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "location"
+ },
+ "player_attributes|team_attributes": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "attributes"
+ },
+ "player_attributes.ball_control|player_attributes.curve|player_attributes.dribbling|player_attributes.free_kick_accuracy|player_attributes.heading_accuracy": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.1,
+  "different": 0.4,
+  "word": "ball skills"
+ },
+ "player_attributes.aggression|player_attributes.positioning|player_attributes.reactions|player_attributes.vision": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.0,
+  "different": 0.6,
+  "word": "mental ability"
+ },
+ "match.corner|match.cross|match.possession": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "match stats"
+ },
+ "match.date|match.season|match.stage": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.1,
+  "different": 0.7,
+  "word": "date"
+ },
+ "match.date|player.birthday|player_attributes.date|team_attributes.date": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.0,
+  "different": 0.25,
+  "word": "date"
+ },
+ "match.away_player_1|match.away_player_10|match.away_player_11|match.away_player_2|match.away_player_3|match.away_player_4|match.away_player_5|match.away_player_6|match.away_player_7|match.away_player_8|match.away_player_9|match.home_player_1|match.home_player_10|match.home_player_11|match.home_player_2|match.home_player_3|match.home_player_4|match.home_player_5|match.home_player_6|match.home_player_7|match.home_player_8|match.home_player_9": {
+  "duplicates": 0.02,
+  "alternatives": 0.6,
+  "parts": 0.28,
+  "different": 0.1,
+  "word": "player"
+ },
+ "match.away_player_x1|match.away_player_y1|match.home_player_x1|match.home_player_y1": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.55,
+  "different": 0.35,
+  "word": "position"
+ },
+ "match.away_team_api_id|match.home_team_api_id": {
+  "duplicates": 0.02,
+  "alternatives": 0.75,
+  "parts": 0.08,
+  "different": 0.15,
+  "word": "team"
+ },
+ "country.name|league.name|player.player_name|team.team_long_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.68,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "name"
+ }
+}

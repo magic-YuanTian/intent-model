@@ -1,0 +1,51 @@
+{
+ "church.continuation_of|church.organized_by": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "history"
+ },
+ "people.age|people.country": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "details"
+ },
+ "church|people": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "entities"
+ },
+ "church.name|church.open_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "church info"
+ },
+ "people.is_male|people.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "personal info"
+ },
+ "wedding.female_id|wedding.male_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.82,
+  "parts": 0.03,
+  "different": 0.14,
+  "word": "spouse"
+ },
+ "wedding.church_id|wedding.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "wedding info"
+ }
+}

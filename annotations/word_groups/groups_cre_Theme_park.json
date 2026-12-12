@@ -1,0 +1,464 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "hotels.pets_allowed_yn",
+   "hotels.other_hotel_details"
+  ],
+  "entity": "hotel",
+  "phrases": [
+   "hotel policy",
+   "hotel rules",
+   "hotel details",
+   "hotel information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "hotels.price_range",
+   "hotels.other_hotel_details"
+  ],
+  "entity": "hotel",
+  "phrases": [
+   "hotel details",
+   "hotel information",
+   "hotel specifics",
+   "what the hotel is like"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "locations.location_name",
+   "locations.address"
+  ],
+  "entity": "location",
+  "phrases": [
+   "location",
+   "place",
+   "where it is",
+   "site details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "locations.location_name",
+   "locations.other_details"
+  ],
+  "entity": "location",
+  "phrases": [
+   "location details",
+   "place information",
+   "site details",
+   "about the place"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "locations.address",
+   "locations.other_details"
+  ],
+  "entity": "location",
+  "phrases": [
+   "location details",
+   "place information",
+   "where it is",
+   "site details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "photos.name",
+   "photos.description"
+  ],
+  "entity": "photo",
+  "phrases": [
+   "photo details",
+   "image information",
+   "picture info",
+   "about the photo"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "photos.name",
+   "photos.filename"
+  ],
+  "entity": "photo",
+  "phrases": [
+   "photo identifier",
+   "image reference",
+   "picture details",
+   "photo information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "photos.description",
+   "photos.other_details"
+  ],
+  "entity": "photo",
+  "phrases": [
+   "photo details",
+   "image information",
+   "picture info",
+   "about the photo"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "photos.filename",
+   "photos.other_details"
+  ],
+  "entity": "photo",
+  "phrases": [
+   "photo details",
+   "image information",
+   "file information",
+   "picture info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.how_to_get_there",
+   "tourist_attractions.location_id"
+  ],
+  "entity": "tourist attraction",
+  "phrases": [
+   "location",
+   "where it is",
+   "how to reach it",
+   "getting there"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.description",
+   "tourist_attractions.other_details"
+  ],
+  "entity": "tourist attraction",
+  "phrases": [
+   "details",
+   "information",
+   "about it",
+   "attraction details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.name",
+   "tourist_attractions.description"
+  ],
+  "entity": "tourist attraction",
+  "phrases": [
+   "attraction details",
+   "information",
+   "about it",
+   "what it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.name",
+   "tourist_attractions.other_details"
+  ],
+  "entity": "tourist attraction",
+  "phrases": [
+   "attraction details",
+   "information",
+   "about it",
+   "what it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.description",
+   "tourist_attractions.opening_hours"
+  ],
+  "entity": "tourist attraction",
+  "phrases": [
+   "visitor information",
+   "attraction details",
+   "practical information",
+   "about it"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.opening_hours",
+   "tourist_attractions.other_details"
+  ],
+  "entity": "tourist attraction",
+  "phrases": [
+   "visitor information",
+   "attraction details",
+   "practical information",
+   "about it"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visits.visit_date",
+   "visits.visit_details"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "visit information",
+   "trip details",
+   "visit record",
+   "visit info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "museums",
+   "theme_parks"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "museums",
+   "shops"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "museums",
+   "street_markets"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "museums",
+   "royal_family"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "theme_parks",
+   "shops"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "theme_parks",
+   "street_markets"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "theme_parks",
+   "royal_family"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "shops",
+   "street_markets"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "shops",
+   "royal_family"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "street_markets",
+   "royal_family"
+  ],
+  "entity": "tourist attraction subtype",
+  "phrases": [
+   "attraction type",
+   "place to visit",
+   "venue",
+   "tourist spot"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "hotels.star_rating_code",
+   "hotels.price_range"
+  ],
+  "entity": "hotels",
+  "phrases": [
+   "hotel details",
+   "hotel information",
+   "hotel specifics",
+   "what the hotel is like"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "hotels.star_rating_code",
+   "hotels.other_hotel_details"
+  ],
+  "entity": "hotels",
+  "phrases": [
+   "hotel details",
+   "hotel information",
+   "hotel specifics",
+   "what the hotel is like"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "photos.name",
+   "photos.other_details"
+  ],
+  "entity": "photos",
+  "phrases": [
+   "photo details",
+   "image information",
+   "picture info",
+   "about the photo"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.name",
+   "tourist_attractions.opening_hours"
+  ],
+  "entity": "tourist_attractions",
+  "phrases": [
+   "attraction details",
+   "visitor information",
+   "about it",
+   "practical information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.how_to_get_there",
+   "tourist_attractions.description"
+  ],
+  "entity": "tourist_attractions",
+  "phrases": [
+   "visitor information",
+   "attraction details",
+   "about it",
+   "practical information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.how_to_get_there",
+   "tourist_attractions.opening_hours"
+  ],
+  "entity": "tourist_attractions",
+  "phrases": [
+   "visitor information",
+   "practical information",
+   "getting there",
+   "visit information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tourist_attractions.how_to_get_there",
+   "tourist_attractions.other_details"
+  ],
+  "entity": "tourist_attractions",
+  "phrases": [
+   "visitor information",
+   "attraction details",
+   "about it",
+   "practical information"
+  ]
+ }
+]

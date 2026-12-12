@@ -1,0 +1,142 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.location",
+   "stadium.name"
+  ],
+  "entity": "stadium",
+  "phrases": [
+   "venue",
+   "place",
+   "where the concert is held",
+   "ground"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.highest",
+   "stadium.lowest",
+   "stadium.average"
+  ],
+  "entity": "stadium attendance",
+  "phrases": [
+   "attendance",
+   "crowd size",
+   "turnout",
+   "number of visitors"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "concert.concert_name",
+   "concert.theme"
+  ],
+  "entity": "concert",
+  "phrases": [
+   "title",
+   "what it is called",
+   "topic",
+   "event description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "singer.song_name",
+   "singer.song_release_year"
+  ],
+  "entity": "singer's song",
+  "phrases": [
+   "song info",
+   "track",
+   "hit",
+   "music details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "singer.name",
+   "singer.country"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "who the singer is",
+   "artist details",
+   "singer identity"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "singer",
+   "stadium"
+  ],
+  "entity": "concert participants",
+  "phrases": [
+   "performer or venue",
+   "who and where",
+   "concert details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "singer.age",
+   "singer.is_male"
+  ],
+  "entity": "singer demographics",
+  "phrases": [
+   "demographics",
+   "personal details",
+   "age and gender",
+   "who they are"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.capacity",
+   "stadium.average",
+   "stadium.highest",
+   "stadium.lowest"
+  ],
+  "entity": "stadium size",
+  "phrases": [
+   "size",
+   "how many people",
+   "seating",
+   "crowd numbers"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "concert.concert_name",
+   "concert.year"
+  ],
+  "entity": "concert",
+  "phrases": [
+   "event details",
+   "which show and when",
+   "event info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "concert",
+   "singer_in_concert"
+  ],
+  "entity": "performance",
+  "phrases": [
+   "show",
+   "gig",
+   "performance",
+   "who performed"
+  ]
+ }
+]

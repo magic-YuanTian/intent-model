@@ -1,0 +1,357 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "customer_event_notes.resident_id",
+   "customer_event_notes.property_id"
+  ],
+  "entity": "a customer event note",
+  "phrases": [
+   "where they live",
+   "residence information",
+   "household reference",
+   "living situation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_events.date_moved_in",
+   "customer_events.property_id",
+   "customer_events.resident_id"
+  ],
+  "entity": "a customer event",
+  "phrases": [
+   "move-in information",
+   "residency details",
+   "housing record",
+   "living arrangement"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "properties.property_type_code",
+   "properties.property_address"
+  ],
+  "entity": "a property",
+  "phrases": [
+   "place details",
+   "home information",
+   "where it is",
+   "type of place"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "residents.property_id",
+   "residents.date_moved_in",
+   "residents.date_moved_out"
+  ],
+  "entity": "a resident record",
+  "phrases": [
+   "residency details",
+   "housing history",
+   "living arrangement",
+   "stay information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "residents_services.date_requested",
+   "residents_services.date_provided"
+  ],
+  "entity": "a resident service record",
+  "phrases": [
+   "service timing",
+   "when it happened",
+   "request and delivery dates",
+   "timeline"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "residents_services.date_moved_in",
+   "residents_services.property_id"
+  ],
+  "entity": "a resident service record",
+  "phrases": [
+   "residency details",
+   "housing context",
+   "where they lived",
+   "move-in information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "services.service_type_code",
+   "services.service_details"
+  ],
+  "entity": "a service",
+  "phrases": [
+   "service information",
+   "service description",
+   "what was done",
+   "service record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "things.type_of_thing_code",
+   "things.service_type_code",
+   "things.service_details"
+  ],
+  "entity": "a thing record",
+  "phrases": [
+   "item information",
+   "record details",
+   "what kind of item or work",
+   "description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "timed_locations_of_things.date_and_time",
+   "timed_locations_of_things.location_code"
+  ],
+  "entity": "a thing location record",
+  "phrases": [
+   "where and when",
+   "location history",
+   "tracking information",
+   "placement record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "timed_status_of_things.date_and_date",
+   "timed_status_of_things.status_of_thing_code"
+  ],
+  "entity": "a thing status record",
+  "phrases": [
+   "status history",
+   "state over time",
+   "progress record",
+   "condition timeline"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customer_event_notes",
+   "residents_services"
+  ],
+  "entity": "service-related records tied to a resident/property context",
+  "phrases": [
+   "service records",
+   "assistance history",
+   "work done",
+   "resident service information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "services",
+   "things"
+  ],
+  "entity": "organization-linked offerings or managed items",
+  "phrases": [
+   "resources",
+   "assets or services",
+   "what the organization handles",
+   "organizational records"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "timed_locations_of_things",
+   "timed_status_of_things"
+  ],
+  "entity": "time-based records about things",
+  "phrases": [
+   "item history",
+   "tracking records",
+   "time-stamped updates",
+   "thing timeline"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_event_notes.service_type_code",
+   "customer_event_notes.date_moved_in"
+  ],
+  "entity": "customer event note",
+  "phrases": [
+   "note details",
+   "event note information",
+   "service note record",
+   "note context"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_events.property_id",
+   "customer_events.resident_id"
+  ],
+  "entity": "customer event",
+  "phrases": [
+   "resident and property",
+   "who and where",
+   "household reference",
+   "occupancy reference"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "organizations.parent_organization_id",
+   "organizations.organization_details"
+  ],
+  "entity": "organization",
+  "phrases": [
+   "organization information",
+   "organization details",
+   "parent organization record",
+   "organizational profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "residents.date_moved_in",
+   "residents.date_moved_out"
+  ],
+  "entity": "resident",
+  "phrases": [
+   "move dates",
+   "stay period",
+   "occupancy dates",
+   "residency timeline"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "residents_services.date_requested",
+   "residents_services.date_provided",
+   "residents_services.other_details"
+  ],
+  "entity": "resident service",
+  "phrases": [
+   "service outcome record",
+   "service history details",
+   "request and fulfillment record",
+   "service timeline details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "services.service_type_code",
+   "services.service_details",
+   "services.organization_id"
+  ],
+  "entity": "service",
+  "phrases": [
+   "service record",
+   "service offering information",
+   "service profile",
+   "provided service details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "things.type_of_thing_code",
+   "things.service_type_code"
+  ],
+  "entity": "thing",
+  "phrases": [
+   "item and service type",
+   "classification details",
+   "what kind of thing or work",
+   "type information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "things.service_type_code",
+   "things.service_details"
+  ],
+  "entity": "thing",
+  "phrases": [
+   "service information",
+   "work details",
+   "service description",
+   "associated work record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customer_events",
+   "customer_event_notes"
+  ],
+  "entity": "customer activity",
+  "phrases": [
+   "customer records",
+   "customer event history",
+   "customer interactions",
+   "event and note records"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customers",
+   "residents"
+  ],
+  "entity": "person",
+  "phrases": [
+   "people",
+   "individual records",
+   "person information",
+   "who is involved"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "properties",
+   "timed_locations_of_things"
+  ],
+  "entity": "location",
+  "phrases": [
+   "locations",
+   "place records",
+   "where something is",
+   "location information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "services",
+   "residents_services"
+  ],
+  "entity": "service",
+  "phrases": [
+   "service records",
+   "service information",
+   "provided services",
+   "service history"
+  ]
+ }
+]

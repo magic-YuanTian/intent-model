@@ -1,0 +1,65 @@
+{
+ "track.location|track.seating": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "track details"
+ },
+ "track.location|track.year_opened": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "track details"
+ },
+ "track.seating|track.year_opened": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "track details"
+ },
+ "race.class|race.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "race info"
+ },
+ "race.date|race.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "race info"
+ },
+ "race.class|race.date": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.93,
+  "word": "race info"
+ },
+ "track.location|track.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.79,
+  "word": "track"
+ },
+ "track.name|track.seating": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.93,
+  "word": "track info"
+ },
+ "track.name|track.year_opened": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "track info"
+ }
+}

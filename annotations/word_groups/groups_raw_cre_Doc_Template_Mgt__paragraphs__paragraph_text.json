@@ -1,0 +1,303 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document information",
+    "document details",
+    "about the document",
+    "document info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "paragraphs.para_content",
+    "paragraphs.segment_text",
+    "paragraphs.other_details"
+   ],
+   "entity": "paragraph",
+   "phrases": [
+    "paragraph text",
+    "paragraph content",
+    "what the paragraph says",
+    "paragraph details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to"
+   ],
+   "entity": "template",
+   "phrases": [
+    "effective date",
+    "validity period",
+    "when it applies",
+    "active dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.version_number",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template information",
+    "template details",
+    "template specs",
+    "about the template"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_template_types.template_type_description"
+   ],
+   "entity": "template type",
+   "phrases": [
+    "type information",
+    "category details",
+    "kind of template",
+    "template category"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "documents",
+    "paragraphs"
+   ],
+   "entity": "document content",
+   "phrases": [
+    "document text",
+    "content",
+    "document material",
+    "write-up"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "templates",
+    "ref_template_types"
+   ],
+   "entity": "template classification",
+   "phrases": [
+    "template type",
+    "category",
+    "kind",
+    "classification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document summary",
+    "document description",
+    "document overview",
+    "what the document is about"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "paragraphs.para_content",
+    "paragraphs.segment_text"
+   ],
+   "entity": "paragraph",
+   "phrases": [
+    "paragraph wording",
+    "paragraph text content",
+    "text of the paragraph",
+    "paragraph contents"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.template_type_code",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template type details",
+    "template classification info",
+    "kind of template",
+    "template category info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "documents",
+    "templates"
+   ],
+   "entity": "document/template",
+   "phrases": [
+    "document template",
+    "template used by the document",
+    "document format",
+    "document layout"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document information",
+    "document details",
+    "about the document",
+    "document info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "paragraphs.para_content",
+    "paragraphs.segment_text",
+    "paragraphs.other_details"
+   ],
+   "entity": "paragraph",
+   "phrases": [
+    "paragraph text",
+    "paragraph content",
+    "what the paragraph says",
+    "paragraph details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to"
+   ],
+   "entity": "template",
+   "phrases": [
+    "effective date",
+    "validity period",
+    "when it applies",
+    "active dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.version_number",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template information",
+    "template details",
+    "template specs",
+    "about the template"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "documents",
+    "paragraphs"
+   ],
+   "entity": "document content",
+   "phrases": [
+    "document text",
+    "content",
+    "document material",
+    "write-up"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "templates",
+    "ref_template_types"
+   ],
+   "entity": "template classification",
+   "phrases": [
+    "template type",
+    "category",
+    "kind",
+    "classification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_name",
+    "documents.document_description"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document summary",
+    "document description",
+    "document overview",
+    "what the document is about"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "paragraphs.para_content",
+    "paragraphs.segment_text"
+   ],
+   "entity": "paragraph",
+   "phrases": [
+    "paragraph wording",
+    "paragraph text content",
+    "text of the paragraph",
+    "paragraph contents"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.template_type_code",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template type details",
+    "template classification info",
+    "kind of template",
+    "template category info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "documents",
+    "templates"
+   ],
+   "entity": "document/template",
+   "phrases": [
+    "document template",
+    "template used by the document",
+    "document format",
+    "document layout"
+   ]
+  }
+ ]
+}

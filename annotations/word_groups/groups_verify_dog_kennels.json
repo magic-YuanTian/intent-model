@@ -1,0 +1,74 @@
+{
+ "breeds|sizes": {
+  "strength": 0.12,
+  "word": "dog type"
+ },
+ "charges|treatment_types": {
+  "strength": 0.15,
+  "word": "type of service"
+ },
+ "owners.first_name|owners.last_name": {
+  "strength": 0.15,
+  "word": "name"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "strength": 0.15,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "strength": 0.15,
+  "word": "address"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "strength": 0.15,
+  "word": "address"
+ },
+ "owners.cell_number|owners.home_phone": {
+  "strength": 0.8,
+  "word": "phone number"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "strength": 0.8,
+  "word": "phone number"
+ },
+ "owners.cell_number|owners.email_address|owners.home_phone": {
+  "strength": 0.6,
+  "word": "contact"
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed|dogs.date_of_birth": {
+  "strength": 0.4,
+  "word": "date"
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "strength": 0.4,
+  "word": "age"
+ },
+ "dogs.size_code|dogs.weight": {
+  "strength": 0.4,
+  "word": "size"
+ },
+ "owners|professionals": {
+  "strength": 0.25,
+  "word": "person"
+ },
+ "charges.charge_amount|charges.charge_type": {
+  "strength": 0.2,
+  "word": "charge"
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment|treatments.treatment_type_code": {
+  "strength": 0.1,
+  "word": "treatment details"
+ },
+ "dogs.age|dogs.gender|dogs.size_code|dogs.weight": {
+  "strength": 0.1,
+  "word": "characteristics"
+ },
+ "dogs.abandoned_yn|dogs.date_adopted|dogs.date_departed": {
+  "strength": 0.15,
+  "word": "status"
+ },
+ "charges.charge_amount|treatments.cost_of_treatment": {
+  "strength": 0.5,
+  "word": "cost"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "city.amerindian|city.asian|city.black|city.hispanic|city.multiracial|city.white": {
+  "duplicates": 0.01,
+  "alternatives": 0.88,
+  "parts": 0.08,
+  "different": 0.03,
+  "word": "race/ethnicity"
+ },
+ "county_public_safety.population|county_public_safety.residents_per_officer": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.08,
+  "different": 0.62,
+  "word": "staffing"
+ },
+ "county_public_safety.police_officers|county_public_safety.residents_per_officer": {
+  "duplicates": 0.02,
+  "alternatives": 0.34,
+  "parts": 0.1,
+  "different": 0.54,
+  "word": "police staffing"
+ },
+ "county_public_safety.case_burden|county_public_safety.crime_rate": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.21,
+  "word": "public safety"
+ },
+ "county_public_safety.location|county_public_safety.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.22,
+  "different": 0.59,
+  "word": "place"
+ },
+ "county_public_safety.name|county_public_safety.police_force": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.78,
+  "word": "name"
+ },
+ "city.city_id|city.county_id|city.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.12,
+  "different": 0.83,
+  "word": "city"
+ },
+ "county_public_safety.county_id|county_public_safety.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.06,
+  "different": 0.9,
+  "word": "county"
+ },
+ "county_public_safety.police_officers|county_public_safety.population|county_public_safety.residents_per_officer": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.24,
+  "different": 0.57,
+  "word": "police staffing"
+ },
+ "county_public_safety.case_burden|county_public_safety.police_officers": {
+  "duplicates": 0.01,
+  "alternatives": 0.41,
+  "parts": 0.07,
+  "different": 0.51,
+  "word": "policing"
+ },
+ "county_public_safety.case_burden|county_public_safety.crime_rate|county_public_safety.population": {
+  "duplicates": 0.01,
+  "alternatives": 0.46,
+  "parts": 0.08,
+  "different": 0.45,
+  "word": "public safety stats"
+ },
+ "county_public_safety.location|county_public_safety.name|county_public_safety.police_force": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.31,
+  "different": 0.54,
+  "word": "law enforcement"
+ },
+ "city.county_id|city.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.05,
+  "different": 0.92,
+  "word": "city"
+ },
+ "city.amerindian|city.asian|city.black|city.hispanic|city.multiracial|city.name|city.white": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.09000000000000001,
+  "word": "city demographics"
+ }
+}

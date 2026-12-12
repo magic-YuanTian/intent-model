@@ -1,0 +1,30 @@
+{
+ "student|teenager": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "students"
+ },
+ "student.name|teenager.name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ },
+ "student.grade|teenager.grade": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "grade"
+ },
+ "friend|likes": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "connections"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "catalog_contents.price_in_dollars|catalog_contents.price_in_euros|catalog_contents.price_in_pounds": [
+  "pricing",
+  "money",
+  "how much",
+  "worth",
+  "currency amount",
+  "tag",
+  "sticker price",
+  "rate"
+ ]
+}

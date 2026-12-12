@@ -1,0 +1,200 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "captain.class",
+    "captain.rank"
+   ],
+   "entity": "captain",
+   "phrases": [
+    "position",
+    "status",
+    "standing",
+    "role",
+    "level"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.type",
+    "ship.class"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "kind",
+    "category",
+    "designation",
+    "ship details",
+    "what sort it is"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "captain",
+    "ship"
+   ],
+   "entity": "vessel-related records",
+   "phrases": [
+    "ship information",
+    "vessel details",
+    "maritime records",
+    "naval data",
+    "service record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "captain.name",
+    "captain.age"
+   ],
+   "entity": "captain",
+   "phrases": [
+    "personal details",
+    "profile",
+    "captain information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.name",
+    "ship.flag"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "identity",
+    "registration details",
+    "vessel identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.built_year",
+    "ship.flag"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "background details",
+    "registry information",
+    "vessel particulars"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.name",
+    "ship.built_year"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "ship details",
+    "vessel profile",
+    "basic information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "captain.class",
+    "captain.rank"
+   ],
+   "entity": "captain",
+   "phrases": [
+    "position",
+    "status",
+    "standing",
+    "role",
+    "level"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.type",
+    "ship.class"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "kind",
+    "category",
+    "designation",
+    "ship details",
+    "what sort it is"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "captain",
+    "ship"
+   ],
+   "entity": "vessel-related records",
+   "phrases": [
+    "ship information",
+    "vessel details",
+    "maritime records",
+    "naval data",
+    "service record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "captain.name",
+    "captain.age"
+   ],
+   "entity": "captain",
+   "phrases": [
+    "personal details",
+    "profile",
+    "captain information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.name",
+    "ship.flag"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "identity",
+    "registration details",
+    "vessel identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.built_year",
+    "ship.flag"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "background details",
+    "registry information",
+    "vessel particulars"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ship.name",
+    "ship.built_year"
+   ],
+   "entity": "ship",
+   "phrases": [
+    "ship details",
+    "vessel profile",
+    "basic information"
+   ]
+  }
+ ]
+}

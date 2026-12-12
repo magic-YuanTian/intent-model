@@ -1,0 +1,5 @@
+{
+ "car_makers.fullname|car_makers.maker": 0.35,
+ "countries.name|countries.nationname": 0.4,
+ "car_names.make|car_names.model": 0.3
+}

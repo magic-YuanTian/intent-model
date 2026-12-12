@@ -1,0 +1,1056 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "demographics",
+    "population stats",
+    "people statistics",
+    "inhabitant data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.gnpold"
+   ],
+   "entity": "country",
+   "phrases": [
+    "economy",
+    "economic output",
+    "national income",
+    "financial figures"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.name",
+    "country.localname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country name",
+    "what it is called",
+    "designation",
+    "official naming"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.code2",
+    "country.name"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country identifier",
+    "country designation",
+    "country label",
+    "how the country is listed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.code2",
+    "country.localname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country identifier",
+    "country designation",
+    "country label",
+    "how the country is listed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.continent",
+    "country.region"
+   ],
+   "entity": "country",
+   "phrases": [
+    "location",
+    "area of the world",
+    "geographic placement",
+    "where it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.governmentform",
+    "country.headofstate"
+   ],
+   "entity": "country",
+   "phrases": [
+    "politics",
+    "leadership",
+    "government",
+    "ruling system"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country size",
+    "scale",
+    "overall stats",
+    "basic facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.capital"
+   ],
+   "entity": "country",
+   "phrases": [
+    "basic country facts",
+    "country details",
+    "general information",
+    "key facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.tongue",
+    "countrylanguage.dialect"
+   ],
+   "entity": "language spoken in a country",
+   "phrases": [
+    "language",
+    "speech",
+    "spoken language",
+    "linguistic variety"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.isofficial",
+    "countrylanguage.percentage"
+   ],
+   "entity": "language spoken in a country",
+   "phrases": [
+    "language status",
+    "how widely it is used",
+    "standing of the language",
+    "language details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "city",
+    "countrylanguage"
+   ],
+   "entity": "country-related records",
+   "phrases": [
+    "country details",
+    "things about a country",
+    "country information",
+    "country-related data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.name",
+    "city.district"
+   ],
+   "entity": "city",
+   "phrases": [
+    "city location",
+    "place name",
+    "where in the city",
+    "city area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.name",
+    "city.population"
+   ],
+   "entity": "city",
+   "phrases": [
+    "city facts",
+    "city details",
+    "basic city information",
+    "city profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.district",
+    "city.population"
+   ],
+   "entity": "city",
+   "phrases": [
+    "district details",
+    "local area facts",
+    "city area information",
+    "district profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national stats",
+    "country profile",
+    "overall country figures"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.gnp"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "overall country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.gnpold"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "overall country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country history and size",
+    "national background",
+    "country profile",
+    "basic country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country history and demographics",
+    "national background",
+    "country profile",
+    "basic country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.lifeexpectancy",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country history and demographics",
+    "national background",
+    "country profile",
+    "basic country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "economic and population data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "development indicators"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnpold",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "economic and population data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnpold",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "development indicators"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.indepyear",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political history",
+    "national background",
+    "country governance",
+    "historical government details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.indepyear",
+    "country.headofstate"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political history",
+    "national leadership",
+    "country background",
+    "historical leadership details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.continent"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country location facts",
+    "geographic details",
+    "where the country is",
+    "country basics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.region"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country location facts",
+    "geographic details",
+    "where the country is",
+    "country basics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country basics",
+    "national details",
+    "key country facts",
+    "general country information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.headofstate"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country basics",
+    "national details",
+    "key country facts",
+    "general country information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country basics",
+    "national background",
+    "key country facts",
+    "general country information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.code2",
+    "country.localname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country identifier",
+    "country designation",
+    "country label",
+    "how the country is listed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.tongue",
+    "countrylanguage.isofficial"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language details",
+    "language status",
+    "official language information",
+    "spoken language facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.tongue",
+    "countrylanguage.percentage"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language usage",
+    "spoken language details",
+    "how common the language is",
+    "language distribution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.dialect",
+    "countrylanguage.isofficial"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language details",
+    "language status",
+    "official language information",
+    "dialect status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.dialect",
+    "countrylanguage.percentage"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language usage",
+    "dialect details",
+    "how common the dialect is",
+    "language distribution"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "city",
+    "country"
+   ],
+   "entity": "country",
+   "phrases": [
+    "place information",
+    "geographic details",
+    "location-related data",
+    "country and city facts"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "demographics",
+    "population stats",
+    "people statistics",
+    "inhabitant data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.gnpold"
+   ],
+   "entity": "country",
+   "phrases": [
+    "economy",
+    "economic output",
+    "national income",
+    "financial figures"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.name",
+    "country.localname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country name",
+    "what it is called",
+    "designation",
+    "official naming"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.code2",
+    "country.name"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country identifier",
+    "country designation",
+    "country label",
+    "how the country is listed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.code2",
+    "country.localname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country identifier",
+    "country designation",
+    "country label",
+    "how the country is listed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.continent",
+    "country.region"
+   ],
+   "entity": "country",
+   "phrases": [
+    "location",
+    "area of the world",
+    "geographic placement",
+    "where it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.governmentform",
+    "country.headofstate"
+   ],
+   "entity": "country",
+   "phrases": [
+    "politics",
+    "leadership",
+    "government",
+    "ruling system"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country size",
+    "scale",
+    "overall stats",
+    "basic facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.capital"
+   ],
+   "entity": "country",
+   "phrases": [
+    "basic country facts",
+    "country details",
+    "general information",
+    "key facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.tongue",
+    "countrylanguage.dialect"
+   ],
+   "entity": "language spoken in a country",
+   "phrases": [
+    "language",
+    "speech",
+    "spoken language",
+    "linguistic variety"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.isofficial",
+    "countrylanguage.percentage"
+   ],
+   "entity": "language spoken in a country",
+   "phrases": [
+    "language status",
+    "how widely it is used",
+    "standing of the language",
+    "language details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "city",
+    "countrylanguage"
+   ],
+   "entity": "country-related records",
+   "phrases": [
+    "country details",
+    "things about a country",
+    "country information",
+    "country-related data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.name",
+    "city.district"
+   ],
+   "entity": "city",
+   "phrases": [
+    "city location",
+    "place name",
+    "where in the city",
+    "city area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.name",
+    "city.population"
+   ],
+   "entity": "city",
+   "phrases": [
+    "city facts",
+    "city details",
+    "basic city information",
+    "city profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.district",
+    "city.population"
+   ],
+   "entity": "city",
+   "phrases": [
+    "district details",
+    "local area facts",
+    "city area information",
+    "district profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national stats",
+    "country profile",
+    "overall country figures"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.gnp"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "overall country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.gnpold"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "overall country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country history and size",
+    "national background",
+    "country profile",
+    "basic country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country history and demographics",
+    "national background",
+    "country profile",
+    "basic country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.lifeexpectancy",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country history and demographics",
+    "national background",
+    "country profile",
+    "basic country facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "economic and population data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "development indicators"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnpold",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "economic and population data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnpold",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country statistics",
+    "national figures",
+    "country profile",
+    "development indicators"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.indepyear",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political history",
+    "national background",
+    "country governance",
+    "historical government details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.indepyear",
+    "country.headofstate"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political history",
+    "national leadership",
+    "country background",
+    "historical leadership details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.continent"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country location facts",
+    "geographic details",
+    "where the country is",
+    "country basics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.region"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country location facts",
+    "geographic details",
+    "where the country is",
+    "country basics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country basics",
+    "national details",
+    "key country facts",
+    "general country information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.headofstate"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country basics",
+    "national details",
+    "key country facts",
+    "general country information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.indepyear"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country basics",
+    "national background",
+    "key country facts",
+    "general country information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.tongue",
+    "countrylanguage.isofficial"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language details",
+    "language status",
+    "official language information",
+    "spoken language facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.tongue",
+    "countrylanguage.percentage"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language usage",
+    "spoken language details",
+    "how common the language is",
+    "language distribution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.dialect",
+    "countrylanguage.isofficial"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language details",
+    "language status",
+    "official language information",
+    "dialect status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.dialect",
+    "countrylanguage.percentage"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language usage",
+    "dialect details",
+    "how common the dialect is",
+    "language distribution"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "city",
+    "country"
+   ],
+   "entity": "country",
+   "phrases": [
+    "place information",
+    "geographic details",
+    "location-related data",
+    "country and city facts"
+   ]
+  }
+ ]
+}

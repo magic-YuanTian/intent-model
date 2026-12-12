@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1",
+   "addresses.line_2",
+   "addresses.line_3"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "address",
+   "location",
+   "street address",
+   "mailing details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.city",
+   "addresses.state_province_county",
+   "addresses.zip_postcode",
+   "addresses.country"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "location",
+   "region",
+   "place",
+   "where it is",
+   "area"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.current_residence_id",
+   "students.permanent_address_id",
+   "students.residence_address_id"
+  ],
+  "entity": "a student's address information",
+  "phrases": [
+   "address",
+   "location",
+   "where the student lives",
+   "residence details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.cell_mobile_number",
+   "students.email_address"
+  ],
+  "entity": "a student's contact information",
+  "phrases": [
+   "contact",
+   "contact details",
+   "how to reach the student",
+   "contact info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.date_first_registered",
+   "students.date_left"
+  ],
+  "entity": "a student's time at the institution",
+  "phrases": [
+   "dates",
+   "timeline",
+   "attendance period",
+   "when the student was enrolled"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "student_enrolment",
+   "student_enrolment_courses"
+  ],
+  "entity": "student participation in academic study",
+  "phrases": [
+   "enrollment",
+   "registration",
+   "courses taken",
+   "study records"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "transcripts",
+   "transcript_contents"
+  ],
+  "entity": "student transcript records",
+  "phrases": [
+   "transcript",
+   "academic record",
+   "grade report",
+   "record of courses"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.first_name",
+   "students.middle_name",
+   "students.last_name"
+  ],
+  "entity": "students",
+  "phrases": [
+   "name",
+   "student name",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "degree_programs.degree_summary_name",
+   "degree_programs.degree_summary_description"
+  ],
+  "entity": "degree_programs",
+  "phrases": [
+   "degree program details",
+   "program summary",
+   "degree information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "departments.department_name",
+   "departments.department_description"
+  ],
+  "entity": "departments",
+  "phrases": [
+   "department details",
+   "department information",
+   "department description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "courses.course_name",
+   "courses.course_description"
+  ],
+  "entity": "courses",
+  "phrases": [
+   "course details",
+   "course information",
+   "course description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "sections.section_name",
+   "sections.section_description"
+  ],
+  "entity": "sections",
+  "phrases": [
+   "section details",
+   "section information",
+   "class section"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "semesters.semester_name",
+   "semesters.semester_description"
+  ],
+  "entity": "semesters",
+  "phrases": [
+   "semester details",
+   "term information",
+   "semester information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.other_address_details",
+   "students.other_student_details",
+   "degree_programs.other_details",
+   "departments.other_details",
+   "courses.other_details",
+   "sections.other_details",
+   "semesters.other_details",
+   "student_enrolment.other_details",
+   "transcripts.other_details"
+  ],
+  "entity": "miscellaneous records",
+  "phrases": [
+   "other details",
+   "notes",
+   "additional information"
+  ]
+ }
+]

@@ -1,0 +1,428 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "cards.name",
+   "cards.asciiname",
+   "cards.facename",
+   "cards.flavorname"
+  ],
+  "entity": "card name",
+  "phrases": [
+   "card name",
+   "title",
+   "what the card is called"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.text",
+   "cards.originaltext",
+   "cards.flavortext"
+  ],
+  "entity": "card text",
+  "phrases": [
+   "rules text",
+   "description",
+   "card wording"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.type",
+   "cards.originaltype",
+   "cards.types",
+   "cards.subtypes",
+   "cards.supertypes"
+  ],
+  "entity": "card type",
+  "phrases": [
+   "kind of card",
+   "card type",
+   "category"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.colors",
+   "cards.coloridentity",
+   "cards.colorindicator"
+  ],
+  "entity": "card color",
+  "phrases": [
+   "color",
+   "card colour",
+   "what color it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.convertedmanacost",
+   "cards.faceconvertedmanacost",
+   "cards.manacost"
+  ],
+  "entity": "mana cost",
+  "phrases": [
+   "cost",
+   "casting cost",
+   "mana value"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.power",
+   "cards.toughness"
+  ],
+  "entity": "creature combat stats",
+  "phrases": [
+   "strength",
+   "stats",
+   "combat values"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.life",
+   "cards.loyalty",
+   "cards.hand"
+  ],
+  "entity": "special card values",
+  "phrases": [
+   "starting value",
+   "life total modifier",
+   "special stat"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.rarity",
+   "cards.isreserved",
+   "cards.ispromo",
+   "cards.isstarter"
+  ],
+  "entity": "card scarcity/availability class",
+  "phrases": [
+   "how rare",
+   "scarcity",
+   "rarity tier"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.hasfoil",
+   "cards.hasnonfoil",
+   "cards.isfullart",
+   "cards.istextless",
+   "cards.frameeffects",
+   "cards.bordercolor"
+  ],
+  "entity": "card finish and look",
+  "phrases": [
+   "finish",
+   "appearance",
+   "how it looks"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.cardkingdomid",
+   "cards.cardkingdomfoilid",
+   "cards.mcmid",
+   "cards.mcmmetaid",
+   "cards.mtgarenaid",
+   "cards.mtgjsonv4id",
+   "cards.mtgofoilid",
+   "cards.mtgoid",
+   "cards.multiverseid",
+   "cards.scryfallid",
+   "cards.scryfallillustrationid",
+   "cards.scryfalloracleid",
+   "cards.tcgplayerproductid",
+   "cards.uuid"
+  ],
+  "entity": "external identifiers",
+  "phrases": [
+   "card id",
+   "identifier",
+   "catalog number"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.setcode",
+   "cards.printings",
+   "cards.number"
+  ],
+  "entity": "printing info",
+  "phrases": [
+   "which set",
+   "edition",
+   "where it was printed"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.originalreleasedate",
+   "sets.releasedate"
+  ],
+  "entity": "release date",
+  "phrases": [
+   "release date",
+   "when it came out",
+   "released"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.availability",
+   "cards.isonlineonly",
+   "cards.purchaseurls"
+  ],
+  "entity": "where available",
+  "phrases": [
+   "platform",
+   "where to get it",
+   "availability"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "sets.basesetsize",
+   "sets.totalsetsize"
+  ],
+  "entity": "set size",
+  "phrases": [
+   "size of the set",
+   "number of cards in set",
+   "set count"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "sets.code",
+   "sets.mtgocode",
+   "sets.keyrunecode",
+   "sets.parentcode"
+  ],
+  "entity": "set code",
+  "phrases": [
+   "set code",
+   "set abbreviation",
+   "edition code"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "sets.name",
+   "sets.mcmname"
+  ],
+  "entity": "set name",
+  "phrases": [
+   "set name",
+   "edition name",
+   "expansion title"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "sets.isfoilonly",
+   "sets.isnonfoilonly",
+   "sets.isforeignonly",
+   "sets.isonlineonly",
+   "sets.ispartialpreview"
+  ],
+  "entity": "set restrictions",
+  "phrases": [
+   "set kind",
+   "special set flags",
+   "how the set is sold"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "sets.block",
+   "sets.type"
+  ],
+  "entity": "set grouping",
+  "phrases": [
+   "set category",
+   "series",
+   "grouping"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "foreign_data",
+   "set_translations"
+  ],
+  "entity": "translations",
+  "phrases": [
+   "translation",
+   "other language version",
+   "localized text"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "rulings",
+   "legalities"
+  ],
+  "entity": "official rules info per card",
+  "phrases": [
+   "rules",
+   "card restrictions",
+   "official status"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "foreign_data.name",
+   "set_translations.translation"
+  ],
+  "entity": "translated name",
+  "phrases": [
+   "translated name",
+   "foreign name",
+   "name in another language"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "foreign_data.text",
+   "rulings.text"
+  ],
+  "entity": "explanatory text",
+  "phrases": [
+   "text",
+   "rules text",
+   "description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.originalreleasedate",
+   "sets.releasedate",
+   "rulings.date"
+  ],
+  "entity": "card",
+  "phrases": [
+   "date",
+   "when",
+   "release date"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.keywords",
+   "cards.text",
+   "cards.originaltext",
+   "cards.leadershipskills"
+  ],
+  "entity": "card",
+  "phrases": [
+   "abilities",
+   "what the card does",
+   "card abilities"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.leadershipskills",
+   "cards.hasalternativedecklimit",
+   "legalities.format",
+   "legalities.status"
+  ],
+  "entity": "card",
+  "phrases": [
+   "legal in a format",
+   "playable",
+   "deck legality"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.isalternative",
+   "cards.isoversized",
+   "cards.isreprint",
+   "cards.istimeshifted",
+   "cards.isstoryspotlight",
+   "cards.hascontentwarning",
+   "cards.isonlineonly"
+  ],
+  "entity": "card",
+  "phrases": [
+   "special card",
+   "card variant",
+   "unusual card"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.frameversion",
+   "cards.layout",
+   "cards.side",
+   "cards.watermark"
+  ],
+  "entity": "card",
+  "phrases": [
+   "card design",
+   "frame style",
+   "card layout"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.artist",
+   "cards.flavortext"
+  ],
+  "entity": "card",
+  "phrases": [
+   "artwork and flavor",
+   "creative credit",
+   "card art info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cards.uuid",
+   "sets.code",
+   "sets.mcmid",
+   "sets.tcgplayergroupid",
+   "sets.keyrunecode"
+  ],
+  "entity": "set",
+  "phrases": [
+   "identifier",
+   "catalog id",
+   "set id"
+  ]
+ }
+]

@@ -1,0 +1,86 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.13,
+  "word": "document details"
+ },
+ "ref_document_types.document_type_description|ref_document_types.document_type_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.7,
+  "parts": 0.08,
+  "different": 0.2,
+  "word": "document type info"
+ },
+ "documents_with_expenses.document_details|ref_budget_codes.budget_type_description": {
+  "duplicates": 0.78,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "budget description"
+ },
+ "documents|statements": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "document"
+ },
+ "accounts.account_details|accounts.statement_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.05,
+  "different": 0.9,
+  "word": "account"
+ },
+ "documents.document_date|documents.document_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "document"
+ },
+ "projects.project_details|projects.project_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "project"
+ },
+ "statements.statement_details|statements.statement_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "statement"
+ },
+ "ref_budget_codes.budget_type_code|ref_budget_codes.budget_type_description": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.07,
+  "different": 0.75,
+  "word": "budget type"
+ },
+ "ref_document_types.document_type_code|ref_document_types.document_type_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.06,
+  "different": 0.74,
+  "word": "document type"
+ },
+ "accounts|statements": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.06,
+  "different": 0.9,
+  "word": "project records"
+ },
+ "accounts.statement_id|documents.document_id|documents_with_expenses.document_id|statements.statement_id": {
+  "duplicates": 0.93,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "document id"
+ }
+}

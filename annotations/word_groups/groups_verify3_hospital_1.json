@@ -1,0 +1,324 @@
+{
+ "appointment.end|appointment.start": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "time"
+ },
+ "appointment.physician|appointment.prepnurse": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.03,
+  "different": 0.24,
+  "word": "staff"
+ },
+ "appointment.examinationroom|appointment.prepnurse": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.88,
+  "word": "appointment details"
+ },
+ "department.head|department.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.05,
+  "different": 0.77,
+  "word": "department info"
+ },
+ "medication.brand|medication.name": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.08,
+  "different": 0.12,
+  "word": "medication name"
+ },
+ "nurse.position|nurse.registered": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.08,
+  "different": 0.5,
+  "word": "nurse status"
+ },
+ "on_call.oncallend|on_call.oncallstart": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.89,
+  "different": 0.02,
+  "word": "on-call time"
+ },
+ "patient.address|patient.phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.79,
+  "different": 0.03,
+  "word": "contact info"
+ },
+ "procedures.cost|procedures.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.06,
+  "different": 0.72,
+  "word": "procedure info"
+ },
+ "room.blockcode|room.blockfloor": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.9,
+  "different": 0.03,
+  "word": "location"
+ },
+ "stay.stayend|stay.staystart": {
+  "duplicates": 0.01,
+  "alternatives": 0.07,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "stay period"
+ },
+ "trained_in.certificationdate|trained_in.certificationexpires": {
+  "duplicates": 0.01,
+  "alternatives": 0.07,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "certification period"
+ },
+ "undergoes.assistingnurse|undergoes.dateundergoes|undergoes.physician": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.1,
+  "different": 0.78,
+  "word": "procedure event details"
+ },
+ "undergoes.assistingnurse|undergoes.physician": {
+  "duplicates": 0.01,
+  "alternatives": 0.8,
+  "parts": 0.03,
+  "different": 0.16,
+  "word": "care staff"
+ },
+ "nurse|physician": {
+  "duplicates": 0.02,
+  "alternatives": 0.83,
+  "parts": 0.02,
+  "different": 0.13,
+  "word": "medical staff"
+ },
+ "appointment|stay": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.03,
+  "different": 0.22,
+  "word": "visit"
+ },
+ "medication|procedures": {
+  "duplicates": 0.01,
+  "alternatives": 0.8,
+  "parts": 0.02,
+  "different": 0.17,
+  "word": "treatment"
+ },
+ "affiliated_with|trained_in": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.04,
+  "different": 0.68,
+  "word": "physician qualifications"
+ },
+ "appointment.appointmentid|appointment.patient": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "appointment info"
+ },
+ "appointment.end|appointment.examinationroom|appointment.start": {
+  "duplicates": 0.0,
+  "alternatives": 0.060000000000000005,
+  "parts": 0.8600000000000001,
+  "different": 0.08000000000000002,
+  "word": "appointment details"
+ },
+ "department.departmentid|department.name": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.87,
+  "word": "department"
+ },
+ "medication.brand|medication.description|medication.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.76,
+  "different": 0.04,
+  "word": "medication details"
+ },
+ "nurse.name|nurse.position": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.76,
+  "word": "staff info"
+ },
+ "patient.address|patient.name|patient.phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "contact info"
+ },
+ "patient.insuranceid|patient.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.03,
+  "different": 0.93,
+  "word": "patient info"
+ },
+ "patient.name|patient.pcp": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.02,
+  "different": 0.88,
+  "word": "patient info"
+ },
+ "physician.name|physician.position": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.15,
+  "different": 0.5,
+  "word": "physician details"
+ },
+ "prescribes.medication|prescribes.patient|prescribes.physician": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.86,
+  "word": "prescription"
+ },
+ "prescribes.date|prescribes.dose": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.7,
+  "word": "prescription details"
+ },
+ "room.roomnumber|room.roomtype": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.18,
+  "different": 0.6,
+  "word": "room"
+ },
+ "stay.patient|stay.room|stay.stayend|stay.staystart": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.72,
+  "different": 0.25,
+  "word": "hospital stay"
+ },
+ "trained_in.physician|trained_in.treatment": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.86,
+  "word": "training"
+ },
+ "undergoes.patient|undergoes.procedures|undergoes.stay": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "procedure record"
+ },
+ "appointment|undergoes": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.03,
+  "different": 0.55,
+  "word": "medical event"
+ },
+ "patient|physician": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.0,
+  "different": 0.28,
+  "word": "person"
+ },
+ "nurse|patient": {
+  "duplicates": 0.0,
+  "alternatives": 0.74,
+  "parts": 0.0,
+  "different": 0.26,
+  "word": "person"
+ },
+ "nurse|patient|physician": {
+  "duplicates": 0.0,
+  "alternatives": 0.82,
+  "parts": 0.0,
+  "different": 0.18,
+  "word": "person"
+ },
+ "appointment|prescribes": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.06,
+  "different": 0.66,
+  "word": "medical visit"
+ },
+ "stay|undergoes": {
+  "duplicates": 0.0,
+  "alternatives": 0.34,
+  "parts": 0.08,
+  "different": 0.58,
+  "word": "hospitalization"
+ },
+ "department|room": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.0,
+  "different": 0.82,
+  "word": "hospital location"
+ },
+ "block|room": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.06,
+  "different": 0.72,
+  "word": "location"
+ },
+ "appointment|prescribes|undergoes": {
+  "duplicates": 0.0,
+  "alternatives": 0.46,
+  "parts": 0.04,
+  "different": 0.5,
+  "word": "patient care event"
+ },
+ "appointment.patient|patient.ssn|prescribes.patient|stay.patient|undergoes.patient": {
+  "duplicates": 0.93,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.06,
+  "word": "patient"
+ },
+ "appointment.appointmentid|prescribes.appointment": {
+  "duplicates": 0.95,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "appointment"
+ },
+ "medication.code|prescribes.medication": {
+  "duplicates": 0.95,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "medication"
+ },
+ "room.roomnumber|stay.room": {
+  "duplicates": 0.94,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.06,
+  "word": "room"
+ }
+}

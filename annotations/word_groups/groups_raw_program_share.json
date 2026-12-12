@@ -1,0 +1,282 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "channel.share_in_percent",
+    "channel.rating_in_percent"
+   ],
+   "entity": "channel audience performance",
+   "phrases": [
+    "audience measure",
+    "viewing metric",
+    "popularity stats",
+    "performance numbers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "program.origin",
+    "program.owner"
+   ],
+   "entity": "program source or provenance",
+   "phrases": [
+    "where it comes from",
+    "source",
+    "background",
+    "who it's from"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "channel",
+    "program"
+   ],
+   "entity": "broadcast content entities connected through airing/share records",
+   "phrases": [
+    "what was on",
+    "broadcast item",
+    "media offering",
+    "thing being aired"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast.channel_id",
+    "broadcast.program_id"
+   ],
+   "entity": "broadcast",
+   "phrases": [
+    "what aired where",
+    "broadcast pairing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast.channel_id",
+    "broadcast.time_of_day"
+   ],
+   "entity": "broadcast",
+   "phrases": [
+    "when and where it aired",
+    "broadcast slot"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast.program_id",
+    "broadcast.time_of_day"
+   ],
+   "entity": "broadcast",
+   "phrases": [
+    "when the program aired",
+    "airing slot"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast_share.channel_id",
+    "broadcast_share.program_id"
+   ],
+   "entity": "broadcast_share",
+   "phrases": [
+    "what airing the share refers to",
+    "broadcast pairing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast_share.date",
+    "broadcast_share.share_in_percent"
+   ],
+   "entity": "broadcast_share",
+   "phrases": [
+    "daily performance",
+    "share on a given day"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "channel.name",
+    "channel.owner"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "channel identity",
+    "who runs the channel"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "program.name",
+    "program.launch"
+   ],
+   "entity": "program",
+   "phrases": [
+    "program identity",
+    "basic program profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "broadcast",
+    "broadcast_share"
+   ],
+   "entity": "airing",
+   "phrases": [
+    "broadcast record",
+    "airing information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "channel.share_in_percent",
+    "channel.rating_in_percent"
+   ],
+   "entity": "channel audience performance",
+   "phrases": [
+    "audience measure",
+    "viewing metric",
+    "popularity stats",
+    "performance numbers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "program.origin",
+    "program.owner"
+   ],
+   "entity": "program source or provenance",
+   "phrases": [
+    "where it comes from",
+    "source",
+    "background",
+    "who it's from"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "channel",
+    "program"
+   ],
+   "entity": "broadcast content entities connected through airing/share records",
+   "phrases": [
+    "what was on",
+    "broadcast item",
+    "media offering",
+    "thing being aired"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast.channel_id",
+    "broadcast.program_id"
+   ],
+   "entity": "broadcast",
+   "phrases": [
+    "what aired where",
+    "broadcast pairing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast.channel_id",
+    "broadcast.time_of_day"
+   ],
+   "entity": "broadcast",
+   "phrases": [
+    "when and where it aired",
+    "broadcast slot"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast.program_id",
+    "broadcast.time_of_day"
+   ],
+   "entity": "broadcast",
+   "phrases": [
+    "when the program aired",
+    "airing slot"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast_share.channel_id",
+    "broadcast_share.program_id"
+   ],
+   "entity": "broadcast_share",
+   "phrases": [
+    "what airing the share refers to",
+    "broadcast pairing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "broadcast_share.date",
+    "broadcast_share.share_in_percent"
+   ],
+   "entity": "broadcast_share",
+   "phrases": [
+    "daily performance",
+    "share on a given day"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "channel.name",
+    "channel.owner"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "channel identity",
+    "who runs the channel"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "program.name",
+    "program.launch"
+   ],
+   "entity": "program",
+   "phrases": [
+    "program identity",
+    "basic program profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "broadcast",
+    "broadcast_share"
+   ],
+   "entity": "airing",
+   "phrases": [
+    "broadcast record",
+    "airing information"
+   ]
+  }
+ ]
+}

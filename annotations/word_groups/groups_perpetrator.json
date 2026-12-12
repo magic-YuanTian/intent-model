@@ -1,0 +1,62 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "people.height",
+   "people.weight"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "physical stats",
+   "build",
+   "body measurements",
+   "size",
+   "appearance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "perpetrator.date",
+   "perpetrator.year"
+  ],
+  "entity": "a perpetrator incident record",
+  "phrases": [
+   "when it happened",
+   "time",
+   "date information",
+   "when",
+   "timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "perpetrator.location",
+   "perpetrator.country"
+  ],
+  "entity": "a perpetrator incident record",
+  "phrases": [
+   "place",
+   "where it happened",
+   "location details",
+   "area",
+   "setting"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "perpetrator.killed",
+   "perpetrator.injured"
+  ],
+  "entity": "a perpetrator incident record",
+  "phrases": [
+   "casualties",
+   "victims",
+   "harm done",
+   "losses",
+   "impact"
+  ]
+ }
+]

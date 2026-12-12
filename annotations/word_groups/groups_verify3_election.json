@@ -1,0 +1,65 @@
+{
+ "county.county_name|county.zip_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "location"
+ },
+ "election.counties_represented|election.district": {
+  "duplicates": 0.18000000000000002,
+  "alternatives": 0.5200000000000001,
+  "parts": 0.08000000000000002,
+  "different": 0.22000000000000003,
+  "word": "district"
+ },
+ "election.delegate|election.party": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "party"
+ },
+ "party.attorney_general|party.comptroller|party.governor|party.lieutenant_governor|party.us_senate": {
+  "duplicates": 0.0,
+  "alternatives": 0.94,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "office"
+ },
+ "county.population|county.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "county info"
+ },
+ "election.committee|election.delegate": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.94,
+  "word": "representative"
+ },
+ "election.committee|election.first_elected": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "election info"
+ },
+ "election.committee|election.delegate|election.first_elected": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.12,
+  "different": 0.85,
+  "word": "representative info"
+ },
+ "party.governor|party.lieutenant_governor": {
+  "duplicates": 0.0,
+  "alternatives": 0.88,
+  "parts": 0.02,
+  "different": 0.1,
+  "word": "office"
+ }
+}

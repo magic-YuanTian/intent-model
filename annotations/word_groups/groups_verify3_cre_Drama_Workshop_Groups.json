@@ -1,0 +1,331 @@
+{
+ "addresses.line_1|addresses.line_2": {
+  "duplicates": 0.03,
+  "alternatives": 0.12,
+  "parts": 0.8,
+  "different": 0.05,
+  "word": "address line"
+ },
+ "addresses.city_town|addresses.state_county": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "location"
+ },
+ "bookings.actual_delivery_date|bookings.order_date|bookings.planned_delivery_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.15,
+  "word": "date"
+ },
+ "clients.customer_email_address|clients.customer_name|clients.customer_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "customer_orders.actual_delivery_date|customer_orders.order_date|customer_orders.planned_delivery_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.15,
+  "word": "date"
+ },
+ "customers.customer_email_address|customers.customer_name|customers.customer_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "drama_workshop_groups.currency_code|drama_workshop_groups.marketing_region_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "code"
+ },
+ "drama_workshop_groups.store_email_address|drama_workshop_groups.store_name|drama_workshop_groups.store_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.22,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "invoice_items.order_quantity|invoice_items.product_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.82,
+  "different": 0.15,
+  "word": "order item"
+ },
+ "invoices.order_item_id|invoices.order_quantity|invoices.product_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.84,
+  "different": 0.1,
+  "word": "order item"
+ },
+ "marketing_regions.marketing_region_descriptrion|marketing_regions.marketing_region_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.18,
+  "different": 0.62,
+  "word": "marketing region info"
+ },
+ "order_items.order_quantity|order_items.product_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.82,
+  "different": 0.15,
+  "word": "order item"
+ },
+ "performers.customer_email_address|performers.customer_name|performers.customer_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "products.other_product_service_details|products.product_description|products.product_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.22,
+  "parts": 0.18,
+  "different": 0.58,
+  "word": "product details"
+ },
+ "ref_service_types.parent_service_type_code|ref_service_types.service_type_code": {
+  "duplicates": 0.02,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.8,
+  "word": "service type code"
+ },
+ "services.other_product_service_details|services.product_description|services.product_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.22,
+  "parts": 0.18,
+  "different": 0.58,
+  "word": "service details"
+ },
+ "stores.store_email_address|stores.store_name|stores.store_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.22,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "clients|customers": {
+  "duplicates": 0.78,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.08,
+  "word": "customers"
+ },
+ "products|services": {
+  "duplicates": 0.18,
+  "alternatives": 0.62,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "offerings"
+ },
+ "bookings|customer_orders": {
+  "duplicates": 0.72,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.14,
+  "word": "orders"
+ },
+ "drama_workshop_groups|stores": {
+  "duplicates": 0.58,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.22,
+  "word": "store"
+ },
+ "invoice_items|order_items": {
+  "duplicates": 0.68,
+  "alternatives": 0.12,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "line items"
+ },
+ "addresses.city_town|addresses.line_1|addresses.line_2|addresses.state_county": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.94,
+  "different": 0.03,
+  "word": "address"
+ },
+ "bookings.other_order_details|bookings.status_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "order info"
+ },
+ "clients.customer_email_address|clients.customer_name|clients.customer_phone|clients.other_details": {
+  "duplicates": 0.0,
+  "alternatives": 0.38,
+  "parts": 0.12,
+  "different": 0.5,
+  "word": "client info"
+ },
+ "customers.customer_email_address|customers.customer_name|customers.customer_phone|customers.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.22,
+  "different": 0.15,
+  "word": "contact"
+ },
+ "drama_workshop_groups.address_id|drama_workshop_groups.store_email_address|drama_workshop_groups.store_name|drama_workshop_groups.store_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.44,
+  "parts": 0.42,
+  "different": 0.13,
+  "word": "contact"
+ },
+ "drama_workshop_groups.currency_code|drama_workshop_groups.marketing_region_code|drama_workshop_groups.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "group info"
+ },
+ "invoice_items.order_item_id|invoice_items.order_quantity|invoice_items.other_item_details|invoice_items.product_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.66,
+  "different": 0.15,
+  "word": "item"
+ },
+ "invoices.other_item_details|invoices.payment_method_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.08,
+  "different": 0.79,
+  "word": "payment info"
+ },
+ "invoices.order_item_id|invoices.order_quantity|invoices.other_item_details|invoices.product_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.68,
+  "different": 0.15,
+  "word": "item"
+ },
+ "marketing_regions.marketing_region_code|marketing_regions.marketing_region_descriptrion|marketing_regions.marketing_region_name|marketing_regions.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.55,
+  "different": 0.3,
+  "word": "region"
+ },
+ "order_items.order_quantity|order_items.other_item_details|order_items.product_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.67,
+  "different": 0.14,
+  "word": "item"
+ },
+ "performers.customer_email_address|performers.customer_name|performers.customer_phone|performers.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.63,
+  "parts": 0.21,
+  "different": 0.15,
+  "word": "contact"
+ },
+ "products.other_product_service_details|products.product_description|products.product_name|products.product_price": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.63,
+  "different": 0.18,
+  "word": "product"
+ },
+ "services.other_product_service_details|services.product_description|services.product_name|services.product_price": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.63,
+  "different": 0.18,
+  "word": "service"
+ },
+ "stores.address_id|stores.store_email_address|stores.store_name|stores.store_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.44,
+  "parts": 0.42,
+  "different": 0.13,
+  "word": "contact"
+ },
+ "stores.marketing_region_code|stores.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.04,
+  "different": 0.79,
+  "word": "store info"
+ },
+ "clients|performers": {
+  "duplicates": 0.08,
+  "alternatives": 0.62,
+  "parts": 0.02,
+  "different": 0.28,
+  "word": "people"
+ },
+ "customers|performers": {
+  "duplicates": 0.06,
+  "alternatives": 0.66,
+  "parts": 0.02,
+  "different": 0.26,
+  "word": "people"
+ },
+ "addresses|drama_workshop_groups|stores": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.18,
+  "different": 0.59,
+  "word": "location"
+ },
+ "products|ref_service_types|services": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.5599999999999999,
+  "parts": 0.059999999999999984,
+  "different": 0.32999999999999996,
+  "word": "service"
+ },
+ "services.other_product_service_details|services.product_description": {
+  "duplicates": 0.18000000000000002,
+  "alternatives": 0.47000000000000003,
+  "parts": 0.08000000000000002,
+  "different": 0.2700000000000001,
+  "word": "description"
+ },
+ "bookings.order_date|customer_orders.order_date": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "order date"
+ },
+ "bookings.planned_delivery_date|customer_orders.planned_delivery_date": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "planned delivery date"
+ },
+ "bookings.actual_delivery_date|customer_orders.actual_delivery_date": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "actual delivery date"
+ },
+ "bookings.other_order_details|customer_orders.other_order_details": {
+  "duplicates": 0.9,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "order details"
+ }
+}

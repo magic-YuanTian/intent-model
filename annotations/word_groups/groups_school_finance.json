@@ -1,0 +1,130 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "budget.budgeted",
+   "budget.invested"
+  ],
+  "entity": "a school's finances for a given year",
+  "phrases": [
+   "amount",
+   "money",
+   "funding",
+   "financial figure"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "budget.total_budget_percent_budgeted",
+   "budget.total_budget_percent_invested",
+   "budget.budget_invested_percent"
+  ],
+  "entity": "percentage measures for a school's yearly finances",
+  "phrases": [
+   "percentage",
+   "rate",
+   "share",
+   "financial ratio",
+   "percent figure"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.location",
+   "school.county"
+  ],
+  "entity": "a school's place",
+  "phrases": [
+   "location",
+   "area",
+   "where it is",
+   "region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.ihsaa_class",
+   "school.ihsaa_football_class"
+  ],
+  "entity": "a school's athletic classification",
+  "phrases": [
+   "class",
+   "division",
+   "sports class",
+   "athletic level"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "budget",
+   "endowment"
+  ],
+  "entity": "financial records associated with a school",
+  "phrases": [
+   "finances",
+   "funding",
+   "money records",
+   "financial information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.school_name",
+   "school.mascot"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school identity",
+   "school info",
+   "school details",
+   "name and mascot"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.enrollment",
+   "school.ihsaa_class",
+   "school.ihsaa_football_class"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school size and classification",
+   "competitive level",
+   "school profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "budget.year",
+   "budget.budgeted",
+   "budget.invested"
+  ],
+  "entity": "budget record",
+  "phrases": [
+   "budget details",
+   "annual budget info",
+   "financial record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "endowment.donator_name",
+   "endowment.amount"
+  ],
+  "entity": "endowment",
+  "phrases": [
+   "donation",
+   "gift",
+   "donation details",
+   "donor contribution"
+  ]
+ }
+]

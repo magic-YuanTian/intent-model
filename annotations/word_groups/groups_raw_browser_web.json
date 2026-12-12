@@ -1,0 +1,172 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "web_client_accelerator.operating_system",
+    "web_client_accelerator.connection"
+   ],
+   "entity": "web client accelerator",
+   "phrases": [
+    "environment",
+    "setup",
+    "platform details",
+    "technical requirements"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "browser",
+    "web_client_accelerator"
+   ],
+   "entity": "web software products involved in browsing or speeding web access",
+   "phrases": [
+    "software",
+    "application",
+    "program",
+    "web tool",
+    "client software"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "browser.name",
+    "browser.market_share"
+   ],
+   "entity": "browser",
+   "phrases": [
+    "browser profile",
+    "browser details",
+    "browser info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "web_client_accelerator.name",
+    "web_client_accelerator.client"
+   ],
+   "entity": "web client accelerator",
+   "phrases": [
+    "accelerator profile",
+    "accelerator details",
+    "product info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "web_client_accelerator.operating_system",
+    "web_client_accelerator.client",
+    "web_client_accelerator.connection"
+   ],
+   "entity": "web client accelerator",
+   "phrases": [
+    "usage context",
+    "deployment context",
+    "supported environment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accelerator_compatible_browser.accelerator_id",
+    "accelerator_compatible_browser.browser_id",
+    "accelerator_compatible_browser.compatible_since_year"
+   ],
+   "entity": "accelerator-browser compatibility",
+   "phrases": [
+    "compatibility",
+    "support relationship",
+    "works with"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "web_client_accelerator.operating_system",
+    "web_client_accelerator.connection"
+   ],
+   "entity": "web client accelerator",
+   "phrases": [
+    "environment",
+    "setup",
+    "platform details",
+    "technical requirements"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "browser",
+    "web_client_accelerator"
+   ],
+   "entity": "web software products involved in browsing or speeding web access",
+   "phrases": [
+    "software",
+    "application",
+    "program",
+    "web tool",
+    "client software"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "browser.name",
+    "browser.market_share"
+   ],
+   "entity": "browser",
+   "phrases": [
+    "browser profile",
+    "browser details",
+    "browser info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "web_client_accelerator.name",
+    "web_client_accelerator.client"
+   ],
+   "entity": "web client accelerator",
+   "phrases": [
+    "accelerator profile",
+    "accelerator details",
+    "product info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "web_client_accelerator.operating_system",
+    "web_client_accelerator.client",
+    "web_client_accelerator.connection"
+   ],
+   "entity": "web client accelerator",
+   "phrases": [
+    "usage context",
+    "deployment context",
+    "supported environment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accelerator_compatible_browser.accelerator_id",
+    "accelerator_compatible_browser.browser_id",
+    "accelerator_compatible_browser.compatible_since_year"
+   ],
+   "entity": "accelerator-browser compatibility",
+   "phrases": [
+    "compatibility",
+    "support relationship",
+    "works with"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "people.complete_name|people.full_name": {
+  "alone": [
+   6.0,
+   3.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

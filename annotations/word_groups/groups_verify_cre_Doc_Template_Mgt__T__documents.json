@@ -1,0 +1,46 @@
+{
+ "files.document_description|files.document_name": {
+  "strength": 0.05,
+  "word": "document summary"
+ },
+ "records.document_description|records.document_name": {
+  "strength": 0.05,
+  "word": "document summary"
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "strength": 0.9,
+  "word": "validity dates"
+ },
+ "ref_template_types.template_type_code|ref_template_types.template_type_description": {
+  "strength": 0.15,
+  "word": "kind of template"
+ },
+ "files|records": {
+  "strength": 0.95,
+  "word": "documents"
+ },
+ "paragraphs.other_details|paragraphs.paragraph_text": {
+  "strength": 0.0,
+  "word": "paragraph content"
+ },
+ "templates.template_details|templates.version_number": {
+  "strength": 0.0,
+  "word": "template details"
+ },
+ "templates.date_effective_from|templates.date_effective_to|templates.template_details": {
+  "strength": 0.0,
+  "word": "template validity"
+ },
+ "files.document_name|records.document_name": {
+  "strength": 1.0,
+  "word": "document name"
+ },
+ "files.document_description|records.document_description": {
+  "strength": 1.0,
+  "word": "document description"
+ },
+ "files.other_details|records.other_details": {
+  "strength": 1.0,
+  "word": "other details"
+ }
+}

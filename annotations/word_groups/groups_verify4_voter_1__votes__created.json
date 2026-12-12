@@ -1,0 +1,47 @@
+{
+ "votes.generated|votes.produced": {
+  "alone": [
+   6.0,
+   3.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "area_code_state|votes": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "votes.phone_number|votes.state": {
+  "alone": [
+   7.0,
+   1.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "area_code_state.area_code|area_code_state.state": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "contestants.contestant_name|contestants.contestant_number": {
+  "alone": [
+   2.0,
+   7.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

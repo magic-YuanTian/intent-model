@@ -1,0 +1,145 @@
+{
+ "museum.num_of_staff|museum.open_year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "visit.num_of_ticket|visit.total_spent": {
+  "votes": [
+   0.62,
+   0.55,
+   0.66
+  ],
+  "questions": [
+   "What are the visit totals?",
+   "What are the visit numbers?",
+   "What are the visit totals?"
+  ],
+  "strength": 0.61
+ },
+ "visitor.age|visitor.level_of_membership": {
+  "votes": [
+   0.0,
+   0.0,
+   0.14
+  ],
+  "questions": [
+   "",
+   "",
+   "What is the visitor's info?"
+  ],
+  "strength": 0.04666666666666667
+ },
+ "visitor|visitor_level_of_membership": {
+  "votes": [
+   0.58,
+   0.85,
+   0.5
+  ],
+  "questions": [
+   "Which visitors are there?",
+   "Can you show me the membership levels?",
+   "Which membership level visitors are there?"
+  ],
+  "strength": 0.6433333333333333
+ },
+ "museum.name|museum.open_year": {
+  "votes": [
+   0.18,
+   0.1,
+   0.12
+  ],
+  "questions": [
+   "What are the museum details?",
+   "What are the museum details?",
+   "What are the museum details?"
+  ],
+  "strength": 0.13333333333333333
+ },
+ "museum.name|museum.num_of_staff": {
+  "votes": [
+   0.16,
+   0.0,
+   0.1
+  ],
+  "questions": [
+   "What are the museum details?",
+   "",
+   "What are the museum details?"
+  ],
+  "strength": 0.08666666666666667
+ },
+ "visit.num_of_ticket|visit.visitor_id": {
+  "votes": [
+   0.14,
+   0.0,
+   0.12
+  ],
+  "questions": [
+   "What are the visit details?",
+   "",
+   "What are the visit details?"
+  ],
+  "strength": 0.08666666666666667
+ },
+ "visit.total_spent|visit.visitor_id": {
+  "votes": [
+   0.14,
+   0.1,
+   0.12
+  ],
+  "questions": [
+   "What are the visit details?",
+   "What are the visit details?",
+   "What are the visit details?"
+  ],
+  "strength": 0.12
+ },
+ "visitor.age|visitor.name": {
+  "votes": [
+   0.12,
+   0.1,
+   0.42
+  ],
+  "questions": [
+   "What is the visitor info?",
+   "What are the visitor details?",
+   "What is the visitor's profile?"
+  ],
+  "strength": 0.21333333333333335
+ },
+ "visitor.level_of_membership|visitor.name": {
+  "votes": [
+   0.12,
+   0.1,
+   0.34
+  ],
+  "questions": [
+   "What is the visitor info?",
+   "What are the visitor details?",
+   "What is the visitor's profile?"
+  ],
+  "strength": 0.18666666666666668
+ },
+ "visitor.level_of_membership|visitor_level_of_membership.level_of_membership": {
+  "votes": [
+   0.96,
+   0.98,
+   0.95
+  ],
+  "questions": [
+   "What is the level of membership?",
+   "What is the level of membership?",
+   "What is the membership level?"
+  ],
+  "strength": 0.9633333333333333
+ }
+}

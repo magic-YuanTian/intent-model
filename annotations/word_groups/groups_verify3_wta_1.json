@@ -1,0 +1,135 @@
+{
+ "matches.loser_name|matches.winner_name": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "player"
+ },
+ "matches.loser_age|matches.winner_age": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "age"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "rank"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "ranking points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "seed"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "height"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "handedness"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "nationality"
+ },
+ "matches.round|matches.tourney_level|matches.tourney_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.25,
+  "parts": 0.15,
+  "different": 0.6,
+  "word": "event"
+ },
+ "matches.tourney_date|matches.year": {
+  "duplicates": 0.5,
+  "alternatives": 0.3,
+  "parts": 0.1,
+  "different": 0.1,
+  "word": "date"
+ },
+ "players.first_name|players.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.92,
+  "different": 0.05,
+  "word": "name"
+ },
+ "rankings.ranking|rankings.ranking_points": {
+  "duplicates": 0.0,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.7,
+  "word": "standing"
+ },
+ "players.country_code|players.hand": {
+  "duplicates": 0.0,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.7,
+  "word": "background"
+ },
+ "matches.minutes|matches.score": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.1,
+  "different": 0.75,
+  "word": "result"
+ },
+ "matches.best_of|matches.draw_size": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "format"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "duplicates": 0.1,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "entry status"
+ },
+ "matches.winner_age|matches.winner_hand|matches.winner_ht|matches.winner_ioc|matches.winner_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.2,
+  "different": 0.75,
+  "word": "winner details"
+ },
+ "matches.loser_age|matches.loser_hand|matches.loser_ht|matches.loser_ioc|matches.loser_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.2,
+  "different": 0.75,
+  "word": "loser details"
+ },
+ "players.birth_date|players.country_code|players.hand": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.15,
+  "different": 0.7,
+  "word": "player profile"
+ }
+}

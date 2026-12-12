@@ -1,0 +1,54 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "votes": [
+   0.95,
+   0.96,
+   0.95
+  ],
+  "questions": [
+   "What is the manufacturer's name?",
+   "What is the manufacturer name?",
+   "What is the manufacturer name?"
+  ],
+  "strength": 0.9533333333333333
+ },
+ "car_names.make|car_names.model": {
+  "votes": [
+   0.88,
+   0.84,
+   0.88
+  ],
+  "questions": [
+   "What is the car's name?",
+   "What is the car name?",
+   "What is the car name?"
+  ],
+  "strength": 0.8666666666666667
+ },
+ "model_list|model_list_model": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "model_list.model|model_list_model.model": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the model?",
+   "What is the model?",
+   "What is the model?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

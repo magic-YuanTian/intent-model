@@ -1,0 +1,100 @@
+{
+ "campuses.county|campuses.location": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.12,
+  "different": 0.28,
+  "word": "location"
+ },
+ "discipline_enrollments.graduate|discipline_enrollments.undergraduate": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.22,
+  "different": 0.05,
+  "word": "enrollment"
+ },
+ "enrollments.fte_ay|enrollments.totalenrollment_ay": {
+  "duplicates": 0.01,
+  "alternatives": 0.67,
+  "parts": 0.08,
+  "different": 0.24,
+  "word": "enrollment"
+ },
+ "degrees|discipline_enrollments": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "student outcomes"
+ },
+ "discipline_enrollments|enrollments": {
+  "duplicates": 0.02,
+  "alternatives": 0.62,
+  "parts": 0.06,
+  "different": 0.3,
+  "word": "enrollment"
+ },
+ "campuses.campus|campuses.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.73,
+  "word": "campus"
+ },
+ "campuses.campus|campuses.county": {
+  "duplicates": 0.01,
+  "alternatives": 0.07,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "campus"
+ },
+ "campuses.location|campuses.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "campus details"
+ },
+ "campuses.county|campuses.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.02,
+  "different": 0.96,
+  "word": "campus details"
+ },
+ "csu_fees|faculty": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.83,
+  "word": "campus metrics"
+ },
+ "csu_fees|enrollments": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "campus costs or size"
+ },
+ "csu_fees|degrees": {
+  "duplicates": 0.01,
+  "alternatives": 0.11,
+  "parts": 0.02,
+  "different": 0.86,
+  "word": "campus metrics"
+ },
+ "enrollments|faculty": {
+  "duplicates": 0.01,
+  "alternatives": 0.36,
+  "parts": 0.03,
+  "different": 0.6,
+  "word": "campus size"
+ },
+ "degrees|faculty": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "campus output"
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "student.age|student.sex": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "student.advisor|student.major": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "student.fname|student.lname": {
+  "votes": [
+   0.95,
+   0.96,
+   0.95
+  ],
+  "questions": [
+   "What is the student's name?",
+   "What is the student's name?",
+   "What is the student's name?"
+  ],
+  "strength": 0.9533333333333333
+ },
+ "pets.pet_age|pets.weight": {
+  "votes": [
+   0.0,
+   0.58,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What is the pet's size?",
+   ""
+  ],
+  "strength": 0.19333333333333333
+ },
+ "pets|pets_pettype": {
+  "votes": [
+   0.28,
+   0.0,
+   0.84
+  ],
+  "questions": [
+   "What are the pet types?",
+   "",
+   "What are the pets?"
+  ],
+  "strength": 0.37333333333333335
+ },
+ "student.age|student.city_code|student.sex": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "student.advisor|student.city_code|student.major": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "pets.pet_age|pets.pettype|pets.weight": {
+  "votes": [
+   0.0,
+   0.0,
+   0.42
+  ],
+  "questions": [
+   "",
+   "",
+   "What are the pet's characteristics?"
+  ],
+  "strength": 0.13999999999999999
+ },
+ "pets_pettype.petid|pets_pettype.pettype": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "pets.pettype|pets_pettype.pettype": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the pet type?",
+   "What type of pet is it?",
+   "What type is the pet?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

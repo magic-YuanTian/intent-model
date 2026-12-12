@@ -1,0 +1,54 @@
+{
+ "guest|patron": {
+  "votes": [
+   0.95,
+   0.93,
+   0.89
+  ],
+  "questions": [
+   "Who are the visitors?",
+   "Who are the visitors?",
+   "Who are the visitors?"
+  ],
+  "strength": 0.9233333333333333
+ },
+ "guest.name|patron.name": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are the visitors' names?",
+   "What are the visitors' names?",
+   "What is the visitor's name?"
+  ],
+  "strength": 0.98
+ },
+ "guest.age|patron.age": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are the visitors' ages?",
+   "What are the visitors' ages?",
+   "What is the visitor's age?"
+  ],
+  "strength": 0.98
+ },
+ "guest.level_of_membership|patron.level_of_membership": {
+  "votes": [
+   0.96,
+   0.96,
+   0.95
+  ],
+  "questions": [
+   "What are the visitors' membership levels?",
+   "What are the visitors' membership levels?",
+   "What is the visitor's membership level?"
+  ],
+  "strength": 0.9566666666666667
+ }
+}

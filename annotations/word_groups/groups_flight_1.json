@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "flight.origin",
+   "flight.destination"
+  ],
+  "entity": "a flight's endpoints",
+  "phrases": [
+   "location",
+   "place",
+   "city",
+   "where the flight is connected to",
+   "endpoint"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "flight.departure_date",
+   "flight.arrival_date"
+  ],
+  "entity": "a flight's schedule times",
+  "phrases": [
+   "time",
+   "date",
+   "schedule",
+   "when",
+   "timing"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "aircraft",
+   "employee"
+  ],
+  "entity": "resources associated through certifications and flights",
+  "phrases": [
+   "person or equipment",
+   "resource",
+   "asset",
+   "what is involved",
+   "operational entity"
+  ]
+ }
+]

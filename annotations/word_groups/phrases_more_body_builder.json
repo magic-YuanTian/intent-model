@@ -1,0 +1,18 @@
+{
+ "body_builder.clean_jerk|body_builder.snatch": [
+  "weight lifted",
+  "barbell",
+  "strength",
+  "personal best",
+  "olympic lifts",
+  "max"
+ ],
+ "people.height|people.weight": [
+  "stature",
+  "frame",
+  "physique",
+  "proportions",
+  "bulk",
+  "how big"
+ ]
+}

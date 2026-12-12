@@ -1,0 +1,42 @@
+{
+ "city.area_km_2|city.census_ranking|city.population": [
+  "how big",
+  "headcount",
+  "census",
+  "inhabitants",
+  "area and people",
+  "town stats",
+  "dimensions",
+  "demographics"
+ ],
+ "farm.total_horses|farm.working_horses": [
+  "stable",
+  "how many",
+  "animals",
+  "herd",
+  "stock",
+  "mounts",
+  "head count",
+  "numbers"
+ ],
+ "farm.pigs|farm.sheep_and_goats|farm.total_cattle|farm.total_horses": [
+  "stock",
+  "herd",
+  "head count",
+  "creatures",
+  "how many",
+  "beasts",
+  "cattle and others",
+  "animal numbers"
+ ],
+ "farm.bulls|farm.cows|farm.oxen|farm.pigs|farm.sheep_and_goats": [
+  "species",
+  "stock",
+  "herd",
+  "breakdown",
+  "kinds of animals",
+  "animal groups",
+  "how many of each",
+  "head count"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "orchestra.band_name|orchestra.ensemble_name": {
+  "votes": [
+   0.97,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What is the orchestra's name?",
+   "What is the orchestra's name?",
+   "What is the orchestra's name?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "performance.official_ratings_(millions)|performance.share": {
+  "votes": [
+   0.65,
+   0.72,
+   0.72
+  ],
+  "questions": [
+   "What were the performance ratings?",
+   "What were the performance ratings?",
+   "What were the performance's ratings?"
+  ],
+  "strength": 0.6966666666666667
+ },
+ "performance.official_ratings_(millions)|performance.weekly_rank": {
+  "votes": [
+   0.52,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "How did the performance rank?",
+   "",
+   ""
+  ],
+  "strength": 0.17333333333333334
+ },
+ "performance.share|performance.weekly_rank": {
+  "votes": [
+   0.58,
+   0.47,
+   0.46
+  ],
+  "questions": [
+   "How did the performance do in the ratings?",
+   "How did the performance do?",
+   "How did the performance do?"
+  ],
+  "strength": 0.5033333333333333
+ },
+ "performance|show": {
+  "votes": [
+   0.12,
+   0.12,
+   0.18
+  ],
+  "questions": [
+   "Show me the shows.",
+   "Can you show me the shows?",
+   "Can you show me the show?"
+  ],
+  "strength": 0.13999999999999999
+ },
+ "conductor.age|conductor.year_of_work": {
+  "votes": [
+   0.0,
+   0.18,
+   0.12
+  ],
+  "questions": [
+   "",
+   "How long has the conductor been working?",
+   "How long has the conductor been working?"
+  ],
+  "strength": 0.09999999999999999
+ },
+ "orchestra.major_record_format|orchestra.record_company": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "performance.date|performance.type": {
+  "votes": [
+   0.0,
+   0.22,
+   0.22
+  ],
+  "questions": [
+   "",
+   "When is the performance?",
+   "When is the performance?"
+  ],
+  "strength": 0.14666666666666667
+ },
+ "show.attendance|show.if_first_show": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "show.attendance|show.result": {
+  "votes": [
+   0.0,
+   0.2,
+   0.43
+  ],
+  "questions": [
+   "",
+   "What were the show results?",
+   "What were the show results?"
+  ],
+  "strength": 0.21
+ },
+ "show.if_first_show|show.result": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "conductor|orchestra": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "highschooler.class_grade|highschooler.level": {
+  "strength": 0.96,
+  "word": "grade"
+ },
+ "friend|likes": {
+  "strength": 0.0,
+  "word": "relationship"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "votes.phone_number|votes.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "voter info"
+ },
+ "votes|votes_state": {
+  "duplicates": 0.88,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.06,
+  "word": "votes"
+ },
+ "votes.created|votes.vote_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "vote record"
+ },
+ "area_code_state.area_code|area_code_state.state": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.83,
+  "different": 0.05,
+  "word": "location"
+ },
+ "contestants.contestant_name|contestants.contestant_number": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.95,
+  "word": "contestant"
+ },
+ "votes.state|votes_state.state": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "state"
+ },
+ "area_code_state|votes_state": {
+  "duplicates": 0.15,
+  "alternatives": 0.4,
+  "parts": 0.05,
+  "different": 0.4,
+  "word": "state"
+ }
+}

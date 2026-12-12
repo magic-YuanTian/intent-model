@@ -1,0 +1,30 @@
+{
+ "votes.phone_number|votes.state": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "votes|votes_state": {
+  "strength": 0.85,
+  "word": "votes"
+ },
+ "votes.created|votes.vote_id": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "area_code_state.area_code|area_code_state.state": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "contestants.contestant_name|contestants.contestant_number": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "votes.state|votes_state.state": {
+  "strength": 0.95,
+  "word": "state"
+ },
+ "area_code_state|votes_state": {
+  "strength": 0.4,
+  "word": "state"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "singer.earnings_millions|singer.income_millions": {
+  "duplicates": 0.96,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "income"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "shop.location|shop.region|shop.territory": {
+  "strength": 0.35,
+  "word": "location"
+ },
+ "employee|shop": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "employee.name|shop.manager_name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "employee.city|shop.location": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "shop.region|shop.territory": {
+  "strength": 0.9,
+  "word": "region"
+ }
+}

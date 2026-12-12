@@ -1,0 +1,132 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "paragraphs.other_details|paragraphs.para_content|paragraphs.segment_text": {
+  "votes": [
+   0.0,
+   0.0,
+   0.93
+  ],
+  "questions": [
+   "",
+   "",
+   "What is the text of the paragraph?"
+  ],
+  "strength": 0.31
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "votes": [
+   0.95,
+   0.94,
+   0.96
+  ],
+  "questions": [
+   "What is the effective date of the template?",
+   "What is the effective date for the template?",
+   "What is the effective date for this template?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "templates.template_details|templates.version_number": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "documents|paragraphs": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "ref_template_types|templates": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "documents.document_description|documents.document_name": {
+  "votes": [
+   0.52,
+   0.18,
+   0.58
+  ],
+  "questions": [
+   "What is the document description?",
+   "What is the document description?",
+   "What is the document description?"
+  ],
+  "strength": 0.4266666666666666
+ },
+ "paragraphs.para_content|paragraphs.segment_text": {
+  "votes": [
+   0.94,
+   0.97,
+   0.97
+  ],
+  "questions": [
+   "What is the paragraph text?",
+   "What is the paragraph text?",
+   "What is the paragraph text?"
+  ],
+  "strength": 0.96
+ },
+ "templates.template_details|templates.template_type_code": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "documents|templates": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

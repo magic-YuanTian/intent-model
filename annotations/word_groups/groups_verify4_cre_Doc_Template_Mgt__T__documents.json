@@ -1,0 +1,102 @@
+{
+ "files.document_description|files.document_name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "records.document_description|records.document_name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "ref_template_types.template_type_code|ref_template_types.template_type_description": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "files|records": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "paragraphs.other_details|paragraphs.paragraph_text": {
+  "alone": [
+   3.0,
+   0.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "templates.template_details|templates.version_number": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "templates.date_effective_from|templates.date_effective_to|templates.template_details": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "files.document_name|records.document_name": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "files.document_description|records.document_description": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "files.other_details|records.other_details": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "city.amerindian|city.asian|city.black|city.hispanic|city.multiracial|city.white": [
+  "makeup",
+  "who lives there",
+  "population mix",
+  "backgrounds",
+  "diversity",
+  "percentages",
+  "groups",
+  "census"
+ ],
+ "county_public_safety.case_burden|county_public_safety.crime_rate": [
+  "policing",
+  "danger",
+  "how safe",
+  "lawlessness",
+  "caseload",
+  "offenses",
+  "safety",
+  "crime level"
+ ]
+}

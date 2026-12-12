@@ -1,0 +1,30 @@
+{
+ "city.district|city.name": {
+  "strength": 0.08,
+  "word": "place name"
+ },
+ "country.localname|country.name": {
+  "strength": 0.88,
+  "word": "name"
+ },
+ "country.continent|country.region": {
+  "strength": 0.18,
+  "word": "region"
+ },
+ "country.citizen_count|country.headcount": {
+  "strength": 0.99,
+  "word": "population"
+ },
+ "country.gnp|country.gnpold": {
+  "strength": 0.22,
+  "word": "GNP"
+ },
+ "country.code|country.code2": {
+  "strength": 0.72,
+  "word": "country code"
+ },
+ "city.name|country.name": {
+  "strength": 0.6,
+  "word": "name"
+ }
+}

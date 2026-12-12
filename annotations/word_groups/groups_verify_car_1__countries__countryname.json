@@ -1,0 +1,18 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "strength": 0.92,
+  "word": "manufacturer"
+ },
+ "countries.name|countries.nationname": {
+  "strength": 0.98,
+  "word": "country"
+ },
+ "car_makers|model_list": {
+  "strength": 0.08,
+  "word": "make"
+ },
+ "car_names.make|car_names.model": {
+  "strength": 0.18,
+  "word": "car name"
+ }
+}

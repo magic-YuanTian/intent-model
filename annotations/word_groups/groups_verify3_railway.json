@@ -1,0 +1,261 @@
+{
+ "manager.country|manager.working_year_starts": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "background"
+ },
+ "manager.age|manager.level": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.75,
+  "word": "status"
+ },
+ "railway.builder|railway.built": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.74,
+  "word": "construction"
+ },
+ "railway.location|railway.wheels": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "details"
+ },
+ "railway.builder|railway.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "details"
+ },
+ "train.arrival|train.from": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.69,
+  "word": "schedule"
+ },
+ "manager|train": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "railway records"
+ },
+ "manager.country|manager.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "manager info"
+ },
+ "manager.name|manager.working_year_starts": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "manager info"
+ },
+ "manager.age|manager.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "manager info"
+ },
+ "manager.level|manager.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.02,
+  "different": 0.87,
+  "word": "manager info"
+ },
+ "manager.age|manager.country": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "profile"
+ },
+ "manager.country|manager.level": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.83,
+  "word": "profile"
+ },
+ "manager.age|manager.working_year_starts": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "background"
+ },
+ "manager.level|manager.working_year_starts": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "career"
+ },
+ "railway.builder|railway.railway": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.83,
+  "word": "railway identity"
+ },
+ "railway.built|railway.railway": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.02,
+  "different": 0.81,
+  "word": "railway history"
+ },
+ "railway.railway|railway.wheels": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "railway details"
+ },
+ "railway.location|railway.railway": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "railway details"
+ },
+ "railway.objectnumber|railway.railway": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.02,
+  "different": 0.68,
+  "word": "identifier"
+ },
+ "railway.builder|railway.wheels": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "railway details"
+ },
+ "railway.builder|railway.objectnumber": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "identifier"
+ },
+ "railway.built|railway.wheels": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "specification"
+ },
+ "railway.built|railway.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.02,
+  "different": 0.87,
+  "word": "history"
+ },
+ "railway.built|railway.objectnumber": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "record"
+ },
+ "railway.objectnumber|railway.wheels": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "identifier"
+ },
+ "railway.location|railway.objectnumber": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "railway details"
+ },
+ "train.name|train.train_num": {
+  "duplicates": 0.05,
+  "alternatives": 0.55,
+  "parts": 0.05,
+  "different": 0.35,
+  "word": "train identifier"
+ },
+ "train.from|train.train_num": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "train info"
+ },
+ "train.arrival|train.train_num": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "train info"
+ },
+ "train.from|train.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "train"
+ },
+ "train.arrival|train.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "train info"
+ },
+ "manager|railway": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "railway management"
+ },
+ "manager|railway_manage": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "management"
+ },
+ "railway|train": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "railway service"
+ },
+ "railway|railway_manage": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "railway management"
+ },
+ "railway_manage|train": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "operations"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "car_makers.fullname|car_makers.maker": 0.3,
+ "car_names.make|car_names.model": 0.3,
+ "cars_data.edispl|cars_data.horsepower": 0.7,
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": 0.75,
+ "car_names|model_list": 0.2,
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": 0.8,
+ "continents.continent|countries.countryname": 0.3
+}

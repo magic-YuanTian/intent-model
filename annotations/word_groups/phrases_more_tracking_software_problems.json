@@ -1,0 +1,18 @@
+{
+ "problems.date_problem_closed|problems.date_problem_reported": [
+  "opened and closed",
+  "start and end",
+  "turnaround",
+  "how long",
+  "calendar",
+  "lifespan"
+ ],
+ "problem_status_codes.problem_status_code|problem_status_codes.problem_status_description": [
+  "stage",
+  "where it stands",
+  "progress",
+  "resolution",
+  "situation",
+  "solved or not"
+ ]
+}

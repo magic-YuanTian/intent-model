@@ -1,0 +1,252 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.age",
+    "conductor.year_of_work"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "experience",
+    "background",
+    "career details",
+    "professional profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.record_company",
+    "orchestra.major_record_format"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "recording details",
+    "music release information",
+    "label and format",
+    "publishing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.weekly_rank",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "ratings",
+    "viewership",
+    "audience metrics",
+    "performance statistics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.turnout",
+    "show.number_of_audience"
+   ],
+   "entity": "show",
+   "phrases": [
+    "attendance",
+    "crowd size",
+    "audience total",
+    "how many people came"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "performance",
+    "show"
+   ],
+   "entity": "event or appearance by an orchestra",
+   "phrases": [
+    "event",
+    "appearance",
+    "presentation",
+    "occasion"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.name",
+    "conductor.nationality"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "identity",
+    "personal details",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.orchestra",
+    "orchestra.year_of_founded"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "organization details",
+    "orchestra profile",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.type",
+    "performance.date"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "schedule",
+    "event details",
+    "program information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.result"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show outcome",
+    "match details",
+    "event result"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.age",
+    "conductor.year_of_work"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "experience",
+    "background",
+    "career details",
+    "professional profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.record_company",
+    "orchestra.major_record_format"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "recording details",
+    "music release information",
+    "label and format",
+    "publishing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.weekly_rank",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "ratings",
+    "viewership",
+    "audience metrics",
+    "performance statistics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.turnout",
+    "show.number_of_audience"
+   ],
+   "entity": "show",
+   "phrases": [
+    "attendance",
+    "crowd size",
+    "audience total",
+    "how many people came"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "performance",
+    "show"
+   ],
+   "entity": "event or appearance by an orchestra",
+   "phrases": [
+    "event",
+    "appearance",
+    "presentation",
+    "occasion"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.name",
+    "conductor.nationality"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "identity",
+    "personal details",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.orchestra",
+    "orchestra.year_of_founded"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "organization details",
+    "orchestra profile",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.type",
+    "performance.date"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "schedule",
+    "event details",
+    "program information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.result"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show outcome",
+    "match details",
+    "event result"
+   ]
+  }
+ ]
+}

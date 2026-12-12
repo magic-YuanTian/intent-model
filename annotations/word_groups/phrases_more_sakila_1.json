@@ -1,0 +1,58 @@
+{
+ "film.rental_rate|film.replacement_cost": [
+  "dollars",
+  "expense",
+  "tariff",
+  "how much",
+  "what it costs",
+  "pricing",
+  "price tag",
+  "value"
+ ],
+ "customer|staff": [
+  "folks",
+  "humans",
+  "users",
+  "members",
+  "everyone",
+  "contacts",
+  "accounts"
+ ],
+ "payment.customer_id|payment.staff_id": [
+  "buyer and seller",
+  "both sides",
+  "who dealt",
+  "handlers",
+  "client and employee",
+  "who was there",
+  "persons concerned"
+ ],
+ "rental.customer_id|rental.staff_id": [
+  "renter and clerk",
+  "both sides",
+  "who dealt",
+  "handlers",
+  "client and employee",
+  "who was there",
+  "persons concerned"
+ ],
+ "staff.email|staff.username": [
+  "account",
+  "login",
+  "handle",
+  "sign-in",
+  "profile",
+  "user ID",
+  "identifier",
+  "online identity"
+ ],
+ "actor|staff": [
+  "folks",
+  "humans",
+  "names",
+  "members",
+  "faces",
+  "workers",
+  "entries"
+ ]
+}

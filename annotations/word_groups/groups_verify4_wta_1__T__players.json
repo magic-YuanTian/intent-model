@@ -1,0 +1,175 @@
+{
+ "athletes|competitors": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "matches.loser_age|matches.winner_age": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "matches.loser_name|matches.winner_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "athletes.first_name|athletes.last_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "competitors.first_name|competitors.last_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "athletes.birth_date|athletes.country_code|athletes.hand": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "competitors.birth_date|competitors.country_code|competitors.hand": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "athletes.first_name|competitors.first_name": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "athletes.last_name|competitors.last_name": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "athletes.hand|competitors.hand": {
+  "alone": [
+   6.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "athletes.birth_date|competitors.birth_date": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "athletes.country_code|competitors.country_code": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

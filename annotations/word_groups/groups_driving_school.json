@@ -1,0 +1,110 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1_number_building",
+   "addresses.city",
+   "addresses.zip_postcode",
+   "addresses.state_province_county",
+   "addresses.country"
+  ],
+  "entity": "address",
+  "phrases": [
+   "location",
+   "address details",
+   "where it is",
+   "place",
+   "mailing location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.phone_number",
+   "customers.cell_mobile_phone_number"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "phone",
+   "contact number",
+   "telephone",
+   "number to call",
+   "contact details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff.nickname",
+   "staff.first_name",
+   "staff.middle_name",
+   "staff.last_name"
+  ],
+  "entity": "staff member",
+  "phrases": [
+   "name",
+   "what they are called",
+   "staff identity",
+   "person's name",
+   "who they are"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff.date_joined_staff",
+   "staff.date_left_staff"
+  ],
+  "entity": "staff member",
+  "phrases": [
+   "employment dates",
+   "time on staff",
+   "work dates",
+   "staff tenure",
+   "when they worked"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customers",
+   "staff"
+  ],
+  "entity": "person in the driving school system",
+  "phrases": [
+   "person",
+   "people",
+   "individual",
+   "contact",
+   "party"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.first_name",
+   "customers.last_name"
+  ],
+  "entity": "customers",
+  "phrases": [
+   "name",
+   "customer name",
+   "what the customer is called",
+   "person's name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "lessons.lesson_date",
+   "lessons.lesson_time"
+  ],
+  "entity": "lessons",
+  "phrases": [
+   "lesson schedule",
+   "when the lesson is",
+   "lesson timing",
+   "appointment time"
+  ]
+ }
+]

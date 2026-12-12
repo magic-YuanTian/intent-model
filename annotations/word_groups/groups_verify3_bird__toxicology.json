@@ -1,0 +1,9 @@
+{
+ "connected.atom_id|connected.atom_id2": {
+  "duplicates": 0.05,
+  "alternatives": 0.4,
+  "parts": 0.15,
+  "different": 0.4,
+  "word": "atom"
+ }
+}

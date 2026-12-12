@@ -1,0 +1,276 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "airport.city",
+   "airport.country"
+  ],
+  "entity": "airport",
+  "phrases": [
+   "location",
+   "where it is",
+   "place",
+   "area"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "airport.iata",
+   "airport.icao"
+  ],
+  "entity": "airport",
+  "phrases": [
+   "code",
+   "airport code",
+   "identifier",
+   "abbreviation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "airport.name",
+   "airport.iata",
+   "airport.icao"
+  ],
+  "entity": "airport",
+  "phrases": [
+   "airport identifier",
+   "what it's called",
+   "designation",
+   "label"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "flight.velocity",
+   "flight.altitude"
+  ],
+  "entity": "flight",
+  "phrases": [
+   "flight performance",
+   "flight stats",
+   "measurements",
+   "operating conditions"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.type",
+   "operate_company.principal_activities"
+  ],
+  "entity": "operating company",
+  "phrases": [
+   "business profile",
+   "company details",
+   "what kind of company it is",
+   "what it does"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.incorporated_in",
+   "operate_company.group_equity_shareholding"
+  ],
+  "entity": "operating company",
+  "phrases": [
+   "ownership details",
+   "corporate background",
+   "company status",
+   "business information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "airport",
+   "operate_company"
+  ],
+  "entity": "flight-related linked entities",
+  "phrases": [
+   "organization or place",
+   "associated party",
+   "related entity",
+   "who or where involved"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "flight.vehicle_flight_number",
+   "flight.date"
+  ],
+  "entity": "flight",
+  "phrases": [
+   "flight record",
+   "mission details",
+   "flight identification"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "flight.date",
+   "flight.pilot"
+  ],
+  "entity": "flight",
+  "phrases": [
+   "flight details",
+   "mission record",
+   "who flew and when"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.type"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "company identity",
+   "company overview",
+   "business name and kind"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.principal_activities"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "company profile",
+   "business identity",
+   "company description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.incorporated_in"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "company background",
+   "corporate identity",
+   "business origin"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.group_equity_shareholding"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "ownership information",
+   "company stake details",
+   "equity profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.type",
+   "operate_company.incorporated_in"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "corporate status",
+   "business background",
+   "company classification"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.principal_activities",
+   "operate_company.incorporated_in"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "business background",
+   "company profile",
+   "operating background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.type",
+   "operate_company.principal_activities",
+   "operate_company.incorporated_in"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "company profile",
+   "business background",
+   "corporate overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.type",
+   "operate_company.principal_activities"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "company profile",
+   "business overview",
+   "company details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.type",
+   "operate_company.incorporated_in"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "corporate identity",
+   "company background",
+   "business overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.principal_activities",
+   "operate_company.incorporated_in"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "company background",
+   "business profile",
+   "corporate description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "operate_company.name",
+   "operate_company.type",
+   "operate_company.principal_activities",
+   "operate_company.incorporated_in"
+  ],
+  "entity": "operate_company",
+  "phrases": [
+   "company profile",
+   "corporate overview",
+   "business background"
+  ]
+ }
+]

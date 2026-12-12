@@ -1,0 +1,7 @@
+{
+ "country.localname|country.name": 0.4,
+ "country.continent|country.region": 0.6,
+ "country.citizen_count|country.headcount": 0.5,
+ "country.gnp|country.gnpold": 0.3,
+ "country.code|country.code2": 0.4
+}

@@ -1,0 +1,258 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "movie.title",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie details",
+    "film information",
+    "what it is",
+    "movie description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.year",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie background",
+    "film details",
+    "production information",
+    "about the movie"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.stars",
+    "rating.ratingdate"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "review details",
+    "rating information",
+    "feedback record",
+    "opinion entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.title",
+    "movie.year"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie identity",
+    "film basics",
+    "movie info",
+    "what movie it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.mid",
+    "rating.stars"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "movie rating",
+    "rated movie and score",
+    "evaluation of a movie",
+    "movie review entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.mid",
+    "rating.ratingdate"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "movie rating record",
+    "rated movie and date",
+    "when a movie was rated",
+    "movie review timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.rid",
+    "rating.stars"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "reviewer feedback",
+    "reviewer's rating",
+    "who gave what score",
+    "review score record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.rid",
+    "rating.ratingdate"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "review activity",
+    "reviewer action",
+    "who rated when",
+    "review event"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "reviewer.rid",
+    "reviewer.name"
+   ],
+   "entity": "reviewer",
+   "phrases": [
+    "reviewer identity",
+    "person information",
+    "reviewer details",
+    "who the reviewer is"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "movie.title",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie details",
+    "film information",
+    "what it is",
+    "movie description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.year",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie background",
+    "film details",
+    "production information",
+    "about the movie"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.stars",
+    "rating.ratingdate"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "review details",
+    "rating information",
+    "feedback record",
+    "opinion entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.title",
+    "movie.year"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie identity",
+    "film basics",
+    "movie info",
+    "what movie it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.mid",
+    "rating.stars"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "movie rating",
+    "rated movie and score",
+    "evaluation of a movie",
+    "movie review entry"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.mid",
+    "rating.ratingdate"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "movie rating record",
+    "rated movie and date",
+    "when a movie was rated",
+    "movie review timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.rid",
+    "rating.stars"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "reviewer feedback",
+    "reviewer's rating",
+    "who gave what score",
+    "review score record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "rating.rid",
+    "rating.ratingdate"
+   ],
+   "entity": "rating",
+   "phrases": [
+    "review activity",
+    "reviewer action",
+    "who rated when",
+    "review event"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "reviewer.rid",
+    "reviewer.name"
+   ],
+   "entity": "reviewer",
+   "phrases": [
+    "reviewer identity",
+    "person information",
+    "reviewer details",
+    "who the reviewer is"
+   ]
+  }
+ ]
+}

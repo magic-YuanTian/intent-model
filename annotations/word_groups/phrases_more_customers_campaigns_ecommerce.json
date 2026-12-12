@@ -1,0 +1,21 @@
+{
+ "customers.customer_address|customers.customer_email|customers.customer_phone": [
+  "reach",
+  "whereabouts",
+  "get in touch",
+  "where to find them",
+  "address book",
+  "how to find them",
+  "get hold of"
+ ],
+ "order_items.item_status_code|order_items.order_item_status_code": [
+  "progress",
+  "stage",
+  "situation",
+  "where it stands",
+  "standing",
+  "fulfilment",
+  "delivery state",
+  "outcome"
+ ]
+}

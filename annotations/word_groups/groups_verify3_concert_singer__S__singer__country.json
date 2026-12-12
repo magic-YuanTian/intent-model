@@ -1,0 +1,184 @@
+{
+ "concert.concert_name|concert.theme": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.72,
+  "word": "concert details"
+ },
+ "singer.country|singer.song_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "singer info"
+ },
+ "singer.country|singer.song_release_year": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "singer info"
+ },
+ "singer.age|singer.country": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "singer info"
+ },
+ "singer.country|singer.is_male": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "singer info"
+ },
+ "singer.song_name|singer.song_release_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.9,
+  "different": 0.0,
+  "word": "song"
+ },
+ "singer.age|singer.is_male": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.0,
+  "different": 0.78,
+  "word": "demographics"
+ },
+ "stadium.location|stadium.name": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.8,
+  "different": 0.0,
+  "word": "stadium"
+ },
+ "stadium.average|stadium.capacity|stadium.highest|stadium.lowest": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.92,
+  "different": 0.0,
+  "word": "attendance stats"
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.88,
+  "different": 0.0,
+  "word": "attendance stats"
+ },
+ "concert.concert_name|concert.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.94,
+  "different": 0.0,
+  "word": "concert"
+ },
+ "concert.theme|concert.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.92,
+  "word": "concert details"
+ },
+ "singer.country|singer.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.0,
+  "different": 0.96,
+  "word": "singer"
+ },
+ "singer.name|singer.song_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.0,
+  "different": 0.72,
+  "word": "name"
+ },
+ "singer.name|singer.song_release_year": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "singer info"
+ },
+ "singer.age|singer.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "singer info"
+ },
+ "singer.is_male|singer.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "singer info"
+ },
+ "stadium.capacity|stadium.location": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "stadium.highest|stadium.location": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "stadium.location|stadium.lowest": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "stadium.average|stadium.location": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "stadium.capacity|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "stadium.highest|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "stadium.lowest|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "stadium.average|stadium.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "stadium info"
+ },
+ "singer.country|singer_country.country": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "country"
+ }
+}

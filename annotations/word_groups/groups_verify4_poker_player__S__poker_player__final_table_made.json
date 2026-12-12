@@ -1,0 +1,69 @@
+{
+ "poker_player.best_finish|poker_player.final_table_made": {
+  "alone": [
+   7.0,
+   1.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "poker_player.earnings|poker_player.money_rank": {
+  "alone": [
+   2.0,
+   4.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "poker_player|poker_player_final_table_made": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "people.birth_date|people.height|people.nationality": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "people.birth_date|people.height|people.name|people.nationality": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "poker_player.best_finish|poker_player.earnings|poker_player.money_rank": {
+  "alone": [
+   1.0,
+   2.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "poker_player.final_table_made|poker_player_final_table_made.final_table_made": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ }
+}

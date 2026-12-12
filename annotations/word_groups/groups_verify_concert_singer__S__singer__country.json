@@ -1,0 +1,106 @@
+{
+ "concert.concert_name|concert.theme": {
+  "strength": 0.18,
+  "word": "title"
+ },
+ "singer.country|singer.song_name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.country|singer.song_release_year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.age|singer.country": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.country|singer.is_male": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.song_name|singer.song_release_year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.age|singer.is_male": {
+  "strength": 0.22,
+  "word": "demographics"
+ },
+ "stadium.location|stadium.name": {
+  "strength": 0.28,
+  "word": "venue"
+ },
+ "stadium.average|stadium.capacity|stadium.highest|stadium.lowest": {
+  "strength": 0.9,
+  "word": "attendance"
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "strength": 0.95,
+  "word": "attendance statistics"
+ },
+ "concert.concert_name|concert.year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "concert.theme|concert.year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.country|singer.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.name|singer.song_name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.name|singer.song_release_year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.age|singer.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.is_male|singer.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.capacity|stadium.location": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.highest|stadium.location": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.location|stadium.lowest": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.average|stadium.location": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.capacity|stadium.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.highest|stadium.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.lowest|stadium.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.average|stadium.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.country|singer_country.country": {
+  "strength": 1.0,
+  "word": "country"
+ }
+}

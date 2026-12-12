@@ -1,0 +1,218 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "claims.effective_date",
+    "settlements.effective_date"
+   ],
+   "entity": "claim/settlement timeline dates",
+   "phrases": [
+    "date",
+    "when it happened",
+    "effective time",
+    "timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers_policies.date_opened",
+    "customers_policies.date_closed"
+   ],
+   "entity": "customer policy lifecycle dates",
+   "phrases": [
+    "policy period",
+    "coverage dates",
+    "account timeline",
+    "when the policy was active"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "claims",
+    "settlements"
+   ],
+   "entity": "insurance loss case records tied to a reported loss",
+   "phrases": [
+    "case record",
+    "claim process item",
+    "loss record",
+    "payout-related record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "available_policies.policy_type_code",
+    "available_policies.customer_phone"
+   ],
+   "entity": "available policy details",
+   "phrases": [
+    "policy info",
+    "policy details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "first_notification_of_loss.customer_id",
+    "first_notification_of_loss.policy_id",
+    "first_notification_of_loss.service_id"
+   ],
+   "entity": "fnol details",
+   "phrases": [
+    "report details",
+    "loss notice details",
+    "incident report info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "settlements.effective_date",
+    "settlements.settlement_amount"
+   ],
+   "entity": "settlement details",
+   "phrases": [
+    "settlement info",
+    "payout details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "available_policies",
+    "customers_policies"
+   ],
+   "entity": "policy records",
+   "phrases": [
+    "policy",
+    "coverage record",
+    "insurance policy"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "claims",
+    "first_notification_of_loss"
+   ],
+   "entity": "loss case records",
+   "phrases": [
+    "claim record",
+    "case",
+    "loss report"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "claims.effective_date",
+    "settlements.effective_date"
+   ],
+   "entity": "claim/settlement timeline dates",
+   "phrases": [
+    "date",
+    "when it happened",
+    "effective time",
+    "timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers_policies.date_opened",
+    "customers_policies.date_closed"
+   ],
+   "entity": "customer policy lifecycle dates",
+   "phrases": [
+    "policy period",
+    "coverage dates",
+    "account timeline",
+    "when the policy was active"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "claims",
+    "settlements"
+   ],
+   "entity": "insurance loss case records tied to a reported loss",
+   "phrases": [
+    "case record",
+    "claim process item",
+    "loss record",
+    "payout-related record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "available_policies.policy_type_code",
+    "available_policies.customer_phone"
+   ],
+   "entity": "available policy details",
+   "phrases": [
+    "policy info",
+    "policy details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "first_notification_of_loss.customer_id",
+    "first_notification_of_loss.policy_id",
+    "first_notification_of_loss.service_id"
+   ],
+   "entity": "fnol details",
+   "phrases": [
+    "report details",
+    "loss notice details",
+    "incident report info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "settlements.effective_date",
+    "settlements.settlement_amount"
+   ],
+   "entity": "settlement details",
+   "phrases": [
+    "settlement info",
+    "payout details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "available_policies",
+    "customers_policies"
+   ],
+   "entity": "policy records",
+   "phrases": [
+    "policy",
+    "coverage record",
+    "insurance policy"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "claims",
+    "first_notification_of_loss"
+   ],
+   "entity": "loss case records",
+   "phrases": [
+    "claim record",
+    "case",
+    "loss report"
+   ]
+  }
+ ]
+}

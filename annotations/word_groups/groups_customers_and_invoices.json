@@ -1,0 +1,284 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_first_name",
+   "customers.customer_middle_initial",
+   "customers.customer_last_name"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "name",
+   "full name",
+   "customer identity",
+   "person's name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.email_address",
+   "customers.phone_number"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "contact information",
+   "contact details",
+   "how to reach them",
+   "contact method"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.town_city",
+   "customers.state_county_province",
+   "customers.country"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "location",
+   "address area",
+   "where they are",
+   "place they live"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.login_name",
+   "customers.login_password"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "login",
+   "sign-in details",
+   "account credentials",
+   "access details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "accounts.date_account_opened",
+   "accounts.account_name",
+   "accounts.other_account_details"
+  ],
+  "entity": "account",
+  "phrases": [
+   "account information",
+   "account details",
+   "account profile",
+   "account record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "financial_transactions.transaction_type",
+   "financial_transactions.transaction_amount",
+   "financial_transactions.transaction_comment",
+   "financial_transactions.other_transaction_details"
+  ],
+  "entity": "financial transaction",
+  "phrases": [
+   "transaction details",
+   "payment information",
+   "transaction record",
+   "billing activity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "invoice_line_items.product_title",
+   "invoice_line_items.product_quantity",
+   "invoice_line_items.product_price",
+   "invoice_line_items.derived_product_cost",
+   "invoice_line_items.derived_vat_payable",
+   "invoice_line_items.derived_total_cost"
+  ],
+  "entity": "invoice line item",
+  "phrases": [
+   "line item details",
+   "item charges",
+   "product entry",
+   "purchase line"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "order_items.product_quantity",
+   "order_items.other_order_item_details"
+  ],
+  "entity": "order item",
+  "phrases": [
+   "item details",
+   "order line information",
+   "purchase item details",
+   "line entry"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.unit_price",
+   "products.product_name",
+   "products.product_color",
+   "products.product_size"
+  ],
+  "entity": "product",
+  "phrases": [
+   "product details",
+   "item information",
+   "product description",
+   "merchandise details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "product_categories.product_type_description",
+   "product_categories.vat_rating"
+  ],
+  "entity": "product category",
+  "phrases": [
+   "category details",
+   "type information",
+   "classification details",
+   "tax category info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "invoice_line_items",
+   "order_items"
+  ],
+  "entity": "item entries tied to a sale document",
+  "phrases": [
+   "line items",
+   "items",
+   "product entries",
+   "purchase lines"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "orders",
+   "invoices"
+  ],
+  "entity": "sales documents for a customer's purchase",
+  "phrases": [
+   "purchase record",
+   "sales document",
+   "billing record",
+   "transaction document"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "financial_transactions",
+   "invoices"
+  ],
+  "entity": "billing and payment records",
+  "phrases": [
+   "payment records",
+   "billing activity",
+   "financial records",
+   "money records"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "products",
+   "product_categories"
+  ],
+  "entity": "product catalog information",
+  "phrases": [
+   "product information",
+   "catalog details",
+   "item classification",
+   "merchandise data"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.gender",
+   "customers.email_address",
+   "customers.phone_number",
+   "customers.town_city",
+   "customers.state_county_province",
+   "customers.country"
+  ],
+  "entity": "customer profile",
+  "phrases": [
+   "customer details",
+   "personal details",
+   "profile information",
+   "customer information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "financial_transactions.transaction_date",
+   "financial_transactions.transaction_amount"
+  ],
+  "entity": "transaction timing and value",
+  "phrases": [
+   "payment amount and date",
+   "transaction summary",
+   "when and how much",
+   "transaction basics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "orders.date_order_placed",
+   "orders.order_details"
+  ],
+  "entity": "order record",
+  "phrases": [
+   "order information",
+   "purchase details",
+   "order details",
+   "order record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_name",
+   "products.product_color",
+   "products.product_size"
+  ],
+  "entity": "product description",
+  "phrases": [
+   "product attributes",
+   "item description",
+   "product specs",
+   "merchandise description"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "accounts",
+   "customers"
+  ],
+  "entity": "customer account",
+  "phrases": [
+   "customer account information",
+   "account holder details",
+   "customer profile and account",
+   "customer record"
+  ]
+ }
+]

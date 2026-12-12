@@ -1,0 +1,67 @@
+{
+ "animals|companions": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "animals.pet_age|animals.pettype|animals.weight": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "companions.pet_age|companions.pettype|companions.weight": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "student.fname|student.lname": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "animals.pettype|companions.pettype": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "animals.pet_age|companions.pet_age": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "animals.weight|companions.weight": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

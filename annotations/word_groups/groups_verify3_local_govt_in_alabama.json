@@ -1,0 +1,72 @@
+{
+ "participants.participant_details|participants.participant_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.22,
+  "different": 0.65,
+  "word": "participant"
+ },
+ "events.event_details|services.service_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "type"
+ },
+ "events|participants": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "people"
+ },
+ "services.service_id|services.service_type_code": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "service"
+ },
+ "events.event_id|events.service_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "id"
+ },
+ "participants.participant_id|participants.participant_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "participant"
+ },
+ "participants.participant_details|participants.participant_id": {
+  "duplicates": 0.02,
+  "alternatives": 0.1,
+  "parts": 0.08,
+  "different": 0.8,
+  "word": "participant"
+ },
+ "participants_in_events.event_id|participants_in_events.participant_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.18,
+  "different": 0.8,
+  "word": "link"
+ },
+ "events|participants_in_events": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.14,
+  "different": 0.8,
+  "word": "event participation"
+ },
+ "participants|participants_in_events": {
+  "duplicates": 0.02,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.8,
+  "word": "participants"
+ }
+}

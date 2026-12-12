@@ -1,0 +1,225 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "country.name",
+   "country.localname"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country name",
+   "what it is called",
+   "title"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.continent",
+   "country.region"
+  ],
+  "entity": "country",
+  "phrases": [
+   "location",
+   "where it is",
+   "part of the world",
+   "area"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.gnp",
+   "country.gnpold"
+  ],
+  "entity": "country economy",
+  "phrases": [
+   "economic output",
+   "income",
+   "economy",
+   "wealth"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.governmentform",
+   "country.headofstate"
+  ],
+  "entity": "country government",
+  "phrases": [
+   "government",
+   "ruler",
+   "who runs it",
+   "leadership"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.indepyear",
+   "country.lifeexpectancy"
+  ],
+  "entity": "country",
+  "phrases": [
+   "year",
+   "history"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.code",
+   "country.code2"
+  ],
+  "entity": "country",
+  "phrases": [
+   "abbreviation",
+   "country code",
+   "short name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.district",
+   "city.name"
+  ],
+  "entity": "city",
+  "phrases": [
+   "place",
+   "location",
+   "where it is",
+   "area"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.surfacearea",
+   "country.population"
+  ],
+  "entity": "country size",
+  "phrases": [
+   "size",
+   "how big",
+   "extent"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.population",
+   "country.lifeexpectancy"
+  ],
+  "entity": "country people",
+  "phrases": [
+   "demographics",
+   "people",
+   "inhabitants",
+   "how long people live"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.gnp",
+   "country.lifeexpectancy"
+  ],
+  "entity": "country",
+  "phrases": [
+   "standard of living",
+   "development",
+   "prosperity",
+   "well-being"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.gnp",
+   "country.gnpold",
+   "country.population"
+  ],
+  "entity": "country",
+  "phrases": [
+   "economy",
+   "economic size",
+   "wealth",
+   "income"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.indepyear",
+   "country.governmentform"
+  ],
+  "entity": "country",
+  "phrases": [
+   "political status",
+   "independence",
+   "political history",
+   "how it is governed"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "countrylanguage.language",
+   "countrylanguage.isofficial",
+   "countrylanguage.percentage"
+  ],
+  "entity": "language",
+  "phrases": [
+   "language info",
+   "spoken",
+   "tongue",
+   "how many speak it"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.continent",
+   "country.region",
+   "country.surfacearea"
+  ],
+  "entity": "country geography",
+  "phrases": [
+   "geography",
+   "land",
+   "territory",
+   "where and how large"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.name",
+   "city.district",
+   "city.countrycode"
+  ],
+  "entity": "city",
+  "phrases": [
+   "where the city is",
+   "address",
+   "locale",
+   "place"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "city",
+   "country"
+  ],
+  "entity": "place",
+  "phrases": [
+   "place",
+   "location",
+   "settlement",
+   "where people live"
+  ]
+ }
+]

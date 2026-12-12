@@ -1,0 +1,52 @@
+{
+ "voting_record.class_president_vote|voting_record.class_senator_vote|voting_record.president_vote|voting_record.secretary_vote|voting_record.treasurer_vote|voting_record.vice_president_vote": [
+  "who they backed",
+  "picks",
+  "candidates",
+  "who they voted for",
+  "ticks",
+  "elected",
+  "supported",
+  "preferences"
+ ],
+ "voting_record.president_vote|voting_record.vice_president_vote": [
+  "top two",
+  "head of ticket",
+  "leaders",
+  "senior picks",
+  "top posts",
+  "main officers",
+  "chosen leaders",
+  "highest offices"
+ ],
+ "voting_record.secretary_vote|voting_record.treasurer_vote": [
+  "officers",
+  "admin roles",
+  "support roles",
+  "clerical and finance",
+  "other officers",
+  "picks",
+  "backed",
+  "board picks"
+ ],
+ "voting_record.class_president_vote|voting_record.class_senator_vote": [
+  "class picks",
+  "classmates",
+  "who they backed",
+  "year-level",
+  "class officers",
+  "class-level",
+  "grade representatives",
+  "picks"
+ ],
+ "voting_record.class_president_vote|voting_record.class_senator_vote|voting_record.election_cycle|voting_record.president_vote|voting_record.registration_date|voting_record.secretary_vote|voting_record.treasurer_vote|voting_record.vice_president_vote": [
+  "voting history",
+  "participation",
+  "how they voted",
+  "turnout",
+  "ballot",
+  "election history",
+  "when and who",
+  "poll history"
+ ]
+}

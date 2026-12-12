@@ -1,0 +1,296 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "airport.international_passengers",
+    "airport.domestic_passengers",
+    "airport.transit_passengers"
+   ],
+   "entity": "airport passenger counts by type",
+   "phrases": [
+    "passengers",
+    "traveler numbers",
+    "traffic by passenger type",
+    "passenger totals",
+    "people using the airport"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airport.total_passengers",
+    "airport.international_passengers",
+    "airport.domestic_passengers",
+    "airport.transit_passengers"
+   ],
+   "entity": "airport passenger volume",
+   "phrases": [
+    "passengers",
+    "traveler volume",
+    "airport traffic",
+    "people count",
+    "usage numbers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.max_gross_weight",
+    "aircraft.total_disk_area",
+    "aircraft.max_disk_loading"
+   ],
+   "entity": "aircraft physical/performance specifications",
+   "phrases": [
+    "specs",
+    "technical details",
+    "performance figures",
+    "measurements",
+    "aircraft characteristics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.fastest_qualifying",
+    "match.winning_pilot"
+   ],
+   "entity": "match competitors with notable results",
+   "phrases": [
+    "pilot",
+    "competitor",
+    "racer",
+    "who flew",
+    "participant"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.location",
+    "match.country"
+   ],
+   "entity": "where a match took place",
+   "phrases": [
+    "location",
+    "venue",
+    "where it happened",
+    "place",
+    "site"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "aircraft",
+    "pilot"
+   ],
+   "entity": "participants in an air race / aviation-related entities",
+   "phrases": [
+    "participant",
+    "competitor",
+    "entrant",
+    "race participant",
+    "aviation entity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airport.total_passengers",
+    "airport.aircraft_movements",
+    "airport.freight_metric_tonnes"
+   ],
+   "entity": "airport activity",
+   "phrases": [
+    "traffic",
+    "activity",
+    "throughput",
+    "airport operations",
+    "volume"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airport.total_passengers",
+    "airport.international_passengers",
+    "airport.domestic_passengers",
+    "airport.transit_passengers",
+    "airport.aircraft_movements",
+    "airport.freight_metric_tonnes"
+   ],
+   "entity": "airport statistics",
+   "phrases": [
+    "stats",
+    "figures",
+    "numbers",
+    "metrics",
+    "airport data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.fastest_qualifying",
+    "match.winning_pilot",
+    "match.winning_aircraft"
+   ],
+   "entity": "match results",
+   "phrases": [
+    "results",
+    "outcome",
+    "winners",
+    "race results",
+    "event results"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "airport.international_passengers",
+    "airport.domestic_passengers",
+    "airport.transit_passengers"
+   ],
+   "entity": "airport passenger counts by type",
+   "phrases": [
+    "passengers",
+    "traveler numbers",
+    "traffic by passenger type",
+    "passenger totals",
+    "people using the airport"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airport.total_passengers",
+    "airport.international_passengers",
+    "airport.domestic_passengers",
+    "airport.transit_passengers"
+   ],
+   "entity": "airport passenger volume",
+   "phrases": [
+    "passengers",
+    "traveler volume",
+    "airport traffic",
+    "people count",
+    "usage numbers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.max_gross_weight",
+    "aircraft.total_disk_area",
+    "aircraft.max_disk_loading"
+   ],
+   "entity": "aircraft physical/performance specifications",
+   "phrases": [
+    "specs",
+    "technical details",
+    "performance figures",
+    "measurements",
+    "aircraft characteristics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.fastest_qualifying",
+    "match.winning_pilot"
+   ],
+   "entity": "match competitors with notable results",
+   "phrases": [
+    "pilot",
+    "competitor",
+    "racer",
+    "who flew",
+    "participant"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.location",
+    "match.country"
+   ],
+   "entity": "where a match took place",
+   "phrases": [
+    "location",
+    "venue",
+    "where it happened",
+    "place",
+    "site"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "aircraft",
+    "pilot"
+   ],
+   "entity": "participants in an air race / aviation-related entities",
+   "phrases": [
+    "participant",
+    "competitor",
+    "entrant",
+    "race participant",
+    "aviation entity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airport.total_passengers",
+    "airport.aircraft_movements",
+    "airport.freight_metric_tonnes"
+   ],
+   "entity": "airport activity",
+   "phrases": [
+    "traffic",
+    "activity",
+    "throughput",
+    "airport operations",
+    "volume"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airport.total_passengers",
+    "airport.international_passengers",
+    "airport.domestic_passengers",
+    "airport.transit_passengers",
+    "airport.aircraft_movements",
+    "airport.freight_metric_tonnes"
+   ],
+   "entity": "airport statistics",
+   "phrases": [
+    "stats",
+    "figures",
+    "numbers",
+    "metrics",
+    "airport data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.fastest_qualifying",
+    "match.winning_pilot",
+    "match.winning_aircraft"
+   ],
+   "entity": "match results",
+   "phrases": [
+    "results",
+    "outcome",
+    "winners",
+    "race results",
+    "event results"
+   ]
+  }
+ ]
+}

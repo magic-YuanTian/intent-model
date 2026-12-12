@@ -1,0 +1,38 @@
+{
+ "teacher.dob|teacher.years_old": {
+  "alone": [
+   5.0,
+   3.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "course|teacher": {
+  "alone": [
+   4.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 3.0,
+  "strength": 0.6
+ },
+ "teacher.hometown|teacher.name": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "course.course|course.staring_date": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

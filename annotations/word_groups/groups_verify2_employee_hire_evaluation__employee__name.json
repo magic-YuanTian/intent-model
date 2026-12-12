@@ -1,0 +1,223 @@
+{
+ "employee.full_name|employee.given_name": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What is the employee's name?",
+   "What is the employee's name?",
+   "What is the employee's name?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "employee.city|employee.given_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "employee.city|employee.full_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.district|shop.location": {
+  "votes": [
+   0.93,
+   0.88,
+   0.88
+  ],
+  "questions": [
+   "Where is the shop located?",
+   "What is the shop's location?",
+   "What is the shop's location?"
+  ],
+  "strength": 0.8966666666666666
+ },
+ "evaluation|hiring": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "employee.age|employee.full_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "employee.age|employee.city": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.location|shop.name": {
+  "votes": [
+   0.18,
+   0.45,
+   0.18
+  ],
+  "questions": [
+   "What is the shop's address?",
+   "What is the shop?",
+   "What is the shop?"
+  ],
+  "strength": 0.27
+ },
+ "shop.district|shop.name": {
+  "votes": [
+   0.12,
+   0.5,
+   0.55
+  ],
+  "questions": [
+   "What is the shop's address?",
+   "Which venue is it?",
+   "Where is the shop?"
+  ],
+  "strength": 0.38999999999999996
+ },
+ "shop.location|shop.manager_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.district|shop.manager_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.location|shop.number_products": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.district|shop.number_products": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "shop.manager_name|shop.name": {
+  "votes": [
+   0.0,
+   0.18,
+   0.22
+  ],
+  "questions": [
+   "",
+   "Who runs the shop?",
+   "Who runs the shop?"
+  ],
+  "strength": 0.13333333333333333
+ },
+ "shop.name|shop.number_products": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "employee|evaluation": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "employee|hiring": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

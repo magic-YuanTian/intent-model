@@ -1,0 +1,456 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "all_documents.document_name",
+    "all_documents.document_description",
+    "all_documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "information about the document",
+    "document details",
+    "document info",
+    "description",
+    "write-up"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_locations.date_in_location_from",
+    "document_locations.date_in_locaton_to"
+   ],
+   "entity": "document location assignment",
+   "phrases": [
+    "time in that place",
+    "location dates",
+    "when it was there",
+    "period at the location",
+    "stay dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents_to_be_destroyed.destruction_authorised_by_employee_id",
+    "documents_to_be_destroyed.destroyed_by_employee_id"
+   ],
+   "entity": "document destruction event",
+   "phrases": [
+    "employee involved",
+    "staff member",
+    "person responsible",
+    "who handled it",
+    "worker on the destruction"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents_to_be_destroyed.planned_destruction_date",
+    "documents_to_be_destroyed.actual_destruction_date"
+   ],
+   "entity": "document destruction event",
+   "phrases": [
+    "destruction date",
+    "when it was destroyed",
+    "disposal timing",
+    "scheduled or actual date",
+    "removal date"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.employee_name",
+    "employees.gender_mfu",
+    "employees.date_of_birth",
+    "employees.other_details"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee details",
+    "personal information",
+    "staff info",
+    "person details",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_document_types.document_type_name",
+    "ref_document_types.document_type_description"
+   ],
+   "entity": "document type",
+   "phrases": [
+    "type details",
+    "category information",
+    "kind of document info",
+    "classification details",
+    "type info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_locations.location_name",
+    "ref_locations.location_description"
+   ],
+   "entity": "location",
+   "phrases": [
+    "place details",
+    "location info",
+    "information about the place",
+    "site details",
+    "where it is described"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roles.role_name",
+    "roles.role_description"
+   ],
+   "entity": "role",
+   "phrases": [
+    "role details",
+    "job information",
+    "position details",
+    "role info",
+    "what the role is"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "document_locations",
+    "documents_to_be_destroyed"
+   ],
+   "entity": "document-related records attached to a document",
+   "phrases": [
+    "document records",
+    "document status information",
+    "document history",
+    "document tracking details",
+    "document events"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "all_documents.date_stored",
+    "all_documents.document_type_code"
+   ],
+   "entity": "all_documents",
+   "phrases": [
+    "document record",
+    "document metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_locations.location_code",
+    "document_locations.date_in_location_from",
+    "document_locations.date_in_locaton_to"
+   ],
+   "entity": "document_locations",
+   "phrases": [
+    "location history",
+    "where and when",
+    "document whereabouts",
+    "placement record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents_to_be_destroyed.destruction_authorised_by_employee_id",
+    "documents_to_be_destroyed.destroyed_by_employee_id",
+    "documents_to_be_destroyed.planned_destruction_date",
+    "documents_to_be_destroyed.actual_destruction_date",
+    "documents_to_be_destroyed.other_details"
+   ],
+   "entity": "documents_to_be_destroyed",
+   "phrases": [
+    "destruction details",
+    "disposal information",
+    "destruction record",
+    "removal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_document_types.document_type_name",
+    "ref_document_types.document_type_description"
+   ],
+   "entity": "ref_document_types",
+   "phrases": [
+    "document type details",
+    "document category info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_locations.location_name",
+    "ref_locations.location_description"
+   ],
+   "entity": "ref_locations",
+   "phrases": [
+    "location details",
+    "place information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roles.role_name",
+    "roles.role_description"
+   ],
+   "entity": "roles",
+   "phrases": [
+    "role details",
+    "job role information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "all_documents",
+    "documents_to_be_destroyed"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document records",
+    "document information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employees",
+    "roles"
+   ],
+   "entity": "employee role",
+   "phrases": [
+    "job information",
+    "staff role details",
+    "employment info"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "all_documents.document_name",
+    "all_documents.document_description",
+    "all_documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "information about the document",
+    "document details",
+    "document info",
+    "description",
+    "write-up"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_locations.date_in_location_from",
+    "document_locations.date_in_locaton_to"
+   ],
+   "entity": "document location assignment",
+   "phrases": [
+    "time in that place",
+    "location dates",
+    "when it was there",
+    "period at the location",
+    "stay dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents_to_be_destroyed.destruction_authorised_by_employee_id",
+    "documents_to_be_destroyed.destroyed_by_employee_id"
+   ],
+   "entity": "document destruction event",
+   "phrases": [
+    "employee involved",
+    "staff member",
+    "person responsible",
+    "who handled it",
+    "worker on the destruction"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents_to_be_destroyed.planned_destruction_date",
+    "documents_to_be_destroyed.actual_destruction_date"
+   ],
+   "entity": "document destruction event",
+   "phrases": [
+    "destruction date",
+    "when it was destroyed",
+    "disposal timing",
+    "scheduled or actual date",
+    "removal date"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employees.employee_name",
+    "employees.gender_mfu",
+    "employees.date_of_birth",
+    "employees.other_details"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "employee details",
+    "personal information",
+    "staff info",
+    "person details",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_document_types.document_type_name",
+    "ref_document_types.document_type_description"
+   ],
+   "entity": "document type",
+   "phrases": [
+    "type details",
+    "category information",
+    "kind of document info",
+    "classification details",
+    "type info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_locations.location_name",
+    "ref_locations.location_description"
+   ],
+   "entity": "location",
+   "phrases": [
+    "place details",
+    "location info",
+    "information about the place",
+    "site details",
+    "where it is described"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roles.role_name",
+    "roles.role_description"
+   ],
+   "entity": "role",
+   "phrases": [
+    "role details",
+    "job information",
+    "position details",
+    "role info",
+    "what the role is"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "document_locations",
+    "documents_to_be_destroyed"
+   ],
+   "entity": "document-related records attached to a document",
+   "phrases": [
+    "document records",
+    "document status information",
+    "document history",
+    "document tracking details",
+    "document events"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "all_documents.date_stored",
+    "all_documents.document_type_code"
+   ],
+   "entity": "all_documents",
+   "phrases": [
+    "document record",
+    "document metadata"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "document_locations.location_code",
+    "document_locations.date_in_location_from",
+    "document_locations.date_in_locaton_to"
+   ],
+   "entity": "document_locations",
+   "phrases": [
+    "location history",
+    "where and when",
+    "document whereabouts",
+    "placement record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents_to_be_destroyed.destruction_authorised_by_employee_id",
+    "documents_to_be_destroyed.destroyed_by_employee_id",
+    "documents_to_be_destroyed.planned_destruction_date",
+    "documents_to_be_destroyed.actual_destruction_date",
+    "documents_to_be_destroyed.other_details"
+   ],
+   "entity": "documents_to_be_destroyed",
+   "phrases": [
+    "destruction details",
+    "disposal information",
+    "destruction record",
+    "removal details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "all_documents",
+    "documents_to_be_destroyed"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document records",
+    "document information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employees",
+    "roles"
+   ],
+   "entity": "employee role",
+   "phrases": [
+    "job information",
+    "staff role details",
+    "employment info"
+   ]
+  }
+ ]
+}

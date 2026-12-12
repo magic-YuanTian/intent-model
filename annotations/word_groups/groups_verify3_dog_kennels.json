@@ -1,0 +1,128 @@
+{
+ "breeds|sizes": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "dog type"
+ },
+ "charges|treatment_types": {
+  "duplicates": 0.02,
+  "alternatives": 0.25,
+  "parts": 0.0,
+  "different": 0.73,
+  "word": "type of service"
+ },
+ "owners.first_name|owners.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.9,
+  "different": 0.05,
+  "word": "name"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.9,
+  "different": 0.05,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.9,
+  "different": 0.05,
+  "word": "address"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.9,
+  "different": 0.05,
+  "word": "address"
+ },
+ "owners.cell_number|owners.home_phone": {
+  "duplicates": 0.05,
+  "alternatives": 0.85,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "phone number"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "duplicates": 0.05,
+  "alternatives": 0.85,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "phone number"
+ },
+ "owners.cell_number|owners.email_address|owners.home_phone": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.1,
+  "different": 0.2,
+  "word": "contact"
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed|dogs.date_of_birth": {
+  "duplicates": 0.05,
+  "alternatives": 0.3,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "date"
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "duplicates": 0.3,
+  "alternatives": 0.3,
+  "parts": 0.1,
+  "different": 0.3,
+  "word": "age"
+ },
+ "dogs.size_code|dogs.weight": {
+  "duplicates": 0.05,
+  "alternatives": 0.4,
+  "parts": 0.05,
+  "different": 0.5,
+  "word": "size"
+ },
+ "owners|professionals": {
+  "duplicates": 0.1,
+  "alternatives": 0.35,
+  "parts": 0.0,
+  "different": 0.55,
+  "word": "person"
+ },
+ "charges.charge_amount|charges.charge_type": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.25,
+  "different": 0.6,
+  "word": "charge"
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment|treatments.treatment_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "treatment details"
+ },
+ "dogs.age|dogs.gender|dogs.size_code|dogs.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "characteristics"
+ },
+ "dogs.abandoned_yn|dogs.date_adopted|dogs.date_departed": {
+  "duplicates": 0.0,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.7,
+  "word": "status"
+ },
+ "charges.charge_amount|treatments.cost_of_treatment": {
+  "duplicates": 0.1,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "cost"
+ }
+}

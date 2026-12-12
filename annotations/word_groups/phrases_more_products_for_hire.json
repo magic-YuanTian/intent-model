@@ -1,0 +1,62 @@
+{
+ "bookings.amount_of_refund|bookings.amount_outstanding|bookings.amount_payable": [
+  "balance",
+  "money",
+  "sum",
+  "bill",
+  "tally",
+  "figures",
+  "owing",
+  "how much"
+ ],
+ "bookings.amount_of_discount|bookings.amount_payable": [
+  "money",
+  "bill",
+  "pricing",
+  "how much",
+  "fee",
+  "total",
+  "what you pay",
+  "rate"
+ ],
+ "bookings.returned_damaged_yn|products_booked.returned_late_yn": [
+  "condition",
+  "state it came back in",
+  "late or damaged",
+  "returned problems",
+  "handed back",
+  "trouble",
+  "issues",
+  "returned how"
+ ],
+ "customers.date_became_customer|customers.date_last_hire": [
+  "since when",
+  "last time",
+  "loyalty",
+  "tenure",
+  "when they joined",
+  "recent activity",
+  "how long a customer",
+  "milestones"
+ ],
+ "payments.amount_due|payments.amount_paid": [
+  "balance",
+  "money",
+  "bill",
+  "payable",
+  "how much",
+  "sums",
+  "owing",
+  "paid up"
+ ],
+ "products_booked.returned_late_yn|products_booked.returned_yn": [
+  "came back",
+  "handed back",
+  "returned how",
+  "late or not",
+  "back on time",
+  "timeliness",
+  "brought back",
+  "state of return"
+ ]
+}

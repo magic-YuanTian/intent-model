@@ -1,0 +1,132 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "car_names.make|car_names.model": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "cars_data.accelerate|cars_data.mpg": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 7.0,
+  "strength": 0.20000000000000004
+ },
+ "cars_data.edispl|cars_data.horsepower": {
+  "alone": [
+   2.0,
+   4.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "cars_data.accelerate|cars_data.weight": {
+  "alone": [
+   1.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 6.0,
+  "strength": 0.2
+ },
+ "car_makers|model_list": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "car_names|model_list": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "continents|countries": {
+  "alone": [
+   2.0,
+   5.0
+  ],
+  "all": 1.0,
+  "other": 2.0,
+  "strength": 0.6000000000000001
+ },
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": {
+  "alone": [
+   1.0,
+   2.0,
+   2.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "continents.continent|countries.countryname": {
+  "alone": [
+   3.0,
+   3.0
+  ],
+  "all": 3.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "car_makers.country|car_makers.fullname|car_makers.maker": {
+  "alone": [
+   1.0,
+   2.0,
+   1.0
+  ],
+  "all": 5.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "car_names.make|car_names.makeid|car_names.model": {
+  "alone": [
+   2.0,
+   3.0,
+   1.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "cars_data.id|cars_data.year": {
+  "alone": [
+   3.0,
+   2.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ }
+}

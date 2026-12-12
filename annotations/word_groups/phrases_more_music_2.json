@@ -1,0 +1,34 @@
+{
+ "instruments|performance": [
+  "playing",
+  "who plays what",
+  "duties",
+  "assignment",
+  "job on stage",
+  "stage work"
+ ],
+ "instruments|vocals": [
+  "who does what",
+  "singing or playing",
+  "duties",
+  "sound",
+  "assignment",
+  "musical duties"
+ ],
+ "performance|vocals": [
+  "stage work",
+  "who does what",
+  "on stage",
+  "duties",
+  "assignment",
+  "live work"
+ ],
+ "instruments|performance|vocals": [
+  "who does what",
+  "duties",
+  "assignment",
+  "playing or singing",
+  "musical duties",
+  "on stage"
+ ]
+}

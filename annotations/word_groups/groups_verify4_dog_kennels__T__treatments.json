@@ -1,0 +1,141 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "alone": [
+   2.0,
+   7.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "owners.cell_number|owners.home_phone": {
+  "alone": [
+   2.0,
+   3.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "alone": [
+   2.0,
+   3.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "procedures|therapies": {
+  "alone": [
+   3.0,
+   3.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "owners.first_name|owners.last_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "professionals.first_name|professionals.last_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "alone": [
+   1.0,
+   9.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "procedures.treatment_type_code|therapies.treatment_type_code": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "procedures.date_of_treatment|therapies.date_of_treatment": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "procedures.cost_of_treatment|therapies.cost_of_treatment": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "procedures.dog_id|therapies.dog_id": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "procedures.professional_id|therapies.professional_id": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "procedures.treatment_id|therapies.treatment_id": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

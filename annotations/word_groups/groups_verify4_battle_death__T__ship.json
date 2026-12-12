@@ -1,0 +1,83 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "death.injured|death.killed": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "navy|vessel": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "navy.name|vessel.name": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "navy.tonnage|vessel.tonnage": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "navy.ship_type|vessel.ship_type": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "navy.location|vessel.location": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "navy.disposition_of_ship|vessel.disposition_of_ship": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "navy.lost_in_battle|vessel.lost_in_battle": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

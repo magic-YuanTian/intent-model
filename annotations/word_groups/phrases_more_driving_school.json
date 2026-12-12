@@ -1,0 +1,18 @@
+{
+ "customers.cell_mobile_phone_number|customers.phone_number": [
+  "call",
+  "ring",
+  "dial",
+  "digits",
+  "mobile or home",
+  "get in touch"
+ ],
+ "customers|staff": [
+  "folks",
+  "someone",
+  "human",
+  "member",
+  "school people",
+  "name on file"
+ ]
+}

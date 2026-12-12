@@ -1,0 +1,80 @@
+{
+ "votes.phone_number|votes.state": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "votes|votes_state": {
+  "votes": [
+   0.94,
+   0.9,
+   0.94
+  ],
+  "questions": [
+   "Can you show me the votes?",
+   "Can you show me the vote records?",
+   "Can you show me the vote records?"
+  ],
+  "strength": 0.9266666666666666
+ },
+ "votes.created|votes.vote_id": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "area_code_state.area_code|area_code_state.state": {
+  "votes": [
+   0.52,
+   0.86,
+   0.56
+  ],
+  "questions": [
+   "What are the state details?",
+   "What are the state codes?",
+   "What are the state identifiers?"
+  ],
+  "strength": 0.6466666666666666
+ },
+ "contestants.contestant_name|contestants.contestant_number": {
+  "votes": [
+   0.9,
+   0.58,
+   0.52
+  ],
+  "questions": [
+   "Which contestant is it?",
+   "What are the contestants' identifiers?",
+   "Which contestant identifiers do you have?"
+  ],
+  "strength": 0.6666666666666666
+ },
+ "votes.state|votes_state.state": {
+  "votes": [
+   0.97,
+   0.95,
+   0.98
+  ],
+  "questions": [
+   "What state was it from?",
+   "What states are the votes from?",
+   "What states are in the votes data?"
+  ],
+  "strength": 0.9666666666666667
+ }
+}

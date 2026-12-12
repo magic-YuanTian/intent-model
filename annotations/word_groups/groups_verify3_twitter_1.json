@@ -1,0 +1,65 @@
+{
+ "user_profiles.email|user_profiles.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.24,
+  "parts": 0.08,
+  "different": 0.67,
+  "word": "contact"
+ },
+ "user_profiles.followers|user_profiles.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "profile"
+ },
+ "tweets.createdate|tweets.text": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.7,
+  "word": "tweet"
+ },
+ "follows|tweets": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "activity"
+ },
+ "user_profiles.email|user_profiles.followers": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "profile"
+ },
+ "tweets.id|tweets.uid": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "user id"
+ },
+ "follows.f1|follows.f2": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.03,
+  "different": 0.25,
+  "word": "user"
+ },
+ "tweets|user_profiles": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "user info"
+ },
+ "follows|user_profiles": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "social graph"
+ }
+}

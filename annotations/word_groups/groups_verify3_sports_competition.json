@@ -1,0 +1,93 @@
+{
+ "club.region|club.start_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.08,
+  "different": 0.82,
+  "word": "club details"
+ },
+ "club_rank.bronze|club_rank.gold|club_rank.silver|club_rank.total": {
+  "duplicates": 0.01,
+  "alternatives": 0.56,
+  "parts": 0.38,
+  "different": 0.05,
+  "word": "medals"
+ },
+ "competition.country|competition.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.07,
+  "different": 0.84,
+  "word": "competition details"
+ },
+ "competition_result.club_id_1|competition_result.club_id_2": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "club"
+ },
+ "player.apps|player.goals|player.points|player.tries": {
+  "duplicates": 0.01,
+  "alternatives": 0.84,
+  "parts": 0.05,
+  "different": 0.1,
+  "word": "stats"
+ },
+ "club_rank|player": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "club performance"
+ },
+ "club.name|club.region|club.start_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.18,
+  "different": 0.75,
+  "word": "club details"
+ },
+ "competition.competition_type|competition.country|competition.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.22,
+  "different": 0.72,
+  "word": "competition details"
+ },
+ "player.name|player.position": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.1,
+  "different": 0.77,
+  "word": "player details"
+ },
+ "club_rank.bronze|club_rank.gold|club_rank.rank|club_rank.silver|club_rank.total": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.2,
+  "different": 0.45,
+  "word": "ranking and medals"
+ },
+ "competition_result.club_id_1|competition_result.club_id_2|competition_result.score": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.74,
+  "different": 0.2,
+  "word": "match result"
+ },
+ "club|club_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "club"
+ },
+ "competition|competition_result": {
+  "duplicates": 0.02,
+  "alternatives": 0.1,
+  "parts": 0.28,
+  "different": 0.6,
+  "word": "competition result"
+ }
+}

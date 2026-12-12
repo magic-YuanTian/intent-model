@@ -1,0 +1,561 @@
+{
+ "estates.date_on_market|estates.date_sold": {
+  "votes": [
+   0.91,
+   0.92,
+   0.95
+  ],
+  "questions": [
+   "What date is recorded for the property?",
+   "What date is recorded for the property?",
+   "What date is recorded for the property?"
+  ],
+  "strength": 0.9266666666666667
+ },
+ "estates.agreed_selling_price|estates.buyer_offered_price|estates.vendor_requested_price": {
+  "votes": [
+   0.95,
+   0.95,
+   0.94
+  ],
+  "questions": [
+   "What price is listed for the property?",
+   "What price is listed for the property?",
+   "What price is listed for the property?"
+  ],
+  "strength": 0.9466666666666667
+ },
+ "estates.apt_feature_1|estates.apt_feature_2|estates.apt_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What apartment features are recorded for the property?",
+   "What apartment feature is recorded?",
+   "What apartment feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "estates.fld_feature_1|estates.fld_feature_2|estates.fld_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What field features are recorded for the property?",
+   "What field feature is recorded?",
+   "What field feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "estates.hse_feature_1|estates.hse_feature_2|estates.hse_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What house features are recorded for the property?",
+   "What house feature is recorded?",
+   "What house feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "estates.oth_feature_1|estates.oth_feature_2|estates.oth_feature_3": {
+  "votes": [
+   0.96,
+   0.97,
+   0.95
+  ],
+  "questions": [
+   "What other-property features are recorded for the property?",
+   "What other-property feature is recorded?",
+   "What other-property feature is recorded?"
+  ],
+  "strength": 0.96
+ },
+ "estates.shp_feature_1|estates.shp_feature_2|estates.shp_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What shop features are recorded for the property?",
+   "What shop feature is recorded?",
+   "What shop feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "real_estate_listings.date_on_market|real_estate_listings.date_sold": {
+  "votes": [
+   0.91,
+   0.92,
+   0.95
+  ],
+  "questions": [
+   "What date is recorded for the property?",
+   "What date is recorded for the property?",
+   "What date is recorded for the property?"
+  ],
+  "strength": 0.9266666666666667
+ },
+ "real_estate_listings.agreed_selling_price|real_estate_listings.buyer_offered_price|real_estate_listings.vendor_requested_price": {
+  "votes": [
+   0.95,
+   0.95,
+   0.94
+  ],
+  "questions": [
+   "What price is listed for the property?",
+   "What price is listed for the property?",
+   "What price is listed for the property?"
+  ],
+  "strength": 0.9466666666666667
+ },
+ "real_estate_listings.apt_feature_1|real_estate_listings.apt_feature_2|real_estate_listings.apt_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What apartment features are recorded for the property?",
+   "What apartment feature is recorded?",
+   "What apartment feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "real_estate_listings.fld_feature_1|real_estate_listings.fld_feature_2|real_estate_listings.fld_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What field features are recorded for the property?",
+   "What field feature is recorded?",
+   "What field feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "real_estate_listings.hse_feature_1|real_estate_listings.hse_feature_2|real_estate_listings.hse_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What house features are recorded for the property?",
+   "What house feature is recorded?",
+   "What house feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "real_estate_listings.oth_feature_1|real_estate_listings.oth_feature_2|real_estate_listings.oth_feature_3": {
+  "votes": [
+   0.96,
+   0.97,
+   0.95
+  ],
+  "questions": [
+   "What other-property features are recorded for the property?",
+   "What other-property feature is recorded?",
+   "What other-property feature is recorded?"
+  ],
+  "strength": 0.96
+ },
+ "real_estate_listings.shp_feature_1|real_estate_listings.shp_feature_2|real_estate_listings.shp_feature_3": {
+  "votes": [
+   0.98,
+   0.98,
+   0.97
+  ],
+  "questions": [
+   "What shop features are recorded for the property?",
+   "What shop feature is recorded?",
+   "What shop feature is recorded?"
+  ],
+  "strength": 0.9766666666666666
+ },
+ "estates|real_estate_listings": {
+  "votes": [
+   0.88,
+   0.9,
+   0.85
+  ],
+  "questions": [
+   "Can you show me the property listing?",
+   "What properties are in the database?",
+   "Can you show me the property listings?"
+  ],
+  "strength": 0.8766666666666666
+ },
+ "estates.property_address|estates.property_name": {
+  "votes": [
+   0.63,
+   0.15,
+   0.42
+  ],
+  "questions": [
+   "What is the property's name or address?",
+   "What is the property's name?",
+   "What is the property's identification?"
+  ],
+  "strength": 0.39999999999999997
+ },
+ "real_estate_listings.property_address|real_estate_listings.property_name": {
+  "votes": [
+   0.63,
+   0.15,
+   0.42
+  ],
+  "questions": [
+   "What is the property's name or address?",
+   "What is the property's name?",
+   "What is the property's identification?"
+  ],
+  "strength": 0.39999999999999997
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "votes": [
+   0.49,
+   0.12,
+   0.45
+  ],
+  "questions": [
+   "What is the feature description?",
+   "What is the feature's name?",
+   "What is the feature information?"
+  ],
+  "strength": 0.35333333333333333
+ },
+ "estates.property_type_code|real_estate_listings.property_type_code": {
+  "votes": [
+   0.99,
+   0.94,
+   0.88
+  ],
+  "questions": [
+   "What is the property type?",
+   "What is the property type code?",
+   "What is the property type?"
+  ],
+  "strength": 0.9366666666666666
+ },
+ "estates.date_on_market|real_estate_listings.date_on_market": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "When did it go on the market?",
+   "What is the date the property went on the market?",
+   "What is the date the property went on the market?"
+  ],
+  "strength": 0.96
+ },
+ "estates.date_sold|real_estate_listings.date_sold": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "When was it sold?",
+   "What is the date the property was sold?",
+   "What is the date the property was sold?"
+  ],
+  "strength": 0.96
+ },
+ "estates.property_name|real_estate_listings.property_name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the property's name?",
+   "What is the property's name?",
+   "What is the property's name?"
+  ],
+  "strength": 0.96
+ },
+ "estates.property_address|real_estate_listings.property_address": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the property's address?",
+   "What is the property's address?",
+   "What is the property's address?"
+  ],
+  "strength": 0.96
+ },
+ "estates.room_count|real_estate_listings.room_count": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "How many rooms does the property have?",
+   "How many rooms does the property have?",
+   "How many rooms does the property have?"
+  ],
+  "strength": 0.96
+ },
+ "estates.vendor_requested_price|real_estate_listings.vendor_requested_price": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the asking price?",
+   "What is the asking price?",
+   "What is the asking price?"
+  ],
+  "strength": 0.96
+ },
+ "estates.buyer_offered_price|real_estate_listings.buyer_offered_price": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What was the buyer's offer?",
+   "What is the offered price?",
+   "What is the offered price?"
+  ],
+  "strength": 0.96
+ },
+ "estates.agreed_selling_price|real_estate_listings.agreed_selling_price": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What was the selling price?",
+   "What is the selling price?",
+   "What is the selling price?"
+  ],
+  "strength": 0.96
+ },
+ "estates.apt_feature_1|real_estate_listings.apt_feature_1": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the first apartment feature?",
+   "What is the first apartment feature?",
+   "What is the first apartment feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.apt_feature_2|real_estate_listings.apt_feature_2": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the second apartment feature?",
+   "What is the second apartment feature?",
+   "What is the second apartment feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.apt_feature_3|real_estate_listings.apt_feature_3": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the third apartment feature?",
+   "What is the third apartment feature?",
+   "What is the third apartment feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.fld_feature_1|real_estate_listings.fld_feature_1": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the first field feature?",
+   "What is the first field feature?",
+   "What is the first field feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.fld_feature_2|real_estate_listings.fld_feature_2": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the second field feature?",
+   "What is the second field feature?",
+   "What is the second field feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.fld_feature_3|real_estate_listings.fld_feature_3": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the third field feature?",
+   "What is the third field feature?",
+   "What is the third field feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.hse_feature_1|real_estate_listings.hse_feature_1": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the first house feature?",
+   "What is the first house feature?",
+   "What is the first house feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.hse_feature_2|real_estate_listings.hse_feature_2": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the second house feature?",
+   "What is the second house feature?",
+   "What is the second house feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.hse_feature_3|real_estate_listings.hse_feature_3": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the third house feature?",
+   "What is the third house feature?",
+   "What is the third house feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.oth_feature_1|real_estate_listings.oth_feature_1": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the first other-property feature?",
+   "What is the first other-property feature?",
+   "What is the first other-property feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.oth_feature_2|real_estate_listings.oth_feature_2": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the second other-property feature?",
+   "What is the second other-property feature?",
+   "What is the second other-property feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.oth_feature_3|real_estate_listings.oth_feature_3": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the third other-property feature?",
+   "What is the third other-property feature?",
+   "What is the third other-property feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.shp_feature_1|real_estate_listings.shp_feature_1": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the first shop feature?",
+   "What is the first shop feature?",
+   "What is the first shop feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.shp_feature_2|real_estate_listings.shp_feature_2": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the second shop feature?",
+   "What is the second shop feature?",
+   "What is the second shop feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.shp_feature_3|real_estate_listings.shp_feature_3": {
+  "votes": [
+   0.99,
+   0.99,
+   0.9
+  ],
+  "questions": [
+   "What is the third shop feature?",
+   "What is the third shop feature?",
+   "What is the third shop feature?"
+  ],
+  "strength": 0.96
+ },
+ "estates.other_property_details|real_estate_listings.other_property_details": {
+  "votes": [
+   0.99,
+   0.95,
+   0.9
+  ],
+  "questions": [
+   "What are the other property details?",
+   "What are the other property details?",
+   "What are the other property details?"
+  ],
+  "strength": 0.9466666666666667
+ }
+}

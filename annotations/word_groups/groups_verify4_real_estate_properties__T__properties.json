@@ -1,0 +1,401 @@
+{
+ "estates.date_on_market|estates.date_sold": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "estates.agreed_selling_price|estates.buyer_offered_price|estates.vendor_requested_price": {
+  "alone": [
+   3.0,
+   1.0,
+   1.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.apt_feature_1|estates.apt_feature_2|estates.apt_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 2.0,
+  "strength": 0.0
+ },
+ "estates.fld_feature_1|estates.fld_feature_2|estates.fld_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 7.0,
+  "other": 3.0,
+  "strength": 0.0
+ },
+ "estates.hse_feature_1|estates.hse_feature_2|estates.hse_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 1.0,
+  "strength": 0.0
+ },
+ "estates.oth_feature_1|estates.oth_feature_2|estates.oth_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "estates.shp_feature_1|estates.shp_feature_2|estates.shp_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 6.0,
+  "other": 4.0,
+  "strength": 0.0
+ },
+ "real_estate_listings.date_on_market|real_estate_listings.date_sold": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "real_estate_listings.agreed_selling_price|real_estate_listings.buyer_offered_price|real_estate_listings.vendor_requested_price": {
+  "alone": [
+   1.0,
+   0.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "real_estate_listings.apt_feature_1|real_estate_listings.apt_feature_2|real_estate_listings.apt_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "real_estate_listings.fld_feature_1|real_estate_listings.fld_feature_2|real_estate_listings.fld_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "real_estate_listings.hse_feature_1|real_estate_listings.hse_feature_2|real_estate_listings.hse_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "real_estate_listings.oth_feature_1|real_estate_listings.oth_feature_2|real_estate_listings.oth_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "real_estate_listings.shp_feature_1|real_estate_listings.shp_feature_2|real_estate_listings.shp_feature_3": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "estates|real_estate_listings": {
+  "alone": [
+   1.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "estates.property_address|estates.property_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 2.0,
+  "strength": 0.4
+ },
+ "real_estate_listings.property_address|real_estate_listings.property_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "estates.property_type_code|real_estate_listings.property_type_code": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.date_on_market|real_estate_listings.date_on_market": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.date_sold|real_estate_listings.date_sold": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.property_name|real_estate_listings.property_name": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.property_address|real_estate_listings.property_address": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.room_count|real_estate_listings.room_count": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.vendor_requested_price|real_estate_listings.vendor_requested_price": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.buyer_offered_price|real_estate_listings.buyer_offered_price": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.agreed_selling_price|real_estate_listings.agreed_selling_price": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.apt_feature_1|real_estate_listings.apt_feature_1": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.apt_feature_2|real_estate_listings.apt_feature_2": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.apt_feature_3|real_estate_listings.apt_feature_3": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.fld_feature_1|real_estate_listings.fld_feature_1": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.fld_feature_2|real_estate_listings.fld_feature_2": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.fld_feature_3|real_estate_listings.fld_feature_3": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.hse_feature_1|real_estate_listings.hse_feature_1": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.hse_feature_2|real_estate_listings.hse_feature_2": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.hse_feature_3|real_estate_listings.hse_feature_3": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.oth_feature_1|real_estate_listings.oth_feature_1": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.oth_feature_2|real_estate_listings.oth_feature_2": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.oth_feature_3|real_estate_listings.oth_feature_3": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.shp_feature_1|real_estate_listings.shp_feature_1": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "estates.shp_feature_2|real_estate_listings.shp_feature_2": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.shp_feature_3|real_estate_listings.shp_feature_3": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "estates.other_property_details|real_estate_listings.other_property_details": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

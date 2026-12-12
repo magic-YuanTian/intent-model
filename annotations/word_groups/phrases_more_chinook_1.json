@@ -1,0 +1,34 @@
+{
+ "customer.email|customer.fax|customer.phone": [
+  "get in touch",
+  "reach out",
+  "call or write",
+  "ways to reach",
+  "touch",
+  "reachable"
+ ],
+ "employee.birthdate|employee.hiredate": [
+  "anniversary",
+  "tenure",
+  "milestone dates",
+  "life events",
+  "calendar",
+  "career dates"
+ ],
+ "employee.email|employee.fax|employee.phone": [
+  "get in touch",
+  "reach out",
+  "call or write",
+  "ways to reach",
+  "touch",
+  "reachable"
+ ],
+ "track.bytes|track.milliseconds": [
+  "how big",
+  "dimensions",
+  "footprint",
+  "extent",
+  "how large",
+  "measurement"
+ ]
+}

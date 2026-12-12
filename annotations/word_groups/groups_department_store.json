@@ -1,0 +1,303 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_address",
+   "customers.customer_phone",
+   "customers.customer_email"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "contact details",
+   "how to reach them",
+   "contact information",
+   "customer info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department_stores.store_address",
+   "department_stores.store_phone",
+   "department_stores.store_email"
+  ],
+  "entity": "department store",
+  "phrases": [
+   "contact details",
+   "how to reach it",
+   "store information",
+   "location and contact"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "suppliers.supplier_name",
+   "suppliers.supplier_phone"
+  ],
+  "entity": "supplier",
+  "phrases": [
+   "supplier details",
+   "vendor information",
+   "who they are",
+   "contact details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "product_suppliers.date_supplied_from",
+   "product_suppliers.date_supplied_to"
+  ],
+  "entity": "product-supplier relationship",
+  "phrases": [
+   "supply period",
+   "date range",
+   "when the supply arrangement was active",
+   "active dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_addresses.date_from",
+   "customer_addresses.date_to"
+  ],
+  "entity": "customer-address relationship",
+  "phrases": [
+   "address period",
+   "date range",
+   "when the address was valid",
+   "active dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "supplier_addresses.date_from",
+   "supplier_addresses.date_to"
+  ],
+  "entity": "supplier-address relationship",
+  "phrases": [
+   "address period",
+   "date range",
+   "when the address was valid",
+   "active dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff_department_assignments.date_assigned_from",
+   "staff_department_assignments.date_assigned_to"
+  ],
+  "entity": "staff-department assignment",
+  "phrases": [
+   "assignment period",
+   "date range",
+   "when they worked there",
+   "active dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "product_suppliers.total_amount_purchased",
+   "product_suppliers.total_value_purchased"
+  ],
+  "entity": "product purchases from a supplier",
+  "phrases": [
+   "purchase totals",
+   "how much was bought",
+   "supply totals",
+   "purchasing volume"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customer_addresses",
+   "supplier_addresses"
+  ],
+  "entity": "address assignments for people or organizations",
+  "phrases": [
+   "addresses",
+   "location records",
+   "address history",
+   "where they were located"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.payment_method_code",
+   "customers.customer_code",
+   "customers.customer_name"
+  ],
+  "entity": "customer",
+  "phrases": [
+   "customer details",
+   "customer profile",
+   "who the customer is",
+   "customer information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department_stores.store_name",
+   "department_stores.store_address",
+   "department_stores.store_phone",
+   "department_stores.store_email"
+  ],
+  "entity": "department store",
+  "phrases": [
+   "store details",
+   "store profile",
+   "store information",
+   "branch details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "suppliers.supplier_name",
+   "suppliers.supplier_phone",
+   "supplier_addresses.address_id"
+  ],
+  "entity": "supplier",
+  "phrases": [
+   "supplier details",
+   "vendor profile",
+   "supplier information",
+   "vendor details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_type_code",
+   "products.product_name",
+   "products.product_price"
+  ],
+  "entity": "product",
+  "phrases": [
+   "product details",
+   "item information",
+   "product info",
+   "what the product is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff.staff_gender",
+   "staff.staff_name"
+  ],
+  "entity": "staff member",
+  "phrases": [
+   "staff details",
+   "employee information",
+   "who the employee is",
+   "staff profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff_department_assignments.department_id",
+   "staff_department_assignments.job_title_code"
+  ],
+  "entity": "staff assignment",
+  "phrases": [
+   "role assignment",
+   "job placement",
+   "work assignment",
+   "position in department"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department_stores.store_name",
+   "department_stores.store_address"
+  ],
+  "entity": "department store",
+  "phrases": [
+   "store location",
+   "store identity",
+   "which store",
+   "store details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "departments.dept_store_id",
+   "departments.department_name"
+  ],
+  "entity": "department",
+  "phrases": [
+   "department details",
+   "department information",
+   "which department",
+   "department identity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_orders.order_status_code",
+   "customer_orders.order_date"
+  ],
+  "entity": "order",
+  "phrases": [
+   "order details",
+   "order information",
+   "order status and date",
+   "order summary"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "supplier_addresses.supplier_id",
+   "supplier_addresses.address_id"
+  ],
+  "entity": "supplier address record",
+  "phrases": [
+   "supplier location",
+   "supplier address link",
+   "where the supplier was located",
+   "supplier address assignment"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_addresses.customer_id",
+   "customer_addresses.address_id"
+  ],
+  "entity": "customer address record",
+  "phrases": [
+   "customer location",
+   "customer address link",
+   "where the customer lived",
+   "customer address assignment"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "product_suppliers.product_id",
+   "product_suppliers.supplier_id"
+  ],
+  "entity": "product supply relationship",
+  "phrases": [
+   "supplier relationship",
+   "product sourcing",
+   "who supplies the product",
+   "supply link"
+  ]
+ }
+]

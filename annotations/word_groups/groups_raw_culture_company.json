@@ -1,0 +1,222 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "book_club.author_or_editor",
+    "book_club.publisher"
+   ],
+   "entity": "a book club selection (book/publication)",
+   "phrases": [
+    "book details",
+    "publication info",
+    "who made the book",
+    "source of the book"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "book_club.category",
+    "book_club.result"
+   ],
+   "entity": "a book club award/listing entry",
+   "phrases": [
+    "award info",
+    "recognition details",
+    "how it did",
+    "status in the competition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.budget_million",
+    "movie.gross_worldwide"
+   ],
+   "entity": "a movie",
+   "phrases": [
+    "money",
+    "financials",
+    "box office figures",
+    "earnings and costs"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "book_club",
+    "movie"
+   ],
+   "entity": "cultural works linked to a company",
+   "phrases": [
+    "title",
+    "work",
+    "release",
+    "creative work"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "culture_company.company_name",
+    "culture_company.type"
+   ],
+   "entity": "culture_company",
+   "phrases": [
+    "company info",
+    "business details",
+    "organization details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "culture_company.incorporated_in",
+    "culture_company.group_equity_shareholding"
+   ],
+   "entity": "culture_company",
+   "phrases": [
+    "ownership info",
+    "corporate status",
+    "company standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.title",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie details",
+    "film info",
+    "creative credits"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.year",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "production details",
+    "release info",
+    "film background"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "book_club.author_or_editor",
+    "book_club.publisher"
+   ],
+   "entity": "a book club selection (book/publication)",
+   "phrases": [
+    "book details",
+    "publication info",
+    "who made the book",
+    "source of the book"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "book_club.category",
+    "book_club.result"
+   ],
+   "entity": "a book club award/listing entry",
+   "phrases": [
+    "award info",
+    "recognition details",
+    "how it did",
+    "status in the competition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.budget_million",
+    "movie.gross_worldwide"
+   ],
+   "entity": "a movie",
+   "phrases": [
+    "money",
+    "financials",
+    "box office figures",
+    "earnings and costs"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "book_club",
+    "movie"
+   ],
+   "entity": "cultural works linked to a company",
+   "phrases": [
+    "title",
+    "work",
+    "release",
+    "creative work"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "culture_company.company_name",
+    "culture_company.type"
+   ],
+   "entity": "culture_company",
+   "phrases": [
+    "company info",
+    "business details",
+    "organization details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "culture_company.incorporated_in",
+    "culture_company.group_equity_shareholding"
+   ],
+   "entity": "culture_company",
+   "phrases": [
+    "ownership info",
+    "corporate status",
+    "company standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.title",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "movie details",
+    "film info",
+    "creative credits"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "movie.year",
+    "movie.director"
+   ],
+   "entity": "movie",
+   "phrases": [
+    "production details",
+    "release info",
+    "film background"
+   ]
+  }
+ ]
+}

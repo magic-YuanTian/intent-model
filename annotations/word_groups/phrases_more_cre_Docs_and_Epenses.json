@@ -1,0 +1,31 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": [
+  "overview",
+  "summary",
+  "remarks",
+  "comments",
+  "extras",
+  "title and summary",
+  "about it"
+ ],
+ "ref_document_types.document_type_description|ref_document_types.document_type_name": [
+  "kind",
+  "category",
+  "format",
+  "class",
+  "sort",
+  "what kind it is",
+  "grade",
+  "quality"
+ ],
+ "documents_with_expenses.document_details|ref_budget_codes.budget_type_description": [
+  "backing",
+  "who pays",
+  "sponsor",
+  "source of money",
+  "financing",
+  "what it's for",
+  "category",
+  "purpose"
+ ]
+}

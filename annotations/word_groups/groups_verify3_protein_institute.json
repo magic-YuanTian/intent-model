@@ -1,0 +1,282 @@
+{
+ "building.street_address|building.years_as_tallest": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "building details"
+ },
+ "building.floors|building.height_feet": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.18,
+  "word": "size"
+ },
+ "institution.location|institution.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "school details"
+ },
+ "institution.founded|institution.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "school details"
+ },
+ "institution.enrollment|institution.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "school details"
+ },
+ "institution.location|institution.team": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "school details"
+ },
+ "institution.location|institution.primary_conference": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.86,
+  "word": "school athletics"
+ },
+ "institution.founded|institution.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "school details"
+ },
+ "institution.enrollment|institution.founded": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "school details"
+ },
+ "institution.founded|institution.team": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "school details"
+ },
+ "institution.founded|institution.primary_conference": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "school details"
+ },
+ "institution.enrollment|institution.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "school details"
+ },
+ "institution.team|institution.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.01,
+  "different": 0.84,
+  "word": "school athletics"
+ },
+ "institution.primary_conference|institution.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.01,
+  "different": 0.7,
+  "word": "classification"
+ },
+ "institution.enrollment|institution.team": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.86,
+  "word": "school athletics"
+ },
+ "institution.enrollment|institution.primary_conference": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.86,
+  "word": "school athletics"
+ },
+ "institution.primary_conference|institution.team": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.03,
+  "different": 0.18,
+  "word": "athletics"
+ },
+ "protein.common_name|protein.protein_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.83,
+  "parts": 0.03,
+  "different": 0.12,
+  "word": "name"
+ },
+ "protein.divergence_from_human_lineage|protein.sequence_identity_to_human_protein": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.04,
+  "different": 0.16,
+  "word": "similarity to human"
+ },
+ "building.name|building.street_address": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.72,
+  "different": 0.19,
+  "word": "building"
+ },
+ "building.name|building.years_as_tallest": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "building details"
+ },
+ "building.height_feet|building.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "building details"
+ },
+ "building.floors|building.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "building details"
+ },
+ "institution.institution|institution.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.74,
+  "different": 0.17,
+  "word": "school"
+ },
+ "institution.founded|institution.institution": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "school details"
+ },
+ "institution.institution|institution.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "institution"
+ },
+ "institution.enrollment|institution.institution": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "institution"
+ },
+ "institution.institution|institution.team": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.87,
+  "word": "school"
+ },
+ "institution.institution|institution.primary_conference": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.01,
+  "different": 0.89,
+  "word": "school"
+ },
+ "protein.common_name|protein.divergence_from_human_lineage": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "protein"
+ },
+ "protein.accession_number|protein.common_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "protein"
+ },
+ "protein.common_name|protein.sequence_length": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "protein"
+ },
+ "protein.common_name|protein.sequence_identity_to_human_protein": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "protein"
+ },
+ "protein.accession_number|protein.protein_name": {
+  "duplicates": 0.08,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.72,
+  "word": "protein name"
+ },
+ "protein.protein_name|protein.sequence_length": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "protein"
+ },
+ "protein.protein_name|protein.sequence_identity_to_human_protein": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "protein"
+ },
+ "protein.divergence_from_human_lineage|protein.sequence_length": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "protein measure"
+ },
+ "protein.accession_number|protein.sequence_length": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.91,
+  "word": "protein identifier"
+ },
+ "protein.accession_number|protein.sequence_identity_to_human_protein": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "protein identifier"
+ },
+ "protein.sequence_identity_to_human_protein|protein.sequence_length": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.76,
+  "word": "protein measure"
+ }
+}

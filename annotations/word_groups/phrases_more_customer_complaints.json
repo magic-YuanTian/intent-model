@@ -1,0 +1,28 @@
+{
+ "complaints.complaint_outcome_code|complaints.complaint_status_code": [
+  "progress",
+  "situation",
+  "where it stands",
+  "verdict",
+  "handling",
+  "disposition",
+  "closure",
+  "outcome"
+ ],
+ "customers.email_address|customers.phone_number": [
+  "reach",
+  "get in touch",
+  "get hold of",
+  "call or write",
+  "communication channels",
+  "ways to contact"
+ ],
+ "staff.email_address|staff.phone_number": [
+  "reach",
+  "get in touch",
+  "get hold of",
+  "call or write",
+  "communication channels",
+  "ways to contact"
+ ]
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "account",
+   "client"
+  ],
+  "entity": "district",
+  "phrases": [
+   "customer"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "loan",
+   "order"
+  ],
+  "entity": "account",
+  "phrases": [
+   "payment",
+   "money owed",
+   "payments"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "loan",
+   "trans"
+  ],
+  "entity": "account",
+  "phrases": [
+   "transaction"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "order",
+   "trans"
+  ],
+  "entity": "account",
+  "phrases": [
+   "payment",
+   "transfer",
+   "transaction"
+  ],
+  "source": "siblings"
+ }
+]

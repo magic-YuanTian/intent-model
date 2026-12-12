@@ -1,0 +1,26 @@
+{
+ "airlines.abbreviation|airlines.airline": {
+  "strength": 0.18,
+  "word": "airline identifier"
+ },
+ "airports.airportname|airports.city": {
+  "strength": 0.0,
+  "word": "place name"
+ },
+ "airports.country|airports.countryabbrev": {
+  "strength": 0.92,
+  "word": "country"
+ },
+ "airlines|airports": {
+  "strength": 0.0,
+  "word": "aviation entity"
+ },
+ "flights.destairport|flights.sourceairport": {
+  "strength": 0.0,
+  "word": "airport"
+ },
+ "airlines.country|airports.country": {
+  "strength": 0.35,
+  "word": "country"
+ }
+}

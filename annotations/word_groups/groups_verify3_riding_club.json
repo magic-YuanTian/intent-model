@@ -1,0 +1,100 @@
+{
+ "club.region|club.start_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "club details"
+ },
+ "coach.gender|coach.rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.87,
+  "word": "coach details"
+ },
+ "match_result.big_silver|match_result.bronze|match_result.gold|match_result.small_silver": {
+  "duplicates": 0.01,
+  "alternatives": 0.84,
+  "parts": 0.1,
+  "different": 0.05,
+  "word": "medals"
+ },
+ "match_result.big_silver|match_result.bronze|match_result.gold|match_result.points|match_result.small_silver": {
+  "duplicates": 0.01,
+  "alternatives": 0.35,
+  "parts": 0.5,
+  "different": 0.14,
+  "word": "results"
+ },
+ "player.occupation|player.residence|player.sponsor_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.81,
+  "word": "player details"
+ },
+ "player.gender|player.occupation|player.residence": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.05,
+  "different": 0.86,
+  "word": "player details"
+ },
+ "player.rank|player.votes": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.18,
+  "word": "standing"
+ },
+ "coach|player_coach": {
+  "duplicates": 0.02,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.8,
+  "word": "coaching"
+ },
+ "club.club_name|club.region|club.start_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.22,
+  "different": 0.72,
+  "word": "club details"
+ },
+ "coach.coach_name|coach.gender|coach.rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.2,
+  "different": 0.75,
+  "word": "coach details"
+ },
+ "match_result.points|match_result.rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.68,
+  "parts": 0.07,
+  "different": 0.24,
+  "word": "performance"
+ },
+ "player.gender|player.occupation|player.player_name|player.residence": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.28,
+  "different": 0.68,
+  "word": "player profile"
+ },
+ "player.occupation|player.player_name|player.residence|player.sponsor_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.24,
+  "different": 0.71,
+  "word": "player profile"
+ },
+ "player.player_name|player.rank|player.votes": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.69,
+  "word": "player standing"
+ }
+}

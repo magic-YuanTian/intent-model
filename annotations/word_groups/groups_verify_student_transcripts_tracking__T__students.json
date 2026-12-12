@@ -1,0 +1,106 @@
+{
+ "addresses.line_1|addresses.line_2|addresses.line_3": {
+  "strength": 0.15,
+  "word": "street address"
+ },
+ "learners.current_address_id|learners.permanent_address_id": {
+  "strength": 0.35,
+  "word": "address"
+ },
+ "learners.first_name|learners.last_name|learners.middle_name": {
+  "strength": 0.9,
+  "word": "name"
+ },
+ "learners.cell_mobile_number|learners.email_address": {
+  "strength": 0.75,
+  "word": "contact"
+ },
+ "learners.date_first_registered|learners.date_left": {
+  "strength": 0.1,
+  "word": "enrollment date"
+ },
+ "pupils.current_address_id|pupils.permanent_address_id": {
+  "strength": 0.35,
+  "word": "address"
+ },
+ "pupils.first_name|pupils.last_name|pupils.middle_name": {
+  "strength": 0.9,
+  "word": "name"
+ },
+ "pupils.cell_mobile_number|pupils.email_address": {
+  "strength": 0.75,
+  "word": "contact"
+ },
+ "pupils.date_first_registered|pupils.date_left": {
+  "strength": 0.1,
+  "word": "enrollment date"
+ },
+ "learners|pupils": {
+  "strength": 0.95,
+  "word": "students"
+ },
+ "addresses.city|addresses.country|addresses.state_province_county|addresses.zip_postcode": {
+  "strength": 0.2,
+  "word": "address"
+ },
+ "courses.course_description|courses.course_name": {
+  "strength": 0.0,
+  "word": "course"
+ },
+ "degree_programs.degree_summary_description|degree_programs.degree_summary_name": {
+  "strength": 0.0,
+  "word": "degree program"
+ },
+ "departments.department_description|departments.department_name": {
+  "strength": 0.0,
+  "word": "department"
+ },
+ "sections.section_description|sections.section_name": {
+  "strength": 0.0,
+  "word": "section"
+ },
+ "semesters.semester_description|semesters.semester_name": {
+  "strength": 0.0,
+  "word": "semester"
+ },
+ "transcripts.other_details|transcripts.transcript_date": {
+  "strength": 0.0,
+  "word": "transcript"
+ },
+ "learners.first_name|pupils.first_name": {
+  "strength": 0.95,
+  "word": "first name"
+ },
+ "learners.middle_name|pupils.middle_name": {
+  "strength": 0.95,
+  "word": "middle name"
+ },
+ "learners.last_name|pupils.last_name": {
+  "strength": 0.95,
+  "word": "last name"
+ },
+ "learners.cell_mobile_number|pupils.cell_mobile_number": {
+  "strength": 0.95,
+  "word": "cell number"
+ },
+ "learners.email_address|pupils.email_address": {
+  "strength": 0.95,
+  "word": "email address"
+ },
+ "learners.ssn|pupils.ssn": {
+  "strength": 0.95,
+  "word": "ssn"
+ },
+ "learners.date_first_registered|pupils.date_first_registered": {
+  "strength": 0.95,
+  "word": "registration date"
+ },
+ "learners.date_left|pupils.date_left": {
+  "strength": 0.95,
+  "word": "date left"
+ },
+ "learners.other_student_details|pupils.other_student_details": {
+  "strength": 0.95,
+  "word": "other student details"
+ }
+}

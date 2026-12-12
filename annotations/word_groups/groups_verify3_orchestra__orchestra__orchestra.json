@@ -1,0 +1,86 @@
+{
+ "orchestra.band_name|orchestra.ensemble_name": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "orchestra name"
+ },
+ "performance.official_ratings_(millions)|performance.share": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "ratings"
+ },
+ "performance.official_ratings_(millions)|performance.weekly_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.82,
+  "parts": 0.02,
+  "different": 0.15,
+  "word": "ranking"
+ },
+ "performance.share|performance.weekly_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.8,
+  "parts": 0.03,
+  "different": 0.16,
+  "word": "performance rating"
+ },
+ "performance|show": {
+  "duplicates": 0.03,
+  "alternatives": 0.12,
+  "parts": 0.05,
+  "different": 0.8,
+  "word": "event"
+ },
+ "conductor.age|conductor.year_of_work": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.25,
+  "word": "experience"
+ },
+ "orchestra.major_record_format|orchestra.record_company": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "recording details"
+ },
+ "performance.date|performance.type": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.87,
+  "different": 0.05,
+  "word": "performance details"
+ },
+ "show.attendance|show.if_first_show": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "show details"
+ },
+ "show.attendance|show.result": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.01,
+  "different": 0.81,
+  "word": "show outcome"
+ },
+ "show.if_first_show|show.result": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "show details"
+ },
+ "conductor|orchestra": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "orchestra"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "machine.machine_series|machine.making_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "machine details"
+ },
+ "machine.quality_rank|machine.value_points": {
+  "duplicates": 0.08,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "rating"
+ },
+ "technician.age|technician.starting_year": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.08,
+  "different": 0.32,
+  "word": "experience"
+ },
+ "machine|technician": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "personnel"
+ },
+ "machine.class|machine.team": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.04,
+  "different": 0.77,
+  "word": "machine category"
+ },
+ "repair.launch_date|repair.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.69,
+  "word": "repair"
+ },
+ "repair.launch_date|repair.notes": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "repair details"
+ },
+ "technician.name|technician.team": {
+  "duplicates": 0.01,
+  "alternatives": 0.07,
+  "parts": 0.03,
+  "different": 0.89,
+  "word": "technician info"
+ }
+}

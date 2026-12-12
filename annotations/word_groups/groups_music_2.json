@@ -1,0 +1,155 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "albums.year",
+   "albums.label",
+   "albums.type"
+  ],
+  "entity": "album",
+  "phrases": [
+   "release details",
+   "publication info",
+   "record details",
+   "album information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "band.firstname",
+   "band.lastname"
+  ],
+  "entity": "band member",
+  "phrases": [
+   "name",
+   "full name",
+   "person's name",
+   "who it is"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "instruments",
+   "performance"
+  ],
+  "entity": "band member's role on a song",
+  "phrases": [
+   "part",
+   "role",
+   "contribution",
+   "what they do"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "instruments",
+   "vocals"
+  ],
+  "entity": "band member's musical contribution to a song",
+  "phrases": [
+   "part",
+   "contribution",
+   "musical role",
+   "what they do on the song"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "performance",
+   "vocals"
+  ],
+  "entity": "band member's performance contribution to a song",
+  "phrases": [
+   "part",
+   "role",
+   "performance details",
+   "stage contribution"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "albums.title",
+   "albums.year"
+  ],
+  "entity": "albums",
+  "phrases": [
+   "album identity",
+   "which album",
+   "album details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "albums.title",
+   "albums.label",
+   "albums.type"
+  ],
+  "entity": "albums",
+  "phrases": [
+   "album information",
+   "release information",
+   "record details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "songs.songid",
+   "songs.title"
+  ],
+  "entity": "songs",
+  "phrases": [
+   "song",
+   "track",
+   "song identity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tracklists.albumid",
+   "tracklists.position",
+   "tracklists.songid"
+  ],
+  "entity": "tracklists",
+  "phrases": [
+   "track listing",
+   "album track entry",
+   "tracklist entry"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "vocals.bandmate",
+   "vocals.type"
+  ],
+  "entity": "vocals",
+  "phrases": [
+   "vocal part",
+   "singing role",
+   "vocal contribution"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "instruments",
+   "performance",
+   "vocals"
+  ],
+  "entity": "song contributions by band members",
+  "phrases": [
+   "part",
+   "role",
+   "contribution",
+   "what they do on the song"
+  ]
+ }
+]

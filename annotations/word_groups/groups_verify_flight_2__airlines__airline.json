@@ -1,0 +1,38 @@
+{
+ "airlines.carrier|airlines.company": {
+  "strength": 0.98,
+  "word": "airline"
+ },
+ "airports.city|airports.country": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "airports.airportname|airports.city": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "airports.airportname|airports.country": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "airlines|airports": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "airlines.abbreviation|airlines.carrier": {
+  "strength": 0.72,
+  "word": "airline"
+ },
+ "airlines.abbreviation|airlines.company": {
+  "strength": 0.68,
+  "word": "airline"
+ },
+ "airports.country|airports.countryabbrev": {
+  "strength": 0.9,
+  "word": "country"
+ },
+ "airlines.country|airports.country": {
+  "strength": 0.35,
+  "word": "country"
+ }
+}

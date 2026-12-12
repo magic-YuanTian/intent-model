@@ -1,0 +1,100 @@
+{
+ "conductor.age|conductor.year_of_work": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.21,
+  "word": "experience"
+ },
+ "ensemble.major_record_format|ensemble.record_company": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "recording details"
+ },
+ "performance.official_ratings_(millions)|performance.share|performance.weekly_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.86,
+  "parts": 0.03,
+  "different": 0.1,
+  "word": "ratings"
+ },
+ "show.attendance|show.if_first_show|show.result": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "show details"
+ },
+ "symphony.major_record_format|symphony.record_company": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "recording details"
+ },
+ "ensemble|symphony": {
+  "duplicates": 0.96,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "orchestra"
+ },
+ "conductor.name|conductor.nationality": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "personal details"
+ },
+ "ensemble.orchestra|ensemble.year_of_founded": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "orchestra details"
+ },
+ "performance.date|performance.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.73,
+  "word": "performance details"
+ },
+ "symphony.orchestra|symphony.year_of_founded": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "orchestra details"
+ },
+ "ensemble.orchestra|symphony.orchestra": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "orchestra"
+ },
+ "ensemble.record_company|symphony.record_company": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "record company"
+ },
+ "ensemble.year_of_founded|symphony.year_of_founded": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "year founded"
+ },
+ "ensemble.major_record_format|symphony.major_record_format": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "record format"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "teacher.full_name",
+    "teacher.title"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "name",
+    "teacher identity",
+    "what the teacher is called",
+    "teacher designation"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "teacher.full_name",
+    "teacher.title"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "name",
+    "teacher identity",
+    "what the teacher is called",
+    "teacher designation"
+   ]
+  }
+ ]
+}

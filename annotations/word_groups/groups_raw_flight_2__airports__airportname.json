@@ -1,0 +1,178 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.airline",
+    "airlines.abbreviation"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline name",
+    "carrier name",
+    "what the airline is called",
+    "airline identifier"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country",
+    "airports.countryabbrev"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "geographic info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.aerodrome_name",
+    "airports.aviation_terminal"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport name",
+    "facility name",
+    "what the airport is called",
+    "airport designation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airports"
+   ],
+   "entity": "flight-related entities referenced by flights",
+   "phrases": [
+    "flight details",
+    "travel information",
+    "transport entities",
+    "things involved in a flight"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.aerodrome_name",
+    "airports.aviation_terminal",
+    "airports.airportcode"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport identifier",
+    "airport designation",
+    "airport reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country",
+    "airports.countryabbrev",
+    "airports.airportcode"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport location reference",
+    "where the airport is identified",
+    "place identifier for the airport"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.airline",
+    "airlines.abbreviation"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline name",
+    "carrier name",
+    "what the airline is called",
+    "airline identifier"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country",
+    "airports.countryabbrev"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "geographic info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.aerodrome_name",
+    "airports.aviation_terminal"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport name",
+    "facility name",
+    "what the airport is called",
+    "airport designation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airports"
+   ],
+   "entity": "flight-related entities referenced by flights",
+   "phrases": [
+    "flight details",
+    "travel information",
+    "transport entities",
+    "things involved in a flight"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.aerodrome_name",
+    "airports.aviation_terminal",
+    "airports.airportcode"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport identifier",
+    "airport designation",
+    "airport reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country",
+    "airports.countryabbrev",
+    "airports.airportcode"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport location reference",
+    "where the airport is identified",
+    "place identifier for the airport"
+   ]
+  }
+ ]
+}

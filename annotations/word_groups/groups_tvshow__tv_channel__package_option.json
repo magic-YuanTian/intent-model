@@ -1,0 +1,119 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.directed_by",
+   "cartoon.written_by"
+  ],
+  "entity": "cartoon episode",
+  "phrases": [
+   "creator",
+   "who made it",
+   "production staff",
+   "creative team"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.country",
+   "tv_channel.language"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "origin",
+   "background",
+   "locale",
+   "regional details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.subscription_option",
+   "tv_channel.tv_service_option"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "package",
+   "plan",
+   "service tier",
+   "access option"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.share",
+   "tv_series.18_49_rating_share",
+   "tv_series.viewers_m",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv series episode",
+  "phrases": [
+   "performance",
+   "audience results",
+   "viewing stats",
+   "how well it did",
+   "ratings info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "cartoon",
+   "tv_series"
+  ],
+  "entity": "television episodes/program entries linked to channels",
+  "phrases": [
+   "show",
+   "program",
+   "episode",
+   "broadcast content",
+   "tv entry"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.title",
+   "cartoon.original_air_date",
+   "cartoon.production_code"
+  ],
+  "entity": "cartoon episode",
+  "phrases": [
+   "episode details",
+   "broadcast details",
+   "episode info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.content",
+   "tv_channel.pixel_aspect_ratio_par",
+   "tv_channel.hight_definition_tv",
+   "tv_channel.pay_per_view_ppv"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "channel features",
+   "technical and service details",
+   "broadcast options"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.episode",
+   "tv_series.air_date"
+  ],
+  "entity": "tv series episode",
+  "phrases": [
+   "episode details",
+   "broadcast details",
+   "episode info"
+  ]
+ }
+]

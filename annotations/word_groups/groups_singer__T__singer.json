@@ -1,0 +1,17 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "musician",
+   "vocalist"
+  ],
+  "entity": "singer/person",
+  "phrases": [
+   "singer",
+   "performer",
+   "artist",
+   "person",
+   "vocalist"
+  ]
+ }
+]

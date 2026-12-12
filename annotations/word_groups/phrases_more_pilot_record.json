@@ -1,0 +1,22 @@
+{
+ "aircraft.fuel_propulsion|aircraft.powertrain": [
+  "what powers it",
+  "motor",
+  "fuel",
+  "drive",
+  "runs on",
+  "mechanics",
+  "machinery",
+  "energy source"
+ ],
+ "pilot.position|pilot.rank": [
+  "level",
+  "job",
+  "title",
+  "where they sit",
+  "seniority",
+  "slot",
+  "grade",
+  "post"
+ ]
+}

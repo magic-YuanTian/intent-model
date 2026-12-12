@@ -1,0 +1,79 @@
+{
+ "instructor.hometown|instructor.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "details"
+ },
+ "professor.hometown|professor.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "details"
+ },
+ "instructor|professor": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "teacher"
+ },
+ "course.course|course.staring_date": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.07,
+  "different": 0.9,
+  "word": "course details"
+ },
+ "instructor.age|instructor.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.84,
+  "word": "details"
+ },
+ "instructor.age|instructor.hometown": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.05,
+  "different": 0.86,
+  "word": "details"
+ },
+ "professor.age|professor.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.84,
+  "word": "details"
+ },
+ "professor.age|professor.hometown": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.05,
+  "different": 0.86,
+  "word": "details"
+ },
+ "instructor.name|professor.name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ },
+ "instructor.age|professor.age": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "age"
+ },
+ "instructor.hometown|professor.hometown": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "hometown"
+ }
+}

@@ -1,0 +1,180 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "course.title",
+   "course.dept_name"
+  ],
+  "entity": "a course",
+  "phrases": [
+   "what it is",
+   "course details",
+   "course information",
+   "how the course is identified"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "section.building",
+   "section.room_number"
+  ],
+  "entity": "a class section",
+  "phrases": [
+   "location",
+   "where it meets",
+   "meeting place",
+   "classroom"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "time_slot.day",
+   "time_slot.start_hr",
+   "time_slot.start_min",
+   "time_slot.end_hr",
+   "time_slot.end_min"
+  ],
+  "entity": "a time slot",
+  "phrases": [
+   "when it meets",
+   "schedule",
+   "meeting time",
+   "class time"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "takes",
+   "teaches"
+  ],
+  "entity": "participation in a course section",
+  "phrases": [
+   "enrollment or assignment",
+   "who is involved in a class",
+   "class participation",
+   "connection to a section"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.building",
+   "department.budget"
+  ],
+  "entity": "department",
+  "phrases": [
+   "department details",
+   "department information",
+   "about the department"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.dept_name",
+   "student.tot_cred"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student details",
+   "student information",
+   "academic profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "instructor.dept_name",
+   "instructor.salary"
+  ],
+  "entity": "instructor",
+  "phrases": [
+   "instructor details",
+   "instructor information",
+   "employment details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "section.semester",
+   "section.year"
+  ],
+  "entity": "section",
+  "phrases": [
+   "term",
+   "when it is offered",
+   "offering term"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "takes.semester",
+   "takes.year",
+   "takes.grade"
+  ],
+  "entity": "taking a class",
+  "phrases": [
+   "course record",
+   "enrollment details",
+   "result in a class"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "teaches.semester",
+   "teaches.year"
+  ],
+  "entity": "teaching assignment",
+  "phrases": [
+   "teaching term",
+   "when it was taught",
+   "assignment term"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "classroom.building",
+   "classroom.room_number",
+   "classroom.capacity"
+  ],
+  "entity": "classroom",
+  "phrases": [
+   "classroom details",
+   "room information",
+   "room details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "advisor.s_id",
+   "advisor.i_id"
+  ],
+  "entity": "advising relationship",
+  "phrases": [
+   "advisor assignment",
+   "advising connection",
+   "who advises whom"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "prereq.course_id",
+   "prereq.prereq_id"
+  ],
+  "entity": "prerequisite relationship",
+  "phrases": [
+   "prerequisite",
+   "course requirement",
+   "required course"
+  ]
+ }
+]

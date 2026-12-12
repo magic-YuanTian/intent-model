@@ -1,0 +1,30 @@
+{
+ "college.college_location|college.leader_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.08,
+  "different": 0.87,
+  "word": "college details"
+ },
+ "college|member": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "competition entities"
+ },
+ "member.country|member.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "member details"
+ },
+ "round.decoration_theme|round.rank_in_round": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.07,
+  "different": 0.8,
+  "word": "round result"
+ }
+}

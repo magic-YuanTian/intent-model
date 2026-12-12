@@ -1,0 +1,79 @@
+{
+ "albums.label|albums.type|albums.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "album details"
+ },
+ "band.firstname|band.lastname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.94,
+  "different": 0.01,
+  "word": "name"
+ },
+ "instruments|performance": {
+  "duplicates": 0.02,
+  "alternatives": 0.56,
+  "parts": 0.06,
+  "different": 0.36,
+  "word": "role"
+ },
+ "instruments|vocals": {
+  "duplicates": 0.02,
+  "alternatives": 0.62,
+  "parts": 0.04,
+  "different": 0.32,
+  "word": "role"
+ },
+ "performance|vocals": {
+  "duplicates": 0.02,
+  "alternatives": 0.68,
+  "parts": 0.04,
+  "different": 0.26,
+  "word": "role"
+ },
+ "albums.title|albums.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "album"
+ },
+ "albums.label|albums.title|albums.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.07,
+  "different": 0.8,
+  "word": "album details"
+ },
+ "songs.songid|songs.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.01,
+  "parts": 0.02,
+  "different": 0.96,
+  "word": "song"
+ },
+ "tracklists.albumid|tracklists.position|tracklists.songid": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "track listing"
+ },
+ "vocals.bandmate|vocals.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.05,
+  "different": 0.8,
+  "word": "vocal role"
+ },
+ "instruments|performance|vocals": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.03,
+  "different": 0.22,
+  "word": "role"
+ }
+}

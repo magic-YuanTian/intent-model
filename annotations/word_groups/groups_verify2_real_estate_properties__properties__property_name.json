@@ -1,0 +1,249 @@
+{
+ "other_available_features.feature_description|other_available_features.feature_name|other_available_features.feature_type_code": {
+  "votes": [
+   0.47,
+   0.66,
+   0.45
+  ],
+  "questions": [
+   "What feature is it?",
+   "What feature is that?",
+   "What feature is it?"
+  ],
+  "strength": 0.5266666666666666
+ },
+ "other_property_features.feature_id|other_property_features.property_feature_description": {
+  "votes": [
+   0.25,
+   0.24,
+   0.55
+  ],
+  "questions": [
+   "What feature does the property have?",
+   "Which feature is it?",
+   "What feature does the property have?"
+  ],
+  "strength": 0.3466666666666667
+ },
+ "properties.date_on_market|properties.date_sold": {
+  "votes": [
+   0.92,
+   0.95,
+   0.9
+  ],
+  "questions": [
+   "What is the property's date?",
+   "What is the property's date?",
+   "What is the property's date?"
+  ],
+  "strength": 0.9233333333333333
+ },
+ "properties.name|properties.title": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the property's name?",
+   "What is the property's name?",
+   "What is the property's name?"
+  ],
+  "strength": 0.98
+ },
+ "properties.agreed_selling_price|properties.buyer_offered_price|properties.vendor_requested_price": {
+  "votes": [
+   0.95,
+   0.97,
+   0.95
+  ],
+  "questions": [
+   "What is the price?",
+   "What is the price?",
+   "What is the price?"
+  ],
+  "strength": 0.9566666666666667
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3": {
+  "votes": [
+   0.88,
+   0.93,
+   0.9
+  ],
+  "questions": [
+   "What are the apartment features?",
+   "What are the apartment features?",
+   "What are the apartment features?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "properties.fld_feature_1|properties.fld_feature_2|properties.fld_feature_3": {
+  "votes": [
+   0.88,
+   0.93,
+   0.9
+  ],
+  "questions": [
+   "What are the field features?",
+   "What are the field features?",
+   "What are the field features?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "properties.hse_feature_1|properties.hse_feature_2|properties.hse_feature_3": {
+  "votes": [
+   0.88,
+   0.93,
+   0.9
+  ],
+  "questions": [
+   "What are the house features?",
+   "What are the house features?",
+   "What are the house features?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "properties.oth_feature_1|properties.oth_feature_2|properties.oth_feature_3": {
+  "votes": [
+   0.84,
+   0.9,
+   0.88
+  ],
+  "questions": [
+   "What are the other-property features?",
+   "What are the other-property features?",
+   "What are the other-property features?"
+  ],
+  "strength": 0.8733333333333334
+ },
+ "properties.shp_feature_1|properties.shp_feature_2|properties.shp_feature_3": {
+  "votes": [
+   0.88,
+   0.9,
+   0.9
+  ],
+  "questions": [
+   "What are the shop features?",
+   "What are the shop features?",
+   "What are the shop features?"
+  ],
+  "strength": 0.8933333333333334
+ },
+ "properties.name|properties.property_address|properties.title": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "ref_feature_types.feature_type_code|ref_feature_types.feature_type_name": {
+  "votes": [
+   0.93,
+   0.95,
+   0.92
+  ],
+  "questions": [
+   "What is the feature type?",
+   "What is the feature type?",
+   "What is the feature type?"
+  ],
+  "strength": 0.9333333333333332
+ },
+ "ref_property_types.property_type_code|ref_property_types.property_type_description": {
+  "votes": [
+   0.93,
+   0.95,
+   0.92
+  ],
+  "questions": [
+   "What is the property type?",
+   "What is the property type?",
+   "What is the property type?"
+  ],
+  "strength": 0.9333333333333332
+ },
+ "other_available_features|other_property_features": {
+  "votes": [
+   0.41,
+   0.36,
+   0.35
+  ],
+  "questions": [
+   "What features are there?",
+   "What features are there?",
+   "What features are there?"
+  ],
+  "strength": 0.37333333333333335
+ },
+ "properties.other_property_details|properties.property_id|properties.property_type_code": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "properties.property_address|properties.room_count": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "other_available_features.feature_id|other_available_features.feature_type_code": {
+  "votes": [
+   0.52,
+   0.1,
+   0.0
+  ],
+  "questions": [
+   "What is the feature identifier?",
+   "What feature type is it?",
+   ""
+  ],
+  "strength": 0.20666666666666667
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "votes": [
+   0.72,
+   0.9,
+   0.72
+  ],
+  "questions": [
+   "What is the feature?",
+   "What is the feature?",
+   "What is the feature?"
+  ],
+  "strength": 0.7799999999999999
+ },
+ "other_property_features.feature_id|other_property_features.property_feature_description|other_property_features.property_id": {
+  "votes": [
+   0.22,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What feature does this property have?",
+   "",
+   ""
+  ],
+  "strength": 0.07333333333333333
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "people.complete_name|people.full_name": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ }
+}

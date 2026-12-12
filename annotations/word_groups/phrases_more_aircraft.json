@@ -1,0 +1,29 @@
+{
+ "airport.domestic_passengers|airport.international_passengers|airport.transit_passengers": [
+  "travelers",
+  "people flying",
+  "flyers",
+  "visitors",
+  "passenger counts",
+  "headcount",
+  "footfall"
+ ],
+ "airport.aircraft_movements|airport.freight_metric_tonnes|airport.total_passengers": [
+  "how busy",
+  "busiest",
+  "workload",
+  "handled",
+  "volume handled",
+  "scale",
+  "business"
+ ],
+ "match.fastest_qualifying|match.winning_aircraft|match.winning_pilot": [
+  "podium",
+  "champions",
+  "standings",
+  "who came first",
+  "top performers",
+  "scoreboard",
+  "finished first"
+ ]
+}

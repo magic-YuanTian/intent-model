@@ -1,0 +1,100 @@
+{
+ "chip_model.ram_mib|chip_model.rom_mib": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.12,
+  "different": 0.08,
+  "word": "memory"
+ },
+ "chip_model.bluetooth|chip_model.wifi": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "connectivity"
+ },
+ "phone.accreditation_level|phone.accreditation_type": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.55,
+  "different": 0.2,
+  "word": "accreditation"
+ },
+ "screen_mode.char_cells|screen_mode.pixels": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.28,
+  "different": 0.12,
+  "word": "resolution"
+ },
+ "screen_mode.hardware_colours|screen_mode.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "display"
+ },
+ "chip_model|screen_mode": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "specifications"
+ },
+ "chip_model.launch_year|chip_model.model_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.95,
+  "word": "model"
+ },
+ "chip_model.slots|chip_model.wifi": {
+  "duplicates": 0.01,
+  "alternatives": 0.42,
+  "parts": 0.04,
+  "different": 0.53,
+  "word": "hardware features"
+ },
+ "chip_model.bluetooth|chip_model.slots": {
+  "duplicates": 0.01,
+  "alternatives": 0.48,
+  "parts": 0.03,
+  "different": 0.48,
+  "word": "hardware features"
+ },
+ "phone.company_name|phone.hardware_model_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.66,
+  "different": 0.15,
+  "word": "phone name"
+ },
+ "phone.accreditation_type|phone.date": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.22,
+  "different": 0.7,
+  "word": "accreditation"
+ },
+ "phone.accreditation_level|phone.date": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.28,
+  "different": 0.6,
+  "word": "accreditation"
+ },
+ "screen_mode.graphics_mode|screen_mode.type": {
+  "duplicates": 0.02,
+  "alternatives": 0.12,
+  "parts": 0.08,
+  "different": 0.78,
+  "word": "screen mode"
+ },
+ "screen_mode.map|screen_mode.used_kb": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.67,
+  "different": 0.14,
+  "word": "video memory"
+ }
+}

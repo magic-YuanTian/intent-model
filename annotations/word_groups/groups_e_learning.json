@@ -1,0 +1,114 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "course_authors_and_tutors.personal_name",
+   "course_authors_and_tutors.middle_name",
+   "course_authors_and_tutors.family_name"
+  ],
+  "entity": "course author/tutor",
+  "phrases": [
+   "name",
+   "full name",
+   "person's name",
+   "what they are called"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "course_authors_and_tutors.login_name",
+   "course_authors_and_tutors.password"
+  ],
+  "entity": "course author/tutor account",
+  "phrases": [
+   "login details",
+   "account credentials",
+   "sign-in information",
+   "account access"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.personal_name",
+   "students.middle_name",
+   "students.family_name"
+  ],
+  "entity": "student",
+  "phrases": [
+   "name",
+   "full name",
+   "person's name",
+   "what they are called"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.login_name",
+   "students.password"
+  ],
+  "entity": "student account",
+  "phrases": [
+   "login details",
+   "account credentials",
+   "sign-in information",
+   "account access"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student_course_enrolment.date_of_enrolment",
+   "student_course_enrolment.date_of_completion"
+  ],
+  "entity": "course enrolment",
+  "phrases": [
+   "course dates",
+   "enrolment timeline",
+   "when they took the course",
+   "participation dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "course_authors_and_tutors.address_line_1",
+   "course_authors_and_tutors.gender_mf"
+  ],
+  "entity": "author or tutor profile",
+  "phrases": [
+   "personal details",
+   "profile information",
+   "basic personal information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.date_of_registration",
+   "students.date_of_latest_logon"
+  ],
+  "entity": "student account activity",
+  "phrases": [
+   "account dates",
+   "activity dates",
+   "registration and login dates"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "course_authors_and_tutors",
+   "students"
+  ],
+  "entity": "person in the e-learning system",
+  "phrases": [
+   "users",
+   "people",
+   "accounts",
+   "platform members"
+  ]
+ }
+]

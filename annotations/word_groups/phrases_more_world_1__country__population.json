@@ -1,0 +1,57 @@
+{
+ "city.district|city.name": [
+  "town",
+  "situated",
+  "whereabouts",
+  "address",
+  "spot",
+  "district",
+  "region"
+ ],
+ "country.localname|country.name": [
+  "called",
+  "named",
+  "label",
+  "handle",
+  "known as",
+  "nation",
+  "native name"
+ ],
+ "country.continent|country.region": [
+  "zone",
+  "territory",
+  "corner",
+  "located",
+  "whereabouts",
+  "region of the world",
+  "situated"
+ ],
+ "country.citizen_count|country.headcount": [
+  "residents",
+  "citizens",
+  "populous",
+  "crowded",
+  "how many live there",
+  "headcount",
+  "people living"
+ ],
+ "country.gnp|country.gnpold": [
+  "wealth",
+  "income",
+  "GDP",
+  "rich",
+  "output",
+  "finances",
+  "earnings",
+  "prosperity"
+ ],
+ "country.code|country.code2": [
+  "abbreviation",
+  "tag",
+  "ISO",
+  "initials",
+  "label",
+  "ID",
+  "short form"
+ ]
+}

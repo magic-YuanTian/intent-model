@@ -1,0 +1,107 @@
+{
+ "city.official_name|city.status": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "city info"
+ },
+ "city.area_km_2|city.census_ranking|city.population": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.07,
+  "different": 0.2,
+  "word": "city statistics"
+ },
+ "farm.total_horses|farm.working_horses": {
+  "duplicates": 0.02,
+  "alternatives": 0.63,
+  "parts": 0.1,
+  "different": 0.25,
+  "word": "horses"
+ },
+ "farm.bulls|farm.cows|farm.oxen|farm.total_cattle": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.58,
+  "different": 0.17,
+  "word": "cattle"
+ },
+ "farm.pigs|farm.sheep_and_goats|farm.total_cattle|farm.total_horses": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "livestock"
+ },
+ "farm.bulls|farm.cows|farm.oxen|farm.pigs|farm.sheep_and_goats": {
+  "duplicates": 0.01,
+  "alternatives": 0.88,
+  "parts": 0.02,
+  "different": 0.09,
+  "word": "animals"
+ },
+ "farm_competition.hosts|farm_competition.theme|farm_competition.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.12,
+  "different": 0.82,
+  "word": "competition details"
+ },
+ "competition_record.competition_id|competition_record.rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "competition result"
+ },
+ "competition_record|farm": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.05,
+  "different": 0.9,
+  "word": "farm competition records"
+ },
+ "farm.bulls|farm.cows|farm.oxen|farm.pigs|farm.sheep_and_goats|farm.total_cattle|farm.total_horses|farm.working_horses|farm.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.10000000000000002,
+  "word": "farm statistics"
+ },
+ "farm_competition.host_city_id|farm_competition.hosts|farm_competition.theme|farm_competition.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "competition details"
+ },
+ "competition_record.farm_id|competition_record.rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.73,
+  "word": "competition result"
+ },
+ "competition_record|farm_competition": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.06,
+  "different": 0.88,
+  "word": "competition records"
+ },
+ "competition_record.competition_id|farm_competition.competition_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "competition id"
+ },
+ "competition_record.farm_id|farm.farm_id": {
+  "duplicates": 0.98,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "farm id"
+ }
+}

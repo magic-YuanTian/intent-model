@@ -1,0 +1,42 @@
+{
+ "building.floors|building.height_feet": [
+  "how high",
+  "stature",
+  "tallness",
+  "scale",
+  "levels",
+  "measurements",
+  "storeys and feet",
+  "proportions"
+ ],
+ "institution.primary_conference|institution.team": [
+  "teams",
+  "games",
+  "athletes",
+  "competing",
+  "league",
+  "play",
+  "varsity",
+  "fixtures"
+ ],
+ "protein.common_name|protein.protein_name": [
+  "called",
+  "named",
+  "title",
+  "label",
+  "how it's known",
+  "popular or scientific name",
+  "term",
+  "handle"
+ ],
+ "protein.divergence_from_human_lineage|protein.sequence_identity_to_human_protein": [
+  "resemblance",
+  "how close",
+  "relatedness",
+  "kinship",
+  "match to us",
+  "similar to people",
+  "evolutionary distance",
+  "likeness"
+ ]
+}

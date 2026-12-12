@@ -1,0 +1,30 @@
+{
+ "car_makers.fullname|car_makers.maker": [
+  "marque",
+  "carmaker",
+  "producer",
+  "called",
+  "label"
+ ],
+ "countries.name|countries.nationname": [
+  "land",
+  "territory",
+  "homeland",
+  "called",
+  "title"
+ ],
+ "car_makers|model_list": [
+  "marque",
+  "carmaker",
+  "producer",
+  "who builds it",
+  "line"
+ ],
+ "car_names.make|car_names.model": [
+  "title",
+  "label",
+  "badge",
+  "called",
+  "identity"
+ ]
+}

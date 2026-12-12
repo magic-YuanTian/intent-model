@@ -1,0 +1,22 @@
+{
+ "votes.generated|votes.produced": {
+  "strength": 0.92,
+  "word": "timestamp"
+ },
+ "area_code_state|votes": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "votes.phone_number|votes.state": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "area_code_state.area_code|area_code_state.state": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "contestants.contestant_name|contestants.contestant_number": {
+  "strength": 0.78,
+  "word": "contestant"
+ }
+}

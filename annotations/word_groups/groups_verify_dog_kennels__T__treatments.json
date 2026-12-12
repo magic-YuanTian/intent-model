@@ -1,0 +1,70 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "strength": 0.28,
+  "word": "left date"
+ },
+ "owners.cell_number|owners.home_phone": {
+  "strength": 0.96,
+  "word": "phone number"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "strength": 0.96,
+  "word": "phone number"
+ },
+ "procedures|therapies": {
+  "strength": 0.98,
+  "word": "treatments"
+ },
+ "owners.first_name|owners.last_name": {
+  "strength": 0.93,
+  "word": "name"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "strength": 0.93,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "strength": 0.95,
+  "word": "address"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "strength": 0.95,
+  "word": "address"
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "strength": 0.08,
+  "word": "age"
+ },
+ "procedures.treatment_type_code|therapies.treatment_type_code": {
+  "strength": 0.99,
+  "word": "treatment type"
+ },
+ "procedures.date_of_treatment|therapies.date_of_treatment": {
+  "strength": 0.99,
+  "word": "treatment date"
+ },
+ "procedures.cost_of_treatment|therapies.cost_of_treatment": {
+  "strength": 0.99,
+  "word": "treatment cost"
+ },
+ "procedures.dog_id|therapies.dog_id": {
+  "strength": 0.99,
+  "word": "dog"
+ },
+ "procedures.professional_id|therapies.professional_id": {
+  "strength": 0.99,
+  "word": "professional"
+ },
+ "procedures.treatment_id|therapies.treatment_id": {
+  "strength": 0.99,
+  "word": "treatment"
+ },
+ "breeds|sizes": {
+  "strength": 0.45,
+  "word": "kind of dog"
+ },
+ "charges|treatment_types": {
+  "strength": 0.25,
+  "word": "type"
+ }
+}

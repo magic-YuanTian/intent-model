@@ -1,0 +1,38 @@
+{
+ "conductor.age|conductor.year_of_work": {
+  "strength": 0.0,
+  "word": "experience"
+ },
+ "orchestra.major_record_format|orchestra.record_company": {
+  "strength": 0.0,
+  "word": "recording details"
+ },
+ "performance.official_ratings_(millions)|performance.share|performance.weekly_rank": {
+  "strength": 0.35,
+  "word": "ratings"
+ },
+ "show.number_of_audience|show.turnout": {
+  "strength": 0.98,
+  "word": "attendance"
+ },
+ "performance|show": {
+  "strength": 0.0,
+  "word": "event"
+ },
+ "conductor.name|conductor.nationality": {
+  "strength": 0.0,
+  "word": "identity"
+ },
+ "orchestra.orchestra|orchestra.year_of_founded": {
+  "strength": 0.0,
+  "word": "orchestra profile"
+ },
+ "performance.date|performance.type": {
+  "strength": 0.0,
+  "word": "schedule"
+ },
+ "show.if_first_show|show.result": {
+  "strength": 0.0,
+  "word": "result"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "area_code_state.postal_code|area_code_state.zip_code": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the postal code?",
+   "What is the postal code?",
+   "What's the postal code?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "votes.phone_number|votes.state": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

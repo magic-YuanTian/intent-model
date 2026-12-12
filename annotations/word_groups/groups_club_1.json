@@ -1,0 +1,83 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "club.clubname",
+   "club.clubdesc"
+  ],
+  "entity": "club",
+  "phrases": [
+   "club information",
+   "details about the club",
+   "club profile",
+   "what the club is about"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "club.clubdesc",
+   "club.clublocation"
+  ],
+  "entity": "club",
+  "phrases": [
+   "club details",
+   "club information",
+   "about the club",
+   "club profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.lname",
+   "student.fname"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student name",
+   "person's name",
+   "who the student is",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "club.clubname",
+   "club.clublocation"
+  ],
+  "entity": "club",
+  "phrases": [
+   "club info",
+   "club details",
+   "club profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student demographics",
+   "personal details",
+   "basic student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "academic information",
+   "academic details",
+   "student academics"
+  ]
+ }
+]

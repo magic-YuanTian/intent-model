@@ -1,0 +1,18 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "strength": 0.72,
+  "word": "manufacturer"
+ },
+ "car_names.make|car_names.model": {
+  "strength": 0.18,
+  "word": "car name"
+ },
+ "model_list|model_list_model": {
+  "strength": 0.0,
+  "word": "model"
+ },
+ "model_list.model|model_list_model.model": {
+  "strength": 0.95,
+  "word": "model"
+ }
+}

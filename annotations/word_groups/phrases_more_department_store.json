@@ -1,0 +1,42 @@
+{
+ "customers.customer_address|customers.customer_email|customers.customer_phone": [
+  "get in touch",
+  "find them",
+  "ways to reach",
+  "reach out",
+  "call or write",
+  "where to find"
+ ],
+ "department_stores.store_address|department_stores.store_email|department_stores.store_phone": [
+  "get in touch",
+  "call or visit",
+  "find it",
+  "reach out",
+  "ways to reach",
+  "visit or call"
+ ],
+ "suppliers.supplier_name|suppliers.supplier_phone": [
+  "company",
+  "provider",
+  "seller",
+  "who supplies",
+  "wholesaler",
+  "get in touch"
+ ],
+ "product_suppliers.total_amount_purchased|product_suppliers.total_value_purchased": [
+  "spend",
+  "bought",
+  "how much",
+  "money spent",
+  "orders",
+  "quantity and worth"
+ ],
+ "customer_addresses|supplier_addresses": [
+  "residences",
+  "places",
+  "whereabouts",
+  "past homes",
+  "moves",
+  "mailing details"
+ ]
+}

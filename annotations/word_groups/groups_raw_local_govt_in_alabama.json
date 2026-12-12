@@ -1,0 +1,258 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "participants.participant_type_code",
+    "participants.participant_details"
+   ],
+   "entity": "a participant in an event",
+   "phrases": [
+    "participant information",
+    "person details",
+    "who they are",
+    "participant record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "services.service_type_code",
+    "events.event_details"
+   ],
+   "entity": "an event tied to a service",
+   "phrases": [
+    "service event information",
+    "record details",
+    "what kind of record",
+    "event/service info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "events",
+    "participants"
+   ],
+   "entity": "things connected through participation in local government service records",
+   "phrases": [
+    "records involved",
+    "items in the process",
+    "things related to the case",
+    "entities in the event"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "services.service_id",
+    "services.service_type_code"
+   ],
+   "entity": "service",
+   "phrases": [
+    "service record",
+    "service information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "events.event_id",
+    "events.service_id"
+   ],
+   "entity": "event",
+   "phrases": [
+    "event record",
+    "event information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "participants.participant_id",
+    "participants.participant_type_code"
+   ],
+   "entity": "participant",
+   "phrases": [
+    "participant record",
+    "participant information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "participants.participant_id",
+    "participants.participant_details"
+   ],
+   "entity": "participant",
+   "phrases": [
+    "participant record",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "participants_in_events.event_id",
+    "participants_in_events.participant_id"
+   ],
+   "entity": "event participation",
+   "phrases": [
+    "participation record",
+    "event participant link"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "events",
+    "participants_in_events"
+   ],
+   "entity": "event involvement",
+   "phrases": [
+    "event records",
+    "event participation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "participants",
+    "participants_in_events"
+   ],
+   "entity": "participant involvement",
+   "phrases": [
+    "participant records",
+    "participant participation"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "participants.participant_type_code",
+    "participants.participant_details"
+   ],
+   "entity": "a participant in an event",
+   "phrases": [
+    "participant information",
+    "person details",
+    "who they are",
+    "participant record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "services.service_type_code",
+    "events.event_details"
+   ],
+   "entity": "an event tied to a service",
+   "phrases": [
+    "service event information",
+    "record details",
+    "what kind of record",
+    "event/service info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "events",
+    "participants"
+   ],
+   "entity": "things connected through participation in local government service records",
+   "phrases": [
+    "records involved",
+    "items in the process",
+    "things related to the case",
+    "entities in the event"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "services.service_id",
+    "services.service_type_code"
+   ],
+   "entity": "service",
+   "phrases": [
+    "service record",
+    "service information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "events.event_id",
+    "events.service_id"
+   ],
+   "entity": "event",
+   "phrases": [
+    "event record",
+    "event information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "participants.participant_id",
+    "participants.participant_type_code"
+   ],
+   "entity": "participant",
+   "phrases": [
+    "participant record",
+    "participant information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "participants.participant_id",
+    "participants.participant_details"
+   ],
+   "entity": "participant",
+   "phrases": [
+    "participant record",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "participants_in_events.event_id",
+    "participants_in_events.participant_id"
+   ],
+   "entity": "event participation",
+   "phrases": [
+    "participation record",
+    "event participant link"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "events",
+    "participants_in_events"
+   ],
+   "entity": "event involvement",
+   "phrases": [
+    "event records",
+    "event participation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "participants",
+    "participants_in_events"
+   ],
+   "entity": "participant involvement",
+   "phrases": [
+    "participant records",
+    "participant participation"
+   ]
+  }
+ ]
+}

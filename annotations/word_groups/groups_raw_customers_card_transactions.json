@@ -1,0 +1,232 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_first_name",
+    "customers.customer_last_name"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "name",
+    "customer name",
+    "person's name",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_address",
+    "customers.customer_phone",
+    "customers.customer_email"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "customer contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers_cards.date_valid_from",
+    "customers_cards.date_valid_to"
+   ],
+   "entity": "card",
+   "phrases": [
+    "validity period",
+    "active dates",
+    "when the card is valid",
+    "card timeframe"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "financial_transactions.transaction_type",
+    "financial_transactions.transaction_comment",
+    "financial_transactions.other_transaction_details"
+   ],
+   "entity": "financial transaction",
+   "phrases": [
+    "transaction details",
+    "transaction information",
+    "payment/refund info",
+    "record details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "accounts",
+    "customers_cards"
+   ],
+   "entity": "customer financial access instruments",
+   "phrases": [
+    "payment method",
+    "account or card",
+    "financial instrument",
+    "way to pay"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accounts.account_name",
+    "accounts.other_account_details"
+   ],
+   "entity": "account",
+   "phrases": [
+    "account details",
+    "account information",
+    "account profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers_cards.card_type_code",
+    "customers_cards.card_number",
+    "customers_cards.other_card_details"
+   ],
+   "entity": "card",
+   "phrases": [
+    "card details",
+    "card information",
+    "payment card info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "financial_transactions.previous_transaction_id",
+    "financial_transactions.transaction_date",
+    "financial_transactions.transaction_amount"
+   ],
+   "entity": "transaction",
+   "phrases": [
+    "transaction record",
+    "transaction summary",
+    "payment record"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_first_name",
+    "customers.customer_last_name"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "name",
+    "customer name",
+    "person's name",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_address",
+    "customers.customer_phone",
+    "customers.customer_email"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "customer contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers_cards.date_valid_from",
+    "customers_cards.date_valid_to"
+   ],
+   "entity": "card",
+   "phrases": [
+    "validity period",
+    "active dates",
+    "when the card is valid",
+    "card timeframe"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "financial_transactions.transaction_type",
+    "financial_transactions.transaction_comment",
+    "financial_transactions.other_transaction_details"
+   ],
+   "entity": "financial transaction",
+   "phrases": [
+    "transaction details",
+    "transaction information",
+    "payment/refund info",
+    "record details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "accounts",
+    "customers_cards"
+   ],
+   "entity": "customer financial access instruments",
+   "phrases": [
+    "payment method",
+    "account or card",
+    "financial instrument",
+    "way to pay"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accounts.account_name",
+    "accounts.other_account_details"
+   ],
+   "entity": "account",
+   "phrases": [
+    "account details",
+    "account information",
+    "account profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers_cards.card_type_code",
+    "customers_cards.card_number",
+    "customers_cards.other_card_details"
+   ],
+   "entity": "card",
+   "phrases": [
+    "card details",
+    "card information",
+    "payment card info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "financial_transactions.previous_transaction_id",
+    "financial_transactions.transaction_date",
+    "financial_transactions.transaction_amount"
+   ],
+   "entity": "transaction",
+   "phrases": [
+    "transaction record",
+    "transaction summary",
+    "payment record"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "station.annual_entry_exit",
+    "station.annual_interchanges",
+    "station.total_passengers"
+   ],
+   "entity": "station",
+   "phrases": [
+    "passenger traffic",
+    "usage",
+    "footfall",
+    "ridership",
+    "passenger numbers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.location",
+    "station.main_services"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station details",
+    "about the station",
+    "station information",
+    "where and what it serves"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "station",
+    "train"
+   ],
+   "entity": "rail transport entities in the system",
+   "phrases": [
+    "transport entity",
+    "railway item",
+    "service or place",
+    "railway record",
+    "network element"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station identity",
+    "station name and place",
+    "which station"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.main_services"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station profile",
+    "station description",
+    "what station it is and what it serves"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.location",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station characteristics",
+    "station features",
+    "station facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station facilities and services",
+    "station setup",
+    "station features"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location",
+    "station.main_services"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station overview",
+    "station summary",
+    "station profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station details",
+    "station overview",
+    "station facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station profile",
+    "station characteristics",
+    "station summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.location",
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station information",
+    "station characteristics",
+    "station overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location",
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station details",
+    "station information",
+    "station profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.time",
+    "train.service"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train details",
+    "service details",
+    "train information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.time"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train schedule",
+    "train listing",
+    "service name and time"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.service"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train description",
+    "service information",
+    "train details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.time",
+    "train.service"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service schedule",
+    "running details",
+    "train timing"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "station.annual_entry_exit",
+    "station.annual_interchanges",
+    "station.total_passengers"
+   ],
+   "entity": "station",
+   "phrases": [
+    "passenger traffic",
+    "usage",
+    "footfall",
+    "ridership",
+    "passenger numbers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.location",
+    "station.main_services"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station details",
+    "about the station",
+    "station information",
+    "where and what it serves"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "station",
+    "train"
+   ],
+   "entity": "rail transport entities in the system",
+   "phrases": [
+    "transport entity",
+    "railway item",
+    "service or place",
+    "railway record",
+    "network element"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station identity",
+    "station name and place",
+    "which station"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.main_services"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station profile",
+    "station description",
+    "what station it is and what it serves"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.location",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station characteristics",
+    "station features",
+    "station facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station facilities and services",
+    "station setup",
+    "station features"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location",
+    "station.main_services"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station overview",
+    "station summary",
+    "station profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station details",
+    "station overview",
+    "station facts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station profile",
+    "station characteristics",
+    "station summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.location",
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station information",
+    "station characteristics",
+    "station overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "station.name",
+    "station.location",
+    "station.main_services",
+    "station.number_of_platforms"
+   ],
+   "entity": "station",
+   "phrases": [
+    "station details",
+    "station information",
+    "station profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.time",
+    "train.service"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train details",
+    "service details",
+    "train information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.time"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train schedule",
+    "train listing",
+    "service name and time"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.service"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train description",
+    "service information",
+    "train details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.time",
+    "train.service"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service schedule",
+    "running details",
+    "train timing"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "templates.date_effective_from",
+   "templates.date_effective_to"
+  ],
+  "entity": "template",
+  "phrases": [
+   "validity period",
+   "effective date",
+   "when it applies",
+   "dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.document_name",
+   "documents.document_description"
+  ],
+  "entity": "document",
+  "phrases": [
+   "title",
+   "what it is",
+   "label",
+   "summary"
+  ]
+ }
+]

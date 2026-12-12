@@ -1,0 +1,48 @@
+{
+ "claims.date_claim_made|claims.date_claim_settled": [
+  "calendar",
+  "day",
+  "chronology",
+  "how long it took",
+  "processing time",
+  "filed and closed",
+  "turnaround",
+  "timestamps"
+ ],
+ "claims.amount_claimed|claims.amount_settled": [
+  "sum",
+  "how much",
+  "compensation",
+  "reimbursement",
+  "figures",
+  "dollars",
+  "cash"
+ ],
+ "settlements.date_claim_made|settlements.date_claim_settled": [
+  "calendar",
+  "day",
+  "chronology",
+  "how long it took",
+  "processing time",
+  "filed and closed",
+  "turnaround",
+  "timestamps"
+ ],
+ "settlements.amount_claimed|settlements.amount_settled": [
+  "sum",
+  "how much",
+  "compensation",
+  "reimbursement",
+  "figures",
+  "dollars",
+  "cash"
+ ],
+ "claims|settlements": [
+  "incidents",
+  "filings",
+  "files",
+  "payouts",
+  "losses",
+  "requests"
+ ]
+}

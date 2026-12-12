@@ -1,0 +1,57 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "alone": [
+   1.0,
+   7.0,
+   0.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "templates|templates_version_number": {
+  "alone": [
+   7.0,
+   1.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "templates.template_details|templates.template_type_code": {
+  "alone": [
+   1.0,
+   5.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "templates.template_id|templates.version_number": {
+  "alone": [
+   1.0,
+   5.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "templates_version_number.template_id|templates_version_number.version_number": {
+  "alone": [
+   1.0,
+   4.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

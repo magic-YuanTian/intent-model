@@ -1,0 +1,313 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.age",
+   "dogs.date_of_birth"
+  ],
+  "entity": "dog",
+  "phrases": [
+   "age",
+   "how old",
+   "years old",
+   "birth details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.date_adopted",
+   "dogs.date_departed"
+  ],
+  "entity": "dog",
+  "phrases": [
+   "left date",
+   "when it left",
+   "departure timing",
+   "exit date"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.date_arrived",
+   "dogs.date_adopted",
+   "dogs.date_departed"
+  ],
+  "entity": "dog",
+  "phrases": [
+   "dates",
+   "timeline",
+   "when it was there",
+   "stay history"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.gender",
+   "dogs.abandoned_yn"
+  ],
+  "entity": "dog",
+  "phrases": [
+   "status",
+   "basic details",
+   "classification",
+   "attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.weight",
+   "dogs.size_code"
+  ],
+  "entity": "dog",
+  "phrases": [
+   "size",
+   "how big",
+   "build",
+   "physical size"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "owners.first_name",
+   "owners.last_name"
+  ],
+  "entity": "owner",
+  "phrases": [
+   "name",
+   "full name",
+   "what they are called",
+   "person name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "owners.street",
+   "owners.city",
+   "owners.state",
+   "owners.zip_code"
+  ],
+  "entity": "owner",
+  "phrases": [
+   "address",
+   "location",
+   "where they live",
+   "mailing details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "owners.home_phone",
+   "owners.cell_number",
+   "owners.email_address"
+  ],
+  "entity": "owner",
+  "phrases": [
+   "contact",
+   "contact details",
+   "how to reach them",
+   "contact information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.first_name",
+   "professionals.last_name"
+  ],
+  "entity": "professional",
+  "phrases": [
+   "name",
+   "full name",
+   "what they are called",
+   "person name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.street",
+   "professionals.city",
+   "professionals.state",
+   "professionals.zip_code"
+  ],
+  "entity": "professional",
+  "phrases": [
+   "address",
+   "location",
+   "where they are based",
+   "mailing details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.home_phone",
+   "professionals.cell_number",
+   "professionals.email_address"
+  ],
+  "entity": "professional",
+  "phrases": [
+   "contact",
+   "contact details",
+   "how to reach them",
+   "contact information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "charges.charge_type",
+   "charges.charge_amount"
+  ],
+  "entity": "charge",
+  "phrases": [
+   "charge details",
+   "billing info",
+   "fee information",
+   "cost record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "treatments.date_of_treatment",
+   "treatments.cost_of_treatment"
+  ],
+  "entity": "treatment",
+  "phrases": [
+   "treatment details",
+   "care record",
+   "service info",
+   "visit details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "owners",
+   "professionals"
+  ],
+  "entity": "person related to a dog kennel record",
+  "phrases": [
+   "person",
+   "people",
+   "contact",
+   "individual"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "breeds",
+   "sizes"
+  ],
+  "entity": "dog classification reference",
+  "phrases": [
+   "type",
+   "category",
+   "classification",
+   "kind"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "charges",
+   "treatments"
+  ],
+  "entity": "dog-related service or expense record",
+  "phrases": [
+   "service",
+   "care record",
+   "expense",
+   "cost item"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "dogs",
+   "dogs_date_departed"
+  ],
+  "entity": "departed dog information",
+  "phrases": [
+   "departed dogs",
+   "dogs that left",
+   "dog departure records",
+   "dogs no longer there"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "dogs.name",
+   "dogs.breed_code"
+  ],
+  "entity": "dogs",
+  "phrases": [
+   "dog identity",
+   "dog description",
+   "what kind of dog"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "owners.home_phone",
+   "owners.cell_number"
+  ],
+  "entity": "owners",
+  "phrases": [
+   "phone",
+   "phone numbers",
+   "call number"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.home_phone",
+   "professionals.cell_number"
+  ],
+  "entity": "professionals",
+  "phrases": [
+   "phone",
+   "phone numbers",
+   "call number"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professionals.role_code",
+   "professionals.first_name",
+   "professionals.last_name"
+  ],
+  "entity": "professionals",
+  "phrases": [
+   "staff member",
+   "professional details",
+   "who the professional is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "treatment_types.treatment_type_code",
+   "treatment_types.treatment_type_description"
+  ],
+  "entity": "treatment_types",
+  "phrases": [
+   "treatment type",
+   "care type",
+   "service type"
+  ]
+ }
+]

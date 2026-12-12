@@ -1,0 +1,23 @@
+{
+ "entrepreneur.company|entrepreneur.investor": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.01,
+  "different": 0.8,
+  "word": "person"
+ },
+ "people.height|people.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.3,
+  "word": "measurements"
+ },
+ "people.date_of_birth|people.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "personal details"
+ }
+}

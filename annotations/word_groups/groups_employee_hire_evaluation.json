@@ -1,0 +1,84 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "shop.location",
+   "shop.district"
+  ],
+  "entity": "shop",
+  "phrases": [
+   "where it is",
+   "place",
+   "area",
+   "address"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "shop.name",
+   "shop.manager_name"
+  ],
+  "entity": "shop",
+  "phrases": [
+   "name",
+   "who is in charge",
+   "label",
+   "contact person"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "evaluation.year_awarded",
+   "hiring.start_from"
+  ],
+  "entity": "employee record",
+  "phrases": [
+   "year",
+   "when",
+   "date",
+   "timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employee.age",
+   "employee.city"
+  ],
+  "entity": "employee",
+  "phrases": [
+   "personal details",
+   "background",
+   "demographics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "hiring.start_from",
+   "hiring.is_full_time"
+  ],
+  "entity": "employment",
+  "phrases": [
+   "employment terms",
+   "job status",
+   "work arrangement"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "evaluation.year_awarded",
+   "evaluation.bonus"
+  ],
+  "entity": "evaluation",
+  "phrases": [
+   "award",
+   "reward",
+   "bonus info",
+   "performance reward"
+  ]
+ }
+]

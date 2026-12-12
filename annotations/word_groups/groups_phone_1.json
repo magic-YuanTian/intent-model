@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "chip_model.ram_mib",
+   "chip_model.rom_mib"
+  ],
+  "entity": "chip model",
+  "phrases": [
+   "memory",
+   "storage and memory",
+   "capacity",
+   "internal memory"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "chip_model.wifi",
+   "chip_model.bluetooth"
+  ],
+  "entity": "chip model",
+  "phrases": [
+   "wireless connectivity",
+   "wireless features",
+   "connections",
+   "network features"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "phone.accreditation_type",
+   "phone.accreditation_level"
+  ],
+  "entity": "phone",
+  "phrases": [
+   "accreditation",
+   "certification",
+   "approval status",
+   "approval details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "screen_mode.char_cells",
+   "screen_mode.pixels"
+  ],
+  "entity": "screen mode",
+  "phrases": [
+   "resolution",
+   "screen size",
+   "display dimensions",
+   "display format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "screen_mode.hardware_colours",
+   "screen_mode.type"
+  ],
+  "entity": "screen mode",
+  "phrases": [
+   "display characteristics",
+   "screen properties",
+   "graphics capability",
+   "visual mode"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "chip_model",
+   "screen_mode"
+  ],
+  "entity": "phone-related technical specification",
+  "phrases": [
+   "specs",
+   "technical details",
+   "hardware features",
+   "device characteristics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "chip_model.launch_year",
+   "chip_model.model_name"
+  ],
+  "entity": "chip_model",
+  "phrases": [
+   "model details",
+   "chip identity",
+   "chip information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "chip_model.slots",
+   "chip_model.wifi"
+  ],
+  "entity": "chip_model",
+  "phrases": [
+   "connectivity options",
+   "expansion and connectivity",
+   "interface features"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "chip_model.slots",
+   "chip_model.bluetooth"
+  ],
+  "entity": "chip_model",
+  "phrases": [
+   "connectivity options",
+   "expansion and connectivity",
+   "interface features"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "phone.company_name",
+   "phone.hardware_model_name"
+  ],
+  "entity": "phone",
+  "phrases": [
+   "phone model",
+   "device identity",
+   "manufacturer and model"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "phone.accreditation_type",
+   "phone.date"
+  ],
+  "entity": "phone",
+  "phrases": [
+   "approval information",
+   "certification details",
+   "accreditation record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "phone.accreditation_level",
+   "phone.date"
+  ],
+  "entity": "phone",
+  "phrases": [
+   "approval information",
+   "certification details",
+   "accreditation record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "screen_mode.graphics_mode",
+   "screen_mode.type"
+  ],
+  "entity": "screen_mode",
+  "phrases": [
+   "display mode",
+   "screen mode",
+   "visual mode"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "screen_mode.used_kb",
+   "screen_mode.map"
+  ],
+  "entity": "screen_mode",
+  "phrases": [
+   "memory usage",
+   "video memory layout",
+   "screen memory details"
+  ]
+ }
+]

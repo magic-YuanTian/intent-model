@@ -1,0 +1,12 @@
+{
+ "member.level_of_membership|member.membership_card": [
+  "card",
+  "rank",
+  "loyalty",
+  "grade",
+  "status level",
+  "color of card",
+  "class",
+  "how loyal"
+ ]
+}

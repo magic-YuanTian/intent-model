@@ -1,0 +1,72 @@
+{
+ "country.capital|country.official_native_language": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.07,
+  "different": 0.8,
+  "word": "country details"
+ },
+ "match_season.college|match_season.position": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.06,
+  "different": 0.71,
+  "word": "player details"
+ },
+ "match_season.draft_class|match_season.draft_pick_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.2,
+  "different": 0.45,
+  "word": "draft information"
+ },
+ "player.doubles_wl|player.singles_wl|player.total_wl": {
+  "duplicates": 0.02,
+  "alternatives": 0.68,
+  "parts": 0.22,
+  "different": 0.08,
+  "word": "record"
+ },
+ "match_season|player": {
+  "duplicates": 0.03,
+  "alternatives": 0.18,
+  "parts": 0.04,
+  "different": 0.75,
+  "word": "player stats"
+ },
+ "country.capital|country.country_name|country.official_native_language": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "country information"
+ },
+ "match_season.college|match_season.player|match_season.position": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.1,
+  "different": 0.72,
+  "word": "player information"
+ },
+ "match_season.season|match_season.team": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.86,
+  "word": "season/team"
+ },
+ "player.doubles_wl|player.singles_wl|player.total_wl|player.years_played": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.28,
+  "different": 0.3,
+  "word": "player record"
+ },
+ "match_season.player|player.player": {
+  "duplicates": 0.72,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "player"
+ }
+}

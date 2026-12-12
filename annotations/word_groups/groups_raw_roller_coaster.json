@@ -1,0 +1,148 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.area"
+   ],
+   "entity": "country",
+   "phrases": [
+    "size",
+    "how big it is",
+    "country stats",
+    "scale",
+    "overall magnitude"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roller_coaster.length",
+    "roller_coaster.height",
+    "roller_coaster.speed"
+   ],
+   "entity": "roller coaster",
+   "phrases": [
+    "size",
+    "specs",
+    "measurements",
+    "stats",
+    "physical characteristics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.name",
+    "country.languages"
+   ],
+   "entity": "country",
+   "phrases": [
+    "identity",
+    "basic info",
+    "country details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roller_coaster.name",
+    "roller_coaster.park",
+    "roller_coaster.country_id"
+   ],
+   "entity": "roller_coaster",
+   "phrases": [
+    "location",
+    "where it is",
+    "place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roller_coaster.opened",
+    "roller_coaster.status"
+   ],
+   "entity": "roller_coaster",
+   "phrases": [
+    "operating history",
+    "current state",
+    "timeline"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.area"
+   ],
+   "entity": "country",
+   "phrases": [
+    "size",
+    "how big it is",
+    "country stats",
+    "scale",
+    "overall magnitude"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roller_coaster.length",
+    "roller_coaster.height",
+    "roller_coaster.speed"
+   ],
+   "entity": "roller coaster",
+   "phrases": [
+    "size",
+    "specs",
+    "measurements",
+    "stats",
+    "physical characteristics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.name",
+    "country.languages"
+   ],
+   "entity": "country",
+   "phrases": [
+    "identity",
+    "basic info",
+    "country details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roller_coaster.name",
+    "roller_coaster.park",
+    "roller_coaster.country_id"
+   ],
+   "entity": "roller_coaster",
+   "phrases": [
+    "location",
+    "where it is",
+    "place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "roller_coaster.opened",
+    "roller_coaster.status"
+   ],
+   "entity": "roller_coaster",
+   "phrases": [
+    "operating history",
+    "current state",
+    "timeline"
+   ]
+  }
+ ]
+}

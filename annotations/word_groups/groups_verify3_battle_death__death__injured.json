@@ -1,0 +1,23 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "commander"
+ },
+ "death.casualties|death.killed|death.wounded": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "casualties"
+ },
+ "battle|ship": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "battle details"
+ }
+}

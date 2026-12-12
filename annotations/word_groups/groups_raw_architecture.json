@@ -1,0 +1,542 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.location",
+    "bridge.length_meters",
+    "bridge.length_feet"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "details",
+    "information",
+    "specifications",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.length_meters",
+    "bridge.length_feet"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "length",
+    "size",
+    "how long it is",
+    "span"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.location",
+    "mill.type"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "kind of place",
+    "setting",
+    "what and where it is",
+    "site details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.location",
+    "mill.built_year"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "history",
+    "background",
+    "details",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.location",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "details",
+    "background",
+    "information",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.type",
+    "mill.built_year"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "history",
+    "background",
+    "details",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.type",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "description",
+    "details",
+    "background",
+    "information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.built_year",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "history",
+    "background",
+    "details",
+    "information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "bridge",
+    "mill"
+   ],
+   "entity": "structures associated with an architect",
+   "phrases": [
+    "structure",
+    "construction",
+    "work",
+    "project",
+    "site"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "architect.name",
+    "architect.nationality"
+   ],
+   "entity": "architect",
+   "phrases": [
+    "identity",
+    "profile",
+    "who they are",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "architect.name",
+    "architect.gender"
+   ],
+   "entity": "architect",
+   "phrases": [
+    "identity",
+    "profile",
+    "personal details",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "architect.nationality",
+    "architect.gender"
+   ],
+   "entity": "architect",
+   "phrases": [
+    "background",
+    "personal details",
+    "demographics",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.name",
+    "bridge.location"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "identity and location",
+    "what and where it is",
+    "basic details",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.name",
+    "bridge.length_meters"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "description",
+    "basic details",
+    "specifications",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.name",
+    "bridge.length_feet"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "description",
+    "basic details",
+    "specifications",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.location"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "identity and location",
+    "what and where it is",
+    "basic details",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.type"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "description",
+    "what it is",
+    "basic details",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.built_year"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "identity and history",
+    "basic details",
+    "overview",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "description",
+    "basic details",
+    "background",
+    "information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.location",
+    "bridge.length_meters",
+    "bridge.length_feet"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "details",
+    "information",
+    "specifications",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.length_meters",
+    "bridge.length_feet"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "length",
+    "size",
+    "how long it is",
+    "span"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.location",
+    "mill.type"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "kind of place",
+    "setting",
+    "what and where it is",
+    "site details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.location",
+    "mill.built_year"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "history",
+    "background",
+    "details",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.location",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "details",
+    "background",
+    "information",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.type",
+    "mill.built_year"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "history",
+    "background",
+    "details",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.type",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "description",
+    "details",
+    "background",
+    "information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.built_year",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "history",
+    "background",
+    "details",
+    "information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "bridge",
+    "mill"
+   ],
+   "entity": "structures associated with an architect",
+   "phrases": [
+    "structure",
+    "construction",
+    "work",
+    "project",
+    "site"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "architect.name",
+    "architect.nationality"
+   ],
+   "entity": "architect",
+   "phrases": [
+    "identity",
+    "profile",
+    "who they are",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "architect.name",
+    "architect.gender"
+   ],
+   "entity": "architect",
+   "phrases": [
+    "identity",
+    "profile",
+    "personal details",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "architect.nationality",
+    "architect.gender"
+   ],
+   "entity": "architect",
+   "phrases": [
+    "background",
+    "personal details",
+    "demographics",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.name",
+    "bridge.location"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "identity and location",
+    "what and where it is",
+    "basic details",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.name",
+    "bridge.length_meters"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "description",
+    "basic details",
+    "specifications",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bridge.name",
+    "bridge.length_feet"
+   ],
+   "entity": "bridge",
+   "phrases": [
+    "description",
+    "basic details",
+    "specifications",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.location"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "identity and location",
+    "what and where it is",
+    "basic details",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.type"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "description",
+    "what it is",
+    "basic details",
+    "overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.built_year"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "identity and history",
+    "basic details",
+    "overview",
+    "facts about it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mill.name",
+    "mill.notes"
+   ],
+   "entity": "mill",
+   "phrases": [
+    "description",
+    "basic details",
+    "background",
+    "information"
+   ]
+  }
+ ]
+}

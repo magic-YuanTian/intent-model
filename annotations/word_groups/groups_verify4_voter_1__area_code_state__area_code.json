@@ -1,0 +1,20 @@
+{
+ "area_code_state.postal_code|area_code_state.zip_code": {
+  "alone": [
+   6.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.4
+ },
+ "votes.phone_number|votes.state": {
+  "alone": [
+   1.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ }
+}

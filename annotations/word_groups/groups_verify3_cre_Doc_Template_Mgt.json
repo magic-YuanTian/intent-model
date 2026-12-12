@@ -1,0 +1,16 @@
+{
+ "templates.date_effective_from|templates.date_effective_to": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.75,
+  "different": 0.2,
+  "word": "validity period"
+ },
+ "documents.document_description|documents.document_name": {
+  "duplicates": 0.05,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "title"
+ }
+}

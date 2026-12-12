@@ -1,0 +1,93 @@
+{
+ "airlines.abbreviation|airlines.airline": {
+  "votes": [
+   0.86,
+   0.86,
+   0.88
+  ],
+  "questions": [
+   "What is the airline name?",
+   "What is the airline name?",
+   "What is the airline's name?"
+  ],
+  "strength": 0.8666666666666667
+ },
+ "airports.airportname|airports.city": {
+  "votes": [
+   0.24,
+   0.58,
+   0.18
+  ],
+  "questions": [
+   "What is the airport name?",
+   "What is the airport name?",
+   "What is the airport name?"
+  ],
+  "strength": 0.3333333333333333
+ },
+ "airports.country|airports.countryabbrev": {
+  "votes": [
+   0.48,
+   0.26,
+   0.22
+  ],
+  "questions": [
+   "What is the country code?",
+   "What is the country code?",
+   "What is the country code?"
+  ],
+  "strength": 0.32
+ },
+ "journeys|routes": {
+  "votes": [
+   0.0,
+   0.9,
+   0.0
+  ],
+  "questions": [
+   "",
+   "What are the flights?",
+   ""
+  ],
+  "strength": 0.3
+ },
+ "journeys.flightno|routes.flightno": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the flight number?",
+   "What is the flight number?",
+   "What is the flight number?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "journeys.sourceairport|routes.sourceairport": {
+  "votes": [
+   0.93,
+   0.93,
+   0.93
+  ],
+  "questions": [
+   "What is the departure airport?",
+   "What is the departure airport?",
+   "What is the departure airport?"
+  ],
+  "strength": 0.93
+ },
+ "journeys.destairport|routes.destairport": {
+  "votes": [
+   0.93,
+   0.93,
+   0.93
+  ],
+  "questions": [
+   "What is the arrival airport?",
+   "What is the destination airport?",
+   "What is the arrival airport?"
+  ],
+  "strength": 0.93
+ }
+}

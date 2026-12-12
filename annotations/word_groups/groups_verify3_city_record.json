@@ -1,0 +1,44 @@
+{
+ "city.city|city.hanyu_pinyin|city.hanzi": {
+  "duplicates": 0.78,
+  "alternatives": 0.12,
+  "parts": 0.08,
+  "different": 0.02,
+  "word": "city name"
+ },
+ "city.gdp|city.regional_population": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "city stats"
+ },
+ "match.result|match.score": {
+  "duplicates": 0.72,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "score"
+ },
+ "hosting_city|temperature": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "city data"
+ },
+ "temperature.apr|temperature.aug|temperature.dec|temperature.feb|temperature.jan|temperature.jul|temperature.jun|temperature.mar|temperature.nov|temperature.oct|temperature.sep": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "monthly temperature"
+ },
+ "match.competition|match.date|match.venue": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.82,
+  "different": 0.15,
+  "word": "match details"
+ }
+}

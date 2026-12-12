@@ -1,0 +1,79 @@
+{
+ "branch.address_road|branch.city": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "address"
+ },
+ "member.hometown|member.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "member details"
+ },
+ "membership_register_branch|purchase": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "member branch activity"
+ },
+ "branch.name|branch.open_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "branch details"
+ },
+ "branch.membership_amount|branch.name|branch.open_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.87,
+  "word": "branch details"
+ },
+ "branch.membership_amount|branch.open_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "branch info"
+ },
+ "member.card_number|member.level": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "member identifier"
+ },
+ "member.card_number|member.level|member.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.84,
+  "word": "member details"
+ },
+ "membership_register_branch.branch_id|membership_register_branch.register_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "registration"
+ },
+ "purchase.branch_id|purchase.total_pounds|purchase.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.9,
+  "different": 0.05,
+  "word": "purchase"
+ },
+ "purchase.total_pounds|purchase.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "purchase details"
+ }
+}

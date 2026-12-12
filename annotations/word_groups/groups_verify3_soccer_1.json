@@ -1,0 +1,261 @@
+{
+ "player.height|player.weight": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.2,
+  "different": 0.07,
+  "word": "physical stats"
+ },
+ "player_attributes.overall_rating|player_attributes.potential": {
+  "duplicates": 0.02,
+  "alternatives": 0.83,
+  "parts": 0.05,
+  "different": 0.1,
+  "word": "rating"
+ },
+ "player_attributes.attacking_work_rate|player_attributes.defensive_work_rate|player_attributes.preferred_foot": {
+  "duplicates": 0.0,
+  "alternatives": 0.68,
+  "parts": 0.06,
+  "different": 0.26,
+  "word": "player tendencies"
+ },
+ "player_attributes.ball_control|player_attributes.crossing|player_attributes.curve|player_attributes.dribbling|player_attributes.finishing|player_attributes.free_kick_accuracy|player_attributes.heading_accuracy|player_attributes.long_passing|player_attributes.short_passing|player_attributes.volleys": {
+  "duplicates": 0.0,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "technical skills"
+ },
+ "player_attributes.acceleration|player_attributes.agility|player_attributes.balance|player_attributes.jumping|player_attributes.reactions|player_attributes.sprint_speed|player_attributes.stamina|player_attributes.strength": {
+  "duplicates": 0.0,
+  "alternatives": 0.88,
+  "parts": 0.03,
+  "different": 0.09,
+  "word": "physical attributes"
+ },
+ "player_attributes.long_shots|player_attributes.penalties|player_attributes.positioning|player_attributes.shot_power|player_attributes.vision": {
+  "duplicates": 0.0,
+  "alternatives": 0.86,
+  "parts": 0.03,
+  "different": 0.11,
+  "word": "attacking attributes"
+ },
+ "player_attributes.aggression|player_attributes.interceptions|player_attributes.marking|player_attributes.sliding_tackle|player_attributes.standing_tackle": {
+  "duplicates": 0.0,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "defending attributes"
+ },
+ "player_attributes.gk_diving|player_attributes.gk_handling|player_attributes.gk_kicking|player_attributes.gk_positioning|player_attributes.gk_reflexes": {
+  "duplicates": 0.0,
+  "alternatives": 0.9,
+  "parts": 0.04,
+  "different": 0.06,
+  "word": "goalkeeping attributes"
+ },
+ "team.team_long_name|team.team_short_name": {
+  "duplicates": 0.78,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "team name"
+ },
+ "team_attributes.buildupplaydribbling|team_attributes.buildupplaypassing|team_attributes.buildupplaypositioningclass|team_attributes.buildupplayspeed": {
+  "duplicates": 0.0,
+  "alternatives": 0.78,
+  "parts": 0.08,
+  "different": 0.14,
+  "word": "build-up play"
+ },
+ "team_attributes.chancecreationcrossing|team_attributes.chancecreationpassing|team_attributes.chancecreationpositioningclass|team_attributes.chancecreationshooting": {
+  "duplicates": 0.0,
+  "alternatives": 0.8,
+  "parts": 0.08,
+  "different": 0.12,
+  "word": "chance creation"
+ },
+ "team_attributes.defenceaggression|team_attributes.defencedefenderlineclass|team_attributes.defencepressure|team_attributes.defenceteamwidth": {
+  "duplicates": 0.0,
+  "alternatives": 0.8,
+  "parts": 0.08,
+  "different": 0.12,
+  "word": "defence"
+ },
+ "player|player_attributes": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "player info"
+ },
+ "team|team_attributes": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "team info"
+ },
+ "country|league": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.92,
+  "word": "competition"
+ },
+ "player.birthday|player.player_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.86,
+  "word": "player info"
+ },
+ "league.country_id|league.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "league"
+ },
+ "country.id|country.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "country"
+ },
+ "team.team_api_id|team.team_fifa_api_id": {
+  "duplicates": 0.86,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "team ID"
+ },
+ "player.player_api_id|player.player_fifa_api_id": {
+  "duplicates": 0.86,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "player ID"
+ },
+ "player_attributes.date|player_attributes.overall_rating|player_attributes.potential": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.18,
+  "different": 0.8,
+  "word": "player rating history"
+ },
+ "team_attributes.buildupplaydribbling|team_attributes.buildupplaypassing|team_attributes.buildupplaypositioningclass|team_attributes.buildupplayspeed|team_attributes.chancecreationcrossing|team_attributes.chancecreationpassing|team_attributes.chancecreationpositioningclass|team_attributes.chancecreationshooting|team_attributes.date|team_attributes.defenceaggression|team_attributes.defencedefenderlineclass|team_attributes.defencepressure|team_attributes.defenceteamwidth": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.22,
+  "different": 0.76,
+  "word": "team attributes history"
+ },
+ "team_attributes.buildupplayspeed|team_attributes.buildupplayspeedclass": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.12000000000000001,
+  "different": 0.08000000000000002,
+  "word": "build-up play speed"
+ },
+ "team_attributes.buildupplaydribbling|team_attributes.buildupplaydribblingclass": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.12000000000000001,
+  "different": 0.08000000000000002,
+  "word": "build-up play dribbling"
+ },
+ "team_attributes.buildupplaypassing|team_attributes.buildupplaypassingclass": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.12000000000000001,
+  "different": 0.08000000000000002,
+  "word": "build-up play passing"
+ },
+ "team_attributes.chancecreationpassing|team_attributes.chancecreationpassingclass": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "chance creation passing"
+ },
+ "team_attributes.chancecreationcrossing|team_attributes.chancecreationcrossingclass": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "chance creation crossing"
+ },
+ "team_attributes.chancecreationshooting|team_attributes.chancecreationshootingclass": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "chance creation shooting"
+ },
+ "team_attributes.defencepressure|team_attributes.defencepressureclass": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "defence pressure"
+ },
+ "team_attributes.defenceaggression|team_attributes.defenceaggressionclass": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "defence aggression"
+ },
+ "team_attributes.defenceteamwidth|team_attributes.defenceteamwidthclass": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "defence team width"
+ },
+ "player_attributes.player_api_id|player_attributes.player_fifa_api_id": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.020000000000000004,
+  "different": 0.08000000000000002,
+  "word": "player ID"
+ },
+ "team_attributes.team_api_id|team_attributes.team_fifa_api_id": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.020000000000000004,
+  "different": 0.08000000000000002,
+  "word": "team ID"
+ },
+ "player.player_api_id|player_attributes.player_api_id": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "player API ID"
+ },
+ "player.player_fifa_api_id|player_attributes.player_fifa_api_id": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "player FIFA API ID"
+ },
+ "team.team_api_id|team_attributes.team_api_id": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "team API ID"
+ },
+ "team.team_fifa_api_id|team_attributes.team_fifa_api_id": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "team FIFA API ID"
+ }
+}

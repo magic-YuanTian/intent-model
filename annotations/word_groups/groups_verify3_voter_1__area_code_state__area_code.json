@@ -1,0 +1,16 @@
+{
+ "area_code_state.postal_code|area_code_state.zip_code": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "zip code"
+ },
+ "votes.phone_number|votes.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "contact/location"
+ }
+}

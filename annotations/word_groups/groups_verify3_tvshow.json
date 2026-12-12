@@ -1,0 +1,65 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "duplicates": 0.05,
+  "alternatives": 0.7,
+  "parts": 0.1,
+  "different": 0.15,
+  "word": "creator"
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m": {
+  "duplicates": 0.1,
+  "alternatives": 0.4,
+  "parts": 0.15,
+  "different": 0.35,
+  "word": "ratings"
+ },
+ "tv_channel.country|tv_channel.language": {
+  "duplicates": 0.0,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.7,
+  "word": "origin"
+ },
+ "cartoon|tv_series": {
+  "duplicates": 0.25,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.25,
+  "word": "show"
+ },
+ "tv_channel.hight_definition_tv|tv_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.2,
+  "different": 0.5,
+  "word": "picture quality"
+ },
+ "tv_channel.package_option|tv_channel.pay_per_view_ppv": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "access"
+ },
+ "cartoon.title|tv_series.episode": {
+  "duplicates": 0.4,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "title"
+ },
+ "cartoon.original_air_date|tv_series.air_date": {
+  "duplicates": 0.5,
+  "alternatives": 0.4,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "air date"
+ },
+ "tv_channel.content|tv_channel.series_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "programming"
+ }
+}

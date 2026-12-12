@@ -1,0 +1,87 @@
+{
+ "concert.concert_name|concert.theme": [
+  "title",
+  "billing",
+  "called",
+  "headline",
+  "lineup",
+  "subject",
+  "event name"
+ ],
+ "singer.age|singer.country|singer.is_male|singer.song_release_year": [
+  "bio",
+  "demographics",
+  "who they are",
+  "traits",
+  "origin",
+  "characteristics",
+  "stats"
+ ],
+ "singer.song_name|singer.song_release_year": [
+  "release",
+  "tune",
+  "single",
+  "hit",
+  "music",
+  "when it came out",
+  "track"
+ ],
+ "stadium.appellation|stadium.location|stadium.title": [
+  "site",
+  "ground",
+  "arena",
+  "where",
+  "address",
+  "setting",
+  "home ground",
+  "called"
+ ],
+ "stadium.average|stadium.highest|stadium.lowest": [
+  "crowd",
+  "visitors",
+  "spectators",
+  "footfall",
+  "how full",
+  "busy",
+  "fans",
+  "numbers"
+ ],
+ "concert.concert_name|concert.theme|concert.year": [
+  "occasion",
+  "gig",
+  "edition",
+  "listing",
+  "title and date",
+  "event",
+  "when and what"
+ ],
+ "singer.age|singer.country|singer.is_male|singer.name": [
+  "bio",
+  "who they are",
+  "stats",
+  "identity",
+  "artist",
+  "act",
+  "traits"
+ ],
+ "stadium.average|stadium.capacity|stadium.highest|stadium.lowest": [
+  "size",
+  "crowd",
+  "how full",
+  "fit",
+  "room",
+  "space",
+  "numbers",
+  "busiest"
+ ],
+ "stadium.appellation|stadium.title": [
+  "name",
+  "called",
+  "known as",
+  "label",
+  "moniker",
+  "tag",
+  "handle",
+  "designation"
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.iata",
+    "airlines.icao"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline code",
+    "identifier",
+    "abbreviation",
+    "code used for the airline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.name",
+    "airlines.callsign"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline name",
+    "what the airline is called",
+    "airline label",
+    "airline designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.x",
+    "airports.y"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "coordinates",
+    "position",
+    "geographic location",
+    "map location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.iata",
+    "airports.icao"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport code",
+    "identifier",
+    "abbreviation",
+    "code used for the airport"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "routes.src_ap",
+    "routes.dst_ap"
+   ],
+   "entity": "route",
+   "phrases": [
+    "airport",
+    "endpoint",
+    "stop",
+    "place on the route"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "routes.src_apid",
+    "routes.dst_apid"
+   ],
+   "entity": "route",
+   "phrases": [
+    "airport",
+    "endpoint",
+    "stop",
+    "place on the route"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airports"
+   ],
+   "entity": "flight network participant referenced by routes",
+   "phrases": [
+    "flight-related entity",
+    "aviation reference",
+    "thing involved in a route",
+    "transport entity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "routes.src_ap",
+    "routes.dst_ap",
+    "routes.src_apid",
+    "routes.dst_apid"
+   ],
+   "entity": "route airport endpoint",
+   "phrases": [
+    "route endpoint",
+    "airport on the route",
+    "origin or destination airport",
+    "route stop"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.iata",
+    "airlines.icao"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline code",
+    "identifier",
+    "abbreviation",
+    "code used for the airline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.name",
+    "airlines.callsign"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline name",
+    "what the airline is called",
+    "airline label",
+    "airline designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.x",
+    "airports.y"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "coordinates",
+    "position",
+    "geographic location",
+    "map location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.iata",
+    "airports.icao"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport code",
+    "identifier",
+    "abbreviation",
+    "code used for the airport"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "routes.src_ap",
+    "routes.dst_ap"
+   ],
+   "entity": "route",
+   "phrases": [
+    "airport",
+    "endpoint",
+    "stop",
+    "place on the route"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "routes.src_apid",
+    "routes.dst_apid"
+   ],
+   "entity": "route",
+   "phrases": [
+    "airport",
+    "endpoint",
+    "stop",
+    "place on the route"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airports"
+   ],
+   "entity": "flight network participant referenced by routes",
+   "phrases": [
+    "flight-related entity",
+    "aviation reference",
+    "thing involved in a route",
+    "transport entity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "routes.src_ap",
+    "routes.dst_ap",
+    "routes.src_apid",
+    "routes.dst_apid"
+   ],
+   "entity": "route airport endpoint",
+   "phrases": [
+    "route endpoint",
+    "airport on the route",
+    "origin or destination airport",
+    "route stop"
+   ]
+  }
+ ]
+}

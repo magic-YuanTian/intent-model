@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "school.location",
+   "school.day_or_boarding"
+  ],
+  "entity": "school",
+  "phrases": [
+   "where it is",
+   "campus setup",
+   "school type",
+   "attendance arrangement"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.denomination",
+   "school.boys_or_girls",
+   "school.day_or_boarding"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school type",
+   "kind of school",
+   "school category",
+   "what sort of school it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.enrollment",
+   "school.founded"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school facts",
+   "basic details",
+   "school profile",
+   "background information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.year_entered_competition",
+   "school_performance.school_year"
+  ],
+  "entity": "school in competition",
+  "phrases": [
+   "year",
+   "season",
+   "competition year",
+   "time period"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.school_colors",
+   "school_details.colors"
+  ],
+  "entity": "school",
+  "phrases": [
+   "colors",
+   "team colors",
+   "school colors",
+   "official colors"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.school",
+   "school_details.nickname"
+  ],
+  "entity": "school",
+  "phrases": [
+   "name",
+   "what it's called",
+   "school identity",
+   "team name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_details.class",
+   "school_details.division"
+  ],
+  "entity": "school in league play",
+  "phrases": [
+   "level",
+   "ranking group",
+   "competitive tier",
+   "placement"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_performance.class_a",
+   "school_performance.class_aa"
+  ],
+  "entity": "school performance classification",
+  "phrases": [
+   "class",
+   "division",
+   "competition group",
+   "performance category"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "school",
+   "school_details"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school info",
+   "school details",
+   "school profile",
+   "about the school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.location",
+   "school.school_colors"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school appearance and place",
+   "location and colors",
+   "where it is and its colors"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.enrollment",
+   "school.founded",
+   "school.year_entered_competition"
+  ],
+  "entity": "school",
+  "phrases": [
+   "school history and size",
+   "school timeline and scale",
+   "background stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school.founded",
+   "school.year_entered_competition"
+  ],
+  "entity": "school",
+  "phrases": [
+   "history",
+   "timeline",
+   "important years"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_details.nickname",
+   "school_details.colors"
+  ],
+  "entity": "school_details",
+  "phrases": [
+   "team identity",
+   "branding",
+   "team profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_details.league",
+   "school_details.class"
+  ],
+  "entity": "school_details",
+  "phrases": [
+   "competition level",
+   "league standing",
+   "competitive classification"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_details.league",
+   "school_details.division"
+  ],
+  "entity": "school_details",
+  "phrases": [
+   "competition placement",
+   "league and division",
+   "competitive grouping"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_details.class",
+   "school_details.division",
+   "school_details.league"
+  ],
+  "entity": "school_details",
+  "phrases": [
+   "competitive level",
+   "sports classification",
+   "competition details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "school_performance.school_year",
+   "school_performance.class_a",
+   "school_performance.class_aa"
+  ],
+  "entity": "school_performance",
+  "phrases": [
+   "season results",
+   "yearly performance",
+   "competition outcomes"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "school_details",
+   "school_performance"
+  ],
+  "entity": "school",
+  "phrases": [
+   "competition info",
+   "sports info",
+   "athletics details"
+  ]
+ }
+]

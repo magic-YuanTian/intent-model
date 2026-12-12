@@ -1,0 +1,37 @@
+{
+ "musical.award|musical.category": {
+  "duplicates": 0.03,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.27,
+  "word": "award"
+ },
+ "musical.nominee|musical.result": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.69,
+  "word": "award outcome"
+ },
+ "actor.character|actor.duration": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.06,
+  "different": 0.89,
+  "word": "role details"
+ },
+ "musical.award|musical.category|musical.nominee|musical.result": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.22,
+  "different": 0.69,
+  "word": "award information"
+ },
+ "actor.musical_id|musical.musical_id": {
+  "duplicates": 0.9,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.07,
+  "word": "musical id"
+ }
+}

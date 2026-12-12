@@ -1,0 +1,79 @@
+{
+ "documents.response_received_date|documents.sent_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.19,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "document dates"
+ },
+ "grants.grant_end_date|grants.grant_start_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.87,
+  "different": 0.03,
+  "word": "grant period"
+ },
+ "project_staff.date_from|project_staff.date_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.87,
+  "different": 0.03,
+  "word": "staff assignment period"
+ },
+ "project_staff|research_staff": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.2,
+  "word": "staff"
+ },
+ "project_outcomes|research_outcomes": {
+  "duplicates": 0.06,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.78,
+  "word": "outcomes"
+ },
+ "grants|projects": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.03,
+  "different": 0.67,
+  "word": "funded work"
+ },
+ "documents.document_type_code|documents.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "document info"
+ },
+ "grants.grant_amount|grants.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "grant info"
+ },
+ "organisations.organisation_details|organisations.organisation_type": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.02,
+  "different": 0.87,
+  "word": "organisation info"
+ },
+ "project_staff.other_details|project_staff.role_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "staff role info"
+ },
+ "tasks.eg agree objectives|tasks.task_details": {
+  "duplicates": 0.08,
+  "alternatives": 0.46,
+  "parts": 0.08,
+  "different": 0.38,
+  "word": "task description"
+ }
+}

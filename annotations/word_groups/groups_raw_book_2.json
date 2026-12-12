@@ -1,0 +1,222 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "book.title",
+    "book.writer"
+   ],
+   "entity": "book",
+   "phrases": [
+    "book details",
+    "book information",
+    "about the book",
+    "book description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publication_date",
+    "publication.price"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "publication details",
+    "release information",
+    "publication information",
+    "publishing details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "book",
+    "publication"
+   ],
+   "entity": "book-related records",
+   "phrases": [
+    "book information",
+    "book details",
+    "publication record",
+    "book record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "book.title",
+    "book.issues"
+   ],
+   "entity": "book",
+   "phrases": [
+    "book summary",
+    "book profile",
+    "book overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "book.writer",
+    "book.issues"
+   ],
+   "entity": "book",
+   "phrases": [
+    "book credits",
+    "book metadata",
+    "book profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publisher",
+    "publication.publication_date"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "publisher information",
+    "publishing information",
+    "release details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publisher",
+    "publication.price"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "sales information",
+    "market information",
+    "publication profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publisher",
+    "publication.publication_date",
+    "publication.price"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "publication profile",
+    "edition details",
+    "publishing record"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "book.title",
+    "book.writer"
+   ],
+   "entity": "book",
+   "phrases": [
+    "book details",
+    "book information",
+    "about the book",
+    "book description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publication_date",
+    "publication.price"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "publication details",
+    "release information",
+    "publication information",
+    "publishing details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "book",
+    "publication"
+   ],
+   "entity": "book-related records",
+   "phrases": [
+    "book information",
+    "book details",
+    "publication record",
+    "book record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "book.title",
+    "book.issues"
+   ],
+   "entity": "book",
+   "phrases": [
+    "book summary",
+    "book profile",
+    "book overview"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "book.writer",
+    "book.issues"
+   ],
+   "entity": "book",
+   "phrases": [
+    "book credits",
+    "book metadata",
+    "book profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publisher",
+    "publication.publication_date"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "publisher information",
+    "publishing information",
+    "release details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publisher",
+    "publication.price"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "sales information",
+    "market information",
+    "publication profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "publication.publisher",
+    "publication.publication_date",
+    "publication.price"
+   ],
+   "entity": "publication",
+   "phrases": [
+    "publication profile",
+    "edition details",
+    "publishing record"
+   ]
+  }
+ ]
+}

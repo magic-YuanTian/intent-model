@@ -1,0 +1,26 @@
+{
+ "election.counties_represented|election.district": [
+  "turf",
+  "territory",
+  "zone",
+  "ward",
+  "jurisdiction",
+  "precinct"
+ ],
+ "party.attorney_general|party.comptroller|party.governor|party.lieutenant_governor|party.us_senate": [
+  "officials",
+  "politicians",
+  "office holders",
+  "nominees",
+  "contenders",
+  "who ran"
+ ],
+ "party.governor|party.lieutenant_governor": [
+  "running mates",
+  "state leaders",
+  "top two",
+  "duo",
+  "executives",
+  "state heads"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "highschooler|highschooler_grade": {
+  "votes": [
+   0.9,
+   0.84,
+   0.64
+  ],
+  "questions": [
+   "What students are in the database?",
+   "Which students are in the database?",
+   "What are the students?"
+  ],
+  "strength": 0.7933333333333333
+ },
+ "friend.friend_id|friend.student_id": {
+  "votes": [
+   0.95,
+   0.9,
+   0.9
+  ],
+  "questions": [
+   "Who are the students in each friendship?",
+   "Which students are in a friendship?",
+   "Which student is this friendship about?"
+  ],
+  "strength": 0.9166666666666666
+ },
+ "likes.liked_id|likes.student_id": {
+  "votes": [
+   0.95,
+   0.9,
+   0.9
+  ],
+  "questions": [
+   "Who are the students in each like?",
+   "Which students are in a like relationship?",
+   "Which student is this like about?"
+  ],
+  "strength": 0.9166666666666666
+ },
+ "highschooler.grade|highschooler_grade.grade": {
+  "votes": [
+   0.98,
+   0.95,
+   0.96
+  ],
+  "questions": [
+   "What grade is each student in?",
+   "What grade is each student in?",
+   "What grade is the student in?"
+  ],
+  "strength": 0.9633333333333333
+ }
+}

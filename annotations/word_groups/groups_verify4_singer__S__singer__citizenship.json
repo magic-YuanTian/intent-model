@@ -1,0 +1,101 @@
+{
+ "singer.birth_year|singer.citizenship": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "singer.birth_year|singer.net_worth_millions": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 2.0,
+  "strength": 0.0
+ },
+ "singer.citizenship|singer.name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "song.highest_position|song.sales": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "singer|singer_citizenship": {
+  "alone": [
+   2.0,
+   6.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "singer.birth_year|singer.name": {
+  "alone": [
+   3.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "singer.name|singer.net_worth_millions": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "song.sales|song.title": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "song.highest_position|song.title": {
+  "alone": [
+   6.0,
+   2.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "singer|song": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "singer.citizenship|singer_citizenship.citizenship": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ }
+}

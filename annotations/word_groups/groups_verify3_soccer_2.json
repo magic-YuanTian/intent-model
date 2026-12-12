@@ -1,0 +1,30 @@
+{
+ "player.hs|player.ycard": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "player details"
+ },
+ "tryout.decision|tryout.ppos": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "tryout result"
+ },
+ "college.enr|college.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "college details"
+ },
+ "tryout.cname|tryout.ppos": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.05,
+  "different": 0.82,
+  "word": "tryout info"
+ }
+}

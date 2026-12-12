@@ -1,0 +1,42 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "paragraphs.other_details|paragraphs.para_content|paragraphs.segment_text": {
+  "strength": 0.15,
+  "word": "paragraph text"
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "strength": 0.35,
+  "word": "active dates"
+ },
+ "templates.template_details|templates.version_number": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "documents|paragraphs": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "ref_template_types|templates": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "documents.document_description|documents.document_name": {
+  "strength": 0.1,
+  "word": "document description"
+ },
+ "paragraphs.para_content|paragraphs.segment_text": {
+  "strength": 0.95,
+  "word": "paragraph text"
+ },
+ "templates.template_details|templates.template_type_code": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "documents|templates": {
+  "strength": 0.0,
+  "word": ""
+ }
+}

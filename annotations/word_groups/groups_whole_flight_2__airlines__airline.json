@@ -1,0 +1,6 @@
+{
+ "airlines.carrier|airlines.company": 0.4,
+ "airlines.abbreviation|airlines.carrier": 0.3,
+ "airlines.abbreviation|airlines.company": 0.3,
+ "airports.country|airports.countryabbrev": 0.7
+}

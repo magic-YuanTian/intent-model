@@ -1,0 +1,156 @@
+{
+ "addresses.city|addresses.country|addresses.line_1|addresses.line_2|addresses.line_3|addresses.state_province_county|addresses.zip_postcode": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.85,
+  "different": 0.05,
+  "word": "address"
+ },
+ "addresses.city|addresses.country|addresses.state_province_county": {
+  "duplicates": 0.0,
+  "alternatives": 0.20000000000000004,
+  "parts": 0.7000000000000001,
+  "different": 0.10000000000000002,
+  "word": "region"
+ },
+ "students.first_name|students.last_name|students.middle_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "students.cell_mobile_number|students.email_address": {
+  "duplicates": 0.0,
+  "alternatives": 0.9,
+  "parts": 0.05,
+  "different": 0.05,
+  "word": "contact"
+ },
+ "students.date_first_registered|students.date_left": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.6,
+  "different": 0.3,
+  "word": "dates"
+ },
+ "students.current_address_id|students.permanent_address_id": {
+  "duplicates": 0.05,
+  "alternatives": 0.85,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "address"
+ },
+ "courses.course_description|courses.course_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "course info"
+ },
+ "departments.department_description|departments.department_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "department info"
+ },
+ "degree_programs.degree_summary_description|degree_programs.degree_summary_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "degree"
+ },
+ "sections.section_description|sections.section_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "section info"
+ },
+ "semesters.semester_description|semesters.semester_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "term"
+ },
+ "courses|sections": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "class"
+ },
+ "degree_programs|departments": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "major"
+ },
+ "semesters|transcripts": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "term"
+ },
+ "addresses.line_1|addresses.line_2|addresses.line_3": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "street address"
+ },
+ "addresses.city|addresses.zip_postcode": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.5,
+  "different": 0.35,
+  "word": "locality"
+ },
+ "students.cell_mobile_number|students.current_address_id|students.email_address|students.permanent_address_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.8,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "contact info"
+ },
+ "students.first_name|students.last_name|students.middle_name|students.ssn": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.4,
+  "different": 0.5,
+  "word": "identity"
+ },
+ "student_enrolment|student_enrolment_courses": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "enrollment"
+ },
+ "transcript_contents|transcripts": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "transcript"
+ },
+ "courses|degree_programs|departments": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "subject"
+ },
+ "courses|semesters": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.0,
+  "different": 0.95,
+  "word": "schedule"
+ }
+}

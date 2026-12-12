@@ -1,0 +1,273 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.official_native_language"
+   ],
+   "entity": "country",
+   "phrases": [
+    "national identity",
+    "country facts",
+    "basic details",
+    "about the country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.position",
+    "match_season.college"
+   ],
+   "entity": "drafted player season record",
+   "phrases": [
+    "player background",
+    "player profile",
+    "about the player",
+    "player details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.draft_pick_number",
+    "match_season.draft_class"
+   ],
+   "entity": "drafted player season record",
+   "phrases": [
+    "draft information",
+    "draft details",
+    "selection info",
+    "how they were drafted"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.total_wl",
+    "player.singles_wl",
+    "player.doubles_wl"
+   ],
+   "entity": "player record",
+   "phrases": [
+    "record",
+    "results",
+    "win-loss stats",
+    "performance stats"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "match_season",
+    "player"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player info",
+    "player records",
+    "athlete details",
+    "about the player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.country_name",
+    "country.capital",
+    "country.official_native_language"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country information",
+    "country profile",
+    "about the country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.player",
+    "match_season.position",
+    "match_season.college"
+   ],
+   "entity": "match_season player entry",
+   "phrases": [
+    "player details",
+    "player profile",
+    "about the player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.season",
+    "match_season.team"
+   ],
+   "entity": "match_season entry",
+   "phrases": [
+    "team season",
+    "season details",
+    "when and for which team"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.years_played",
+    "player.total_wl",
+    "player.singles_wl",
+    "player.doubles_wl"
+   ],
+   "entity": "player",
+   "phrases": [
+    "career stats",
+    "playing record",
+    "performance record"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "match_season",
+    "player"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player data",
+    "player information",
+    "player details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.capital",
+    "country.official_native_language"
+   ],
+   "entity": "country",
+   "phrases": [
+    "national identity",
+    "country facts",
+    "basic details",
+    "about the country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.position",
+    "match_season.college"
+   ],
+   "entity": "drafted player season record",
+   "phrases": [
+    "player background",
+    "player profile",
+    "about the player",
+    "player details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.draft_pick_number",
+    "match_season.draft_class"
+   ],
+   "entity": "drafted player season record",
+   "phrases": [
+    "draft information",
+    "draft details",
+    "selection info",
+    "how they were drafted"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.total_wl",
+    "player.singles_wl",
+    "player.doubles_wl"
+   ],
+   "entity": "player record",
+   "phrases": [
+    "record",
+    "results",
+    "win-loss stats",
+    "performance stats"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "match_season",
+    "player"
+   ],
+   "entity": "player",
+   "phrases": [
+    "player info",
+    "player records",
+    "athlete details",
+    "about the player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.country_name",
+    "country.capital",
+    "country.official_native_language"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country information",
+    "country profile",
+    "about the country"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.player",
+    "match_season.position",
+    "match_season.college"
+   ],
+   "entity": "match_season player entry",
+   "phrases": [
+    "player details",
+    "player profile",
+    "about the player"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match_season.season",
+    "match_season.team"
+   ],
+   "entity": "match_season entry",
+   "phrases": [
+    "team season",
+    "season details",
+    "when and for which team"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.years_played",
+    "player.total_wl",
+    "player.singles_wl",
+    "player.doubles_wl"
+   ],
+   "entity": "player",
+   "phrases": [
+    "career stats",
+    "playing record",
+    "performance record"
+   ]
+  }
+ ]
+}

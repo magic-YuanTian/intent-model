@@ -1,0 +1,86 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "creator"
+ },
+ "cartoon.original_air_date|cartoon.production_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.04,
+  "different": 0.89,
+  "word": "episode info"
+ },
+ "tv_channel.country|tv_channel.language": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.21,
+  "word": "locale"
+ },
+ "tv_channel.program_name|tv_channel.show_name": {
+  "duplicates": 0.9,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "name"
+ },
+ "tv_channel.hight_definition_tv|tv_channel.pixel_aspect_ratio_par": {
+  "duplicates": 0.02,
+  "alternatives": 0.74,
+  "parts": 0.04,
+  "different": 0.2,
+  "word": "video format"
+ },
+ "tv_channel.package_option|tv_channel.pay_per_view_ppv": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.03,
+  "different": 0.62,
+  "word": "subscription"
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.86,
+  "parts": 0.02,
+  "different": 0.11,
+  "word": "ratings"
+ },
+ "cartoon|tv_series": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.88,
+  "word": "show episodes"
+ },
+ "cartoon.channel|cartoon.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "cartoon info"
+ },
+ "tv_channel.content|tv_channel.package_option": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "channel offering"
+ },
+ "tv_series.air_date|tv_series.episode": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.09000000000000001,
+  "word": "episode"
+ },
+ "tv_series.air_date|tv_series.weekly_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "broadcast performance"
+ }
+}

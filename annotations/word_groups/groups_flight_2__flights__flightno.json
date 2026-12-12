@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "airlines.airline",
+   "airlines.abbreviation"
+  ],
+  "entity": "airline",
+  "phrases": [
+   "airline name",
+   "carrier name",
+   "what the airline is called",
+   "airline identifier"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "airports.city",
+   "airports.airportname"
+  ],
+  "entity": "airport",
+  "phrases": [
+   "location name",
+   "place name",
+   "what the airport is called",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "airports.country",
+   "airports.countryabbrev"
+  ],
+  "entity": "airport location",
+  "phrases": [
+   "country",
+   "nation",
+   "where it is located",
+   "country designation"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "airlines",
+   "airports"
+  ],
+  "entity": "flight-related organizations or places referenced by flights",
+  "phrases": [
+   "flight details",
+   "travel reference",
+   "aviation entity",
+   "thing associated with a flight"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "flights.sourceairport",
+   "flights.destairport"
+  ],
+  "entity": "airport for a flight",
+  "phrases": [
+   "airport",
+   "flight airport",
+   "route endpoint",
+   "where the flight goes between"
+  ]
+ }
+]

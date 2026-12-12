@@ -1,0 +1,103 @@
+{
+ "museum.num_of_staff|museum.open_year": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "visit.expenditure_total|visit.num_of_ticket": {
+  "alone": [
+   2.0,
+   3.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "visit.num_of_ticket|visit.total_paid": {
+  "alone": [
+   2.0,
+   4.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "visit.expenditure_total|visit.total_paid": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "visitor.age|visitor.level_of_membership": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "museum.name|museum.open_year": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "museum.name|museum.num_of_staff": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "visit.expenditure_total|visit.num_of_ticket|visit.total_paid": {
+  "alone": [
+   1.0,
+   2.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "visitor.age|visitor.name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "visitor.level_of_membership|visitor.name": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 2.0,
+  "strength": 0.6000000000000001
+ },
+ "visitor.age|visitor.level_of_membership|visitor.name": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 2.0,
+  "strength": 0.0
+ }
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "reservations.checkin",
+   "reservations.checkout"
+  ],
+  "entity": "a reservation's stay dates",
+  "phrases": [
+   "stay dates",
+   "when they're staying",
+   "booking dates",
+   "visit timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "reservations.lastname",
+   "reservations.firstname"
+  ],
+  "entity": "a reservation's guest",
+  "phrases": [
+   "guest name",
+   "who booked",
+   "person staying",
+   "customer name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "reservations.adults",
+   "reservations.kids"
+  ],
+  "entity": "a reservation's party composition",
+  "phrases": [
+   "guests",
+   "party size",
+   "who is staying",
+   "occupants"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "rooms.beds",
+   "rooms.bedtype"
+  ],
+  "entity": "a room's bedding setup",
+  "phrases": [
+   "bed setup",
+   "sleeping arrangement",
+   "bedding",
+   "beds"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "rooms.baseprice",
+   "reservations.rate"
+  ],
+  "entity": "room pricing",
+  "phrases": [
+   "price",
+   "room rate",
+   "cost",
+   "pricing"
+  ]
+ }
+]

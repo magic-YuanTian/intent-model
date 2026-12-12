@@ -1,0 +1,714 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "student.lname",
+   "student.fname"
+  ],
+  "entity": "student",
+  "phrases": [
+   "name",
+   "student name",
+   "person's name",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex"
+  ],
+  "entity": "student",
+  "phrases": [
+   "demographics",
+   "personal details",
+   "basic profile",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "academic information",
+   "school details",
+   "program information",
+   "academic profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "background information",
+   "student details",
+   "profile information",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student details",
+   "background information",
+   "profile information",
+   "school record details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.election_cycle"
+  ],
+  "entity": "voting record",
+  "phrases": [
+   "election information",
+   "voting details",
+   "registration details",
+   "record timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.president_vote",
+   "voting_record.vice_president_vote",
+   "voting_record.secretary_vote",
+   "voting_record.treasurer_vote",
+   "voting_record.class_president_vote",
+   "voting_record.class_senator_vote"
+  ],
+  "entity": "voting record",
+  "phrases": [
+   "vote",
+   "ballot choices",
+   "selections",
+   "choices",
+   "positions voted for"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.president_vote",
+   "voting_record.vice_president_vote"
+  ],
+  "entity": "voting record",
+  "phrases": [
+   "executive vote",
+   "top ticket choice",
+   "leadership selection",
+   "officer choice"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.secretary_vote",
+   "voting_record.treasurer_vote"
+  ],
+  "entity": "voting record",
+  "phrases": [
+   "officer vote",
+   "administrative position choice",
+   "cabinet selection",
+   "leadership choice"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.class_president_vote",
+   "voting_record.class_senator_vote"
+  ],
+  "entity": "voting record",
+  "phrases": [
+   "class office vote",
+   "class representative choice",
+   "class leadership selection",
+   "class election choice"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.major"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "student characteristics",
+   "personal and academic details",
+   "student attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student record",
+   "student profile",
+   "personal and academic record",
+   "student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "background details",
+   "personal information",
+   "student attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.major"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "student characteristics",
+   "personal and academic details",
+   "student attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student record",
+   "student profile",
+   "personal and academic record",
+   "student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "background details",
+   "personal information",
+   "student attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student background",
+   "academic and background information",
+   "student profile",
+   "school and location details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.major"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "student characteristics",
+   "personal and academic information",
+   "basic student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student record",
+   "student profile",
+   "personal and academic details",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "background information",
+   "basic student details",
+   "personal profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student academic profile",
+   "student record",
+   "personal and academic information",
+   "student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.major",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "background and academic information",
+   "student details",
+   "student attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student record",
+   "background and school details",
+   "student profile",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student academic profile",
+   "student record",
+   "personal and academic information",
+   "student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.major",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "background and academic information",
+   "student details",
+   "student attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student record",
+   "background and school details",
+   "student profile",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "student record",
+   "personal and academic information",
+   "student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.major",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "background and academic information",
+   "student characteristics",
+   "student details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "background and school details",
+   "student record",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.major",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student background",
+   "student profile",
+   "academic and location details",
+   "student record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.major",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student background",
+   "student profile",
+   "academic and location details",
+   "student record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.sex",
+   "student.major",
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student profile",
+   "student background",
+   "student record",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.president_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "voting record",
+   "ballot record",
+   "election participation details",
+   "vote information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.vice_president_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "voting record",
+   "ballot record",
+   "election participation details",
+   "vote information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.secretary_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "voting record",
+   "ballot record",
+   "election participation details",
+   "vote information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.treasurer_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "voting record",
+   "ballot record",
+   "election participation details",
+   "vote information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.class_president_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "voting record",
+   "ballot record",
+   "election participation details",
+   "vote information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.class_senator_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "voting record",
+   "ballot record",
+   "election participation details",
+   "vote information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.election_cycle",
+   "voting_record.president_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "election record",
+   "ballot information",
+   "cycle and vote details",
+   "voting information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.election_cycle",
+   "voting_record.vice_president_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "election record",
+   "ballot information",
+   "cycle and vote details",
+   "voting information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.election_cycle",
+   "voting_record.secretary_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "election record",
+   "ballot information",
+   "cycle and vote details",
+   "voting information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.election_cycle",
+   "voting_record.treasurer_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "election record",
+   "ballot information",
+   "cycle and vote details",
+   "voting information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.election_cycle",
+   "voting_record.class_president_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "election record",
+   "ballot information",
+   "cycle and vote details",
+   "voting information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.election_cycle",
+   "voting_record.class_senator_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "election record",
+   "ballot information",
+   "cycle and vote details",
+   "voting information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.election_cycle",
+   "voting_record.president_vote",
+   "voting_record.vice_president_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "executive ballot record",
+   "election participation record",
+   "top ticket voting details",
+   "executive election information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.election_cycle",
+   "voting_record.secretary_vote",
+   "voting_record.treasurer_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "officer ballot record",
+   "election participation record",
+   "administrative voting details",
+   "officer election information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.election_cycle",
+   "voting_record.class_president_vote",
+   "voting_record.class_senator_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "class election record",
+   "class ballot details",
+   "class office voting information",
+   "class election participation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "voting_record.registration_date",
+   "voting_record.election_cycle",
+   "voting_record.president_vote",
+   "voting_record.vice_president_vote",
+   "voting_record.secretary_vote",
+   "voting_record.treasurer_vote",
+   "voting_record.class_president_vote",
+   "voting_record.class_senator_vote"
+  ],
+  "entity": "voting_record",
+  "phrases": [
+   "voting record",
+   "ballot record",
+   "election participation record",
+   "election details"
+  ]
+ }
+]

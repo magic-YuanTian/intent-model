@@ -1,0 +1,611 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "other_available_features.feature_type_code",
+    "other_available_features.feature_name",
+    "other_available_features.feature_description"
+   ],
+   "entity": "an available property feature",
+   "phrases": [
+    "feature",
+    "facility",
+    "extra",
+    "property characteristic",
+    "feature details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_property_features.feature_id",
+    "other_property_features.property_feature_description"
+   ],
+   "entity": "a feature assigned to a property",
+   "phrases": [
+    "feature on the property",
+    "property extra",
+    "included feature",
+    "property characteristic",
+    "feature information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.date_on_market",
+    "properties.date_sold"
+   ],
+   "entity": "a property's sale timeline",
+   "phrases": [
+    "date",
+    "timing",
+    "when it was listed or sold",
+    "sale timeline",
+    "market history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.name",
+    "properties.title"
+   ],
+   "entity": "a property",
+   "phrases": [
+    "name",
+    "title",
+    "what it's called",
+    "property label",
+    "listing name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.vendor_requested_price",
+    "properties.buyer_offered_price",
+    "properties.agreed_selling_price"
+   ],
+   "entity": "a property's pricing and sale amounts",
+   "phrases": [
+    "price",
+    "amount",
+    "cost",
+    "sale figure",
+    "money involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.apt_feature_1",
+    "properties.apt_feature_2",
+    "properties.apt_feature_3"
+   ],
+   "entity": "an apartment property's type-specific attributes",
+   "phrases": [
+    "apartment details",
+    "apartment characteristics",
+    "apartment features",
+    "unit specifics",
+    "apartment information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.fld_feature_1",
+    "properties.fld_feature_2",
+    "properties.fld_feature_3"
+   ],
+   "entity": "a field property's type-specific attributes",
+   "phrases": [
+    "field details",
+    "field characteristics",
+    "land features",
+    "field information",
+    "land specifics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.hse_feature_1",
+    "properties.hse_feature_2",
+    "properties.hse_feature_3"
+   ],
+   "entity": "a house property's type-specific attributes",
+   "phrases": [
+    "house details",
+    "house characteristics",
+    "house features",
+    "home specifics",
+    "house information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.oth_feature_1",
+    "properties.oth_feature_2",
+    "properties.oth_feature_3"
+   ],
+   "entity": "an other-type property's type-specific attributes",
+   "phrases": [
+    "other property details",
+    "other property characteristics",
+    "miscellaneous property features",
+    "special property specifics",
+    "other type information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.shp_feature_1",
+    "properties.shp_feature_2",
+    "properties.shp_feature_3"
+   ],
+   "entity": "a shop property's type-specific attributes",
+   "phrases": [
+    "shop details",
+    "shop characteristics",
+    "shop features",
+    "commercial unit specifics",
+    "shop information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.name",
+    "properties.title",
+    "properties.property_address"
+   ],
+   "entity": "a property's identifying listing information",
+   "phrases": [
+    "property details",
+    "listing information",
+    "how to identify it",
+    "property information",
+    "listing particulars"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_feature_types.feature_type_code",
+    "ref_feature_types.feature_type_name"
+   ],
+   "entity": "a feature type",
+   "phrases": [
+    "feature type",
+    "category",
+    "kind of feature",
+    "classification",
+    "type information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_property_types.property_type_code",
+    "ref_property_types.property_type_description"
+   ],
+   "entity": "a property type",
+   "phrases": [
+    "property type",
+    "category",
+    "kind of property",
+    "classification",
+    "type information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "other_available_features",
+    "other_property_features"
+   ],
+   "entity": "property features",
+   "phrases": [
+    "features",
+    "property extras",
+    "amenities and security items",
+    "property characteristics",
+    "feature records"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.property_id",
+    "properties.property_type_code",
+    "properties.other_property_details"
+   ],
+   "entity": "property record",
+   "phrases": [
+    "property profile",
+    "property record",
+    "property entry",
+    "property overview",
+    "property details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.room_count",
+    "properties.property_address"
+   ],
+   "entity": "property basics",
+   "phrases": [
+    "property basics",
+    "basic details",
+    "core property information",
+    "main details",
+    "property particulars"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_available_features.feature_id",
+    "other_available_features.feature_type_code"
+   ],
+   "entity": "feature classification",
+   "phrases": [
+    "feature type",
+    "feature classification",
+    "feature category",
+    "kind of feature",
+    "feature grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_available_features.feature_name",
+    "other_available_features.feature_description"
+   ],
+   "entity": "feature definition",
+   "phrases": [
+    "feature details",
+    "feature information",
+    "feature description",
+    "what the feature is",
+    "feature definition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_property_features.property_id",
+    "other_property_features.feature_id",
+    "other_property_features.property_feature_description"
+   ],
+   "entity": "property-feature assignment",
+   "phrases": [
+    "property feature record",
+    "feature assignment",
+    "property extra record",
+    "included feature record",
+    "property-feature details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "ref_feature_types",
+    "ref_property_types"
+   ],
+   "entity": "reference types",
+   "phrases": [
+    "reference data",
+    "lookup tables",
+    "type lists",
+    "categories",
+    "classification tables"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "other_available_features.feature_type_code",
+    "other_available_features.feature_name",
+    "other_available_features.feature_description"
+   ],
+   "entity": "an available property feature",
+   "phrases": [
+    "feature",
+    "facility",
+    "extra",
+    "property characteristic",
+    "feature details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_property_features.feature_id",
+    "other_property_features.property_feature_description"
+   ],
+   "entity": "a feature assigned to a property",
+   "phrases": [
+    "feature on the property",
+    "property extra",
+    "included feature",
+    "property characteristic",
+    "feature information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.date_on_market",
+    "properties.date_sold"
+   ],
+   "entity": "a property's sale timeline",
+   "phrases": [
+    "date",
+    "timing",
+    "when it was listed or sold",
+    "sale timeline",
+    "market history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.name",
+    "properties.title"
+   ],
+   "entity": "a property",
+   "phrases": [
+    "name",
+    "title",
+    "what it's called",
+    "property label",
+    "listing name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.vendor_requested_price",
+    "properties.buyer_offered_price",
+    "properties.agreed_selling_price"
+   ],
+   "entity": "a property's pricing and sale amounts",
+   "phrases": [
+    "price",
+    "amount",
+    "cost",
+    "sale figure",
+    "money involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.apt_feature_1",
+    "properties.apt_feature_2",
+    "properties.apt_feature_3"
+   ],
+   "entity": "an apartment property's type-specific attributes",
+   "phrases": [
+    "apartment details",
+    "apartment characteristics",
+    "apartment features",
+    "unit specifics",
+    "apartment information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.fld_feature_1",
+    "properties.fld_feature_2",
+    "properties.fld_feature_3"
+   ],
+   "entity": "a field property's type-specific attributes",
+   "phrases": [
+    "field details",
+    "field characteristics",
+    "land features",
+    "field information",
+    "land specifics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.hse_feature_1",
+    "properties.hse_feature_2",
+    "properties.hse_feature_3"
+   ],
+   "entity": "a house property's type-specific attributes",
+   "phrases": [
+    "house details",
+    "house characteristics",
+    "house features",
+    "home specifics",
+    "house information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.oth_feature_1",
+    "properties.oth_feature_2",
+    "properties.oth_feature_3"
+   ],
+   "entity": "an other-type property's type-specific attributes",
+   "phrases": [
+    "other property details",
+    "other property characteristics",
+    "miscellaneous property features",
+    "special property specifics",
+    "other type information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.shp_feature_1",
+    "properties.shp_feature_2",
+    "properties.shp_feature_3"
+   ],
+   "entity": "a shop property's type-specific attributes",
+   "phrases": [
+    "shop details",
+    "shop characteristics",
+    "shop features",
+    "commercial unit specifics",
+    "shop information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.name",
+    "properties.title",
+    "properties.property_address"
+   ],
+   "entity": "a property's identifying listing information",
+   "phrases": [
+    "property details",
+    "listing information",
+    "how to identify it",
+    "property information",
+    "listing particulars"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_feature_types.feature_type_code",
+    "ref_feature_types.feature_type_name"
+   ],
+   "entity": "a feature type",
+   "phrases": [
+    "feature type",
+    "category",
+    "kind of feature",
+    "classification",
+    "type information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_property_types.property_type_code",
+    "ref_property_types.property_type_description"
+   ],
+   "entity": "a property type",
+   "phrases": [
+    "property type",
+    "category",
+    "kind of property",
+    "classification",
+    "type information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "other_available_features",
+    "other_property_features"
+   ],
+   "entity": "property features",
+   "phrases": [
+    "features",
+    "property extras",
+    "amenities and security items",
+    "property characteristics",
+    "feature records"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.property_id",
+    "properties.property_type_code",
+    "properties.other_property_details"
+   ],
+   "entity": "property record",
+   "phrases": [
+    "property profile",
+    "property record",
+    "property entry",
+    "property overview",
+    "property details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "properties.room_count",
+    "properties.property_address"
+   ],
+   "entity": "property basics",
+   "phrases": [
+    "property basics",
+    "basic details",
+    "core property information",
+    "main details",
+    "property particulars"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_available_features.feature_id",
+    "other_available_features.feature_type_code"
+   ],
+   "entity": "feature classification",
+   "phrases": [
+    "feature type",
+    "feature classification",
+    "feature category",
+    "kind of feature",
+    "feature grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_available_features.feature_name",
+    "other_available_features.feature_description"
+   ],
+   "entity": "feature definition",
+   "phrases": [
+    "feature details",
+    "feature information",
+    "feature description",
+    "what the feature is",
+    "feature definition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "other_property_features.property_id",
+    "other_property_features.feature_id",
+    "other_property_features.property_feature_description"
+   ],
+   "entity": "property-feature assignment",
+   "phrases": [
+    "property feature record",
+    "feature assignment",
+    "property extra record",
+    "included feature record",
+    "property-feature details"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "student.first_name|student.given_name": {
+  "strength": 1.0,
+  "word": "first name"
+ }
+}

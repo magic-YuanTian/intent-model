@@ -1,0 +1,36 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "pets.mass",
+    "pets.body_weight"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "weight",
+    "how heavy",
+    "heaviness",
+    "size by weight",
+    "what it weighs"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "pets.mass",
+    "pets.body_weight"
+   ],
+   "entity": "pet",
+   "phrases": [
+    "weight",
+    "how heavy",
+    "heaviness",
+    "size by weight",
+    "what it weighs"
+   ]
+  }
+ ]
+}

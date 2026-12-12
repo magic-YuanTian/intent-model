@@ -1,0 +1,56 @@
+{
+ "airlines.abbreviation|airlines.airline": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "airports.airportname|airports.city": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "airports.country|airports.countryabbrev": {
+  "alone": [
+   9.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "flights.destairport|flights.sourceairport": {
+  "alone": [
+   2.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 3.0,
+  "strength": 0.39999999999999997
+ },
+ "airlines|airlines_airline": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "airlines.airline|airlines_airline.airline": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

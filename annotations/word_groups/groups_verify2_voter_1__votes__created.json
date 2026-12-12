@@ -1,0 +1,67 @@
+{
+ "votes.generated|votes.produced": {
+  "votes": [
+   0.97,
+   0.97,
+   0.98
+  ],
+  "questions": [
+   "When was the vote created?",
+   "When was the vote created?",
+   "When was the vote created?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "area_code_state|votes": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "votes.phone_number|votes.state": {
+  "votes": [
+   0.24,
+   0.18,
+   0.0
+  ],
+  "questions": [
+   "What is the voter's contact information?",
+   "What is the voter's contact information?",
+   ""
+  ],
+  "strength": 0.13999999999999999
+ },
+ "area_code_state.area_code|area_code_state.state": {
+  "votes": [
+   0.49,
+   0.28,
+   0.56
+  ],
+  "questions": [
+   "What is the state code?",
+   "What is the location code?",
+   "What is the state code?"
+  ],
+  "strength": 0.44333333333333336
+ },
+ "contestants.contestant_name|contestants.contestant_number": {
+  "votes": [
+   0.9,
+   0.92,
+   0.64
+  ],
+  "questions": [
+   "Which contestant?",
+   "Which contestant?",
+   "What's the contestant's name?"
+  ],
+  "strength": 0.82
+ }
+}

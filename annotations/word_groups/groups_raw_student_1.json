@@ -1,0 +1,144 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "list.lastname",
+    "list.firstname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "who the student is",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.lastname",
+    "teachers.firstname"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "name",
+    "teacher name",
+    "who the teacher is",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "list",
+    "teachers"
+   ],
+   "entity": "people in the school",
+   "phrases": [
+    "person",
+    "people",
+    "school member",
+    "individual"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "list.grade",
+    "list.classroom"
+   ],
+   "entity": "student",
+   "phrases": [
+    "class assignment",
+    "school placement",
+    "where the student is placed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.lastname",
+    "teachers.firstname",
+    "teachers.classroom"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "teacher record",
+    "teacher details",
+    "teacher information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "list.lastname",
+    "list.firstname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "who the student is",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.lastname",
+    "teachers.firstname"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "name",
+    "teacher name",
+    "who the teacher is",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "list",
+    "teachers"
+   ],
+   "entity": "people in the school",
+   "phrases": [
+    "person",
+    "people",
+    "school member",
+    "individual"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "list.grade",
+    "list.classroom"
+   ],
+   "entity": "student",
+   "phrases": [
+    "class assignment",
+    "school placement",
+    "where the student is placed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.lastname",
+    "teachers.firstname",
+    "teachers.classroom"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "teacher record",
+    "teacher details",
+    "teacher information"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "mission.launched_year",
+   "mission.location"
+  ],
+  "entity": "mission",
+  "phrases": [
+   "origin",
+   "background",
+   "where and when it began",
+   "starting details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mission.speed_knots",
+   "mission.fate"
+  ],
+  "entity": "mission",
+  "phrases": [
+   "performance or outcome",
+   "what happened to it",
+   "service record",
+   "operational history"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.type",
+   "ship.nationality"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "identity",
+   "what kind of vessel it is",
+   "classification",
+   "basic description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mission.code",
+   "mission.launched_year"
+  ],
+  "entity": "mission",
+  "phrases": [
+   "designation and start",
+   "mission identity and launch details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "mission.code",
+   "mission.location"
+  ],
+  "entity": "mission",
+  "phrases": [
+   "designation and origin",
+   "mission identifying details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.name",
+   "ship.type"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "ship identity",
+   "what the vessel is called and what kind it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.name",
+   "ship.nationality"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "ship identity",
+   "name and national affiliation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.name",
+   "ship.tonnage"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "ship particulars",
+   "name and size"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.type",
+   "ship.tonnage"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "physical/class characteristics",
+   "vessel class and size"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.nationality",
+   "ship.tonnage"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "basic ship particulars",
+   "flag and size"
+  ]
+ }
+]

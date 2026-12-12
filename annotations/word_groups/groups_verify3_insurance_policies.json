@@ -1,0 +1,79 @@
+{
+ "claims.date_claim_made|claims.date_claim_settled": {
+  "duplicates": 0.01,
+  "alternatives": 0.63,
+  "parts": 0.31,
+  "different": 0.05,
+  "word": "claim date"
+ },
+ "claims.amount_claimed|claims.amount_settled": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.8200000000000001,
+  "parts": 0.07000000000000002,
+  "different": 0.10000000000000002,
+  "word": "claim amount"
+ },
+ "customer_policies.end_date|customer_policies.start_date": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.78,
+  "different": 0.04,
+  "word": "policy period"
+ },
+ "settlements.date_claim_made|settlements.date_claim_settled": {
+  "duplicates": 0.01,
+  "alternatives": 0.63,
+  "parts": 0.31,
+  "different": 0.05,
+  "word": "claim date"
+ },
+ "settlements.amount_claimed|settlements.amount_settled": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.8200000000000001,
+  "parts": 0.07000000000000002,
+  "different": 0.10000000000000002,
+  "word": "claim amount"
+ },
+ "claims|settlements": {
+  "duplicates": 0.72,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.13,
+  "word": "claim"
+ },
+ "payments.amount_payment|payments.date_payment_made": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "payment"
+ },
+ "claims.date_claim_made|settlements.date_claim_made": {
+  "duplicates": 0.94,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "date claim made"
+ },
+ "claims.date_claim_settled|settlements.date_claim_settled": {
+  "duplicates": 0.94,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "date claim settled"
+ },
+ "claims.amount_claimed|settlements.amount_claimed": {
+  "duplicates": 0.94,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "amount claimed"
+ },
+ "claims.amount_settled|settlements.amount_settled": {
+  "duplicates": 0.94,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.04,
+  "word": "amount settled"
+ }
+}

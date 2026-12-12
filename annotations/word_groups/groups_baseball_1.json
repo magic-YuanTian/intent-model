@@ -1,0 +1,1458 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "all_star.year",
+   "all_star.game_num",
+   "all_star.game_id"
+  ],
+  "entity": "an all-star appearance",
+  "phrases": [
+   "which all-star game",
+   "the event",
+   "the game",
+   "that all-star appearance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "all_star.team_id",
+   "all_star.league_id"
+  ],
+  "entity": "an all-star appearance",
+  "phrases": [
+   "side",
+   "squad",
+   "team info",
+   "which side they were on"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "appearances.g_all",
+   "appearances.gs",
+   "appearances.g_batting",
+   "appearances.g_defense"
+  ],
+  "entity": "a player's season appearances for a team",
+  "phrases": [
+   "games played",
+   "appearances",
+   "playing time",
+   "usage"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "appearances.g_p",
+   "appearances.g_c",
+   "appearances.g_1b",
+   "appearances.g_2b",
+   "appearances.g_3b",
+   "appearances.g_ss",
+   "appearances.g_lf",
+   "appearances.g_cf",
+   "appearances.g_rf",
+   "appearances.g_of",
+   "appearances.g_dh",
+   "appearances.g_ph",
+   "appearances.g_pr"
+  ],
+  "entity": "a player's season appearances for a team",
+  "phrases": [
+   "position played",
+   "defensive spot",
+   "role",
+   "where he played",
+   "usage by position"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting.r",
+   "batting.rbi"
+  ],
+  "entity": "a player's batting season line",
+  "phrases": [
+   "runs involved in",
+   "run production",
+   "scoring",
+   "offense"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting.h",
+   "batting.double",
+   "batting.triple",
+   "batting.hr"
+  ],
+  "entity": "a player's batting season line",
+  "phrases": [
+   "hits",
+   "base hits",
+   "extra-base hitting",
+   "hit types"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting.sb",
+   "batting.cs"
+  ],
+  "entity": "a player's batting season line",
+  "phrases": [
+   "base stealing",
+   "running on the bases",
+   "steal attempts",
+   "speed on the bases"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting.bb",
+   "batting.ibb",
+   "batting.hbp"
+  ],
+  "entity": "a player's batting season line",
+  "phrases": [
+   "times reaching without a hit",
+   "free passes",
+   "plate discipline outcomes",
+   "ways of getting on base"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting.so",
+   "batting.g_idp"
+  ],
+  "entity": "a player's batting season line",
+  "phrases": [
+   "outs made at the plate",
+   "bad batting outcomes",
+   "making outs",
+   "plate appearance results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting.sh",
+   "batting.sf"
+  ],
+  "entity": "a player's batting season line",
+  "phrases": [
+   "sacrifice plays",
+   "productive outs",
+   "small-ball plays",
+   "team plays at the plate"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting_postseason.r",
+   "batting_postseason.rbi"
+  ],
+  "entity": "a player's postseason batting line",
+  "phrases": [
+   "runs involved in",
+   "run production",
+   "scoring",
+   "offense"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting_postseason.h",
+   "batting_postseason.double",
+   "batting_postseason.triple",
+   "batting_postseason.hr"
+  ],
+  "entity": "a player's postseason batting line",
+  "phrases": [
+   "hits",
+   "base hits",
+   "extra-base hitting",
+   "hit types"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting_postseason.sb",
+   "batting_postseason.cs"
+  ],
+  "entity": "a player's postseason batting line",
+  "phrases": [
+   "base stealing",
+   "running on the bases",
+   "steal attempts",
+   "speed on the bases"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting_postseason.bb",
+   "batting_postseason.ibb",
+   "batting_postseason.hbp"
+  ],
+  "entity": "a player's postseason batting line",
+  "phrases": [
+   "times reaching without a hit",
+   "free passes",
+   "plate discipline outcomes",
+   "ways of getting on base"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting_postseason.so",
+   "batting_postseason.g_idp"
+  ],
+  "entity": "a player's postseason batting line",
+  "phrases": [
+   "outs made at the plate",
+   "bad batting outcomes",
+   "making outs",
+   "plate appearance results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting_postseason.sh",
+   "batting_postseason.sf"
+  ],
+  "entity": "a player's postseason batting line",
+  "phrases": [
+   "sacrifice plays",
+   "productive outs",
+   "small-ball plays",
+   "team plays at the plate"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "college.city",
+   "college.state",
+   "college.country"
+  ],
+  "entity": "a college",
+  "phrases": [
+   "location",
+   "where it is",
+   "place",
+   "school location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding.g",
+   "fielding.gs",
+   "fielding.inn_outs"
+  ],
+  "entity": "a player's fielding season line at a position",
+  "phrases": [
+   "playing time in the field",
+   "defensive workload",
+   "time on defense",
+   "appearances in the field"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding.pb",
+   "fielding.wp",
+   "fielding.sb",
+   "fielding.cs"
+  ],
+  "entity": "a player's fielding season line at a position",
+  "phrases": [
+   "runner control",
+   "catching or pitching defense",
+   "controlling the running game",
+   "battery defense"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding_outfield.glf",
+   "fielding_outfield.gcf",
+   "fielding_outfield.grf"
+  ],
+  "entity": "a player's outfield appearances",
+  "phrases": [
+   "outfield spot",
+   "where in the outfield",
+   "outfield position",
+   "which outfield role"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding_postseason.g",
+   "fielding_postseason.gs",
+   "fielding_postseason.inn_outs"
+  ],
+  "entity": "a player's postseason fielding line at a position",
+  "phrases": [
+   "playing time in the field",
+   "defensive workload",
+   "time on defense",
+   "appearances in the field"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding_postseason.po",
+   "fielding_postseason.a",
+   "fielding_postseason.e",
+   "fielding_postseason.dp",
+   "fielding_postseason.tp"
+  ],
+  "entity": "a player's postseason fielding line at a position",
+  "phrases": [
+   "fielding stats",
+   "defense",
+   "defensive record",
+   "plays in the field"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding_postseason.pb",
+   "fielding_postseason.sb",
+   "fielding_postseason.cs"
+  ],
+  "entity": "a player's postseason fielding line at a position",
+  "phrases": [
+   "runner control",
+   "catching defense",
+   "controlling the running game",
+   "defense against runners"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "hall_of_fame.ballots",
+   "hall_of_fame.needed",
+   "hall_of_fame.votes"
+  ],
+  "entity": "a hall of fame voting record",
+  "phrases": [
+   "vote totals",
+   "election results",
+   "voting numbers",
+   "ballot results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "hall_of_fame.votedby",
+   "hall_of_fame.category"
+  ],
+  "entity": "a hall of fame voting record",
+  "phrases": [
+   "ballot type",
+   "election type",
+   "how considered",
+   "kind of candidacy"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "home_game.span_first",
+   "home_game.span_last"
+  ],
+  "entity": "a team's home schedule at a park in a season",
+  "phrases": [
+   "date range",
+   "when",
+   "time span",
+   "season window"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "home_game.games",
+   "home_game.openings",
+   "home_game.attendance"
+  ],
+  "entity": "a team's home schedule at a park in a season",
+  "phrases": [
+   "home activity",
+   "park usage",
+   "home dates and crowd",
+   "home schedule stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "manager.g",
+   "manager.w",
+   "manager.l",
+   "manager.rank"
+  ],
+  "entity": "a manager's season with a team",
+  "phrases": [
+   "manager record",
+   "results",
+   "season performance",
+   "how the team did under him"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "manager_award.award_id",
+   "manager_award.tie",
+   "manager_award.notes"
+  ],
+  "entity": "a manager award record",
+  "phrases": [
+   "award details",
+   "honor info",
+   "award result",
+   "recognition details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "manager_award_vote.points_won",
+   "manager_award_vote.points_max",
+   "manager_award_vote.votes_first"
+  ],
+  "entity": "a manager award voting record",
+  "phrases": [
+   "voting results",
+   "award voting totals",
+   "ballot performance",
+   "vote breakdown"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "manager_half.g",
+   "manager_half.w",
+   "manager_half.l",
+   "manager_half.rank"
+  ],
+  "entity": "a manager's half-season with a team",
+  "phrases": [
+   "manager record",
+   "results",
+   "season performance",
+   "how the team did under him"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "park.park_name",
+   "park.park_alias"
+  ],
+  "entity": "a ballpark",
+  "phrases": [
+   "name",
+   "what the park was called",
+   "park title",
+   "park naming"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "park.city",
+   "park.state",
+   "park.country"
+  ],
+  "entity": "a ballpark",
+  "phrases": [
+   "location",
+   "where it is",
+   "place",
+   "park location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching.w",
+   "pitching.l",
+   "pitching.sv"
+  ],
+  "entity": "a player's pitching season line",
+  "phrases": [
+   "decision record",
+   "pitching results",
+   "game outcomes",
+   "record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching.g",
+   "pitching.gs",
+   "pitching.cg",
+   "pitching.gf"
+  ],
+  "entity": "a player's pitching season line",
+  "phrases": [
+   "usage",
+   "pitching role",
+   "how he was used",
+   "appearance type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching.sho",
+   "pitching.era",
+   "pitching.er",
+   "pitching.r"
+  ],
+  "entity": "a player's pitching season line",
+  "phrases": [
+   "run prevention",
+   "preventing runs",
+   "pitching effectiveness",
+   "runs allowed"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching.ipouts",
+   "pitching.bfp"
+  ],
+  "entity": "a player's pitching season line",
+  "phrases": [
+   "workload",
+   "innings and batters faced",
+   "how much he pitched",
+   "pitching volume"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching.h",
+   "pitching.hr",
+   "pitching.bb",
+   "pitching.ibb",
+   "pitching.so",
+   "pitching.hbp",
+   "pitching.sh",
+   "pitching.sf",
+   "pitching.g_idp"
+  ],
+  "entity": "a player's pitching season line",
+  "phrases": [
+   "batters faced outcomes",
+   "what hitters did against him",
+   "pitching events allowed",
+   "opponent results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching.wp",
+   "pitching.bk"
+  ],
+  "entity": "a player's pitching season line",
+  "phrases": [
+   "pitching mistakes",
+   "miscues on the mound",
+   "control miscues",
+   "mound errors"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching_postseason.w",
+   "pitching_postseason.l",
+   "pitching_postseason.sv"
+  ],
+  "entity": "a player's postseason pitching line",
+  "phrases": [
+   "decision record",
+   "pitching results",
+   "game outcomes",
+   "record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching_postseason.g",
+   "pitching_postseason.gs",
+   "pitching_postseason.cg",
+   "pitching_postseason.gf"
+  ],
+  "entity": "a player's postseason pitching line",
+  "phrases": [
+   "usage",
+   "pitching role",
+   "how he was used",
+   "appearance type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching_postseason.sho",
+   "pitching_postseason.era",
+   "pitching_postseason.er",
+   "pitching_postseason.r"
+  ],
+  "entity": "a player's postseason pitching line",
+  "phrases": [
+   "run prevention",
+   "preventing runs",
+   "pitching effectiveness",
+   "runs allowed"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching_postseason.ipouts",
+   "pitching_postseason.bfp"
+  ],
+  "entity": "a player's postseason pitching line",
+  "phrases": [
+   "workload",
+   "innings and batters faced",
+   "how much he pitched",
+   "pitching volume"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching_postseason.h",
+   "pitching_postseason.hr",
+   "pitching_postseason.bb",
+   "pitching_postseason.ibb",
+   "pitching_postseason.so",
+   "pitching_postseason.hbp",
+   "pitching_postseason.sh",
+   "pitching_postseason.sf",
+   "pitching_postseason.g_idp"
+  ],
+  "entity": "a player's postseason pitching line",
+  "phrases": [
+   "batters faced outcomes",
+   "what hitters did against him",
+   "pitching events allowed",
+   "opponent results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching_postseason.wp",
+   "pitching_postseason.bk"
+  ],
+  "entity": "a player's postseason pitching line",
+  "phrases": [
+   "pitching mistakes",
+   "miscues on the mound",
+   "control miscues",
+   "mound errors"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.birth_year",
+   "player.birth_month",
+   "player.birth_day"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "birth date",
+   "birthday",
+   "when he was born",
+   "date of birth"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.birth_country",
+   "player.birth_state",
+   "player.birth_city"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "birthplace",
+   "where he was born",
+   "place of birth",
+   "hometown at birth"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.death_year",
+   "player.death_month",
+   "player.death_day"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "death date",
+   "when he died",
+   "date of death",
+   "passing date"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.death_country",
+   "player.death_state",
+   "player.death_city"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "place of death",
+   "where he died",
+   "death location",
+   "where he passed away"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.name_first",
+   "player.name_last",
+   "player.name_given"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "name",
+   "full name",
+   "what he was called",
+   "player name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.weight",
+   "player.height"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "size",
+   "build",
+   "physical measurements",
+   "body stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.bats",
+   "player.throws"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "handedness",
+   "which side",
+   "batting and throwing side",
+   "lefty or righty"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.debut",
+   "player.final_game"
+  ],
+  "entity": "a player",
+  "phrases": [
+   "career dates",
+   "playing span",
+   "career endpoints",
+   "when he played"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_award.award_id",
+   "player_award.tie",
+   "player_award.notes"
+  ],
+  "entity": "a player award record",
+  "phrases": [
+   "award details",
+   "honor info",
+   "award result",
+   "recognition details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player_award_vote.points_won",
+   "player_award_vote.points_max",
+   "player_award_vote.votes_first"
+  ],
+  "entity": "a player award voting record",
+  "phrases": [
+   "voting results",
+   "award voting totals",
+   "ballot performance",
+   "vote breakdown"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "postseason.team_id_winner",
+   "postseason.league_id_winner",
+   "postseason.team_id_loser",
+   "postseason.league_id_loser"
+  ],
+  "entity": "a postseason series",
+  "phrases": [
+   "the matchup",
+   "the two sides",
+   "who played",
+   "participants"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "postseason.wins",
+   "postseason.losses",
+   "postseason.ties"
+  ],
+  "entity": "a postseason series",
+  "phrases": [
+   "series result",
+   "outcome",
+   "record of the series",
+   "how it ended"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.rank",
+   "team.div_win",
+   "team.wc_win",
+   "team.lg_win",
+   "team.ws_win"
+  ],
+  "entity": "a team's season",
+  "phrases": [
+   "standing",
+   "finish",
+   "how they placed",
+   "season result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.g",
+   "team.ghome",
+   "team.w",
+   "team.l"
+  ],
+  "entity": "a team's season",
+  "phrases": [
+   "record",
+   "games played",
+   "season record",
+   "results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.r",
+   "team.ab",
+   "team.h",
+   "team.double",
+   "team.triple",
+   "team.hr",
+   "team.bb",
+   "team.so",
+   "team.sb",
+   "team.cs",
+   "team.hbp",
+   "team.sf"
+  ],
+  "entity": "a team's season",
+  "phrases": [
+   "offense",
+   "batting stats",
+   "hitting",
+   "team batting"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.ra",
+   "team.er",
+   "team.era",
+   "team.cg",
+   "team.sho",
+   "team.sv",
+   "team.ipouts",
+   "team.ha",
+   "team.hra",
+   "team.bba",
+   "team.soa"
+  ],
+  "entity": "a team's season",
+  "phrases": [
+   "pitching",
+   "pitching stats",
+   "run prevention",
+   "team pitching"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.e",
+   "team.dp",
+   "team.fp"
+  ],
+  "entity": "a team's season",
+  "phrases": [
+   "fielding",
+   "defense",
+   "defensive stats",
+   "team defense"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.name",
+   "team.park",
+   "team.attendance"
+  ],
+  "entity": "a team's season",
+  "phrases": [
+   "team info",
+   "club details",
+   "franchise details",
+   "home setup"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.bpf",
+   "team.ppf"
+  ],
+  "entity": "a team's season",
+  "phrases": [
+   "park effects",
+   "park factors",
+   "stadium effect",
+   "how the park played"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_half.div_id",
+   "team_half.div_win",
+   "team_half.rank"
+  ],
+  "entity": "a team's half-season",
+  "phrases": [
+   "standing",
+   "finish",
+   "how they placed",
+   "half-season result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_half.g",
+   "team_half.w",
+   "team_half.l"
+  ],
+  "entity": "a team's half-season",
+  "phrases": [
+   "record",
+   "games played",
+   "results",
+   "half-season record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "batting",
+   "pitching",
+   "fielding",
+   "appearances"
+  ],
+  "entity": "a player's regular-season performance for a team/year",
+  "phrases": [
+   "stats",
+   "season stats",
+   "performance record",
+   "player season line"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "batting_postseason",
+   "pitching_postseason",
+   "fielding_postseason"
+  ],
+  "entity": "a player's postseason performance",
+  "phrases": [
+   "playoff stats",
+   "postseason stats",
+   "playoff performance",
+   "postseason record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "manager_award",
+   "manager_award_vote"
+  ],
+  "entity": "manager honors",
+  "phrases": [
+   "manager award",
+   "manager recognition",
+   "manager voting",
+   "manager honors"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "player_award",
+   "player_award_vote"
+  ],
+  "entity": "player honors",
+  "phrases": [
+   "player award",
+   "player recognition",
+   "award voting",
+   "honors"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "manager",
+   "manager_half"
+  ],
+  "entity": "managerial records for a team/season",
+  "phrases": [
+   "manager record",
+   "managing stats",
+   "manager performance",
+   "manager results"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "team",
+   "team_half"
+  ],
+  "entity": "team performance records",
+  "phrases": [
+   "team record",
+   "team stats",
+   "season results",
+   "club performance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "all_star.gp",
+   "all_star.starting_pos"
+  ],
+  "entity": "all_star appearance role",
+  "phrases": [
+   "all-star playing role",
+   "all-star usage",
+   "how he was used in the all-star game"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting.g",
+   "batting.ab"
+  ],
+  "entity": "batting playing time",
+  "phrases": [
+   "batting workload",
+   "opportunities at the plate",
+   "playing time as a hitter"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "batting_postseason.g",
+   "batting_postseason.ab"
+  ],
+  "entity": "postseason batting playing time",
+  "phrases": [
+   "postseason batting workload",
+   "playoff opportunities at the plate",
+   "playoff playing time as a hitter"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding.pos",
+   "fielding.g",
+   "fielding.gs",
+   "fielding.inn_outs"
+  ],
+  "entity": "fielding role and workload",
+  "phrases": [
+   "defensive role",
+   "position and playing time in the field",
+   "where and how much he fielded"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "fielding_postseason.pos",
+   "fielding_postseason.g",
+   "fielding_postseason.gs",
+   "fielding_postseason.inn_outs"
+  ],
+  "entity": "postseason fielding role and workload",
+  "phrases": [
+   "playoff defensive role",
+   "position and playing time in the field",
+   "where and how much he fielded in the postseason"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "home_game.year",
+   "home_game.league_id",
+   "home_game.team_id",
+   "home_game.park_id"
+  ],
+  "entity": "home-game context",
+  "phrases": [
+   "which team and park",
+   "home venue assignment",
+   "season home setting"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "manager.year",
+   "manager.team_id",
+   "manager.league_id",
+   "manager.inseason"
+  ],
+  "entity": "manager stint",
+  "phrases": [
+   "manager stint",
+   "which team he managed that season",
+   "manager assignment"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "manager_half.year",
+   "manager_half.team_id",
+   "manager_half.league_id",
+   "manager_half.inseason",
+   "manager_half.half"
+  ],
+  "entity": "manager half-season stint",
+  "phrases": [
+   "manager stint by half",
+   "which team and half he managed",
+   "half-season manager assignment"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching.baopp",
+   "pitching.h",
+   "pitching.hr",
+   "pitching.bb",
+   "pitching.ibb",
+   "pitching.so",
+   "pitching.hbp",
+   "pitching.sh",
+   "pitching.sf",
+   "pitching.g_idp"
+  ],
+  "entity": "opponent batting against pitcher",
+  "phrases": [
+   "opponents against him",
+   "batting against",
+   "how hitters fared against him"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "pitching_postseason.baopp",
+   "pitching_postseason.h",
+   "pitching_postseason.hr",
+   "pitching_postseason.bb",
+   "pitching_postseason.ibb",
+   "pitching_postseason.so",
+   "pitching_postseason.hbp",
+   "pitching_postseason.sh",
+   "pitching_postseason.sf",
+   "pitching_postseason.g_idp"
+  ],
+  "entity": "postseason opponent batting against pitcher",
+  "phrases": [
+   "opponents against him in the playoffs",
+   "playoff batting against",
+   "how hitters fared against him in the postseason"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.birth_year",
+   "player.birth_month",
+   "player.birth_day",
+   "player.birth_country",
+   "player.birth_state",
+   "player.birth_city"
+  ],
+  "entity": "birth details",
+  "phrases": [
+   "birth details",
+   "when and where he was born",
+   "birth information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.death_year",
+   "player.death_month",
+   "player.death_day",
+   "player.death_country",
+   "player.death_state",
+   "player.death_city"
+  ],
+  "entity": "death details",
+  "phrases": [
+   "death details",
+   "when and where he died",
+   "death information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "salary.year",
+   "salary.team_id",
+   "salary.league_id",
+   "salary.salary"
+  ],
+  "entity": "salary record",
+  "phrases": [
+   "salary",
+   "pay",
+   "contract pay for that season"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team.year",
+   "team.league_id",
+   "team.team_id",
+   "team.franchise_id",
+   "team.div_id"
+  ],
+  "entity": "team season identity",
+  "phrases": [
+   "team season",
+   "club identity that year",
+   "which team and division"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "team_half.year",
+   "team_half.league_id",
+   "team_half.team_id",
+   "team_half.half"
+  ],
+  "entity": "team half-season identity",
+  "phrases": [
+   "half-season team record",
+   "which team and half",
+   "team half-season entry"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "all_star",
+   "player_award",
+   "player_award_vote",
+   "hall_of_fame"
+  ],
+  "entity": "player honors and recognition",
+  "phrases": [
+   "honors",
+   "recognition",
+   "awards and distinctions"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "batting",
+   "batting_postseason"
+  ],
+  "entity": "batting stats",
+  "phrases": [
+   "batting",
+   "hitting stats",
+   "offensive record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "pitching",
+   "pitching_postseason"
+  ],
+  "entity": "pitching stats",
+  "phrases": [
+   "pitching",
+   "pitching record",
+   "mound stats"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "fielding",
+   "fielding_postseason"
+  ],
+  "entity": "fielding stats",
+  "phrases": [
+   "fielding",
+   "defensive stats",
+   "defensive record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "appearances",
+   "fielding_outfield"
+  ],
+  "entity": "position usage",
+  "phrases": [
+   "where he played",
+   "position breakdown",
+   "usage by position"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "college",
+   "player_college"
+  ],
+  "entity": "college information",
+  "phrases": [
+   "college",
+   "school attended",
+   "college background"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "home_game",
+   "park"
+  ],
+  "entity": "ballpark information",
+  "phrases": [
+   "park info",
+   "stadium details",
+   "ballpark"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "team",
+   "team_franchise"
+  ],
+  "entity": "team/franchise identity",
+  "phrases": [
+   "franchise",
+   "club identity",
+   "team organization"
+  ]
+ }
+]

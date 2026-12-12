@@ -1,0 +1,38 @@
+{
+ "highschooler|highschooler_grade": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "friend.friend_id|friend.student_id": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "likes.liked_id|likes.student_id": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "highschooler.grade|highschooler_grade.grade": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ }
+}

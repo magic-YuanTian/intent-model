@@ -1,0 +1,118 @@
+{
+ "cards.asciiname|cards.facename|cards.flavorname|cards.name": {
+  "strength": 0.7,
+  "word": "card name"
+ },
+ "cards.flavortext|cards.originaltext|cards.text": {
+  "strength": 0.4,
+  "word": "text"
+ },
+ "cards.originaltype|cards.subtypes|cards.supertypes|cards.type|cards.types": {
+  "strength": 0.5,
+  "word": "card type"
+ },
+ "cards.coloridentity|cards.colorindicator|cards.colors": {
+  "strength": 0.6,
+  "word": "color"
+ },
+ "cards.convertedmanacost|cards.faceconvertedmanacost|cards.manacost": {
+  "strength": 0.7,
+  "word": "mana cost"
+ },
+ "cards.power|cards.toughness": {
+  "strength": 0.2,
+  "word": "stats"
+ },
+ "cards.hand|cards.life|cards.loyalty": {
+  "strength": 0.1,
+  "word": "special stat"
+ },
+ "cards.ispromo|cards.isreserved|cards.isstarter|cards.rarity": {
+  "strength": 0.4,
+  "word": "rarity"
+ },
+ "cards.bordercolor|cards.frameeffects|cards.hasfoil|cards.hasnonfoil|cards.isfullart|cards.istextless": {
+  "strength": 0.3,
+  "word": "finish"
+ },
+ "cards.cardkingdomfoilid|cards.cardkingdomid|cards.mcmid|cards.mcmmetaid|cards.mtgarenaid|cards.mtgjsonv4id|cards.mtgofoilid|cards.mtgoid|cards.multiverseid|cards.scryfallid|cards.scryfallillustrationid|cards.scryfalloracleid|cards.tcgplayerproductid|cards.uuid": {
+  "strength": 0.8,
+  "word": "card id"
+ },
+ "cards.number|cards.printings|cards.setcode": {
+  "strength": 0.4,
+  "word": "set"
+ },
+ "cards.originalreleasedate|sets.releasedate": {
+  "strength": 0.7,
+  "word": "release date"
+ },
+ "cards.availability|cards.isonlineonly|cards.purchaseurls": {
+  "strength": 0.3,
+  "word": "availability"
+ },
+ "sets.basesetsize|sets.totalsetsize": {
+  "strength": 0.5,
+  "word": "set size"
+ },
+ "sets.code|sets.keyrunecode|sets.mtgocode|sets.parentcode": {
+  "strength": 0.7,
+  "word": "set code"
+ },
+ "sets.mcmname|sets.name": {
+  "strength": 0.6,
+  "word": "set name"
+ },
+ "sets.isfoilonly|sets.isforeignonly|sets.isnonfoilonly|sets.isonlineonly|sets.ispartialpreview": {
+  "strength": 0.2,
+  "word": "set kind"
+ },
+ "sets.block|sets.type": {
+  "strength": 0.3,
+  "word": "set category"
+ },
+ "foreign_data|set_translations": {
+  "strength": 0.2,
+  "word": "translation"
+ },
+ "legalities|rulings": {
+  "strength": 0.05,
+  "word": "rules"
+ },
+ "foreign_data.name|set_translations.translation": {
+  "strength": 0.5,
+  "word": "translated name"
+ },
+ "foreign_data.text|rulings.text": {
+  "strength": 0.2,
+  "word": "text"
+ },
+ "cards.originalreleasedate|rulings.date|sets.releasedate": {
+  "strength": 0.4,
+  "word": "date"
+ },
+ "cards.keywords|cards.leadershipskills|cards.originaltext|cards.text": {
+  "strength": 0.4,
+  "word": "abilities"
+ },
+ "cards.hasalternativedecklimit|cards.leadershipskills|legalities.format|legalities.status": {
+  "strength": 0.2,
+  "word": "legality"
+ },
+ "cards.hascontentwarning|cards.isalternative|cards.isonlineonly|cards.isoversized|cards.isreprint|cards.isstoryspotlight|cards.istimeshifted": {
+  "strength": 0.1,
+  "word": "special card"
+ },
+ "cards.frameversion|cards.layout|cards.side|cards.watermark": {
+  "strength": 0.2,
+  "word": "card design"
+ },
+ "cards.artist|cards.flavortext": {
+  "strength": 0.1,
+  "word": "card art info"
+ },
+ "cards.uuid|sets.code|sets.keyrunecode|sets.mcmid|sets.tcgplayergroupid": {
+  "strength": 0.6,
+  "word": "identifier"
+ }
+}

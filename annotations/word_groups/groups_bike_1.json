@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "station.lat",
+   "station.long"
+  ],
+  "entity": "station",
+  "phrases": [
+   "location",
+   "where it is",
+   "coordinates",
+   "position"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "status.bikes_available",
+   "status.docks_available"
+  ],
+  "entity": "station status at a point in time",
+  "phrases": [
+   "availability",
+   "capacity right now",
+   "open spots or bikes",
+   "what's available"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "trip.start_date",
+   "trip.end_date"
+  ],
+  "entity": "trip",
+  "phrases": [
+   "time",
+   "when it happened",
+   "schedule",
+   "trip timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "trip.start_station_name",
+   "trip.end_station_name"
+  ],
+  "entity": "trip",
+  "phrases": [
+   "station",
+   "stop",
+   "location",
+   "where it started or ended"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "trip.start_station_id",
+   "trip.end_station_id"
+  ],
+  "entity": "trip",
+  "phrases": [
+   "station",
+   "stop",
+   "location",
+   "where it started or ended"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weather.max_temperature_f",
+   "weather.mean_temperature_f",
+   "weather.min_temperature_f"
+  ],
+  "entity": "weather record for a day",
+  "phrases": [
+   "temperature",
+   "how hot or cold it was",
+   "daily temperature",
+   "weather conditions"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weather.max_dew_point_f",
+   "weather.mean_dew_point_f",
+   "weather.min_dew_point_f"
+  ],
+  "entity": "weather record for a day",
+  "phrases": [
+   "dew point",
+   "moisture level",
+   "air moisture",
+   "humidity-related measure"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weather.max_humidity",
+   "weather.mean_humidity",
+   "weather.min_humidity"
+  ],
+  "entity": "weather record for a day",
+  "phrases": [
+   "humidity",
+   "moisture",
+   "air dampness",
+   "how humid it was"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weather.max_sea_level_pressure_inches",
+   "weather.mean_sea_level_pressure_inches",
+   "weather.min_sea_level_pressure_inches"
+  ],
+  "entity": "weather record for a day",
+  "phrases": [
+   "air pressure",
+   "pressure",
+   "barometric conditions",
+   "atmospheric pressure"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weather.max_visibility_miles",
+   "weather.mean_visibility_miles",
+   "weather.min_visibility_miles"
+  ],
+  "entity": "weather record for a day",
+  "phrases": [
+   "visibility",
+   "how far you could see",
+   "clarity",
+   "viewing distance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weather.max_wind_speed_mph",
+   "weather.mean_wind_speed_mph",
+   "weather.max_gust_speed_mph"
+  ],
+  "entity": "weather record for a day",
+  "phrases": [
+   "wind",
+   "wind speed",
+   "how windy it was",
+   "breeziness"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "station",
+   "trip"
+  ],
+  "entity": "bike-share stations involved in rides",
+  "phrases": [
+   "station",
+   "bike stop",
+   "ride location",
+   "dock location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weather.date",
+   "weather.zip_code"
+  ],
+  "entity": "weather record",
+  "phrases": [
+   "weather for a place and day",
+   "forecast record location and date",
+   "weather entry"
+  ]
+ }
+]

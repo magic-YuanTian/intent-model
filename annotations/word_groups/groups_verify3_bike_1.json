@@ -1,0 +1,93 @@
+{
+ "station.lat|station.long": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "location"
+ },
+ "status.bikes_available|status.docks_available": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.22,
+  "different": 0.05,
+  "word": "availability"
+ },
+ "trip.end_date|trip.start_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.19,
+  "parts": 0.76,
+  "different": 0.04,
+  "word": "time"
+ },
+ "trip.end_station_name|trip.start_station_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "station"
+ },
+ "trip.end_station_id|trip.start_station_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.73,
+  "parts": 0.2,
+  "different": 0.06,
+  "word": "station id"
+ },
+ "weather.max_temperature_f|weather.mean_temperature_f|weather.min_temperature_f": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.18,
+  "different": 0.03,
+  "word": "temperature"
+ },
+ "weather.max_dew_point_f|weather.mean_dew_point_f|weather.min_dew_point_f": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.18,
+  "different": 0.03,
+  "word": "dew point"
+ },
+ "weather.max_humidity|weather.mean_humidity|weather.min_humidity": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.18,
+  "different": 0.03,
+  "word": "humidity"
+ },
+ "weather.max_sea_level_pressure_inches|weather.mean_sea_level_pressure_inches|weather.min_sea_level_pressure_inches": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.18,
+  "different": 0.03,
+  "word": "sea level pressure"
+ },
+ "weather.max_visibility_miles|weather.mean_visibility_miles|weather.min_visibility_miles": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.18,
+  "different": 0.03,
+  "word": "visibility"
+ },
+ "weather.max_gust_speed_mph|weather.max_wind_speed_mph|weather.mean_wind_speed_mph": {
+  "duplicates": 0.01,
+  "alternatives": 0.67,
+  "parts": 0.12,
+  "different": 0.2,
+  "word": "wind speed"
+ },
+ "station|trip": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.94,
+  "word": "bike share data"
+ },
+ "weather.date|weather.zip_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.83,
+  "different": 0.13,
+  "word": "weather record"
+ }
+}

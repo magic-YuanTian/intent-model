@@ -1,0 +1,163 @@
+{
+ "company.headquarters|company.industry": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "company details"
+ },
+ "company.profits_in_billion|company.sales_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.82,
+  "parts": 0.05,
+  "different": 0.12,
+  "word": "financials"
+ },
+ "company.assets_in_billion|company.sales_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.8,
+  "parts": 0.04,
+  "different": 0.15,
+  "word": "financials"
+ },
+ "company.market_value_in_billion|company.sales_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.03,
+  "different": 0.18,
+  "word": "value"
+ },
+ "company.assets_in_billion|company.profits_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.79,
+  "parts": 0.03,
+  "different": 0.17,
+  "word": "financials"
+ },
+ "company.market_value_in_billion|company.profits_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.8,
+  "parts": 0.03,
+  "different": 0.16,
+  "word": "value"
+ },
+ "company.assets_in_billion|company.market_value_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.83,
+  "parts": 0.03,
+  "different": 0.13,
+  "word": "value"
+ },
+ "people.age|people.nationality": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "personal details"
+ },
+ "people.age|people.graduation_college": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.03,
+  "different": 0.91,
+  "word": "personal details"
+ },
+ "people.graduation_college|people.nationality": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "background"
+ },
+ "company.headquarters|company.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.08,
+  "different": 0.87,
+  "word": "company"
+ },
+ "company.industry|company.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.03,
+  "different": 0.92,
+  "word": "company"
+ },
+ "company.assets_in_billion|company.industry": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "company.assets_in_billion|company.headquarters": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "company.industry|company.market_value_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "company.headquarters|company.market_value_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "company.industry|company.profits_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "company.headquarters|company.profits_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "company.industry|company.sales_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "company.headquarters|company.sales_in_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "company details"
+ },
+ "people.age|people.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.08,
+  "different": 0.88,
+  "word": "person"
+ },
+ "people.name|people.nationality": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.07,
+  "different": 0.88,
+  "word": "person"
+ },
+ "people.graduation_college|people.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.03,
+  "different": 0.91,
+  "word": "education"
+ }
+}

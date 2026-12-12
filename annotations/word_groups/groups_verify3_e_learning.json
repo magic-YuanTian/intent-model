@@ -1,0 +1,58 @@
+{
+ "course_authors_and_tutors.family_name|course_authors_and_tutors.middle_name|course_authors_and_tutors.personal_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "course_authors_and_tutors.login_name|course_authors_and_tutors.password": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.19,
+  "word": "login"
+ },
+ "students.family_name|students.middle_name|students.personal_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "students.login_name|students.password": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.19,
+  "word": "login"
+ },
+ "student_course_enrolment.date_of_completion|student_course_enrolment.date_of_enrolment": {
+  "duplicates": 0.01,
+  "alternatives": 0.63,
+  "parts": 0.24,
+  "different": 0.12,
+  "word": "course date"
+ },
+ "course_authors_and_tutors.address_line_1|course_authors_and_tutors.gender_mf": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "details"
+ },
+ "students.date_of_latest_logon|students.date_of_registration": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.12,
+  "different": 0.13,
+  "word": "account date"
+ },
+ "course_authors_and_tutors|students": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "users"
+ }
+}

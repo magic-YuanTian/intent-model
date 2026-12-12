@@ -1,0 +1,32 @@
+{
+ "match_result.big_silver|match_result.bronze|match_result.gold|match_result.small_silver": [
+  "trophies",
+  "wins",
+  "honors",
+  "haul",
+  "podium",
+  "metals",
+  "achievements",
+  "tally"
+ ],
+ "player.rank|player.votes": [
+  "ranked",
+  "placed",
+  "finish",
+  "tally",
+  "showing",
+  "ballots",
+  "popularity",
+  "outcome"
+ ],
+ "match_result.points|match_result.rank": [
+  "scored",
+  "league position",
+  "ranked",
+  "table",
+  "finish",
+  "place",
+  "result",
+  "how they did"
+ ]
+}

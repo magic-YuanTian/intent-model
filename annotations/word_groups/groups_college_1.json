@@ -1,0 +1,205 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "class.class_time",
+   "class.class_room"
+  ],
+  "entity": "a class offering",
+  "phrases": [
+   "schedule",
+   "meeting details",
+   "where and when it meets",
+   "session details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "course.crs_description",
+   "course.crs_credit"
+  ],
+  "entity": "a course",
+  "phrases": [
+   "course details",
+   "course information",
+   "what the course is like",
+   "course basics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.dept_address",
+   "department.dept_extension"
+  ],
+  "entity": "a department",
+  "phrases": [
+   "contact information",
+   "how to reach it",
+   "office contact",
+   "department contact details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employee.emp_lname",
+   "employee.emp_fname",
+   "employee.emp_initial"
+  ],
+  "entity": "an employee",
+  "phrases": [
+   "name",
+   "full name",
+   "person's name",
+   "who it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employee.emp_hiredate",
+   "employee.emp_dob"
+  ],
+  "entity": "an employee",
+  "phrases": [
+   "dates",
+   "important dates",
+   "time-related details",
+   "personal dates"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professor.prof_office",
+   "professor.prof_extension"
+  ],
+  "entity": "a professor",
+  "phrases": [
+   "contact information",
+   "office contact",
+   "how to reach them",
+   "professor contact details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.stu_lname",
+   "student.stu_fname",
+   "student.stu_init"
+  ],
+  "entity": "a student",
+  "phrases": [
+   "name",
+   "full name",
+   "student name",
+   "who the student is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.stu_dob",
+   "student.stu_hrs",
+   "student.stu_class",
+   "student.stu_gpa",
+   "student.stu_transfer"
+  ],
+  "entity": "a student",
+  "phrases": [
+   "academic profile",
+   "student record",
+   "student details",
+   "background information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.stu_phone",
+   "student.dept_code",
+   "student.prof_num"
+  ],
+  "entity": "a student",
+  "phrases": [
+   "student contacts and affiliations",
+   "student connections",
+   "who they're tied to",
+   "student information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "employee",
+   "professor"
+  ],
+  "entity": "college personnel / instructors",
+  "phrases": [
+   "staff",
+   "faculty",
+   "employees",
+   "personnel"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "class.crs_code",
+   "class.class_section"
+  ],
+  "entity": "class",
+  "phrases": [
+   "class identification details",
+   "which course section it is",
+   "section information",
+   "class designation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "department.dept_name",
+   "department.school_code"
+  ],
+  "entity": "department",
+  "phrases": [
+   "department identity",
+   "department classification",
+   "what department it is",
+   "department basics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professor.prof_office",
+   "professor.prof_extension",
+   "professor.prof_high_degree"
+  ],
+  "entity": "professor",
+  "phrases": [
+   "professor profile",
+   "faculty details",
+   "professor information",
+   "instructor details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.stu_phone",
+   "student.dept_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student affiliation and contact",
+   "student directory details",
+   "how to reach and place the student",
+   "student contact details"
+  ]
+ }
+]

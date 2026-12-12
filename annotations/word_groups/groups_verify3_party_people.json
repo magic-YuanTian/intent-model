@@ -1,0 +1,86 @@
+{
+ "party.left_office|party.took_office": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "term"
+ },
+ "region.catalogue|region.date|region.format|region.label": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.73,
+  "word": "release details"
+ },
+ "party|party_events": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "party activity"
+ },
+ "member.in_office|member.member_name|member.party_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.07,
+  "different": 0.9,
+  "word": "member details"
+ },
+ "party.minister|party.party_name|party.region_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.06,
+  "different": 0.9,
+  "word": "party details"
+ },
+ "party_events.event_name|party_events.member_in_charge_id|party_events.party_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.08,
+  "different": 0.87,
+  "word": "event details"
+ },
+ "region.date|region.region_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "region details"
+ },
+ "region.catalogue|region.format|region.label": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.69,
+  "word": "release info"
+ },
+ "member|party": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "party people"
+ },
+ "member|party_events": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.75,
+  "word": "people"
+ },
+ "party|region": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "party region"
+ },
+ "party_events|region": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.04,
+  "different": 0.85,
+  "word": "event location"
+ }
+}

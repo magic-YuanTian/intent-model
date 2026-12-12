@@ -1,0 +1,105 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "problem_log.log_entry_description",
+   "problem_log.log_entry_fix",
+   "problem_log.other_log_details"
+  ],
+  "entity": "a problem log entry",
+  "phrases": [
+   "details",
+   "notes",
+   "information",
+   "entry text",
+   "write-up"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "problems.date_problem_reported",
+   "problems.date_problem_closed"
+  ],
+  "entity": "a problem record",
+  "phrases": [
+   "date",
+   "timing",
+   "when it happened",
+   "when it was handled",
+   "timeline"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "problems.problem_description",
+   "problems.other_problem_details"
+  ],
+  "entity": "a problem",
+  "phrases": [
+   "details",
+   "description",
+   "information",
+   "issue write-up",
+   "notes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "staff.staff_first_name",
+   "staff.staff_last_name"
+  ],
+  "entity": "a staff member",
+  "phrases": [
+   "name",
+   "staff name",
+   "person's name",
+   "who they are called",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "product.product_name",
+   "product.product_details"
+  ],
+  "entity": "product",
+  "phrases": [
+   "product information",
+   "product details",
+   "product description",
+   "about the product"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "problem_category_codes.problem_category_code",
+   "problem_category_codes.problem_category_description"
+  ],
+  "entity": "problem category",
+  "phrases": [
+   "category",
+   "problem category",
+   "category details",
+   "type of problem"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "problem_status_codes.problem_status_code",
+   "problem_status_codes.problem_status_description"
+  ],
+  "entity": "problem status",
+  "phrases": [
+   "status",
+   "problem status",
+   "status details",
+   "current state"
+  ]
+ }
+]

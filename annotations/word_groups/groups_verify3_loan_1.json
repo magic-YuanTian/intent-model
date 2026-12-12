@@ -1,0 +1,44 @@
+{
+ "bank.city|bank.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.9,
+  "different": 0.05,
+  "word": "location"
+ },
+ "customer.acc_bal|customer.acc_type": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.73,
+  "word": "account"
+ },
+ "customer.credit_score|customer.no_of_loans": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "customer profile"
+ },
+ "loan.amount|loan.loan_type": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.07,
+  "different": 0.7,
+  "word": "loan details"
+ },
+ "bank.city|bank.no_of_customers|bank.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "branch details"
+ },
+ "customer.acc_bal|customer.acc_type|customer.credit_score|customer.no_of_loans": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "customer account profile"
+ }
+}

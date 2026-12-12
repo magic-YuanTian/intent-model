@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "battle.bulgarian_commander",
+   "battle.latin_commander"
+  ],
+  "entity": "battle participants' leaders",
+  "phrases": [
+   "commander",
+   "leader",
+   "general",
+   "who was in charge"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "death.killed",
+   "death.injured"
+  ],
+  "entity": "death/incident casualties",
+  "phrases": [
+   "casualties",
+   "losses",
+   "victims",
+   "people affected"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.location",
+   "ship.disposition_of_ship"
+  ],
+  "entity": "ship's fate in an incident",
+  "phrases": [
+   "what happened",
+   "outcome",
+   "fate",
+   "incident details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "death",
+   "ship"
+  ],
+  "entity": "battle-related losses or incidents",
+  "phrases": [
+   "losses",
+   "damage",
+   "casualties",
+   "battle effects",
+   "aftermath"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "battle.name",
+   "battle.date"
+  ],
+  "entity": "battle",
+  "phrases": [
+   "battle details",
+   "event information",
+   "which battle"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.name",
+   "ship.ship_type"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "ship details",
+   "vessel information",
+   "what ship"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ship.tonnage",
+   "ship.ship_type"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "ship specifications",
+   "vessel characteristics",
+   "ship stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "death.note",
+   "death.killed"
+  ],
+  "entity": "death",
+  "phrases": [
+   "incident details",
+   "attack details",
+   "what happened there"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "death.note",
+   "death.injured"
+  ],
+  "entity": "death",
+  "phrases": [
+   "incident details",
+   "attack details",
+   "what happened there"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "death.note",
+   "death.killed",
+   "death.injured"
+  ],
+  "entity": "death",
+  "phrases": [
+   "casualty report",
+   "incident report",
+   "loss details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "battle",
+   "ship"
+  ],
+  "entity": "battle-related event",
+  "phrases": [
+   "battle record",
+   "event record",
+   "engagement information"
+  ]
+ }
+]

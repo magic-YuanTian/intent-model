@@ -1,0 +1,58 @@
+{
+ "submission.author|submission.college": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.12,
+  "different": 0.65,
+  "word": "affiliation"
+ },
+ "workshop.date|workshop.venue": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.92,
+  "different": 0.0,
+  "word": "workshop details"
+ },
+ "submission|workshop": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "workshop paper records"
+ },
+ "submission.author|submission.scores": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.94,
+  "word": "submission info"
+ },
+ "submission.college|submission.scores": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.92,
+  "word": "submission info"
+ },
+ "workshop.date|workshop.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.88,
+  "different": 0.0,
+  "word": "workshop details"
+ },
+ "workshop.name|workshop.venue": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.9,
+  "different": 0.0,
+  "word": "workshop details"
+ },
+ "workshop.date|workshop.name|workshop.venue": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.97,
+  "different": 0.0,
+  "word": "workshop details"
+ }
+}

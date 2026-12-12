@@ -1,0 +1,349 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.directed_by",
+   "cartoon.written_by"
+  ],
+  "entity": "cartoon episode",
+  "phrases": [
+   "creator",
+   "who made it",
+   "production staff",
+   "creative team"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.country",
+   "tv_channel.language"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "origin",
+   "background",
+   "where it's from",
+   "regional info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.hight_definition_tv",
+   "tv_channel.pixel_aspect_ratio_par"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "picture format",
+   "screen setup",
+   "display format",
+   "broadcast format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.hight_definition_tv",
+   "tv_channel.pay_per_view_ppv",
+   "tv_channel.package_option"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "service type",
+   "subscription details",
+   "availability options",
+   "access type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.pay_per_view_ppv",
+   "tv_channel.package_option"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "subscription",
+   "how you get it",
+   "access plan",
+   "purchase option"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.share",
+   "tv_series.18_49_rating_share",
+   "tv_series.viewers_m",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv series episode airing",
+  "phrases": [
+   "performance",
+   "audience results",
+   "how it did",
+   "viewing stats",
+   "ratings info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.share",
+   "tv_series.18_49_rating_share"
+  ],
+  "entity": "tv series episode airing",
+  "phrases": [
+   "ratings",
+   "audience measure",
+   "viewing performance",
+   "broadcast numbers"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.viewers_m"
+  ],
+  "entity": "tv series episode airing",
+  "phrases": [
+   "popularity",
+   "audience size",
+   "how many watched",
+   "performance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.share",
+   "tv_series.18_49_rating_share"
+  ],
+  "entity": "tv series episode airing",
+  "phrases": [
+   "share",
+   "audience split",
+   "ratings share",
+   "viewing share"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.share",
+   "tv_series.viewers_m"
+  ],
+  "entity": "tv series episode airing",
+  "phrases": [
+   "audience size",
+   "viewership",
+   "how big the audience was",
+   "watching figures"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.viewers_m",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv series episode airing",
+  "phrases": [
+   "popularity",
+   "standing",
+   "how well it ranked",
+   "success"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "tv_channel",
+   "tv_channel_series_name"
+  ],
+  "entity": "tv channel",
+  "phrases": [
+   "channel",
+   "station",
+   "broadcaster",
+   "network"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.title",
+   "cartoon.original_air_date"
+  ],
+  "entity": "cartoon",
+  "phrases": [
+   "episode info",
+   "broadcast details",
+   "what it was and when it aired",
+   "cartoon listing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.title",
+   "cartoon.production_code"
+  ],
+  "entity": "cartoon",
+  "phrases": [
+   "episode identification",
+   "episode details",
+   "listing info",
+   "production info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.original_air_date",
+   "cartoon.production_code"
+  ],
+  "entity": "cartoon",
+  "phrases": [
+   "release info",
+   "broadcast record",
+   "episode metadata",
+   "airing details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.country",
+   "tv_channel.language",
+   "tv_channel.content"
+  ],
+  "entity": "tv_channel",
+  "phrases": [
+   "channel profile",
+   "station description",
+   "what kind of channel it is",
+   "basic channel info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.hight_definition_tv",
+   "tv_channel.pay_per_view_ppv"
+  ],
+  "entity": "tv_channel",
+  "phrases": [
+   "broadcast features",
+   "channel features",
+   "service features",
+   "technical and access features"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.hight_definition_tv",
+   "tv_channel.package_option"
+  ],
+  "entity": "tv_channel",
+  "phrases": [
+   "channel offering",
+   "service package details",
+   "availability features",
+   "platform options"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_channel.country",
+   "tv_channel.language",
+   "tv_channel.content",
+   "tv_channel.pixel_aspect_ratio_par",
+   "tv_channel.hight_definition_tv",
+   "tv_channel.pay_per_view_ppv",
+   "tv_channel.package_option"
+  ],
+  "entity": "tv_channel",
+  "phrases": [
+   "channel details",
+   "channel information",
+   "station profile",
+   "broadcaster details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.episode",
+   "tv_series.air_date"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "episode info",
+   "broadcast details",
+   "what aired when",
+   "episode listing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.episode",
+   "tv_series.rating",
+   "tv_series.share",
+   "tv_series.18_49_rating_share",
+   "tv_series.viewers_m",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "episode performance",
+   "episode results",
+   "how that episode did",
+   "episode ratings info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.air_date",
+   "tv_series.rating",
+   "tv_series.share",
+   "tv_series.18_49_rating_share",
+   "tv_series.viewers_m",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "airing performance",
+   "broadcast results",
+   "how it did that week",
+   "telecast performance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.episode",
+   "tv_series.air_date",
+   "tv_series.rating",
+   "tv_series.share",
+   "tv_series.18_49_rating_share",
+   "tv_series.viewers_m",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "episode details",
+   "episode record",
+   "broadcast record",
+   "episode stats"
+  ]
+ }
+]

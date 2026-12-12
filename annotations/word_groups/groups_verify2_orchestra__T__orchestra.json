@@ -1,0 +1,184 @@
+{
+ "conductor.age|conductor.year_of_work": {
+  "votes": [
+   0.49,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What is the conductor's experience?",
+   "",
+   ""
+  ],
+  "strength": 0.16333333333333333
+ },
+ "ensemble.major_record_format|ensemble.record_company": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "performance.official_ratings_(millions)|performance.share|performance.weekly_rank": {
+  "votes": [
+   0.89,
+   0.93,
+   0.9
+  ],
+  "questions": [
+   "What were the performance ratings?",
+   "What were the performance ratings?",
+   "What were the ratings for the performance?"
+  ],
+  "strength": 0.9066666666666667
+ },
+ "show.attendance|show.if_first_show|show.result": {
+  "votes": [
+   0.14,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What were the show results?",
+   "",
+   ""
+  ],
+  "strength": 0.04666666666666667
+ },
+ "symphony.major_record_format|symphony.record_company": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "ensemble|symphony": {
+  "votes": [
+   0.96,
+   0.95,
+   0.98
+  ],
+  "questions": [
+   "Which orchestra?",
+   "Which orchestras are in the database?",
+   "Which orchestra is it?"
+  ],
+  "strength": 0.9633333333333333
+ },
+ "conductor.name|conductor.nationality": {
+  "votes": [
+   0.31,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What is the conductor's background?",
+   "",
+   ""
+  ],
+  "strength": 0.10333333333333333
+ },
+ "ensemble.orchestra|ensemble.year_of_founded": {
+  "votes": [
+   0.02,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What are the orchestra details?",
+   "",
+   ""
+  ],
+  "strength": 0.006666666666666667
+ },
+ "performance.date|performance.type": {
+  "votes": [
+   0.15,
+   0.46,
+   0.22
+  ],
+  "questions": [
+   "When is the performance?",
+   "What are the performance details?",
+   "When was the performance?"
+  ],
+  "strength": 0.27666666666666667
+ },
+ "symphony.orchestra|symphony.year_of_founded": {
+  "votes": [
+   0.02,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What are the orchestra details?",
+   "",
+   ""
+  ],
+  "strength": 0.006666666666666667
+ },
+ "ensemble.orchestra|symphony.orchestra": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "Which orchestra?",
+   "What are the orchestra names?",
+   "Which orchestra is it?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "ensemble.record_company|symphony.record_company": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "Which record company?",
+   "What are the record companies?",
+   "What is the record company?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "ensemble.year_of_founded|symphony.year_of_founded": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "When was it founded?",
+   "When were they founded?",
+   "When was it founded?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "ensemble.major_record_format|symphony.major_record_format": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the major record format?",
+   "What is the major record format?",
+   "What is the major record format?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

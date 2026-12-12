@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "club.region",
+   "club.start_year"
+  ],
+  "entity": "club",
+  "phrases": [
+   "background",
+   "profile",
+   "details",
+   "information about the club"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "club_rank.gold",
+   "club_rank.silver",
+   "club_rank.bronze",
+   "club_rank.total"
+  ],
+  "entity": "club ranking record",
+  "phrases": [
+   "medal count",
+   "awards",
+   "results summary",
+   "honors"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "competition.year",
+   "competition.country"
+  ],
+  "entity": "competition",
+  "phrases": [
+   "event details",
+   "when and where",
+   "competition info",
+   "occasion"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "competition_result.club_id_1",
+   "competition_result.club_id_2"
+  ],
+  "entity": "competition result / match",
+  "phrases": [
+   "teams",
+   "clubs involved",
+   "participants",
+   "sides"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.apps",
+   "player.tries",
+   "player.goals",
+   "player.points"
+  ],
+  "entity": "player",
+  "phrases": [
+   "performance",
+   "stats",
+   "record",
+   "playing numbers"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "club_rank",
+   "player"
+  ],
+  "entity": "club",
+  "phrases": [
+   "club records",
+   "club statistics",
+   "club performance data",
+   "club information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "club.name",
+   "club.region",
+   "club.start_year"
+  ],
+  "entity": "club",
+  "phrases": [
+   "club profile",
+   "club details",
+   "club information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "competition.competition_type",
+   "competition.country",
+   "competition.year"
+  ],
+  "entity": "competition",
+  "phrases": [
+   "competition details",
+   "event information",
+   "match info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "player.name",
+   "player.position"
+  ],
+  "entity": "player",
+  "phrases": [
+   "player details",
+   "player profile",
+   "player information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "club_rank.rank",
+   "club_rank.gold",
+   "club_rank.silver",
+   "club_rank.bronze",
+   "club_rank.total"
+  ],
+  "entity": "club_rank",
+  "phrases": [
+   "ranking record",
+   "standing",
+   "rank and medals"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "competition_result.club_id_1",
+   "competition_result.club_id_2",
+   "competition_result.score"
+  ],
+  "entity": "competition_result",
+  "phrases": [
+   "match result",
+   "game outcome",
+   "fixture result"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "club",
+   "club_rank"
+  ],
+  "entity": "club",
+  "phrases": [
+   "club information",
+   "club details",
+   "club record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "competition",
+   "competition_result"
+  ],
+  "entity": "competition",
+  "phrases": [
+   "competition information",
+   "event record",
+   "match information"
+  ]
+ }
+]

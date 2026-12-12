@@ -1,0 +1,18 @@
+{
+ "purchases|sales": [
+  "buy or sell",
+  "dealings",
+  "exchanges",
+  "orders",
+  "buying and selling",
+  "business"
+ ],
+ "ref_transaction_types.transaction_type_code|ref_transaction_types.transaction_type_description": [
+  "buy or sell",
+  "category",
+  "sort of deal",
+  "label",
+  "nature of trade",
+  "kind"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.directed_by",
+    "cartoon.written_by"
+   ],
+   "entity": "cartoon episode",
+   "phrases": [
+    "creator",
+    "who made it",
+    "filmmaker",
+    "behind the episode"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.rating",
+    "tv_series.share",
+    "tv_series.18_49_rating_share",
+    "tv_series.viewers_m"
+   ],
+   "entity": "tv series episode",
+   "phrases": [
+    "audience",
+    "how well it did",
+    "popularity",
+    "viewership",
+    "performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.country",
+    "tv_channel.language"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "origin",
+    "where it is from",
+    "market",
+    "region"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "cartoon",
+    "tv_series"
+   ],
+   "entity": "programs shown on a channel",
+   "phrases": [
+    "show",
+    "program",
+    "programming",
+    "episodes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pixel_aspect_ratio_par",
+    "tv_channel.hight_definition_tv"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "picture quality",
+    "video format",
+    "resolution",
+    "screen format"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pay_per_view_ppv",
+    "tv_channel.package_option"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "subscription",
+    "pricing",
+    "how to get it",
+    "access"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.title",
+    "tv_series.episode"
+   ],
+   "entity": "show",
+   "phrases": [
+    "title",
+    "episode name",
+    "what it is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.original_air_date",
+    "tv_series.air_date"
+   ],
+   "entity": "show",
+   "phrases": [
+    "air date",
+    "when it aired",
+    "broadcast date"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.series_name",
+    "tv_channel.content"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "what it shows",
+    "programming",
+    "channel name and content"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.directed_by",
+    "cartoon.written_by"
+   ],
+   "entity": "cartoon episode",
+   "phrases": [
+    "creator",
+    "who made it",
+    "filmmaker",
+    "behind the episode"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_series.rating",
+    "tv_series.share",
+    "tv_series.18_49_rating_share",
+    "tv_series.viewers_m"
+   ],
+   "entity": "tv series episode",
+   "phrases": [
+    "audience",
+    "how well it did",
+    "popularity",
+    "viewership",
+    "performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.country",
+    "tv_channel.language"
+   ],
+   "entity": "tv channel",
+   "phrases": [
+    "origin",
+    "where it is from",
+    "market",
+    "region"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "cartoon",
+    "tv_series"
+   ],
+   "entity": "programs shown on a channel",
+   "phrases": [
+    "show",
+    "program",
+    "programming",
+    "episodes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pixel_aspect_ratio_par",
+    "tv_channel.hight_definition_tv"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "picture quality",
+    "video format",
+    "resolution",
+    "screen format"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.pay_per_view_ppv",
+    "tv_channel.package_option"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "subscription",
+    "pricing",
+    "how to get it",
+    "access"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.title",
+    "tv_series.episode"
+   ],
+   "entity": "show",
+   "phrases": [
+    "title",
+    "episode name",
+    "what it is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cartoon.original_air_date",
+    "tv_series.air_date"
+   ],
+   "entity": "show",
+   "phrases": [
+    "air date",
+    "when it aired",
+    "broadcast date"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tv_channel.series_name",
+    "tv_channel.content"
+   ],
+   "entity": "channel",
+   "phrases": [
+    "what it shows",
+    "programming",
+    "channel name and content"
+   ]
+  }
+ ]
+}

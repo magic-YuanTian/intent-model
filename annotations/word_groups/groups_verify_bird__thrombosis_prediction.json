@@ -1,0 +1,78 @@
+{
+ "examination|laboratory": {
+  "strength": 0.15,
+  "word": "test results"
+ },
+ "examination.acl iga|examination.acl igg|examination.acl igm": {
+  "strength": 0.6,
+  "word": "anticardiolipin level"
+ },
+ "examination.kct|examination.lac|examination.rvvt": {
+  "strength": 0.45,
+  "word": "anticoagulant test"
+ },
+ "examination.diagnosis|examination.symptoms|examination.thrombosis": {
+  "strength": 0.4,
+  "word": "condition"
+ },
+ "laboratory.alp|laboratory.got|laboratory.gpt|laboratory.ldh|laboratory.t-bil": {
+  "strength": 0.55,
+  "word": "liver test"
+ },
+ "laboratory.cre|laboratory.ua|laboratory.un": {
+  "strength": 0.45,
+  "word": "kidney test"
+ },
+ "laboratory.hct|laboratory.hgb|laboratory.plt|laboratory.rbc|laboratory.wbc": {
+  "strength": 0.5,
+  "word": "blood count"
+ },
+ "laboratory.t-cho|laboratory.tg": {
+  "strength": 0.5,
+  "word": "cholesterol"
+ },
+ "laboratory.aptt|laboratory.fg|laboratory.pic|laboratory.pt|laboratory.tat|laboratory.tat2": {
+  "strength": 0.45,
+  "word": "clotting measure"
+ },
+ "laboratory.iga|laboratory.igg|laboratory.igm": {
+  "strength": 0.5,
+  "word": "immunoglobulin"
+ },
+ "laboratory.c3|laboratory.c4|laboratory.crp": {
+  "strength": 0.3,
+  "word": "inflammation level"
+ },
+ "laboratory.centromea|laboratory.dna|laboratory.dna-ii|laboratory.rnp|laboratory.sc170|laboratory.sm|laboratory.ssa|laboratory.ssb": {
+  "strength": 0.4,
+  "word": "autoantibody"
+ },
+ "patient.birthday|patient.description|patient.first date": {
+  "strength": 0.1,
+  "word": "date"
+ },
+ "examination.examination date|laboratory.date": {
+  "strength": 0.7,
+  "word": "test date"
+ },
+ "examination.diagnosis|patient.diagnosis": {
+  "strength": 0.7,
+  "word": "diagnosis"
+ },
+ "examination.ana|examination.ana pattern": {
+  "strength": 0.4,
+  "word": "ANA result"
+ },
+ "laboratory.ra|laboratory.rf": {
+  "strength": 0.3,
+  "word": "rheumatoid factor"
+ },
+ "laboratory.alb|laboratory.tp|laboratory.u-pro": {
+  "strength": 0.25,
+  "word": "protein level"
+ },
+ "patient.birthday|patient.sex": {
+  "strength": 0.1,
+  "word": "demographics"
+ }
+}

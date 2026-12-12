@@ -1,0 +1,5 @@
+{
+ "country.gnp|country.gnpold": 0.3,
+ "country.localname|country.name": 0.4,
+ "countrylanguage.dialect|countrylanguage.tongue": 0.5
+}

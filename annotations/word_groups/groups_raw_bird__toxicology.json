@@ -1,0 +1,34 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "connected.atom_id",
+    "connected.atom_id2"
+   ],
+   "entity": "a connection between two atoms",
+   "phrases": [
+    "the atoms it joins",
+    "either end",
+    "linked atom",
+    "neighbouring atom"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "connected.atom_id",
+    "connected.atom_id2"
+   ],
+   "entity": "a connection between two atoms",
+   "phrases": [
+    "the atoms it joins",
+    "either end",
+    "linked atom",
+    "neighbouring atom"
+   ]
+  }
+ ]
+}

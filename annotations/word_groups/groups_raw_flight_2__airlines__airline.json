@@ -1,0 +1,254 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.carrier",
+    "airlines.company"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline name",
+    "carrier identity",
+    "company name",
+    "which airline",
+    "airline company"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area",
+    "geography"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.airportname",
+    "airports.city"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "place",
+    "location name",
+    "what airport it is",
+    "airport identity",
+    "where"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.airportname",
+    "airports.country"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "place",
+    "location name",
+    "what airport it is",
+    "airport identity",
+    "where"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airports"
+   ],
+   "entity": "flight-related parties linked through flights",
+   "phrases": [
+    "flight details",
+    "travel entities",
+    "air travel parties",
+    "who or what is involved",
+    "flight-related information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.carrier",
+    "airlines.abbreviation"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline identity",
+    "airline designation",
+    "airline label",
+    "which airline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.company",
+    "airlines.abbreviation"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline identity",
+    "airline designation",
+    "company shorthand",
+    "airline label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.airportname"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "airport identity",
+    "which airport",
+    "place name",
+    "airport location name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.country",
+    "airports.countryabbrev"
+   ],
+   "entity": "airport location",
+   "phrases": [
+    "country",
+    "nation",
+    "country designation",
+    "where it is"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.carrier",
+    "airlines.company"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline name",
+    "carrier identity",
+    "company name",
+    "which airline",
+    "airline company"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.city",
+    "airports.country"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area",
+    "geography"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.airportname",
+    "airports.city"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "place",
+    "location name",
+    "what airport it is",
+    "airport identity",
+    "where"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.airportname",
+    "airports.country"
+   ],
+   "entity": "airport",
+   "phrases": [
+    "place",
+    "location name",
+    "what airport it is",
+    "airport identity",
+    "where"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "airlines",
+    "airports"
+   ],
+   "entity": "flight-related parties linked through flights",
+   "phrases": [
+    "flight details",
+    "travel entities",
+    "air travel parties",
+    "who or what is involved",
+    "flight-related information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.carrier",
+    "airlines.abbreviation"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline identity",
+    "airline designation",
+    "airline label",
+    "which airline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airlines.company",
+    "airlines.abbreviation"
+   ],
+   "entity": "airline",
+   "phrases": [
+    "airline identity",
+    "airline designation",
+    "company shorthand",
+    "airline label"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "airports.country",
+    "airports.countryabbrev"
+   ],
+   "entity": "airport location",
+   "phrases": [
+    "country",
+    "nation",
+    "country designation",
+    "where it is"
+   ]
+  }
+ ]
+}

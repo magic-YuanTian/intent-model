@@ -1,0 +1,128 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "track.location",
+   "track.seating"
+  ],
+  "entity": "track",
+  "phrases": [
+   "venue details",
+   "facility information",
+   "track specifics",
+   "place details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "track.location",
+   "track.year_opened"
+  ],
+  "entity": "track",
+  "phrases": [
+   "track details",
+   "venue information",
+   "facility background",
+   "place information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "track.seating",
+   "track.year_opened"
+  ],
+  "entity": "track",
+  "phrases": [
+   "venue details",
+   "facility specs",
+   "track information",
+   "place details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "race.name",
+   "race.class"
+  ],
+  "entity": "race",
+  "phrases": [
+   "race details",
+   "event information",
+   "competition details",
+   "race specifics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "race.name",
+   "race.date"
+  ],
+  "entity": "race",
+  "phrases": [
+   "event details",
+   "race information",
+   "schedule details",
+   "event specifics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "race.class",
+   "race.date"
+  ],
+  "entity": "race",
+  "phrases": [
+   "race details",
+   "event information",
+   "competition specifics",
+   "schedule information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "track.name",
+   "track.location"
+  ],
+  "entity": "track",
+  "phrases": [
+   "track details",
+   "venue information",
+   "place details",
+   "facility information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "track.name",
+   "track.seating"
+  ],
+  "entity": "track",
+  "phrases": [
+   "track details",
+   "venue information",
+   "facility specifics",
+   "place details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "track.name",
+   "track.year_opened"
+  ],
+  "entity": "track",
+  "phrases": [
+   "track details",
+   "venue background",
+   "facility information",
+   "place specifics"
+  ]
+ }
+]

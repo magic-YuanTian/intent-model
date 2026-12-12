@@ -1,0 +1,78 @@
+{
+ "account|client": {
+  "strength": 0.1,
+  "word": "customer"
+ },
+ "loan|order": {
+  "strength": 0.3,
+  "word": "payment"
+ },
+ "loan|trans": {
+  "strength": 0.1,
+  "word": "transaction"
+ },
+ "order|trans": {
+  "strength": 0.35,
+  "word": "payment"
+ },
+ "loan.date|loan.duration": {
+  "strength": 0.1,
+  "word": "loan period"
+ },
+ "loan.amount|loan.payments": {
+  "strength": 0.5,
+  "word": "loan amount"
+ },
+ "trans.k_symbol|trans.operation|trans.type": {
+  "strength": 0.55,
+  "word": "transaction type"
+ },
+ "trans.account|trans.bank": {
+  "strength": 0.15,
+  "word": "counterparty"
+ },
+ "order.account_to|order.bank_to": {
+  "strength": 0.1,
+  "word": "recipient"
+ },
+ "district.a2|district.a3": {
+  "strength": 0.4,
+  "word": "region"
+ },
+ "district.a12|district.a13": {
+  "strength": 0.7,
+  "word": "unemployment rate"
+ },
+ "district.a15|district.a16": {
+  "strength": 0.7,
+  "word": "crime count"
+ },
+ "district.a5|district.a6|district.a7|district.a8": {
+  "strength": 0.4,
+  "word": "number of municipalities"
+ },
+ "card.type|disp.type": {
+  "strength": 0.2,
+  "word": "kind"
+ },
+ "loan|order|trans": {
+  "strength": 0.2,
+  "word": "financial activity"
+ },
+ "district.a10|district.a4": {
+  "strength": 0.1,
+  "word": "population"
+ },
+ "district.a11|district.a14": {
+  "strength": 0.1,
+  "word": "economic situation"
+ },
+ "client.birth_date|client.gender": {
+  "strength": 0.05,
+  "word": "client demographics"
+ },
+ "trans.amount|trans.balance": {
+  "strength": 0.45,
+  "word": "amount"
+ }
+}

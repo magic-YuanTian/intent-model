@@ -1,0 +1,263 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_name",
+   "matches.loser_name"
+  ],
+  "entity": "match",
+  "phrases": [
+   "player",
+   "participant",
+   "who played",
+   "competitor"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_age",
+   "matches.loser_age"
+  ],
+  "entity": "match",
+  "phrases": [
+   "age",
+   "how old",
+   "player age"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_rank",
+   "matches.loser_rank"
+  ],
+  "entity": "match",
+  "phrases": [
+   "ranking",
+   "standing",
+   "position"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_rank_points",
+   "matches.loser_rank_points"
+  ],
+  "entity": "match",
+  "phrases": [
+   "points",
+   "ranking points",
+   "score total"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_seed",
+   "matches.loser_seed"
+  ],
+  "entity": "match",
+  "phrases": [
+   "seeding",
+   "seed",
+   "draw position"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_ht",
+   "matches.loser_ht"
+  ],
+  "entity": "match",
+  "phrases": [
+   "height",
+   "how tall",
+   "stature"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_hand",
+   "matches.loser_hand"
+  ],
+  "entity": "match",
+  "phrases": [
+   "handedness",
+   "playing hand",
+   "lefty or righty"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_ioc",
+   "matches.loser_ioc"
+  ],
+  "entity": "match",
+  "phrases": [
+   "nationality",
+   "country",
+   "where from"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.tourney_name",
+   "matches.tourney_level",
+   "matches.round"
+  ],
+  "entity": "match",
+  "phrases": [
+   "event",
+   "competition",
+   "stage",
+   "tournament"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.tourney_date",
+   "matches.year"
+  ],
+  "entity": "match",
+  "phrases": [
+   "when",
+   "date",
+   "season",
+   "time played"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "players.first_name",
+   "players.last_name"
+  ],
+  "entity": "player",
+  "phrases": [
+   "name",
+   "full name",
+   "who"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "rankings.ranking",
+   "rankings.ranking_points"
+  ],
+  "entity": "ranking",
+  "phrases": [
+   "standing",
+   "rank",
+   "position",
+   "score"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "players.country_code",
+   "players.hand"
+  ],
+  "entity": "player",
+  "phrases": [
+   "profile trait",
+   "background",
+   "attribute"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.score",
+   "matches.minutes"
+  ],
+  "entity": "match result",
+  "phrases": [
+   "result",
+   "how it went",
+   "match length",
+   "outcome"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.best_of",
+   "matches.draw_size"
+  ],
+  "entity": "match format",
+  "phrases": [
+   "format",
+   "structure",
+   "size of the event",
+   "how many sets"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_entry",
+   "matches.loser_entry"
+  ],
+  "entity": "entry type",
+  "phrases": [
+   "how they entered",
+   "entry status",
+   "qualifier or wildcard"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.winner_name",
+   "matches.winner_age",
+   "matches.winner_ht",
+   "matches.winner_hand",
+   "matches.winner_ioc"
+  ],
+  "entity": "winner",
+  "phrases": [
+   "winner details",
+   "champion profile",
+   "who won"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "matches.loser_name",
+   "matches.loser_age",
+   "matches.loser_ht",
+   "matches.loser_hand",
+   "matches.loser_ioc"
+  ],
+  "entity": "loser",
+  "phrases": [
+   "loser details",
+   "defeated player profile",
+   "who lost"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "players.birth_date",
+   "players.hand",
+   "players.country_code"
+  ],
+  "entity": "player",
+  "phrases": [
+   "player profile",
+   "personal details",
+   "bio"
+  ]
+ }
+]

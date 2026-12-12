@@ -1,0 +1,62 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "musical.award",
+   "musical.category"
+  ],
+  "entity": "a musical's award recognition",
+  "phrases": [
+   "award details",
+   "honors",
+   "recognition",
+   "prize information",
+   "accolades"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "musical.nominee",
+   "musical.result"
+  ],
+  "entity": "a musical's award nomination outcome",
+  "phrases": [
+   "nomination details",
+   "award status",
+   "award outcome",
+   "recognition result",
+   "how it did"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "actor.character",
+   "actor.duration"
+  ],
+  "entity": "actor role",
+  "phrases": [
+   "role details",
+   "character portrayal",
+   "part information",
+   "casting details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "musical.award",
+   "musical.category",
+   "musical.nominee",
+   "musical.result"
+  ],
+  "entity": "award record",
+  "phrases": [
+   "award information",
+   "award details",
+   "recognition information",
+   "honors record"
+  ]
+ }
+]

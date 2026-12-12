@@ -1,0 +1,21 @@
+{
+ "singer.citizenship|singer.nationality": [
+  "homeland",
+  "origin",
+  "native",
+  "nationality or citizenship",
+  "from",
+  "countrymen",
+  "home country"
+ ],
+ "stadium.average|stadium.highest|stadium.lowest": [
+  "spectators",
+  "visitors",
+  "footfall",
+  "audience size",
+  "how full",
+  "busy",
+  "fans",
+  "ticket sales"
+ ]
+}

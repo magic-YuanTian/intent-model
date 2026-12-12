@@ -1,0 +1,172 @@
+{
+ "constructors.constructorref|constructors.name": [
+  "called",
+  "named",
+  "short name",
+  "title",
+  "tag",
+  "handle",
+  "team label",
+  "how it's known"
+ ],
+ "drivers.code|drivers.number": [
+  "tag",
+  "ID",
+  "label",
+  "short form",
+  "badge",
+  "driver ID",
+  "three letters",
+  "car number"
+ ],
+ "qualifying.q1|qualifying.q2|qualifying.q3": [
+  "session",
+  "laps",
+  "qualifiers",
+  "fastest laps",
+  "time trial",
+  "pole time",
+  "stage times",
+  "flying lap"
+ ],
+ "results.position|results.positionorder|results.positiontext": [
+  "finish",
+  "standing",
+  "place",
+  "order",
+  "ranking",
+  "slot",
+  "spot",
+  "where they ended up"
+ ],
+ "results.milliseconds|results.time": [
+  "clock",
+  "how long",
+  "duration",
+  "total time",
+  "took",
+  "gap",
+  "finishing time",
+  "how fast"
+ ],
+ "pitstops.duration|pitstops.milliseconds|pitstops.time": [
+  "clock",
+  "how fast",
+  "seconds",
+  "length of stop",
+  "time spent",
+  "service time",
+  "how quick",
+  "stationary time"
+ ],
+ "laptimes.milliseconds|laptimes.time": [
+  "clock",
+  "how fast",
+  "seconds",
+  "per lap",
+  "how quick",
+  "speed",
+  "split",
+  "time taken"
+ ],
+ "constructorstandings|driverstandings": [
+  "table",
+  "points table",
+  "league table",
+  "ranking",
+  "who's leading",
+  "points race",
+  "scoreboard",
+  "classification"
+ ],
+ "qualifying|results": [
+  "finishing",
+  "grid",
+  "weekend",
+  "showing",
+  "classification",
+  "how they did",
+  "form",
+  "scores"
+ ],
+ "laptimes|pitstops": [
+  "times",
+  "speed data",
+  "clock figures",
+  "stopwatch",
+  "track timing",
+  "pace",
+  "split times",
+  "race clock"
+ ],
+ "constructorresults|constructorstandings": [
+  "constructor points",
+  "team scores",
+  "manufacturer standing",
+  "points earned",
+  "squad results",
+  "team tally",
+  "scores",
+  "team season"
+ ],
+ "constructorresults|results": [
+  "scores",
+  "points",
+  "who won",
+  "finishing",
+  "race scores",
+  "standings",
+  "outcome",
+  "classification"
+ ],
+ "circuits.circuitref|circuits.name": [
+  "track",
+  "called",
+  "named",
+  "short name",
+  "title",
+  "venue",
+  "tag",
+  "how it's known"
+ ],
+ "drivers.code|drivers.driverref": [
+  "tag",
+  "ID",
+  "short form",
+  "three letters",
+  "label",
+  "nickname",
+  "handle",
+  "driver code"
+ ],
+ "results.grid|results.position|results.positionorder|results.positiontext": [
+  "start and finish",
+  "where they began and ended",
+  "places gained",
+  "order",
+  "placing",
+  "slot",
+  "spot",
+  "overtaking"
+ ],
+ "driverstandings|qualifying|results": [
+  "form",
+  "racer record",
+  "how drivers did",
+  "driver scores",
+  "performance data",
+  "driver stats",
+  "career",
+  "pilot form"
+ ],
+ "constructorresults|constructorstandings|driverstandings|results": [
+  "scoreboard",
+  "form",
+  "how they did",
+  "points",
+  "tables",
+  "scores",
+  "league",
+  "results data"
+ ]
+}

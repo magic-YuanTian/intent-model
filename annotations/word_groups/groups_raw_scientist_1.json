@@ -1,0 +1,150 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "projects.name",
+    "projects.hours"
+   ],
+   "entity": "project",
+   "phrases": [
+    "details",
+    "information",
+    "project info",
+    "description",
+    "specs"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "scientists",
+    "projects"
+   ],
+   "entity": "things connected by an assignment",
+   "phrases": [
+    "assigned item",
+    "participant or task",
+    "side of the assignment",
+    "thing involved",
+    "assignment party"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "projects.code",
+    "projects.name"
+   ],
+   "entity": "project",
+   "phrases": [
+    "project identity",
+    "project designation",
+    "project label",
+    "project reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "scientists.ssn",
+    "scientists.name"
+   ],
+   "entity": "scientist",
+   "phrases": [
+    "scientist identity",
+    "scientist details",
+    "scientist information",
+    "researcher identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "assignedto.scientist",
+    "assignedto.project"
+   ],
+   "entity": "assignment",
+   "phrases": [
+    "assignment details",
+    "assignment information",
+    "assignment record",
+    "assignment entry"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "projects.name",
+    "projects.hours"
+   ],
+   "entity": "project",
+   "phrases": [
+    "details",
+    "information",
+    "project info",
+    "description",
+    "specs"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "scientists",
+    "projects"
+   ],
+   "entity": "things connected by an assignment",
+   "phrases": [
+    "assigned item",
+    "participant or task",
+    "side of the assignment",
+    "thing involved",
+    "assignment party"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "projects.code",
+    "projects.name"
+   ],
+   "entity": "project",
+   "phrases": [
+    "project identity",
+    "project designation",
+    "project label",
+    "project reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "scientists.ssn",
+    "scientists.name"
+   ],
+   "entity": "scientist",
+   "phrases": [
+    "scientist identity",
+    "scientist details",
+    "scientist information",
+    "researcher identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "assignedto.scientist",
+    "assignedto.project"
+   ],
+   "entity": "assignment",
+   "phrases": [
+    "assignment details",
+    "assignment information",
+    "assignment record",
+    "assignment entry"
+   ]
+  }
+ ]
+}

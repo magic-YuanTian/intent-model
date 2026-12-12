@@ -1,0 +1,128 @@
+{
+ "employees.first_name|employees.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "employees.email|employees.phone_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "contact"
+ },
+ "employees.commission_pct|employees.salary": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.08,
+  "different": 0.13,
+  "word": "pay"
+ },
+ "departments.location_id|departments.manager_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "department details"
+ },
+ "locations.city|locations.country_id|locations.postal_code|locations.state_province|locations.street_address": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.96,
+  "different": 0.02,
+  "word": "address"
+ },
+ "locations.city|locations.country_id|locations.state_province": {
+  "duplicates": 0.0,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.10000000000000002,
+  "word": "location"
+ },
+ "jobs.max_salary|jobs.min_salary": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "salary range"
+ },
+ "job_history.end_date|job_history.start_date": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "period"
+ },
+ "employees|job_history": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "employee record"
+ },
+ "countries|regions": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "place"
+ },
+ "countries.country_id|countries.country_name": {
+  "duplicates": 0.12,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.68,
+  "word": "country"
+ },
+ "departments.department_name|departments.location_id|departments.manager_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.08,
+  "different": 0.89,
+  "word": "department details"
+ },
+ "employees.department_id|employees.hire_date|employees.job_id|employees.manager_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.06,
+  "different": 0.9,
+  "word": "employment details"
+ },
+ "job_history.department_id|job_history.end_date|job_history.job_id|job_history.start_date": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.78,
+  "different": 0.2,
+  "word": "job history entry"
+ },
+ "jobs.job_title|jobs.max_salary|jobs.min_salary": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.72,
+  "different": 0.22,
+  "word": "job details"
+ },
+ "locations.city|locations.state_province": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.45,
+  "different": 0.2,
+  "word": "location"
+ },
+ "locations.city|locations.country_id|locations.postal_code|locations.state_province": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.93,
+  "different": 0.04,
+  "word": "address"
+ },
+ "regions.region_id|regions.region_name": {
+  "duplicates": 0.15,
+  "alternatives": 0.07,
+  "parts": 0.08,
+  "different": 0.7,
+  "word": "region"
+ }
+}

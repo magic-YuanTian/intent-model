@@ -1,0 +1,342 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "demographics",
+    "population stats",
+    "people facts",
+    "inhabitant information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.gnpold"
+   ],
+   "entity": "country",
+   "phrases": [
+    "economic output",
+    "national income",
+    "economy figures",
+    "financial totals"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.name",
+    "country.localname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country name",
+    "what it is called",
+    "designation",
+    "official naming"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.code2",
+    "country.code"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country code",
+    "abbreviation",
+    "short identifier",
+    "nation code"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "country",
+    "country_population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country information",
+    "nation records",
+    "country data",
+    "details about countries"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.name",
+    "city.district"
+   ],
+   "entity": "city",
+   "phrases": [
+    "city location",
+    "place name",
+    "city address area",
+    "locality details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.continent",
+    "country.region"
+   ],
+   "entity": "country",
+   "phrases": [
+    "geographic location",
+    "world area",
+    "regional placement",
+    "where the country is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country size",
+    "scale of the country",
+    "nation size facts",
+    "country dimensions"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.indepyear",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political status",
+    "statehood details",
+    "national governance background",
+    "sovereignty and government"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.headofstate",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political leadership",
+    "government details",
+    "national leadership",
+    "ruling structure"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.language",
+    "countrylanguage.isofficial"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language status",
+    "official language info",
+    "language role",
+    "spoken language details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "city",
+    "countrylanguage"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country details",
+    "facts about a country",
+    "national information",
+    "country-related records"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "country.population",
+    "country.lifeexpectancy"
+   ],
+   "entity": "country",
+   "phrases": [
+    "demographics",
+    "population stats",
+    "people facts",
+    "inhabitant information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.gnp",
+    "country.gnpold"
+   ],
+   "entity": "country",
+   "phrases": [
+    "economic output",
+    "national income",
+    "economy figures",
+    "financial totals"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.name",
+    "country.localname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country name",
+    "what it is called",
+    "designation",
+    "official naming"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.code2",
+    "country.code"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country code",
+    "abbreviation",
+    "short identifier",
+    "nation code"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "country",
+    "country_population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country information",
+    "nation records",
+    "country data",
+    "details about countries"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "city.name",
+    "city.district"
+   ],
+   "entity": "city",
+   "phrases": [
+    "city location",
+    "place name",
+    "city address area",
+    "locality details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.continent",
+    "country.region"
+   ],
+   "entity": "country",
+   "phrases": [
+    "geographic location",
+    "world area",
+    "regional placement",
+    "where the country is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.surfacearea",
+    "country.population"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country size",
+    "scale of the country",
+    "nation size facts",
+    "country dimensions"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.indepyear",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political status",
+    "statehood details",
+    "national governance background",
+    "sovereignty and government"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "country.headofstate",
+    "country.governmentform"
+   ],
+   "entity": "country",
+   "phrases": [
+    "political leadership",
+    "government details",
+    "national leadership",
+    "ruling structure"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countrylanguage.language",
+    "countrylanguage.isofficial"
+   ],
+   "entity": "countrylanguage",
+   "phrases": [
+    "language status",
+    "official language info",
+    "language role",
+    "spoken language details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "city",
+    "countrylanguage"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country details",
+    "facts about a country",
+    "national information",
+    "country-related records"
+   ]
+  }
+ ]
+}

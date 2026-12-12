@@ -1,0 +1,48 @@
+{
+ "shop.location|shop.region|shop.territory": {
+  "alone": [
+   7.0,
+   1.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "employee|shop": {
+  "alone": [
+   4.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 3.0,
+  "strength": 0.6
+ },
+ "employee.name|shop.manager_name": {
+  "alone": [
+   7.0,
+   2.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "employee.city|shop.location": {
+  "alone": [
+   3.0,
+   7.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "shop.region|shop.territory": {
+  "alone": [
+   2.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ }
+}

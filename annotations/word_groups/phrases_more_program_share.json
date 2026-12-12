@@ -1,0 +1,12 @@
+{
+ "channel.rating_in_percent|channel.share_in_percent": [
+  "ratings",
+  "viewership",
+  "audience share",
+  "how many watch",
+  "reach",
+  "numbers",
+  "popular",
+  "viewed"
+ ]
+}

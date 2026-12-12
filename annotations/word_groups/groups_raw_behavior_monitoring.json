@@ -1,0 +1,754 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1",
+    "addresses.line_2",
+    "addresses.line_3"
+   ],
+   "entity": "address",
+   "phrases": [
+    "street address",
+    "address lines",
+    "mailing address",
+    "location details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.country",
+    "addresses.zip_postcode"
+   ],
+   "entity": "address",
+   "phrases": [
+    "location",
+    "place",
+    "where it is",
+    "area details",
+    "region"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "assessment_notes.date_of_notes",
+    "assessment_notes.text_of_notes",
+    "assessment_notes.other_details"
+   ],
+   "entity": "assessment note",
+   "phrases": [
+    "note details",
+    "assessment record",
+    "write-up",
+    "note information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "behavior_incident.date_incident_start",
+    "behavior_incident.date_incident_end"
+   ],
+   "entity": "behavior incident",
+   "phrases": [
+    "when it happened",
+    "incident time",
+    "timing",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "behavior_incident.incident_summary",
+    "behavior_incident.recommendations",
+    "behavior_incident.other_details"
+   ],
+   "entity": "behavior incident",
+   "phrases": [
+    "incident details",
+    "report",
+    "write-up",
+    "case notes",
+    "what happened"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "detention.datetime_detention_start",
+    "detention.datetime_detention_end"
+   ],
+   "entity": "detention",
+   "phrases": [
+    "when it happened",
+    "detention time",
+    "timing",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "detention.detention_summary",
+    "detention.other_details"
+   ],
+   "entity": "detention",
+   "phrases": [
+    "detention details",
+    "write-up",
+    "record",
+    "summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student_addresses.date_address_from",
+    "student_addresses.date_address_to"
+   ],
+   "entity": "student address history entry",
+   "phrases": [
+    "residence period",
+    "when they lived there",
+    "date range",
+    "stay dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.first_name",
+    "students.middle_name",
+    "students.last_name"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "student name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.cell_mobile_number",
+    "students.email_address"
+   ],
+   "entity": "student",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.date_first_rental",
+    "students.date_left_university"
+   ],
+   "entity": "student",
+   "phrases": [
+    "dates at the university",
+    "enrollment period",
+    "time there",
+    "student timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.first_name",
+    "teachers.middle_name",
+    "teachers.last_name"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "name",
+    "full name",
+    "teacher name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.cell_mobile_number",
+    "teachers.email_address"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "assessment_notes",
+    "behavior_incident"
+   ],
+   "entity": "student behavior/discipline records",
+   "phrases": [
+    "behavior record",
+    "disciplinary record",
+    "case record",
+    "student conduct information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "behavior_incident",
+    "detention"
+   ],
+   "entity": "disciplinary actions/events tied to student conduct",
+   "phrases": [
+    "discipline record",
+    "incident or consequence",
+    "behavior case",
+    "conduct issue"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "students",
+    "teachers"
+   ],
+   "entity": "people in the school system",
+   "phrases": [
+    "person",
+    "individual",
+    "school member",
+    "contact"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "addresses",
+    "student_addresses"
+   ],
+   "entity": "student location information",
+   "phrases": [
+    "address record",
+    "where they lived",
+    "residence information",
+    "location history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1",
+    "addresses.line_2",
+    "addresses.line_3",
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.zip_postcode",
+    "addresses.country"
+   ],
+   "entity": "address",
+   "phrases": [
+    "address",
+    "full address",
+    "mailing address",
+    "location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "assessment_notes.student_id",
+    "assessment_notes.teacher_id"
+   ],
+   "entity": "assessment note participants",
+   "phrases": [
+    "people involved",
+    "participants",
+    "who it concerns",
+    "related people"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "behavior_incident.incident_summary",
+    "behavior_incident.recommendations"
+   ],
+   "entity": "incident write-up",
+   "phrases": [
+    "report",
+    "incident write-up",
+    "case summary",
+    "findings and recommendations"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.address_id",
+    "students.cell_mobile_number",
+    "students.email_address"
+   ],
+   "entity": "student contact details",
+   "phrases": [
+    "contact details",
+    "contact information",
+    "how to reach the student",
+    "student contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.address_id",
+    "teachers.cell_mobile_number",
+    "teachers.email_address"
+   ],
+   "entity": "teacher contact details",
+   "phrases": [
+    "contact details",
+    "contact information",
+    "how to reach the teacher",
+    "teacher contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.date_first_rental",
+    "students.date_left_university"
+   ],
+   "entity": "student tenure",
+   "phrases": [
+    "time at the university",
+    "student period",
+    "start and end dates",
+    "student timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student_addresses.monthly_rental",
+    "student_addresses.other_details"
+   ],
+   "entity": "housing details",
+   "phrases": [
+    "housing details",
+    "residence details",
+    "rental details",
+    "living arrangement"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "assessment_notes",
+    "detention"
+   ],
+   "entity": "disciplinary documentation",
+   "phrases": [
+    "discipline record",
+    "behavior documentation",
+    "student conduct record",
+    "case record"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "students",
+    "teachers",
+    "addresses"
+   ],
+   "entity": "contact directory entry",
+   "phrases": [
+    "contact record",
+    "directory information",
+    "person or address record",
+    "contact details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1",
+    "addresses.line_2",
+    "addresses.line_3"
+   ],
+   "entity": "address",
+   "phrases": [
+    "street address",
+    "address lines",
+    "mailing address",
+    "location details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.country",
+    "addresses.zip_postcode"
+   ],
+   "entity": "address",
+   "phrases": [
+    "location",
+    "place",
+    "where it is",
+    "area details",
+    "region"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "assessment_notes.date_of_notes",
+    "assessment_notes.text_of_notes",
+    "assessment_notes.other_details"
+   ],
+   "entity": "assessment note",
+   "phrases": [
+    "note details",
+    "assessment record",
+    "write-up",
+    "note information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "behavior_incident.date_incident_start",
+    "behavior_incident.date_incident_end"
+   ],
+   "entity": "behavior incident",
+   "phrases": [
+    "when it happened",
+    "incident time",
+    "timing",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "behavior_incident.incident_summary",
+    "behavior_incident.recommendations",
+    "behavior_incident.other_details"
+   ],
+   "entity": "behavior incident",
+   "phrases": [
+    "incident details",
+    "report",
+    "write-up",
+    "case notes",
+    "what happened"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "detention.datetime_detention_start",
+    "detention.datetime_detention_end"
+   ],
+   "entity": "detention",
+   "phrases": [
+    "when it happened",
+    "detention time",
+    "timing",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "detention.detention_summary",
+    "detention.other_details"
+   ],
+   "entity": "detention",
+   "phrases": [
+    "detention details",
+    "write-up",
+    "record",
+    "summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student_addresses.date_address_from",
+    "student_addresses.date_address_to"
+   ],
+   "entity": "student address history entry",
+   "phrases": [
+    "residence period",
+    "when they lived there",
+    "date range",
+    "stay dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.first_name",
+    "students.middle_name",
+    "students.last_name"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "student name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.cell_mobile_number",
+    "students.email_address"
+   ],
+   "entity": "student",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.date_first_rental",
+    "students.date_left_university"
+   ],
+   "entity": "student",
+   "phrases": [
+    "dates at the university",
+    "enrollment period",
+    "time there",
+    "student timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.first_name",
+    "teachers.middle_name",
+    "teachers.last_name"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "name",
+    "full name",
+    "teacher name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.cell_mobile_number",
+    "teachers.email_address"
+   ],
+   "entity": "teacher",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "assessment_notes",
+    "behavior_incident"
+   ],
+   "entity": "student behavior/discipline records",
+   "phrases": [
+    "behavior record",
+    "disciplinary record",
+    "case record",
+    "student conduct information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "behavior_incident",
+    "detention"
+   ],
+   "entity": "disciplinary actions/events tied to student conduct",
+   "phrases": [
+    "discipline record",
+    "incident or consequence",
+    "behavior case",
+    "conduct issue"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "students",
+    "teachers"
+   ],
+   "entity": "people in the school system",
+   "phrases": [
+    "person",
+    "individual",
+    "school member",
+    "contact"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "addresses",
+    "student_addresses"
+   ],
+   "entity": "student location information",
+   "phrases": [
+    "address record",
+    "where they lived",
+    "residence information",
+    "location history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1",
+    "addresses.line_2",
+    "addresses.line_3",
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.zip_postcode",
+    "addresses.country"
+   ],
+   "entity": "address",
+   "phrases": [
+    "address",
+    "full address",
+    "mailing address",
+    "location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "assessment_notes.student_id",
+    "assessment_notes.teacher_id"
+   ],
+   "entity": "assessment note participants",
+   "phrases": [
+    "people involved",
+    "participants",
+    "who it concerns",
+    "related people"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "behavior_incident.incident_summary",
+    "behavior_incident.recommendations"
+   ],
+   "entity": "incident write-up",
+   "phrases": [
+    "report",
+    "incident write-up",
+    "case summary",
+    "findings and recommendations"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "students.address_id",
+    "students.cell_mobile_number",
+    "students.email_address"
+   ],
+   "entity": "student contact details",
+   "phrases": [
+    "contact details",
+    "contact information",
+    "how to reach the student",
+    "student contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "teachers.address_id",
+    "teachers.cell_mobile_number",
+    "teachers.email_address"
+   ],
+   "entity": "teacher contact details",
+   "phrases": [
+    "contact details",
+    "contact information",
+    "how to reach the teacher",
+    "teacher contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student_addresses.monthly_rental",
+    "student_addresses.other_details"
+   ],
+   "entity": "housing details",
+   "phrases": [
+    "housing details",
+    "residence details",
+    "rental details",
+    "living arrangement"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "assessment_notes",
+    "detention"
+   ],
+   "entity": "disciplinary documentation",
+   "phrases": [
+    "discipline record",
+    "behavior documentation",
+    "student conduct record",
+    "case record"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "students",
+    "teachers",
+    "addresses"
+   ],
+   "entity": "contact directory entry",
+   "phrases": [
+    "contact record",
+    "directory information",
+    "person or address record",
+    "contact details"
+   ]
+  }
+ ]
+}

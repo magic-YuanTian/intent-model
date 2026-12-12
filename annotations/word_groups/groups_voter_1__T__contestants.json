@@ -1,0 +1,69 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "votes.phone_number",
+   "votes.state"
+  ],
+  "entity": "a vote / the voter who cast it",
+  "phrases": [
+   "where the vote came from",
+   "caller details",
+   "voter information",
+   "origin of the vote"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "candidates",
+   "participants"
+  ],
+  "entity": "people in the contest",
+  "phrases": [
+   "contestants",
+   "people in the competition",
+   "entrants",
+   "who is competing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "area_code_state.area_code",
+   "area_code_state.state"
+  ],
+  "entity": "area code mapping",
+  "phrases": [
+   "area code location",
+   "where an area code is from",
+   "state for an area code"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "candidates.contestant_number",
+   "candidates.contestant_name"
+  ],
+  "entity": "candidate",
+  "phrases": [
+   "candidate identity",
+   "contestant details",
+   "who the candidate is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "participants.contestant_number",
+   "participants.contestant_name"
+  ],
+  "entity": "participant",
+  "phrases": [
+   "participant identity",
+   "contestant details",
+   "who the participant is"
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "body_builder.clean_jerk|body_builder.snatch": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "lift"
+ },
+ "people.height|people.weight": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.12,
+  "different": 0.15,
+  "word": "measurements"
+ },
+ "body_builder.clean_jerk|body_builder.snatch|body_builder.total": {
+  "duplicates": 0.0,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.10000000000000002,
+  "word": "results"
+ },
+ "people.birth_date|people.birth_place": {
+  "duplicates": 0.0,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.10000000000000002,
+  "word": "birth details"
+ }
+}

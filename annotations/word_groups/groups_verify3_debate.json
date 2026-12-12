@@ -1,0 +1,37 @@
+{
+ "debate.date|debate.venue": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "debate details"
+ },
+ "debate_people.affirmative|debate_people.negative": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "side"
+ },
+ "debate|people": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "record"
+ },
+ "people.district|people.party": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "affiliation"
+ },
+ "people.age|people.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.04,
+  "different": 0.92,
+  "word": "personal info"
+ }
+}

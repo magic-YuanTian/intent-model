@@ -1,0 +1,41 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "votes": [
+   0.96,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "Who was the commander?",
+   "Who was the commander?",
+   "Who was the commander in each battle?"
+  ],
+  "strength": 0.9533333333333333
+ },
+ "death.casualties|death.killed|death.wounded": {
+  "votes": [
+   0.94,
+   0.88,
+   0.55
+  ],
+  "questions": [
+   "How many casualties were there?",
+   "How many casualties were there?",
+   "How many casualties were there?"
+  ],
+  "strength": 0.79
+ },
+ "battle|ship": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

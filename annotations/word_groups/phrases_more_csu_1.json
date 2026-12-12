@@ -1,0 +1,42 @@
+{
+ "campuses.county|campuses.location": [
+  "situated",
+  "geography",
+  "locale",
+  "district",
+  "position",
+  "whereabouts",
+  "located",
+  "site"
+ ],
+ "discipline_enrollments.graduate|discipline_enrollments.undergraduate": [
+  "headcount",
+  "enrolled",
+  "degree level",
+  "student body",
+  "how many studying",
+  "learners",
+  "attending",
+  "cohort"
+ ],
+ "enrollments.fte_ay|enrollments.totalenrollment_ay": [
+  "headcount",
+  "student body",
+  "how many studying",
+  "load",
+  "roll",
+  "registrations",
+  "numbers",
+  "intake"
+ ],
+ "discipline_enrollments|enrollments": [
+  "headcount",
+  "student body",
+  "registrations",
+  "roll",
+  "intake",
+  "how many studying",
+  "numbers",
+  "cohort"
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "players.first_name|players.last_name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "rankings.ranking|rankings.ranking_points": {
+  "alone": [
+   6.0,
+   0.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "players|players_first_name": {
+  "alone": [
+   9.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.0
+ },
+ "matches.loser_name|matches.winner_name": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "matches.loser_id|matches.winner_id": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "players.hand|players_first_name.first_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 8.0,
+  "strength": 0.19999999999999996
+ },
+ "players.first_name|players_first_name.first_name": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ }
+}

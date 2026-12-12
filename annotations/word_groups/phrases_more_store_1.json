@@ -1,0 +1,47 @@
+{
+ "customers.email|customers.fax|customers.phone": [
+  "get in touch",
+  "reach out",
+  "call or write",
+  "ways to reach",
+  "touch"
+ ],
+ "employees.email|employees.fax|employees.phone": [
+  "get in touch",
+  "reach out",
+  "call or write",
+  "ways to reach",
+  "touch"
+ ],
+ "employees.birth_date|employees.hire_date": [
+  "anniversary",
+  "tenure",
+  "milestone dates",
+  "career dates",
+  "calendar"
+ ],
+ "tracks.bytes|tracks.milliseconds": [
+  "how big",
+  "how long",
+  "footprint",
+  "dimensions",
+  "measurement",
+  "extent"
+ ],
+ "genres|media_types": [
+  "sort",
+  "style",
+  "format",
+  "variety",
+  "section",
+  "grouping"
+ ],
+ "tracks.genre_id|tracks.media_type_id": [
+  "style",
+  "flavor",
+  "format",
+  "variety",
+  "sort",
+  "grouping"
+ ]
+}

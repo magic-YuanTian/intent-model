@@ -1,0 +1,196 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "student.lname",
+    "student.fname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "person's name",
+    "what the student is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.age",
+    "student.sex"
+   ],
+   "entity": "student",
+   "phrases": [
+    "demographics",
+    "personal details",
+    "basic information",
+    "student profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor"
+   ],
+   "entity": "student",
+   "phrases": [
+    "academic information",
+    "school details",
+    "program information",
+    "academic profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "dorm",
+    "student"
+   ],
+   "entity": "people associated with housing",
+   "phrases": [
+    "resident",
+    "person in the dorm system",
+    "housing-related person",
+    "who is involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dorm.dorm_name",
+    "dorm.gender"
+   ],
+   "entity": "dorm",
+   "phrases": [
+    "dorm profile",
+    "residence details",
+    "housing information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.sex",
+    "student.city_code"
+   ],
+   "entity": "student",
+   "phrases": [
+    "background information",
+    "personal background",
+    "student background"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "dorm",
+    "dorm_amenity"
+   ],
+   "entity": "housing-related facility",
+   "phrases": [
+    "facility",
+    "housing feature",
+    "residence-related place or feature"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "student.lname",
+    "student.fname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "person's name",
+    "what the student is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.age",
+    "student.sex"
+   ],
+   "entity": "student",
+   "phrases": [
+    "demographics",
+    "personal details",
+    "basic information",
+    "student profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "student.advisor"
+   ],
+   "entity": "student",
+   "phrases": [
+    "academic information",
+    "school details",
+    "program information",
+    "academic profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "dorm",
+    "student"
+   ],
+   "entity": "people associated with housing",
+   "phrases": [
+    "resident",
+    "person in the dorm system",
+    "housing-related person",
+    "who is involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "dorm.dorm_name",
+    "dorm.gender"
+   ],
+   "entity": "dorm",
+   "phrases": [
+    "dorm profile",
+    "residence details",
+    "housing information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.sex",
+    "student.city_code"
+   ],
+   "entity": "student",
+   "phrases": [
+    "background information",
+    "personal background",
+    "student background"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "dorm",
+    "dorm_amenity"
+   ],
+   "entity": "housing-related facility",
+   "phrases": [
+    "facility",
+    "housing feature",
+    "residence-related place or feature"
+   ]
+  }
+ ]
+}

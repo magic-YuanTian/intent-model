@@ -1,0 +1,184 @@
+{
+ "constructorresults|constructorstandings": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "points"
+ },
+ "constructorresults|driverstandings": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "points"
+ },
+ "constructorresults|results": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "points"
+ },
+ "constructorstandings|driverstandings": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.05,
+  "different": 0.45,
+  "word": "standings"
+ },
+ "constructorstandings|results": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "points"
+ },
+ "driverstandings|qualifying": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "position"
+ },
+ "driverstandings|results": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "points"
+ },
+ "laptimes|pitstops": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "time"
+ },
+ "laptimes|qualifying": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.05,
+  "different": 0.8,
+  "word": "time"
+ },
+ "laptimes|results": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "time"
+ },
+ "qualifying|results": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.05,
+  "different": 0.65,
+  "word": "position"
+ },
+ "circuits.country|circuits.location": {
+  "duplicates": 0.0,
+  "alternatives": 0.45,
+  "parts": 0.2,
+  "different": 0.35,
+  "word": "place"
+ },
+ "circuits.alt|circuits.lat|circuits.lng": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.85,
+  "different": 0.1,
+  "word": "coordinates"
+ },
+ "drivers.code|drivers.forename|drivers.surname": {
+  "duplicates": 0.05,
+  "alternatives": 0.15,
+  "parts": 0.6,
+  "different": 0.2,
+  "word": "name"
+ },
+ "drivers.dob|drivers.nationality": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.0,
+  "different": 0.85,
+  "word": "background"
+ },
+ "results.fastestlaptime|results.milliseconds|results.time": {
+  "duplicates": 0.4,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "time"
+ },
+ "results.grid|results.position|results.positionorder|results.rank": {
+  "duplicates": 0.15,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.35,
+  "word": "ranking"
+ },
+ "qualifying.q1|qualifying.q2|qualifying.q3": {
+  "duplicates": 0.0,
+  "alternatives": 0.55,
+  "parts": 0.15,
+  "different": 0.3,
+  "word": "qualifying time"
+ },
+ "pitstops.duration|pitstops.milliseconds|pitstops.time": {
+  "duplicates": 0.45,
+  "alternatives": 0.15,
+  "parts": 0.0,
+  "different": 0.4,
+  "word": "stop duration"
+ },
+ "constructors|drivers": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.5,
+  "word": "competitor"
+ },
+ "races.date|races.round|races.time|races.year": {
+  "duplicates": 0.1,
+  "alternatives": 0.2,
+  "parts": 0.5,
+  "different": 0.2,
+  "word": "race date"
+ },
+ "results.fastestlap|results.fastestlapspeed|results.rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "fastest lap"
+ },
+ "laptimes.milliseconds|laptimes.time": {
+  "duplicates": 0.9,
+  "alternatives": 0.05,
+  "parts": 0.0,
+  "different": 0.05,
+  "word": "lap time"
+ },
+ "circuits.circuitref|circuits.name": {
+  "duplicates": 0.2,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "circuit name"
+ },
+ "constructors.constructorref|constructors.name|constructors.nationality": {
+  "duplicates": 0.1,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "team"
+ },
+ "results.position|results.positionorder|results.positiontext": {
+  "duplicates": 0.6,
+  "alternatives": 0.2,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "position"
+ }
+}

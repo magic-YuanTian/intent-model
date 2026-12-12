@@ -1,0 +1,18 @@
+{
+ "bridge.length_feet|bridge.length_meters": [
+  "how long",
+  "distance",
+  "measurement",
+  "stretch",
+  "longest",
+  "extent"
+ ],
+ "bridge|mill": [
+  "landmark",
+  "monument",
+  "attraction",
+  "heritage site",
+  "creation",
+  "building"
+ ]
+}

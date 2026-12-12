@@ -1,0 +1,194 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "church.organized_by",
+    "church.continuation_of"
+   ],
+   "entity": "church",
+   "phrases": [
+    "origin",
+    "background",
+    "history",
+    "roots"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.country",
+    "people.age"
+   ],
+   "entity": "person",
+   "phrases": [
+    "details",
+    "profile",
+    "personal information",
+    "about the person"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "church",
+    "people"
+   ],
+   "entity": "entities involved in a wedding",
+   "phrases": [
+    "party",
+    "participant",
+    "who is involved",
+    "wedding side"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "church.name",
+    "church.open_date"
+   ],
+   "entity": "church",
+   "phrases": [
+    "identity",
+    "basic information",
+    "church details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.is_male"
+   ],
+   "entity": "people",
+   "phrases": [
+    "identity",
+    "basic information",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "wedding.male_id",
+    "wedding.female_id"
+   ],
+   "entity": "wedding",
+   "phrases": [
+    "couple",
+    "spouses",
+    "pair getting married"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "wedding.church_id",
+    "wedding.year"
+   ],
+   "entity": "wedding",
+   "phrases": [
+    "wedding details",
+    "ceremony information",
+    "event information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "church.organized_by",
+    "church.continuation_of"
+   ],
+   "entity": "church",
+   "phrases": [
+    "origin",
+    "background",
+    "history",
+    "roots"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.country",
+    "people.age"
+   ],
+   "entity": "person",
+   "phrases": [
+    "details",
+    "profile",
+    "personal information",
+    "about the person"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "church",
+    "people"
+   ],
+   "entity": "entities involved in a wedding",
+   "phrases": [
+    "party",
+    "participant",
+    "who is involved",
+    "wedding side"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "church.name",
+    "church.open_date"
+   ],
+   "entity": "church",
+   "phrases": [
+    "identity",
+    "basic information",
+    "church details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.is_male"
+   ],
+   "entity": "people",
+   "phrases": [
+    "identity",
+    "basic information",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "wedding.male_id",
+    "wedding.female_id"
+   ],
+   "entity": "wedding",
+   "phrases": [
+    "couple",
+    "spouses",
+    "pair getting married"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "wedding.church_id",
+    "wedding.year"
+   ],
+   "entity": "wedding",
+   "phrases": [
+    "wedding details",
+    "ceremony information",
+    "event information"
+   ]
+  }
+ ]
+}

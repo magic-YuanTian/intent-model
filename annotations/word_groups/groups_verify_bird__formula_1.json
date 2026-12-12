@@ -1,0 +1,106 @@
+{
+ "constructorresults|constructorstandings": {
+  "strength": 0.3,
+  "word": "points"
+ },
+ "constructorresults|driverstandings": {
+  "strength": 0.2,
+  "word": "points"
+ },
+ "constructorresults|results": {
+  "strength": 0.3,
+  "word": "points"
+ },
+ "constructorstandings|driverstandings": {
+  "strength": 0.5,
+  "word": "standings"
+ },
+ "constructorstandings|results": {
+  "strength": 0.2,
+  "word": "points"
+ },
+ "driverstandings|qualifying": {
+  "strength": 0.1,
+  "word": "position"
+ },
+ "driverstandings|results": {
+  "strength": 0.3,
+  "word": "points"
+ },
+ "laptimes|pitstops": {
+  "strength": 0.2,
+  "word": "time"
+ },
+ "laptimes|qualifying": {
+  "strength": 0.15,
+  "word": "time"
+ },
+ "laptimes|results": {
+  "strength": 0.1,
+  "word": "time"
+ },
+ "qualifying|results": {
+  "strength": 0.3,
+  "word": "position"
+ },
+ "circuits.country|circuits.location": {
+  "strength": 0.3,
+  "word": "location"
+ },
+ "circuits.alt|circuits.lat|circuits.lng": {
+  "strength": 0.1,
+  "word": "coordinates"
+ },
+ "drivers.code|drivers.forename|drivers.surname": {
+  "strength": 0.15,
+  "word": "driver name"
+ },
+ "drivers.dob|drivers.nationality": {
+  "strength": 0.05,
+  "word": "background"
+ },
+ "results.fastestlaptime|results.milliseconds|results.time": {
+  "strength": 0.45,
+  "word": "race time"
+ },
+ "results.grid|results.position|results.positionorder|results.rank": {
+  "strength": 0.5,
+  "word": "ranking"
+ },
+ "qualifying.q1|qualifying.q2|qualifying.q3": {
+  "strength": 0.4,
+  "word": "qualifying time"
+ },
+ "pitstops.duration|pitstops.milliseconds|pitstops.time": {
+  "strength": 0.3,
+  "word": "pit stop time"
+ },
+ "constructors|drivers": {
+  "strength": 0.4,
+  "word": "competitor"
+ },
+ "races.date|races.round|races.time|races.year": {
+  "strength": 0.2,
+  "word": "race date"
+ },
+ "results.fastestlap|results.fastestlapspeed|results.rank": {
+  "strength": 0.2,
+  "word": "fastest lap"
+ },
+ "laptimes.milliseconds|laptimes.time": {
+  "strength": 0.15,
+  "word": "lap time"
+ },
+ "circuits.circuitref|circuits.name": {
+  "strength": 0.3,
+  "word": "circuit name"
+ },
+ "constructors.constructorref|constructors.name|constructors.nationality": {
+  "strength": 0.2,
+  "word": "team"
+ },
+ "results.position|results.positionorder|results.positiontext": {
+  "strength": 0.3,
+  "word": "position"
+ }
+}

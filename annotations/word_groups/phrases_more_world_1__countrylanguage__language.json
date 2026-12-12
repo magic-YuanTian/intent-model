@@ -1,0 +1,345 @@
+{
+ "country.lifeexpectancy|country.population": [
+  "people",
+  "residents",
+  "health",
+  "living",
+  "citizens",
+  "society",
+  "lifespan"
+ ],
+ "country.gnp|country.gnpold": [
+  "wealth",
+  "income",
+  "GDP",
+  "rich",
+  "output",
+  "finances",
+  "prosperity",
+  "earnings"
+ ],
+ "country.localname|country.name": [
+  "called",
+  "named",
+  "label",
+  "handle",
+  "title",
+  "known as",
+  "nation"
+ ],
+ "country.code2|country.name": [
+  "tag",
+  "ID",
+  "label",
+  "short form",
+  "initials",
+  "handle",
+  "ISO"
+ ],
+ "country.code2|country.localname": [
+  "tag",
+  "ID",
+  "label",
+  "short form",
+  "initials",
+  "handle",
+  "ISO"
+ ],
+ "country.continent|country.region": [
+  "region",
+  "zone",
+  "territory",
+  "corner",
+  "located",
+  "whereabouts",
+  "situated"
+ ],
+ "country.governmentform|country.headofstate": [
+  "ruler",
+  "governed",
+  "regime",
+  "president",
+  "administration",
+  "who runs it",
+  "state"
+ ],
+ "country.population|country.surfacearea": [
+  "big",
+  "large",
+  "magnitude",
+  "dimensions",
+  "numbers",
+  "how large",
+  "figures"
+ ],
+ "country.capital|country.population": [
+  "facts",
+  "profile",
+  "features",
+  "about it",
+  "essentials",
+  "what it has",
+  "stats"
+ ],
+ "countrylanguage.dialect|countrylanguage.tongue": [
+  "spoken",
+  "speak",
+  "talk",
+  "dialect",
+  "mother tongue",
+  "words",
+  "accent"
+ ],
+ "countrylanguage.isofficial|countrylanguage.percentage": [
+  "official",
+  "spoken by",
+  "speakers",
+  "share",
+  "common",
+  "widespread",
+  "used"
+ ],
+ "city|countrylanguage": [
+  "towns and languages",
+  "places and speech",
+  "what a country has",
+  "settlements",
+  "features",
+  "facts",
+  "profile"
+ ],
+ "city.district|city.name": [
+  "town",
+  "situated",
+  "whereabouts",
+  "address",
+  "spot",
+  "neighborhood",
+  "region"
+ ],
+ "city.name|city.population": [
+  "size",
+  "how big",
+  "residents",
+  "profile",
+  "stats",
+  "facts",
+  "populous"
+ ],
+ "city.district|city.population": [
+  "neighborhood",
+  "residents",
+  "local facts",
+  "size",
+  "profile",
+  "stats",
+  "populous"
+ ],
+ "country.lifeexpectancy|country.surfacearea": [
+  "size",
+  "lifespan",
+  "figures",
+  "how big",
+  "health",
+  "stats",
+  "facts"
+ ],
+ "country.gnp|country.surfacearea": [
+  "size",
+  "wealth",
+  "figures",
+  "how big",
+  "income",
+  "stats",
+  "facts"
+ ],
+ "country.gnpold|country.surfacearea": [
+  "size",
+  "wealth",
+  "figures",
+  "how big",
+  "income",
+  "stats",
+  "facts"
+ ],
+ "country.indepyear|country.surfacearea": [
+  "age",
+  "how old",
+  "size",
+  "background",
+  "founded",
+  "history",
+  "facts"
+ ],
+ "country.indepyear|country.population": [
+  "age",
+  "how old",
+  "people",
+  "background",
+  "founded",
+  "history",
+  "facts"
+ ],
+ "country.indepyear|country.lifeexpectancy": [
+  "age",
+  "how old",
+  "health",
+  "background",
+  "founded",
+  "history",
+  "facts"
+ ],
+ "country.gnp|country.population": [
+  "wealth",
+  "residents",
+  "income",
+  "GDP",
+  "figures",
+  "stats",
+  "facts"
+ ],
+ "country.gnp|country.lifeexpectancy": [
+  "wealth",
+  "health",
+  "income",
+  "lifespan",
+  "figures",
+  "stats",
+  "living standards"
+ ],
+ "country.gnpold|country.population": [
+  "wealth",
+  "residents",
+  "income",
+  "figures",
+  "stats",
+  "facts",
+  "earlier income"
+ ],
+ "country.gnpold|country.lifeexpectancy": [
+  "wealth",
+  "health",
+  "income",
+  "lifespan",
+  "figures",
+  "stats",
+  "living standards"
+ ],
+ "country.governmentform|country.indepyear": [
+  "founded",
+  "history",
+  "rule",
+  "regime",
+  "state",
+  "politics",
+  "system"
+ ],
+ "country.headofstate|country.indepyear": [
+  "founded",
+  "history",
+  "ruler",
+  "president",
+  "politics",
+  "who led",
+  "state"
+ ],
+ "country.capital|country.continent": [
+  "seat",
+  "where",
+  "situated",
+  "main city",
+  "whereabouts",
+  "map",
+  "region of the world"
+ ],
+ "country.capital|country.region": [
+  "seat",
+  "where",
+  "situated",
+  "main city",
+  "whereabouts",
+  "map",
+  "zone"
+ ],
+ "country.capital|country.governmentform": [
+  "seat",
+  "main city",
+  "rule",
+  "regime",
+  "state",
+  "basics",
+  "essentials"
+ ],
+ "country.capital|country.headofstate": [
+  "seat",
+  "main city",
+  "ruler",
+  "president",
+  "state",
+  "basics",
+  "essentials"
+ ],
+ "country.capital|country.indepyear": [
+  "seat",
+  "main city",
+  "founded",
+  "history",
+  "state",
+  "basics",
+  "essentials"
+ ],
+ "countrylanguage.isofficial|countrylanguage.tongue": [
+  "official",
+  "spoken",
+  "speak",
+  "status",
+  "recognized",
+  "tongue",
+  "legal"
+ ],
+ "countrylanguage.percentage|countrylanguage.tongue": [
+  "speakers",
+  "share",
+  "spoken",
+  "common",
+  "widespread",
+  "used",
+  "popular"
+ ],
+ "countrylanguage.dialect|countrylanguage.isofficial": [
+  "official",
+  "spoken",
+  "speak",
+  "status",
+  "recognized",
+  "legal",
+  "accent"
+ ],
+ "countrylanguage.dialect|countrylanguage.percentage": [
+  "speakers",
+  "share",
+  "spoken",
+  "common",
+  "widespread",
+  "used",
+  "popular"
+ ],
+ "city|country": [
+  "towns and nations",
+  "places",
+  "settlements",
+  "territories",
+  "spots",
+  "whereabouts",
+  "regions"
+ ],
+ "country.code|country.code2": [
+  "abbreviation",
+  "tag",
+  "ISO",
+  "initials",
+  "label",
+  "ID",
+  "short form"
+ ]
+}

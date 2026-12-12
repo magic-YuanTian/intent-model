@@ -1,0 +1,42 @@
+{
+ "student.age|student.sex": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "student.advisor|student.major": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "student.fname|student.lname": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "pets.pet_age|pets.weight": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "pets|pets_pettype": {
+  "strength": 0.15,
+  "word": "pet type"
+ },
+ "student.age|student.city_code|student.sex": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "student.advisor|student.city_code|student.major": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "pets.pet_age|pets.pettype|pets.weight": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "pets_pettype.petid|pets_pettype.pettype": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "pets.pettype|pets_pettype.pettype": {
+  "strength": 1.0,
+  "word": "pet type"
+ }
+}

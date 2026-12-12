@@ -1,0 +1,30 @@
+{
+ "journal.date|journal.theme": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "journal details"
+ },
+ "editor|journal": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "committee entities"
+ },
+ "editor.age|editor.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "editor details"
+ },
+ "journal.date|journal.sales": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "journal details"
+ }
+}

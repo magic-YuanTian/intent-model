@@ -1,0 +1,6 @@
+{
+ "pets.body_weight|pets.mass": {
+  "strength": 1.0,
+  "word": "weight"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "faculty.building|faculty.room": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.8,
+  "different": 0.05,
+  "word": "location"
+ },
+ "faculty.building|faculty.phone|faculty.room": {
+  "duplicates": 0.0,
+  "alternatives": 0.33999999999999997,
+  "parts": 0.5599999999999999,
+  "different": 0.09999999999999998,
+  "word": "contact"
+ },
+ "student.age|student.major": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "student info"
+ },
+ "student.age|student.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.03,
+  "different": 0.55,
+  "word": "demographics"
+ },
+ "student.advisor|student.major": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.02,
+  "different": 0.7,
+  "word": "academic info"
+ },
+ "faculty_participates_in|participates_in": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "participants"
+ },
+ "faculty.fname|faculty.lname": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "name"
+ },
+ "student.fname|student.lname": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "name"
+ },
+ "faculty.rank|faculty.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "faculty info"
+ },
+ "faculty.phone|faculty.rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.86,
+  "word": "faculty info"
+ },
+ "faculty.rank|faculty.room": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.84,
+  "word": "faculty info"
+ },
+ "faculty.building|faculty.rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.84,
+  "word": "faculty info"
+ },
+ "faculty.phone|faculty.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.16,
+  "parts": 0.02,
+  "different": 0.82,
+  "word": "faculty details"
+ },
+ "faculty.room|faculty.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.84,
+  "word": "faculty details"
+ },
+ "faculty.building|faculty.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.84,
+  "word": "faculty details"
+ },
+ "student.major|student.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.76,
+  "word": "student info"
+ },
+ "student.advisor|student.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.16,
+  "parts": 0.02,
+  "different": 0.82,
+  "word": "student info"
+ },
+ "student.advisor|student.age": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.86,
+  "word": "student info"
+ },
+ "student.city_code|student.major": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.76,
+  "word": "student background"
+ },
+ "student.advisor|student.city_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.02,
+  "different": 0.84,
+  "word": "student info"
+ },
+ "student.city_code|student.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.38,
+  "parts": 0.02,
+  "different": 0.6,
+  "word": "demographics"
+ },
+ "student.age|student.city_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.44,
+  "parts": 0.02,
+  "different": 0.54,
+  "word": "demographics"
+ }
+}

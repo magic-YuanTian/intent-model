@@ -1,0 +1,100 @@
+{
+ "film.director|film.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "film"
+ },
+ "film.director|film.studio": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.04,
+  "different": 0.83,
+  "word": "film info"
+ },
+ "film.studio|film.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.84,
+  "word": "film info"
+ },
+ "film_market_estimation.high_estimate|film_market_estimation.low_estimate": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "estimate"
+ },
+ "film_market_estimation.type|film_market_estimation.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "market estimation details"
+ },
+ "market.country|market.number_cities": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.87,
+  "word": "market"
+ },
+ "film_market_estimation|market": {
+  "duplicates": 0.02,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "market"
+ },
+ "film.gross_in_dollar|film.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "film"
+ },
+ "film.gross_in_dollar|film.studio": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "film info"
+ },
+ "film.director|film.gross_in_dollar": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "film info"
+ },
+ "film_market_estimation.low_estimate|film_market_estimation.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "estimation"
+ },
+ "film_market_estimation.low_estimate|film_market_estimation.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "estimation"
+ },
+ "film_market_estimation.high_estimate|film_market_estimation.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "estimation"
+ },
+ "film_market_estimation.high_estimate|film_market_estimation.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "estimation"
+ }
+}

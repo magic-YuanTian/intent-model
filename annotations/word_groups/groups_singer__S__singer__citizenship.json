@@ -1,0 +1,137 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "singer.birth_year",
+   "singer.citizenship"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "background",
+   "personal details",
+   "bio",
+   "about the singer"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "singer.birth_year",
+   "singer.net_worth_millions"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "stats",
+   "figures",
+   "numbers about the singer",
+   "profile details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "singer.name",
+   "singer.citizenship"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "identity",
+   "who they are",
+   "profile",
+   "personal details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "song.sales",
+   "song.highest_position"
+  ],
+  "entity": "song",
+  "phrases": [
+   "success",
+   "performance",
+   "chart results",
+   "how well it did"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "singer",
+   "singer_citizenship"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "citizenship info",
+   "nationality details",
+   "country information",
+   "background details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "singer.name",
+   "singer.birth_year"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "identity details",
+   "basic bio",
+   "who they are"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "singer.name",
+   "singer.net_worth_millions"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "profile",
+   "headline details",
+   "overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "song.title",
+   "song.sales"
+  ],
+  "entity": "song",
+  "phrases": [
+   "song details",
+   "track info",
+   "release overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "song.title",
+   "song.highest_position"
+  ],
+  "entity": "song",
+  "phrases": [
+   "song details",
+   "track info",
+   "chart info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "singer",
+   "song"
+  ],
+  "entity": "singer/song",
+  "phrases": [
+   "music info",
+   "artist and songs",
+   "catalog details"
+  ]
+ }
+]

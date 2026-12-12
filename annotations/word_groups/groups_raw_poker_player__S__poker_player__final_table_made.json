@@ -1,0 +1,176 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.final_table_made",
+    "poker_player.best_finish"
+   ],
+   "entity": "a poker player's tournament performance/results",
+   "phrases": [
+    "performance",
+    "results",
+    "how well they did",
+    "tournament record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.money_rank",
+    "poker_player.earnings"
+   ],
+   "entity": "a poker player's financial standing",
+   "phrases": [
+    "money standing",
+    "financial record",
+    "winnings status",
+    "career money results"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "poker_player",
+    "poker_player_final_table_made"
+   ],
+   "entity": "poker players and their final-table statistics",
+   "phrases": [
+    "player stats",
+    "player record",
+    "poker results",
+    "competition record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.nationality",
+    "people.birth_date",
+    "people.height"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal details",
+    "biographical information",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.nationality",
+    "people.birth_date",
+    "people.height"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal profile",
+    "person details",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.best_finish",
+    "poker_player.money_rank",
+    "poker_player.earnings"
+   ],
+   "entity": "poker player",
+   "phrases": [
+    "career standing",
+    "overall record",
+    "player standing"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.final_table_made",
+    "poker_player.best_finish"
+   ],
+   "entity": "a poker player's tournament performance/results",
+   "phrases": [
+    "performance",
+    "results",
+    "how well they did",
+    "tournament record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.money_rank",
+    "poker_player.earnings"
+   ],
+   "entity": "a poker player's financial standing",
+   "phrases": [
+    "money standing",
+    "financial record",
+    "winnings status",
+    "career money results"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "poker_player",
+    "poker_player_final_table_made"
+   ],
+   "entity": "poker players and their final-table statistics",
+   "phrases": [
+    "player stats",
+    "player record",
+    "poker results",
+    "competition record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.nationality",
+    "people.birth_date",
+    "people.height"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal details",
+    "biographical information",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.nationality",
+    "people.birth_date",
+    "people.height"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal profile",
+    "person details",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.best_finish",
+    "poker_player.money_rank",
+    "poker_player.earnings"
+   ],
+   "entity": "poker player",
+   "phrases": [
+    "career standing",
+    "overall record",
+    "player standing"
+   ]
+  }
+ ]
+}

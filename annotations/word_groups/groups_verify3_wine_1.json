@@ -1,0 +1,100 @@
+{
+ "appellations.area|appellations.county|appellations.state": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.45,
+  "different": 0.25,
+  "word": "location"
+ },
+ "wine.name|wine.winery": {
+  "duplicates": 0.05,
+  "alternatives": 0.7,
+  "parts": 0.15,
+  "different": 0.1,
+  "word": "name"
+ },
+ "wine.appelation|wine.state": {
+  "duplicates": 0.03,
+  "alternatives": 0.42,
+  "parts": 0.35,
+  "different": 0.2,
+  "word": "location"
+ },
+ "wine.price|wine.score": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "rating"
+ },
+ "wine.drink|wine.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.12,
+  "different": 0.53,
+  "word": "when"
+ },
+ "appellations|wine": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "wine info"
+ },
+ "appellations.appelation|appellations.isava": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.04,
+  "different": 0.89,
+  "word": "appellation info"
+ },
+ "wine.grape|wine.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "wine details"
+ },
+ "wine.drink|wine.score": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "drinking"
+ },
+ "wine.cases|wine.price": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.01,
+  "different": 0.82,
+  "word": "amount"
+ },
+ "appellations|grapes": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.04,
+  "different": 0.9,
+  "word": "wine classification"
+ },
+ "appellations.appelation|wine.appelation": {
+  "duplicates": 0.96,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "appellation"
+ },
+ "appellations.state|wine.state": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "state"
+ },
+ "grapes.grape|wine.grape": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "grape"
+ }
+}

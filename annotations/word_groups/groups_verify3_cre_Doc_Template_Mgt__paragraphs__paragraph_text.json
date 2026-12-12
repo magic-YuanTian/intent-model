@@ -1,0 +1,72 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.1,
+  "different": 0.7,
+  "word": "document details"
+ },
+ "paragraphs.other_details|paragraphs.para_content|paragraphs.segment_text": {
+  "duplicates": 0.9,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.04,
+  "word": "paragraph text"
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "effective period"
+ },
+ "templates.template_details|templates.version_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.9,
+  "word": "template info"
+ },
+ "documents|paragraphs": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "document content"
+ },
+ "ref_template_types|templates": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "template type"
+ },
+ "documents.document_description|documents.document_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.12,
+  "different": 0.65,
+  "word": "document details"
+ },
+ "paragraphs.para_content|paragraphs.segment_text": {
+  "duplicates": 0.96,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "paragraph text"
+ },
+ "templates.template_details|templates.template_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.01,
+  "different": 0.88,
+  "word": "template info"
+ },
+ "documents|templates": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.06,
+  "different": 0.9,
+  "word": "document template"
+ }
+}

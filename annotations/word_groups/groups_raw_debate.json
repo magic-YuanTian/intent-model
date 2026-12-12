@@ -1,0 +1,144 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "debate.date",
+    "debate.venue"
+   ],
+   "entity": "a debate",
+   "phrases": [
+    "event details",
+    "when and where",
+    "occasion information",
+    "debate info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "debate_people.affirmative",
+    "debate_people.negative"
+   ],
+   "entity": "the participants in a debate matchup",
+   "phrases": [
+    "sides",
+    "participants",
+    "opponents",
+    "debaters",
+    "who was involved"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "debate",
+    "people"
+   ],
+   "entity": "entities connected through debate participation",
+   "phrases": [
+    "debate-related records",
+    "items involved in a debate",
+    "debate entities",
+    "things tied to the event"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.district",
+    "people.party"
+   ],
+   "entity": "person",
+   "phrases": [
+    "political profile",
+    "political affiliation",
+    "constituency and party"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.age"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal details",
+    "basic bio",
+    "candidate information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "debate.date",
+    "debate.venue"
+   ],
+   "entity": "a debate",
+   "phrases": [
+    "event details",
+    "when and where",
+    "occasion information",
+    "debate info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "debate_people.affirmative",
+    "debate_people.negative"
+   ],
+   "entity": "the participants in a debate matchup",
+   "phrases": [
+    "sides",
+    "participants",
+    "opponents",
+    "debaters",
+    "who was involved"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "debate",
+    "people"
+   ],
+   "entity": "entities connected through debate participation",
+   "phrases": [
+    "debate-related records",
+    "items involved in a debate",
+    "debate entities",
+    "things tied to the event"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.district",
+    "people.party"
+   ],
+   "entity": "person",
+   "phrases": [
+    "political profile",
+    "political affiliation",
+    "constituency and party"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "people.name",
+    "people.age"
+   ],
+   "entity": "person",
+   "phrases": [
+    "personal details",
+    "basic bio",
+    "candidate information"
+   ]
+  }
+ ]
+}

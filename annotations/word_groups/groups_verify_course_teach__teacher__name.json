@@ -1,0 +1,6 @@
+{
+ "teacher.full_name|teacher.title": {
+  "strength": 0.98,
+  "word": "name"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "medicine.name|medicine.trade_name": {
+  "duplicates": 0.08,
+  "alternatives": 0.82,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "name"
+ },
+ "enzyme|medicine": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "entity"
+ },
+ "enzyme.chromosome|enzyme.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.02,
+  "different": 0.63,
+  "word": "location"
+ },
+ "enzyme.porphyria|enzyme.product": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.93,
+  "word": "effect"
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "files.document_name",
+    "files.document_description"
+   ],
+   "entity": "document/file",
+   "phrases": [
+    "document details",
+    "document information",
+    "about the document",
+    "document summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "records.document_name",
+    "records.document_description"
+   ],
+   "entity": "document record",
+   "phrases": [
+    "document details",
+    "document information",
+    "about the document",
+    "document summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to"
+   ],
+   "entity": "template",
+   "phrases": [
+    "effective period",
+    "validity dates",
+    "time range",
+    "when it applies"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_template_types.template_type_code",
+    "ref_template_types.template_type_description"
+   ],
+   "entity": "template type",
+   "phrases": [
+    "type details",
+    "type information",
+    "category details",
+    "kind of template"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "files",
+    "records"
+   ],
+   "entity": "documents",
+   "phrases": [
+    "documents",
+    "document entries",
+    "document records",
+    "document list"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "paragraphs.paragraph_text",
+    "paragraphs.other_details"
+   ],
+   "entity": "paragraph",
+   "phrases": [
+    "paragraph details",
+    "paragraph information",
+    "about the paragraph",
+    "paragraph content"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.version_number",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template details",
+    "template information",
+    "template specs",
+    "template definition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template validity",
+    "when the template is valid",
+    "template applicability",
+    "active template period"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "files.document_name",
+    "files.document_description"
+   ],
+   "entity": "document/file",
+   "phrases": [
+    "document details",
+    "document information",
+    "about the document",
+    "document summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "records.document_name",
+    "records.document_description"
+   ],
+   "entity": "document record",
+   "phrases": [
+    "document details",
+    "document information",
+    "about the document",
+    "document summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to"
+   ],
+   "entity": "template",
+   "phrases": [
+    "effective period",
+    "validity dates",
+    "time range",
+    "when it applies"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_template_types.template_type_code",
+    "ref_template_types.template_type_description"
+   ],
+   "entity": "template type",
+   "phrases": [
+    "type details",
+    "type information",
+    "category details",
+    "kind of template"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "files",
+    "records"
+   ],
+   "entity": "documents",
+   "phrases": [
+    "documents",
+    "document entries",
+    "document records",
+    "document list"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "paragraphs.paragraph_text",
+    "paragraphs.other_details"
+   ],
+   "entity": "paragraph",
+   "phrases": [
+    "paragraph details",
+    "paragraph information",
+    "about the paragraph",
+    "paragraph content"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.version_number",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template details",
+    "template information",
+    "template specs",
+    "template definition"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "templates.date_effective_from",
+    "templates.date_effective_to",
+    "templates.template_details"
+   ],
+   "entity": "template",
+   "phrases": [
+    "template validity",
+    "when the template is valid",
+    "template applicability",
+    "active template period"
+   ]
+  }
+ ]
+}

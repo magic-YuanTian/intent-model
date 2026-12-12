@@ -1,0 +1,65 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "commander"
+ },
+ "death.injured|death.killed": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.22,
+  "different": 0.03,
+  "word": "casualties"
+ },
+ "navy|vessel": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "ship"
+ },
+ "navy.name|vessel.name": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ },
+ "navy.tonnage|vessel.tonnage": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "tonnage"
+ },
+ "navy.ship_type|vessel.ship_type": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "type"
+ },
+ "navy.location|vessel.location": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "location"
+ },
+ "navy.disposition_of_ship|vessel.disposition_of_ship": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "disposition"
+ },
+ "navy.lost_in_battle|vessel.lost_in_battle": {
+  "duplicates": 0.98,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "battle"
+ }
+}

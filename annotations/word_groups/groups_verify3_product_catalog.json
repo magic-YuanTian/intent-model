@@ -1,0 +1,65 @@
+{
+ "catalog_contents.price_in_dollars|catalog_contents.price_in_euros|catalog_contents.price_in_pounds": {
+  "duplicates": 0.08,
+  "alternatives": 0.88,
+  "parts": 0.02,
+  "different": 0.02,
+  "word": "price"
+ },
+ "catalog_contents.capacity|catalog_contents.height|catalog_contents.length|catalog_contents.width": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.82,
+  "different": 0.03,
+  "word": "dimensions"
+ },
+ "catalog_contents.next_entry_id|catalog_contents.parent_entry_id|catalog_contents.previous_entry_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.75,
+  "word": "link"
+ },
+ "catalogs.date_of_latest_revision|catalogs.date_of_publication": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.68,
+  "different": 0.02,
+  "word": "date"
+ },
+ "catalog_contents|catalog_contents_additional_attributes": {
+  "duplicates": 0.03,
+  "alternatives": 0.12,
+  "parts": 0.1,
+  "different": 0.75,
+  "word": "catalog entries"
+ },
+ "catalogs.catalog_name|catalogs.catalog_publisher": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "catalog info"
+ },
+ "catalog_structure.catalog_id|catalog_structure.catalog_level_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "catalog structure"
+ },
+ "attribute_definitions.attribute_data_type|attribute_definitions.attribute_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.18,
+  "different": 0.76,
+  "word": "attribute definition"
+ },
+ "catalog_contents.catalog_entry_name|catalog_contents.product_stock_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.03,
+  "different": 0.62,
+  "word": "product identifier"
+ }
+}

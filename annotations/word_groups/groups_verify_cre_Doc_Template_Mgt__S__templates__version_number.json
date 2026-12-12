@@ -1,0 +1,26 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "strength": 0.85,
+  "word": "active dates"
+ },
+ "templates|templates_version_number": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "templates.template_details|templates.template_type_code": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "templates.template_id|templates.version_number": {
+  "strength": 0.7,
+  "word": "template version"
+ },
+ "templates_version_number.template_id|templates_version_number.version_number": {
+  "strength": 0.7,
+  "word": "template version"
+ }
+}

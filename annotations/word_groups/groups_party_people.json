@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "party.took_office",
+   "party.left_office"
+  ],
+  "entity": "a party's term of office",
+  "phrases": [
+   "time in office",
+   "tenure",
+   "years served",
+   "period in power"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "region.date",
+   "region.label",
+   "region.format",
+   "region.catalogue"
+  ],
+  "entity": "a region-specific release/edition record",
+  "phrases": [
+   "release details",
+   "edition information",
+   "publication info",
+   "distribution details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "party",
+   "party_events"
+  ],
+  "entity": "party-related records",
+  "phrases": [
+   "party information",
+   "party records",
+   "party details",
+   "things about a party"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "member.member_name",
+   "member.party_id",
+   "member.in_office"
+  ],
+  "entity": "member",
+  "phrases": [
+   "member details",
+   "politician information",
+   "person record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party.minister",
+   "party.region_id",
+   "party.party_name"
+  ],
+  "entity": "party",
+  "phrases": [
+   "party details",
+   "party profile",
+   "party information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "party_events.event_name",
+   "party_events.party_id",
+   "party_events.member_in_charge_id"
+  ],
+  "entity": "party_events",
+  "phrases": [
+   "event details",
+   "event information",
+   "meeting record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "region.region_name",
+   "region.date"
+  ],
+  "entity": "region",
+  "phrases": [
+   "regional release",
+   "release market",
+   "country release info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "region.label",
+   "region.format",
+   "region.catalogue"
+  ],
+  "entity": "region",
+  "phrases": [
+   "release packaging",
+   "issue details",
+   "label and format info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "member",
+   "party"
+  ],
+  "entity": "party/person domain",
+  "phrases": [
+   "political records",
+   "party and member information",
+   "political details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "member",
+   "party_events"
+  ],
+  "entity": "party/person domain",
+  "phrases": [
+   "member activities",
+   "party participation records",
+   "people and events"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "party",
+   "region"
+  ],
+  "entity": "party domain",
+  "phrases": [
+   "party background",
+   "party context",
+   "party-related details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "party_events",
+   "region"
+  ],
+  "entity": "event/release context",
+  "phrases": [
+   "event context",
+   "occasion details",
+   "event-related information"
+  ]
+ }
+]

@@ -1,0 +1,108 @@
+{
+ "raw": [
+  {
+   "kind": "tables",
+   "members": [
+    "checking",
+    "savings"
+   ],
+   "entity": "customer bank account holdings / account types",
+   "phrases": [
+    "account",
+    "bank account",
+    "deposit account",
+    "balance record",
+    "funds"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accounts.custid",
+    "accounts.name"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer",
+    "account holder"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "checking.custid",
+    "checking.balance"
+   ],
+   "entity": "checking account",
+   "phrases": [
+    "checking account",
+    "checking record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "savings.custid",
+    "savings.balance"
+   ],
+   "entity": "savings account",
+   "phrases": [
+    "savings account",
+    "savings record"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "tables",
+   "members": [
+    "checking",
+    "savings"
+   ],
+   "entity": "customer bank account holdings / account types",
+   "phrases": [
+    "account",
+    "bank account",
+    "deposit account",
+    "balance record",
+    "funds"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "accounts.custid",
+    "accounts.name"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer",
+    "account holder"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "checking.custid",
+    "checking.balance"
+   ],
+   "entity": "checking account",
+   "phrases": [
+    "checking account",
+    "checking record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "savings.custid",
+    "savings.balance"
+   ],
+   "entity": "savings account",
+   "phrases": [
+    "savings account",
+    "savings record"
+   ]
+  }
+ ]
+}

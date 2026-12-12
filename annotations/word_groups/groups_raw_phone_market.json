@@ -1,0 +1,210 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "market.num_of_employees",
+    "market.num_of_shops"
+   ],
+   "entity": "market",
+   "phrases": [
+    "market size",
+    "scale",
+    "capacity",
+    "how big it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone.memory_in_g",
+    "phone.price"
+   ],
+   "entity": "phone",
+   "phrases": [
+    "specs",
+    "details",
+    "product information",
+    "features"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "phone",
+    "phone_market"
+   ],
+   "entity": "phone-related records linked to a market",
+   "phrases": [
+    "phone information",
+    "phone records",
+    "product details",
+    "inventory-related phone data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "market.district",
+    "market.ranking"
+   ],
+   "entity": "market",
+   "phrases": [
+    "market standing",
+    "market profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone.name",
+    "phone.carrier"
+   ],
+   "entity": "phone",
+   "phrases": [
+    "phone identity",
+    "phone listing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone_market.market_id",
+    "phone_market.phone_id"
+   ],
+   "entity": "phone_market",
+   "phrases": [
+    "market-phone link",
+    "association"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone_market.market_id",
+    "phone_market.num_of_stock"
+   ],
+   "entity": "phone_market",
+   "phrases": [
+    "market inventory",
+    "stock by market"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone_market.phone_id",
+    "phone_market.num_of_stock"
+   ],
+   "entity": "phone_market",
+   "phrases": [
+    "phone inventory",
+    "stock by phone"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "market.num_of_employees",
+    "market.num_of_shops"
+   ],
+   "entity": "market",
+   "phrases": [
+    "market size",
+    "scale",
+    "capacity",
+    "how big it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone.memory_in_g",
+    "phone.price"
+   ],
+   "entity": "phone",
+   "phrases": [
+    "specs",
+    "details",
+    "product information",
+    "features"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "phone",
+    "phone_market"
+   ],
+   "entity": "phone-related records linked to a market",
+   "phrases": [
+    "phone information",
+    "phone records",
+    "product details",
+    "inventory-related phone data"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "market.district",
+    "market.ranking"
+   ],
+   "entity": "market",
+   "phrases": [
+    "market standing",
+    "market profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone.name",
+    "phone.carrier"
+   ],
+   "entity": "phone",
+   "phrases": [
+    "phone identity",
+    "phone listing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone_market.market_id",
+    "phone_market.phone_id"
+   ],
+   "entity": "phone_market",
+   "phrases": [
+    "market-phone link",
+    "association"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone_market.market_id",
+    "phone_market.num_of_stock"
+   ],
+   "entity": "phone_market",
+   "phrases": [
+    "market inventory",
+    "stock by market"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "phone_market.phone_id",
+    "phone_market.num_of_stock"
+   ],
+   "entity": "phone_market",
+   "phrases": [
+    "phone inventory",
+    "stock by phone"
+   ]
+  }
+ ]
+}

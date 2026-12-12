@@ -1,0 +1,26 @@
+{
+ "alignment|hero_power": {
+  "strength": 0.1,
+  "word": "trait"
+ },
+ "attribute|hero_power": {
+  "strength": 0.3,
+  "word": "ability"
+ },
+ "hero_attribute|hero_power": {
+  "strength": 0.55,
+  "word": "abilities"
+ },
+ "superhero.full_name|superhero.superhero_name": {
+  "strength": 0.8,
+  "word": "name"
+ },
+ "superhero.eye_colour_id|superhero.hair_colour_id|superhero.skin_colour_id": {
+  "strength": 0.6,
+  "word": "colour"
+ },
+ "superhero.height_cm|superhero.weight_kg": {
+  "strength": 0.15,
+  "word": "physical measurements"
+ }
+}

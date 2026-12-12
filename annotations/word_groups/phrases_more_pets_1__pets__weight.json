@@ -1,0 +1,12 @@
+{
+ "pets.body_weight|pets.mass": [
+  "heavy",
+  "weigh",
+  "pounds",
+  "kilos",
+  "light",
+  "bulk",
+  "fat",
+  "scale reading"
+ ]
+}

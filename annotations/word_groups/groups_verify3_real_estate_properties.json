@@ -1,0 +1,93 @@
+{
+ "properties.agreed_selling_price|properties.buyer_offered_price|properties.vendor_requested_price": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "price"
+ },
+ "properties.date_on_market|properties.date_sold": {
+  "duplicates": 0.05,
+  "alternatives": 0.35,
+  "parts": 0.2,
+  "different": 0.4,
+  "word": "date"
+ },
+ "properties.property_address|properties.property_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.1,
+  "different": 0.5,
+  "word": "location"
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3|properties.fld_feature_1|properties.hse_feature_1|properties.oth_feature_1|properties.shp_feature_1": {
+  "duplicates": 0.2,
+  "alternatives": 0.6,
+  "parts": 0.1,
+  "different": 0.1,
+  "word": "features"
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "duplicates": 0.1,
+  "alternatives": 0.25,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "amenity"
+ },
+ "other_available_features|other_property_features": {
+  "duplicates": 0.2,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.5,
+  "word": "amenities"
+ },
+ "properties.property_type_code|properties.room_count": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.1,
+  "different": 0.85,
+  "word": "type of home"
+ },
+ "other_available_features.feature_name|other_available_features.feature_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "feature type"
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3": {
+  "duplicates": 0.2,
+  "alternatives": 0.55,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "features"
+ },
+ "properties.fld_feature_1|properties.fld_feature_2|properties.fld_feature_3": {
+  "duplicates": 0.2,
+  "alternatives": 0.55,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "features"
+ },
+ "properties.hse_feature_1|properties.hse_feature_2|properties.hse_feature_3": {
+  "duplicates": 0.2,
+  "alternatives": 0.55,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "features"
+ },
+ "properties.oth_feature_1|properties.oth_feature_2|properties.oth_feature_3": {
+  "duplicates": 0.2,
+  "alternatives": 0.55,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "features"
+ },
+ "properties.shp_feature_1|properties.shp_feature_2|properties.shp_feature_3": {
+  "duplicates": 0.2,
+  "alternatives": 0.55,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "features"
+ }
+}

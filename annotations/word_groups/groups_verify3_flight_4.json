@@ -1,0 +1,86 @@
+{
+ "airlines.iata|airlines.icao": {
+  "duplicates": 0.08,
+  "alternatives": 0.84,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "code"
+ },
+ "airlines.callsign|airlines.name": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "airline name"
+ },
+ "airports.city|airports.country": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.8,
+  "different": 0.05,
+  "word": "location"
+ },
+ "airports.x|airports.y": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "coordinates"
+ },
+ "airports.iata|airports.icao": {
+  "duplicates": 0.08,
+  "alternatives": 0.84,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "airport code"
+ },
+ "routes.dst_ap|routes.src_ap": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "airport"
+ },
+ "routes.dst_apid|routes.src_apid": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "airport id"
+ },
+ "airlines|airports": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "flight data"
+ },
+ "routes.dst_ap|routes.dst_apid|routes.src_ap|routes.src_apid": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.15,
+  "different": 0.75,
+  "word": "route endpoints"
+ },
+ "airlines.iata|routes.airline": {
+  "duplicates": 0.88,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "airline code"
+ },
+ "airports.iata|routes.src_ap": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "source airport code"
+ },
+ "airports.iata|routes.dst_ap": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "destination airport code"
+ }
+}

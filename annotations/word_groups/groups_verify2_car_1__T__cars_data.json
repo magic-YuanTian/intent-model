@@ -1,0 +1,145 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "votes": [
+   0.93,
+   0.92,
+   0.94
+  ],
+  "questions": [
+   "What is the manufacturer's name?",
+   "What is the manufacturer name?",
+   "What is the manufacturer name?"
+  ],
+  "strength": 0.93
+ },
+ "car_names.make|car_names.model": {
+  "votes": [
+   0.78,
+   0.64,
+   0.72
+  ],
+  "questions": [
+   "What is the car's name?",
+   "What is the car name?",
+   "What is the car name?"
+  ],
+  "strength": 0.7133333333333333
+ },
+ "auto_data|vehicle_data": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "auto_data.id|vehicle_data.id": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the car's ID?",
+   "What is the ID?",
+   "What is the ID?"
+  ],
+  "strength": 0.98
+ },
+ "auto_data.mpg|vehicle_data.mpg": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the car's MPG?",
+   "What is the MPG?",
+   "What is the MPG?"
+  ],
+  "strength": 0.98
+ },
+ "auto_data.cylinders|vehicle_data.cylinders": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "How many cylinders does the car have?",
+   "How many cylinders does it have?",
+   "How many cylinders does it have?"
+  ],
+  "strength": 0.98
+ },
+ "auto_data.edispl|vehicle_data.edispl": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the engine displacement?",
+   "What is the engine displacement?",
+   "What is the engine displacement?"
+  ],
+  "strength": 0.98
+ },
+ "auto_data.horsepower|vehicle_data.horsepower": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the horsepower?",
+   "What is the horsepower?",
+   "What is the horsepower?"
+  ],
+  "strength": 0.98
+ },
+ "auto_data.weight|vehicle_data.weight": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the car's weight?",
+   "What is the weight?",
+   "What is the weight?"
+  ],
+  "strength": 0.98
+ },
+ "auto_data.accelerate|vehicle_data.accelerate": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the car's acceleration?",
+   "What is the acceleration?",
+   "What is the acceleration?"
+  ],
+  "strength": 0.98
+ },
+ "auto_data.year|vehicle_data.year": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the car's year?",
+   "What is the year?",
+   "What is the year?"
+  ],
+  "strength": 0.98
+ }
+}

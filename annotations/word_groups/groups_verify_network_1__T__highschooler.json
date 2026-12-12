@@ -1,0 +1,18 @@
+{
+ "student|teenager": {
+  "strength": 0.15,
+  "word": "student"
+ },
+ "student.name|teenager.name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "student.grade|teenager.grade": {
+  "strength": 0.95,
+  "word": "grade"
+ },
+ "friend|likes": {
+  "strength": 0.15,
+  "word": "connections"
+ }
+}

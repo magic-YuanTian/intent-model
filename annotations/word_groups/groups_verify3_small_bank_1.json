@@ -1,0 +1,30 @@
+{
+ "checking|savings": {
+  "duplicates": 0.03,
+  "alternatives": 0.82,
+  "parts": 0.03,
+  "different": 0.12,
+  "word": "account"
+ },
+ "accounts.custid|accounts.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.08,
+  "different": 0.9,
+  "word": "account holder details"
+ },
+ "checking.balance|checking.custid": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.04,
+  "different": 0.95,
+  "word": "checking account info"
+ },
+ "savings.balance|savings.custid": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.04,
+  "different": 0.95,
+  "word": "savings account info"
+ }
+}

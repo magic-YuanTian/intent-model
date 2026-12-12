@@ -1,0 +1,10 @@
+{
+ "student.age|student.sex": [
+  "characteristics",
+  "bio",
+  "attributes",
+  "vital stats",
+  "background",
+  "about them"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "climber.points|climber.time": [
+  "finish",
+  "standing",
+  "how they did",
+  "achievement",
+  "ranking",
+  "outcome",
+  "record",
+  "showing"
+ ],
+ "mountain.height|mountain.prominence": [
+  "how high",
+  "altitude",
+  "tallness",
+  "peak size",
+  "rise",
+  "metres",
+  "how big",
+  "stature"
+ ]
+}

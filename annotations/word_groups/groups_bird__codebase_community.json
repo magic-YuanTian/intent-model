@@ -1,0 +1,245 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "posts.creaiondate",
+   "posts.lasactivitydate",
+   "posts.lasteditdate",
+   "posts.closeddate",
+   "posts.communityowneddate"
+  ],
+  "entity": "post timestamps",
+  "phrases": [
+   "date of the post",
+   "when it happened",
+   "post time"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "posts.owneruserid",
+   "posts.ownerdisplayname",
+   "posts.lasteditoruserid",
+   "posts.lasteditordisplayname"
+  ],
+  "entity": "post author/editor",
+  "phrases": [
+   "author",
+   "who wrote it",
+   "poster",
+   "user behind the post"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "posts.score",
+   "posts.viewcount",
+   "posts.favoritecount",
+   "posts.answercount",
+   "posts.commentcount"
+  ],
+  "entity": "post popularity",
+  "phrases": [
+   "popularity",
+   "engagement",
+   "how popular",
+   "activity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "posts.title",
+   "posts.body",
+   "posts.tags"
+  ],
+  "entity": "post content",
+  "phrases": [
+   "content",
+   "what the post says",
+   "post text"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "users.reputation",
+   "users.upvotes",
+   "users.downvotes",
+   "users.views"
+  ],
+  "entity": "user standing",
+  "phrases": [
+   "standing",
+   "influence",
+   "how well regarded"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "users.creationdate",
+   "users.lastaccessdate"
+  ],
+  "entity": "user activity dates",
+  "phrases": [
+   "when the user joined or was last seen",
+   "account date",
+   "activity date"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "users.displayname",
+   "users.websiteurl",
+   "users.profileimageurl",
+   "users.aboutme"
+  ],
+  "entity": "user profile",
+  "phrases": [
+   "profile",
+   "user info",
+   "about the user"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "users.location",
+   "users.age"
+  ],
+  "entity": "user demographics",
+  "phrases": [
+   "user background",
+   "where and how old",
+   "demographics"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "comments",
+   "posthistory"
+  ],
+  "entity": "text written on posts",
+  "phrases": [
+   "comments",
+   "annotations",
+   "post revisions"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "comments",
+   "votes",
+   "badges"
+  ],
+  "entity": "user contributions/feedback",
+  "phrases": [
+   "feedback",
+   "user activity",
+   "reactions"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "comments.text",
+   "posthistory.text",
+   "posthistory.comment"
+  ],
+  "entity": "comment text",
+  "phrases": [
+   "comment",
+   "message",
+   "remark"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "comments.creationdate",
+   "posthistory.creationdate",
+   "postlinks.creationdate",
+   "votes.creationdate",
+   "badges.date"
+  ],
+  "entity": "event date",
+  "phrases": [
+   "date",
+   "when",
+   "timestamp"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "comments.userdisplayname",
+   "posthistory.userdisplayname",
+   "users.displayname"
+  ],
+  "entity": "user name",
+  "phrases": [
+   "user name",
+   "who",
+   "author name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tags.excerptpostid",
+   "tags.wikipostid"
+  ],
+  "entity": "tag-related posts",
+  "phrases": [
+   "tag description post",
+   "tag info",
+   "tag wiki"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "posts.score",
+   "comments.score"
+  ],
+  "entity": "score",
+  "phrases": [
+   "rating",
+   "points",
+   "votes received"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tags.tagname",
+   "posts.tags"
+  ],
+  "entity": "post topic",
+  "phrases": [
+   "topic",
+   "tag",
+   "subject label",
+   "what the question is about"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "postlinks.postid",
+   "postlinks.relatedpostid"
+  ],
+  "entity": "post link",
+  "phrases": [
+   "linked posts",
+   "related posts",
+   "connected questions"
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "book.title|book.writer": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "book details"
+ },
+ "publication.price|publication.publication_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "publication details"
+ },
+ "book|publication": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.05,
+  "different": 0.9,
+  "word": "book/publication records"
+ },
+ "book.issues|book.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "book details"
+ },
+ "book.issues|book.writer": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "book details"
+ },
+ "publication.publication_date|publication.publisher": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.04,
+  "different": 0.9,
+  "word": "publication details"
+ },
+ "publication.price|publication.publisher": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "publication details"
+ },
+ "publication.price|publication.publication_date|publication.publisher": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.08,
+  "different": 0.87,
+  "word": "publication details"
+ }
+}

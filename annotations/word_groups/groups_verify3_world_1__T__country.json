@@ -1,0 +1,233 @@
+{
+ "city.district|city.name": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "name"
+ },
+ "nation.localname|nation.name": {
+  "duplicates": 0.15,
+  "alternatives": 0.75,
+  "parts": 0.05,
+  "different": 0.05,
+  "word": "name"
+ },
+ "nation.population|nation.surfacearea": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "size"
+ },
+ "nation.lifeexpectancy|nation.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.02,
+  "different": 0.63,
+  "word": "demographics"
+ },
+ "nation.gnp|nation.gnpold": {
+  "duplicates": 0.35,
+  "alternatives": 0.55,
+  "parts": 0.02,
+  "different": 0.08,
+  "word": "GNP"
+ },
+ "nation.governmentform|nation.headofstate": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.08,
+  "different": 0.5,
+  "word": "leadership"
+ },
+ "state.localname|state.name": {
+  "duplicates": 0.15,
+  "alternatives": 0.75,
+  "parts": 0.05,
+  "different": 0.05,
+  "word": "name"
+ },
+ "state.population|state.surfacearea": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.35,
+  "word": "size"
+ },
+ "state.lifeexpectancy|state.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.02,
+  "different": 0.63,
+  "word": "demographics"
+ },
+ "state.gnp|state.gnpold": {
+  "duplicates": 0.35,
+  "alternatives": 0.55,
+  "parts": 0.02,
+  "different": 0.08,
+  "word": "GNP"
+ },
+ "state.governmentform|state.headofstate": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.08,
+  "different": 0.5,
+  "word": "leadership"
+ },
+ "nation|state": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "country"
+ },
+ "nation.continent|nation.region": {
+  "duplicates": 0.0,
+  "alternatives": 0.55,
+  "parts": 0.12,
+  "different": 0.33,
+  "word": "location"
+ },
+ "state.continent|state.region": {
+  "duplicates": 0.0,
+  "alternatives": 0.55,
+  "parts": 0.12,
+  "different": 0.33,
+  "word": "location"
+ },
+ "countrylanguage.isofficial|countrylanguage.language|countrylanguage.percentage": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.68,
+  "different": 0.2,
+  "word": "language"
+ },
+ "nation.code|nation.code2": {
+  "duplicates": 0.45,
+  "alternatives": 0.45,
+  "parts": 0.02,
+  "different": 0.08,
+  "word": "code"
+ },
+ "state.code|state.code2": {
+  "duplicates": 0.45,
+  "alternatives": 0.45,
+  "parts": 0.02,
+  "different": 0.08,
+  "word": "code"
+ },
+ "countrylanguage|nation": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "country info"
+ },
+ "countrylanguage|state": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "country info"
+ },
+ "city|countrylanguage": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "place info"
+ },
+ "nation.name|state.name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ },
+ "nation.continent|state.continent": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "continent"
+ },
+ "nation.region|state.region": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "region"
+ },
+ "nation.surfacearea|state.surfacearea": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "surface area"
+ },
+ "nation.indepyear|state.indepyear": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "independence year"
+ },
+ "nation.population|state.population": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "population"
+ },
+ "nation.lifeexpectancy|state.lifeexpectancy": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "life expectancy"
+ },
+ "nation.gnp|state.gnp": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "GNP"
+ },
+ "nation.gnpold|state.gnpold": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "old GNP"
+ },
+ "nation.localname|state.localname": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "local name"
+ },
+ "nation.governmentform|state.governmentform": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "government form"
+ },
+ "nation.headofstate|state.headofstate": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "head of state"
+ },
+ "nation.code2|state.code2": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "code2"
+ }
+}

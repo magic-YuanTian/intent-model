@@ -1,0 +1,239 @@
+{
+ "concert.concert_name|concert.theme": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "singer.country|singer.song_name": {
+  "alone": [
+   4.0,
+   1.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "singer.country|singer.song_release_year": {
+  "alone": [
+   4.0,
+   1.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "singer.age|singer.country": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "singer.country|singer.is_male": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "singer.song_name|singer.song_release_year": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "singer.age|singer.is_male": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.location|stadium.name": {
+  "alone": [
+   3.0,
+   5.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "stadium.average|stadium.capacity|stadium.highest|stadium.lowest": {
+  "alone": [
+   7.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "concert.concert_name|concert.year": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "concert.theme|concert.year": {
+  "alone": [
+   3.0,
+   2.0
+  ],
+  "all": 2.0,
+  "other": 3.0,
+  "strength": 0.7
+ },
+ "singer.country|singer.name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "singer.name|singer.song_name": {
+  "alone": [
+   4.0,
+   1.0
+  ],
+  "all": 1.0,
+  "other": 4.0,
+  "strength": 0.4
+ },
+ "singer.name|singer.song_release_year": {
+  "alone": [
+   4.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 6.0,
+  "strength": 0.0
+ },
+ "singer.age|singer.name": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "singer.is_male|singer.name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "stadium.capacity|stadium.location": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.highest|stadium.location": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.location|stadium.lowest": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.average|stadium.location": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.capacity|stadium.name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.highest|stadium.name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.lowest|stadium.name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "stadium.average|stadium.name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "singer.country|singer_country.country": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ }
+}

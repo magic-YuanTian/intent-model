@@ -1,0 +1,60 @@
+{
+ "assets.asset_make|assets.asset_model": [
+  "version",
+  "variant",
+  "product line",
+  "which one",
+  "edition",
+  "kind of device"
+ ],
+ "part_faults.fault_description|part_faults.fault_short_name": [
+  "problem",
+  "defect",
+  "what's wrong",
+  "trouble",
+  "malfunction",
+  "complaint"
+ ],
+ "skills.skill_code|skills.skill_description": [
+  "specialty",
+  "trade",
+  "know-how",
+  "discipline",
+  "field",
+  "ability",
+  "competence"
+ ],
+ "engineer_skills|skills_required_to_fix": [
+  "know-how",
+  "abilities",
+  "specialties",
+  "trades",
+  "competencies",
+  "talents"
+ ],
+ "maintenance_engineers|staff": [
+  "team member",
+  "personnel",
+  "colleague",
+  "crew",
+  "workforce",
+  "hand"
+ ],
+ "engineer_visits|fault_log": [
+  "ticket",
+  "incident",
+  "job",
+  "case",
+  "call-out",
+  "history",
+  "work order"
+ ],
+ "asset_parts|fault_log_parts": [
+  "components",
+  "pieces",
+  "bits",
+  "elements",
+  "hardware",
+  "spares"
+ ]
+}

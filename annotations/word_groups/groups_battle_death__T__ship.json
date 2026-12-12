@@ -1,0 +1,44 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "battle.bulgarian_commander",
+   "battle.latin_commander"
+  ],
+  "entity": "battle",
+  "phrases": [
+   "commander",
+   "leader",
+   "general",
+   "who was in charge"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "death.killed",
+   "death.injured"
+  ],
+  "entity": "death incident",
+  "phrases": [
+   "casualties",
+   "victims",
+   "people harmed",
+   "losses"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "navy",
+   "vessel"
+  ],
+  "entity": "ship",
+  "phrases": [
+   "ship",
+   "vessel",
+   "boat",
+   "craft"
+  ]
+ }
+]

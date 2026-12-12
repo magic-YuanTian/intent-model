@@ -1,0 +1,294 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.manufacturer",
+    "aircraft.model"
+   ],
+   "entity": "aircraft",
+   "phrases": [
+    "type",
+    "make",
+    "what it is",
+    "vehicle details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.powertrain",
+    "aircraft.fuel_propulsion"
+   ],
+   "entity": "aircraft",
+   "phrases": [
+    "engine",
+    "propulsion",
+    "how it runs",
+    "power system"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.rank",
+    "pilot.position"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "role",
+    "standing",
+    "place on the team",
+    "status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.age",
+    "pilot.join_year"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "career stage",
+    "time in career",
+    "experience level",
+    "how long involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.nationality",
+    "pilot.team"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "affiliation",
+    "background",
+    "where they're from or tied to",
+    "association"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "aircraft",
+    "pilot"
+   ],
+   "entity": "participant linked by pilot_record",
+   "phrases": [
+    "party involved",
+    "participant",
+    "side",
+    "who or what is in the record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.order_year",
+    "aircraft.fleet_series"
+   ],
+   "entity": "aircraft",
+   "phrases": [
+    "production batch",
+    "fleet grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.pilot_name",
+    "pilot.nationality"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "identity",
+    "personal background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.pilot_name",
+    "pilot.team"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "profile",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.age",
+    "pilot.rank"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "player profile",
+    "competitive standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.join_year",
+    "pilot.team"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "career affiliation",
+    "team tenure"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.manufacturer",
+    "aircraft.model"
+   ],
+   "entity": "aircraft",
+   "phrases": [
+    "type",
+    "make",
+    "what it is",
+    "vehicle details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.powertrain",
+    "aircraft.fuel_propulsion"
+   ],
+   "entity": "aircraft",
+   "phrases": [
+    "engine",
+    "propulsion",
+    "how it runs",
+    "power system"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.rank",
+    "pilot.position"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "role",
+    "standing",
+    "place on the team",
+    "status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.age",
+    "pilot.join_year"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "career stage",
+    "time in career",
+    "experience level",
+    "how long involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.nationality",
+    "pilot.team"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "affiliation",
+    "background",
+    "where they're from or tied to",
+    "association"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "aircraft",
+    "pilot"
+   ],
+   "entity": "participant linked by pilot_record",
+   "phrases": [
+    "party involved",
+    "participant",
+    "side",
+    "who or what is in the record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "aircraft.order_year",
+    "aircraft.fleet_series"
+   ],
+   "entity": "aircraft",
+   "phrases": [
+    "production batch",
+    "fleet grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.pilot_name",
+    "pilot.nationality"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "identity",
+    "personal background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.pilot_name",
+    "pilot.team"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "profile",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.age",
+    "pilot.rank"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "player profile",
+    "competitive standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pilot.join_year",
+    "pilot.team"
+   ],
+   "entity": "pilot",
+   "phrases": [
+    "career affiliation",
+    "team tenure"
+   ]
+  }
+ ]
+}

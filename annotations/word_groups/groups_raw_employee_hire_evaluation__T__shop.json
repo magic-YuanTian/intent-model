@@ -1,0 +1,220 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "boutique.location",
+    "boutique.district"
+   ],
+   "entity": "boutique/store",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.location",
+    "store.district"
+   ],
+   "entity": "store/boutique",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "boutique",
+    "store"
+   ],
+   "entity": "shop/store",
+   "phrases": [
+    "shop",
+    "store",
+    "boutique",
+    "retail location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "boutique.name",
+    "boutique.manager_name"
+   ],
+   "entity": "boutique",
+   "phrases": [
+    "club details",
+    "shop details",
+    "boutique information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.name",
+    "store.manager_name"
+   ],
+   "entity": "store",
+   "phrases": [
+    "club details",
+    "shop details",
+    "store information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.name",
+    "employee.city"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "personal details",
+    "employee information",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "evaluation.year_awarded",
+    "evaluation.bonus"
+   ],
+   "entity": "evaluation",
+   "phrases": [
+    "evaluation result",
+    "award details",
+    "bonus record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "hiring.start_from",
+    "hiring.is_full_time"
+   ],
+   "entity": "hiring",
+   "phrases": [
+    "employment terms",
+    "hiring details",
+    "job arrangement"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "boutique.location",
+    "boutique.district"
+   ],
+   "entity": "boutique/store",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.location",
+    "store.district"
+   ],
+   "entity": "store/boutique",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "boutique",
+    "store"
+   ],
+   "entity": "shop/store",
+   "phrases": [
+    "shop",
+    "store",
+    "boutique",
+    "retail location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "boutique.name",
+    "boutique.manager_name"
+   ],
+   "entity": "boutique",
+   "phrases": [
+    "club details",
+    "shop details",
+    "boutique information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.name",
+    "store.manager_name"
+   ],
+   "entity": "store",
+   "phrases": [
+    "club details",
+    "shop details",
+    "store information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.name",
+    "employee.city"
+   ],
+   "entity": "employee",
+   "phrases": [
+    "personal details",
+    "employee information",
+    "person details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "evaluation.year_awarded",
+    "evaluation.bonus"
+   ],
+   "entity": "evaluation",
+   "phrases": [
+    "evaluation result",
+    "award details",
+    "bonus record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "hiring.start_from",
+    "hiring.is_full_time"
+   ],
+   "entity": "hiring",
+   "phrases": [
+    "employment terms",
+    "hiring details",
+    "job arrangement"
+   ]
+  }
+ ]
+}

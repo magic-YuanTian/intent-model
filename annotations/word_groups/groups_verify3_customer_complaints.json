@@ -1,0 +1,114 @@
+{
+ "complaints.complaint_outcome_code|complaints.complaint_status_code": {
+  "duplicates": 0.08,
+  "alternatives": 0.62,
+  "parts": 0.05,
+  "different": 0.25,
+  "word": "complaint status"
+ },
+ "complaints.complaint_status_code|complaints.complaint_type_code": {
+  "duplicates": 0.03,
+  "alternatives": 0.42,
+  "parts": 0.04,
+  "different": 0.51,
+  "word": "complaint type/status"
+ },
+ "complaints.date_complaint_closed|complaints.date_complaint_raised": {
+  "duplicates": 0.01,
+  "alternatives": 0.24,
+  "parts": 0.68,
+  "different": 0.07,
+  "word": "complaint date"
+ },
+ "customers.address_line_1|customers.address_line_2|customers.state|customers.town_city": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.92,
+  "different": 0.03,
+  "word": "address"
+ },
+ "customers.email_address|customers.phone_number": {
+  "duplicates": 0.02,
+  "alternatives": 0.83,
+  "parts": 0.05,
+  "different": 0.1,
+  "word": "contact information"
+ },
+ "products.date_product_discontinued|products.date_product_first_available": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.74,
+  "different": 0.07,
+  "word": "product availability period"
+ },
+ "products.product_description|products.product_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.68,
+  "word": "product details"
+ },
+ "staff.first_name|staff.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "name"
+ },
+ "staff.email_address|staff.phone_number": {
+  "duplicates": 0.02,
+  "alternatives": 0.83,
+  "parts": 0.05,
+  "different": 0.1,
+  "word": "contact information"
+ },
+ "customers|staff": {
+  "duplicates": 0.06,
+  "alternatives": 0.18,
+  "parts": 0.0,
+  "different": 0.76,
+  "word": "people"
+ },
+ "products.product_category_code|products.product_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.06,
+  "different": 0.77,
+  "word": "product"
+ },
+ "products.product_category_code|products.product_description": {
+  "duplicates": 0.01,
+  "alternatives": 0.2,
+  "parts": 0.08,
+  "different": 0.71,
+  "word": "product details"
+ },
+ "staff.first_name|staff.gender|staff.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "staff identity"
+ },
+ "customers.address_line_1|customers.address_line_2": {
+  "duplicates": 0.06,
+  "alternatives": 0.1,
+  "parts": 0.8,
+  "different": 0.04,
+  "word": "street address"
+ },
+ "customers.email_address|staff.email_address": {
+  "duplicates": 0.72,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "email address"
+ },
+ "customers.phone_number|staff.phone_number": {
+  "duplicates": 0.72,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "phone number"
+ }
+}

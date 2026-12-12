@@ -1,0 +1,408 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker",
+   "phrases": [
+    "name",
+    "maker name",
+    "brand name",
+    "company name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car name/model designation",
+   "phrases": [
+    "name",
+    "model name",
+    "car name",
+    "designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.mpg",
+    "cars_data.accelerate"
+   ],
+   "entity": "car performance",
+   "phrases": [
+    "performance",
+    "how it performs",
+    "driving performance",
+    "specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.edispl",
+    "cars_data.horsepower"
+   ],
+   "entity": "car engine/output",
+   "phrases": [
+    "engine",
+    "power",
+    "motor specs",
+    "engine details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.edispl",
+    "cars_data.horsepower",
+    "cars_data.cylinders"
+   ],
+   "entity": "car engine",
+   "phrases": [
+    "engine",
+    "motor",
+    "engine specs",
+    "powertrain"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.weight",
+    "cars_data.accelerate"
+   ],
+   "entity": "car driving characteristics",
+   "phrases": [
+    "performance",
+    "vehicle specs",
+    "how the car drives",
+    "car characteristics"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_makers",
+    "model_list"
+   ],
+   "entity": "car brand/maker",
+   "phrases": [
+    "maker",
+    "brand",
+    "manufacturer",
+    "car company"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_names",
+    "model_list"
+   ],
+   "entity": "car model",
+   "phrases": [
+    "model",
+    "car model",
+    "vehicle model",
+    "model designation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "continents",
+    "countries"
+   ],
+   "entity": "place of origin/location",
+   "phrases": [
+    "place",
+    "origin",
+    "location",
+    "region",
+    "where it's from"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.weight",
+    "cars_data.accelerate",
+    "cars_data.mpg"
+   ],
+   "entity": "car characteristics",
+   "phrases": [
+    "vehicle specs",
+    "car specs",
+    "driving characteristics",
+    "overall performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countries.countryname",
+    "continents.continent"
+   ],
+   "entity": "origin",
+   "phrases": [
+    "origin",
+    "where it's from",
+    "home region",
+    "geographic origin"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname",
+    "car_makers.country"
+   ],
+   "entity": "manufacturer identity",
+   "phrases": [
+    "maker details",
+    "brand details",
+    "manufacturer info",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make",
+    "car_names.makeid"
+   ],
+   "entity": "model identity",
+   "phrases": [
+    "model details",
+    "car identification",
+    "model info",
+    "vehicle designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.id",
+    "cars_data.year"
+   ],
+   "entity": "record identity",
+   "phrases": [
+    "entry details",
+    "record info",
+    "car entry",
+    "data record"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker",
+   "phrases": [
+    "name",
+    "maker name",
+    "brand name",
+    "company name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car name/model designation",
+   "phrases": [
+    "name",
+    "model name",
+    "car name",
+    "designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.mpg",
+    "cars_data.accelerate"
+   ],
+   "entity": "car performance",
+   "phrases": [
+    "performance",
+    "how it performs",
+    "driving performance",
+    "specs"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.edispl",
+    "cars_data.horsepower"
+   ],
+   "entity": "car engine/output",
+   "phrases": [
+    "engine",
+    "power",
+    "motor specs",
+    "engine details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.edispl",
+    "cars_data.horsepower",
+    "cars_data.cylinders"
+   ],
+   "entity": "car engine",
+   "phrases": [
+    "engine",
+    "motor",
+    "engine specs",
+    "powertrain"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.weight",
+    "cars_data.accelerate"
+   ],
+   "entity": "car driving characteristics",
+   "phrases": [
+    "performance",
+    "vehicle specs",
+    "how the car drives",
+    "car characteristics"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_makers",
+    "model_list"
+   ],
+   "entity": "car brand/maker",
+   "phrases": [
+    "maker",
+    "brand",
+    "manufacturer",
+    "car company"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_names",
+    "model_list"
+   ],
+   "entity": "car model",
+   "phrases": [
+    "model",
+    "car model",
+    "vehicle model",
+    "model designation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "continents",
+    "countries"
+   ],
+   "entity": "place of origin/location",
+   "phrases": [
+    "place",
+    "origin",
+    "location",
+    "region",
+    "where it's from"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.weight",
+    "cars_data.accelerate",
+    "cars_data.mpg"
+   ],
+   "entity": "car characteristics",
+   "phrases": [
+    "vehicle specs",
+    "car specs",
+    "driving characteristics",
+    "overall performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countries.countryname",
+    "continents.continent"
+   ],
+   "entity": "origin",
+   "phrases": [
+    "origin",
+    "where it's from",
+    "home region",
+    "geographic origin"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname",
+    "car_makers.country"
+   ],
+   "entity": "manufacturer identity",
+   "phrases": [
+    "maker details",
+    "brand details",
+    "manufacturer info",
+    "company information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make",
+    "car_names.makeid"
+   ],
+   "entity": "model identity",
+   "phrases": [
+    "model details",
+    "car identification",
+    "model info",
+    "vehicle designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "cars_data.id",
+    "cars_data.year"
+   ],
+   "entity": "record identity",
+   "phrases": [
+    "entry details",
+    "record info",
+    "car entry",
+    "data record"
+   ]
+  }
+ ]
+}

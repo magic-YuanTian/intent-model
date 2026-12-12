@@ -1,0 +1,205 @@
+{
+ "cards.asciiname|cards.facename|cards.flavorname|cards.name": {
+  "duplicates": 0.04999999999999999,
+  "alternatives": 0.7999999999999998,
+  "parts": 0.04999999999999999,
+  "different": 0.09999999999999998,
+  "word": "name"
+ },
+ "cards.flavortext|cards.originaltext|cards.text": {
+  "duplicates": 0.05,
+  "alternatives": 0.6,
+  "parts": 0.05,
+  "different": 0.3,
+  "word": "text"
+ },
+ "cards.originaltype|cards.subtypes|cards.supertypes|cards.type|cards.types": {
+  "duplicates": 0.05,
+  "alternatives": 0.5,
+  "parts": 0.1,
+  "different": 0.35,
+  "word": "type"
+ },
+ "cards.coloridentity|cards.colorindicator|cards.colors": {
+  "duplicates": 0.05,
+  "alternatives": 0.55,
+  "parts": 0.05,
+  "different": 0.35,
+  "word": "color"
+ },
+ "cards.convertedmanacost|cards.faceconvertedmanacost|cards.manacost": {
+  "duplicates": 0.1,
+  "alternatives": 0.55,
+  "parts": 0.05,
+  "different": 0.3,
+  "word": "mana cost"
+ },
+ "cards.power|cards.toughness": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.4,
+  "different": 0.5,
+  "word": "stats"
+ },
+ "cards.hand|cards.life|cards.loyalty": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "special stat"
+ },
+ "cards.ispromo|cards.isreserved|cards.isstarter|cards.rarity": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.0,
+  "different": 0.85,
+  "word": "rarity"
+ },
+ "cards.bordercolor|cards.frameeffects|cards.hasfoil|cards.hasnonfoil|cards.isfullart|cards.istextless": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.1,
+  "different": 0.8,
+  "word": "finish"
+ },
+ "cards.cardkingdomfoilid|cards.cardkingdomid|cards.mcmid|cards.mcmmetaid|cards.mtgarenaid|cards.mtgjsonv4id|cards.mtgofoilid|cards.mtgoid|cards.multiverseid|cards.scryfallid|cards.scryfallillustrationid|cards.scryfalloracleid|cards.tcgplayerproductid|cards.uuid": {
+  "duplicates": 0.05,
+  "alternatives": 0.75,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "id"
+ },
+ "cards.number|cards.printings|cards.setcode": {
+  "duplicates": 0.05,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.65,
+  "word": "set"
+ },
+ "cards.originalreleasedate|sets.releasedate": {
+  "duplicates": 0.45,
+  "alternatives": 0.45,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "release date"
+ },
+ "cards.availability|cards.isonlineonly|cards.purchaseurls": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "availability"
+ },
+ "sets.basesetsize|sets.totalsetsize": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.2,
+  "different": 0.4,
+  "word": "set size"
+ },
+ "sets.code|sets.keyrunecode|sets.mtgocode|sets.parentcode": {
+  "duplicates": 0.05,
+  "alternatives": 0.7,
+  "parts": 0.0,
+  "different": 0.25,
+  "word": "set code"
+ },
+ "sets.mcmname|sets.name": {
+  "duplicates": 0.35,
+  "alternatives": 0.55,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "set name"
+ },
+ "sets.isfoilonly|sets.isforeignonly|sets.isnonfoilonly|sets.isonlineonly|sets.ispartialpreview": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "set kind"
+ },
+ "sets.block|sets.type": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "category"
+ },
+ "foreign_data|set_translations": {
+  "duplicates": 0.25,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.25,
+  "word": "translation"
+ },
+ "legalities|rulings": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "rules"
+ },
+ "foreign_data.name|set_translations.translation": {
+  "duplicates": 0.1,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "translated name"
+ },
+ "foreign_data.text|rulings.text": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "text"
+ },
+ "cards.originalreleasedate|rulings.date|sets.releasedate": {
+  "duplicates": 0.1,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "date"
+ },
+ "cards.keywords|cards.leadershipskills|cards.originaltext|cards.text": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "abilities"
+ },
+ "cards.hasalternativedecklimit|cards.leadershipskills|legalities.format|legalities.status": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "legality"
+ },
+ "cards.hascontentwarning|cards.isalternative|cards.isonlineonly|cards.isoversized|cards.isreprint|cards.isstoryspotlight|cards.istimeshifted": {
+  "duplicates": 0.02,
+  "alternatives": 0.45,
+  "parts": 0.03,
+  "different": 0.5,
+  "word": "card flags"
+ },
+ "cards.frameversion|cards.layout|cards.side|cards.watermark": {
+  "duplicates": 0.02,
+  "alternatives": 0.4,
+  "parts": 0.08,
+  "different": 0.5,
+  "word": "card style"
+ },
+ "cards.artist|cards.flavortext": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "text"
+ },
+ "cards.uuid|sets.code|sets.keyrunecode|sets.mcmid|sets.tcgplayergroupid": {
+  "duplicates": 0.03,
+  "alternatives": 0.4,
+  "parts": 0.0,
+  "different": 0.57,
+  "word": "code"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "singer.country_of_origin|singer.nationality": {
+  "duplicates": 0.93,
+  "alternatives": 0.05,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "country"
+ }
+}

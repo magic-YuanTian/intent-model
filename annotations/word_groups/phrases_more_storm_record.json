@@ -1,0 +1,18 @@
+{
+ "storm.damage_millions_usd|storm.max_speed|storm.number_deaths": [
+  "intensity",
+  "destruction",
+  "strength",
+  "ferocity",
+  "danger",
+  "devastation"
+ ],
+ "storm.damage_millions_usd|storm.number_deaths": [
+  "devastation",
+  "fallout",
+  "aftermath",
+  "price paid",
+  "carnage",
+  "ruin"
+ ]
+}

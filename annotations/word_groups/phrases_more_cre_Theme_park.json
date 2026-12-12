@@ -1,0 +1,111 @@
+{
+ "photos.filename|photos.name": [
+  "label",
+  "title",
+  "file",
+  "tag",
+  "caption",
+  "handle",
+  "picture name"
+ ],
+ "museums|theme_parks": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "museums|shops": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "museums|street_markets": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "museums|royal_family": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "shops|theme_parks": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "street_markets|theme_parks": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "royal_family|theme_parks": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "shops|street_markets": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "royal_family|shops": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ],
+ "royal_family|street_markets": [
+  "sight",
+  "destination",
+  "landmark",
+  "day out",
+  "point of interest",
+  "outing",
+  "stop",
+  "things to see"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "expense|income": {
+  "strength": 0.4,
+  "word": "money"
+ },
+ "budget.amount|budget.remaining|budget.spent": {
+  "strength": 0.5,
+  "word": "budget amount"
+ },
+ "budget.spent|expense.cost": {
+  "strength": 0.4,
+  "word": "expenditure"
+ },
+ "event.event_date|expense.expense_date|income.date_received": {
+  "strength": 0.3,
+  "word": "date"
+ },
+ "event.status|event.type": {
+  "strength": 0.15,
+  "word": "category"
+ },
+ "event.event_name|event.notes": {
+  "strength": 0.1,
+  "word": "description"
+ },
+ "major.college|major.department": {
+  "strength": 0.4,
+  "word": "school"
+ },
+ "member.first_name|member.last_name": {
+  "strength": 0.15,
+  "word": "name"
+ },
+ "member.email|member.phone": {
+  "strength": 0.8,
+  "word": "contact"
+ },
+ "zip_code.city|zip_code.county|zip_code.short_state|zip_code.state": {
+  "strength": 0.3,
+  "word": "location"
+ },
+ "budget.category|event.type": {
+  "strength": 0.35,
+  "word": "type"
+ },
+ "budget.event_status|event.status": {
+  "strength": 0.4,
+  "word": "status"
+ },
+ "event.notes|expense.expense_description|income.notes": {
+  "strength": 0.3,
+  "word": "description"
+ },
+ "budget|expense|income": {
+  "strength": 0.2,
+  "word": "finances"
+ },
+ "major.college|major.department|major.major_name": {
+  "strength": 0.2,
+  "word": "field of study"
+ }
+}

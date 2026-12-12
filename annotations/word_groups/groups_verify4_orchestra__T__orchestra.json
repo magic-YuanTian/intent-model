@@ -1,0 +1,130 @@
+{
+ "conductor.age|conductor.year_of_work": {
+  "alone": [
+   2.0,
+   6.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "ensemble.major_record_format|ensemble.record_company": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "performance.official_ratings_(millions)|performance.share|performance.weekly_rank": {
+  "alone": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "show.attendance|show.if_first_show|show.result": {
+  "alone": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "symphony.major_record_format|symphony.record_company": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "ensemble|symphony": {
+  "alone": [
+   5.0,
+   3.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "conductor.name|conductor.nationality": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "ensemble.orchestra|ensemble.year_of_founded": {
+  "alone": [
+   2.0,
+   3.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "performance.date|performance.type": {
+  "alone": [
+   4.0,
+   2.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "symphony.orchestra|symphony.year_of_founded": {
+  "alone": [
+   2.0,
+   4.0
+  ],
+  "all": 4.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "ensemble.orchestra|symphony.orchestra": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "ensemble.record_company|symphony.record_company": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "ensemble.year_of_founded|symphony.year_of_founded": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "ensemble.major_record_format|symphony.major_record_format": {
+  "alone": [
+   5.0,
+   5.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

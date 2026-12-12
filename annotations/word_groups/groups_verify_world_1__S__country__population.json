@@ -1,0 +1,58 @@
+{
+ "country.lifeexpectancy|country.population": {
+  "strength": 0.0,
+  "word": "demographics"
+ },
+ "country.gnp|country.gnpold": {
+  "strength": 0.7,
+  "word": "national income"
+ },
+ "country.localname|country.name": {
+  "strength": 0.85,
+  "word": "name"
+ },
+ "country.code|country.code2": {
+  "strength": 0.95,
+  "word": "country code"
+ },
+ "country|country_population": {
+  "strength": 0.0,
+  "word": "country data"
+ },
+ "city.district|city.name": {
+  "strength": 0.0,
+  "word": "location"
+ },
+ "country.continent|country.region": {
+  "strength": 0.35,
+  "word": "region"
+ },
+ "country.population|country.surfacearea": {
+  "strength": 0.0,
+  "word": "size"
+ },
+ "country.governmentform|country.indepyear": {
+  "strength": 0.0,
+  "word": "political status"
+ },
+ "country.governmentform|country.headofstate": {
+  "strength": 0.0,
+  "word": "government"
+ },
+ "countrylanguage.isofficial|countrylanguage.language": {
+  "strength": 0.0,
+  "word": "official language info"
+ },
+ "city|countrylanguage": {
+  "strength": 0.0,
+  "word": "country details"
+ },
+ "country.code|country_population.code": {
+  "strength": 1.0,
+  "word": "code"
+ },
+ "country.population|country_population.population": {
+  "strength": 1.0,
+  "word": "population"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.region",
+    "shop.territory"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "location",
+    "place",
+    "where it is",
+    "area",
+    "site"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employee",
+    "shop"
+   ],
+   "entity": "party involved in a hiring relationship",
+   "phrases": [
+    "side",
+    "party",
+    "participant",
+    "who was involved",
+    "entity in the relationship"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.name",
+    "shop.manager_name"
+   ],
+   "entity": "person",
+   "phrases": [
+    "name",
+    "person's name",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.city",
+    "shop.location"
+   ],
+   "entity": "place",
+   "phrases": [
+    "location",
+    "city",
+    "where"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.region",
+    "shop.territory"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "location",
+    "place",
+    "where it is",
+    "area",
+    "site"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "employee",
+    "shop"
+   ],
+   "entity": "party involved in a hiring relationship",
+   "phrases": [
+    "side",
+    "party",
+    "participant",
+    "who was involved",
+    "entity in the relationship"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.name",
+    "shop.manager_name"
+   ],
+   "entity": "person",
+   "phrases": [
+    "name",
+    "person's name",
+    "who they are"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "employee.city",
+    "shop.location"
+   ],
+   "entity": "place",
+   "phrases": [
+    "location",
+    "city",
+    "where"
+   ]
+  }
+ ]
+}

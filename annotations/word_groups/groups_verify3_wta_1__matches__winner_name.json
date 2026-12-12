@@ -1,0 +1,107 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "age"
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "entry"
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "hand"
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "height"
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "country"
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "rank"
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "rank points"
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "seed"
+ },
+ "matches.victorious_player_name|matches.winning_player_name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "winner name"
+ },
+ "players.first_name|players.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "name"
+ },
+ "rankings.ranking|rankings.ranking_points": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "ranking"
+ },
+ "matches.loser_id|matches.winner_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.88,
+  "parts": 0.0,
+  "different": 0.12,
+  "word": "player"
+ },
+ "matches.tourney_id|matches.tourney_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.92,
+  "word": "tournament"
+ },
+ "players.birth_date|players.country_code|players.first_name|players.hand|players.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.08,
+  "different": 0.9,
+  "word": "player details"
+ },
+ "rankings.ranking|rankings.ranking_date|rankings.ranking_points|rankings.tours": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.12,
+  "different": 0.85,
+  "word": "ranking details"
+ }
+}

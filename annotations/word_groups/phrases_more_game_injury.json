@@ -1,0 +1,32 @@
+{
+ "game.away_team|game.home_team": [
+  "opponent",
+  "playing",
+  "squad",
+  "competitors",
+  "host and visitor",
+  "matchup",
+  "players",
+  "who faced"
+ ],
+ "stadium.average_attendance|stadium.total_attendance": [
+  "crowd",
+  "fans",
+  "how many came",
+  "audience",
+  "visitors",
+  "ticket sales",
+  "bums on seats",
+  "people"
+ ],
+ "stadium.average_attendance|stadium.capacity_percentage|stadium.total_attendance": [
+  "how full",
+  "crowd",
+  "fans",
+  "audience",
+  "ticket sales",
+  "popularity",
+  "visitors",
+  "how many came"
+ ]
+}

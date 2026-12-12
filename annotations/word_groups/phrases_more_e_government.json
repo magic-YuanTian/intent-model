@@ -1,0 +1,34 @@
+{
+ "individuals.individual_email|individuals.inidividual_phone": [
+  "reach out",
+  "get in touch",
+  "call or email",
+  "ways to reach",
+  "touch",
+  "mail or phone"
+ ],
+ "parties.party_email|parties.party_phone": [
+  "reach out",
+  "get in touch",
+  "call or email",
+  "ways to reach",
+  "touch",
+  "mail or phone"
+ ],
+ "party_services.booking_made_date|party_services.service_datetime": [
+  "when",
+  "calendar",
+  "scheduled for",
+  "day",
+  "slot",
+  "reserved on"
+ ],
+ "individuals|organizations": [
+  "parties",
+  "stakeholders",
+  "bodies",
+  "clients",
+  "someone or something",
+  "names"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "examination|laboratory": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.1,
+  "different": 0.75,
+  "word": "test results"
+ },
+ "examination.acl iga|examination.acl igg|examination.acl igm": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.4,
+  "word": "anticardiolipin antibody"
+ },
+ "examination.kct|examination.lac|examination.rvvt": {
+  "duplicates": 0.0,
+  "alternatives": 0.75,
+  "parts": 0.0,
+  "different": 0.25,
+  "word": "lupus anticoagulant test"
+ },
+ "examination.diagnosis|examination.symptoms|examination.thrombosis": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "diagnosis"
+ },
+ "laboratory.alp|laboratory.got|laboratory.gpt|laboratory.ldh|laboratory.t-bil": {
+  "duplicates": 0.0,
+  "alternatives": 0.8,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "liver enzymes"
+ },
+ "laboratory.cre|laboratory.ua|laboratory.un": {
+  "duplicates": 0.0,
+  "alternatives": 0.8,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "kidney function"
+ },
+ "laboratory.hct|laboratory.hgb|laboratory.plt|laboratory.rbc|laboratory.wbc": {
+  "duplicates": 0.0,
+  "alternatives": 0.75,
+  "parts": 0.05,
+  "different": 0.2,
+  "word": "blood count"
+ },
+ "laboratory.t-cho|laboratory.tg": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.05,
+  "different": 0.25,
+  "word": "lipids"
+ },
+ "laboratory.aptt|laboratory.fg|laboratory.pic|laboratory.pt|laboratory.tat|laboratory.tat2": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "coagulation"
+ },
+ "laboratory.iga|laboratory.igg|laboratory.igm": {
+  "duplicates": 0.0,
+  "alternatives": 0.75,
+  "parts": 0.0,
+  "different": 0.25,
+  "word": "immunoglobulin"
+ },
+ "laboratory.c3|laboratory.c4|laboratory.crp": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.05,
+  "different": 0.45,
+  "word": "inflammation marker"
+ },
+ "laboratory.centromea|laboratory.dna|laboratory.dna-ii|laboratory.rnp|laboratory.sc170|laboratory.sm|laboratory.ssa|laboratory.ssb": {
+  "duplicates": 0.0,
+  "alternatives": 0.75,
+  "parts": 0.0,
+  "different": 0.25,
+  "word": "autoantibody"
+ },
+ "patient.birthday|patient.description|patient.first date": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.05,
+  "different": 0.9,
+  "word": "date"
+ },
+ "examination.examination date|laboratory.date": {
+  "duplicates": 0.1,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.4,
+  "word": "date"
+ },
+ "examination.diagnosis|patient.diagnosis": {
+  "duplicates": 0.4,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.1,
+  "word": "diagnosis"
+ },
+ "examination.ana|examination.ana pattern": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.35,
+  "different": 0.45,
+  "word": "ANA result"
+ },
+ "laboratory.ra|laboratory.rf": {
+  "duplicates": 0.05,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.35,
+  "word": "rheumatoid factor test"
+ },
+ "laboratory.alb|laboratory.tp|laboratory.u-pro": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.05,
+  "different": 0.55,
+  "word": "blood and urine protein"
+ },
+ "patient.birthday|patient.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.1,
+  "different": 0.75,
+  "word": "demographics"
+ }
+}

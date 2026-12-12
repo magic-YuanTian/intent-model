@@ -1,0 +1,140 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "events.address_id",
+   "events.location_id"
+  ],
+  "entity": "an event",
+  "phrases": [
+   "place",
+   "where it happens",
+   "venue",
+   "location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "events.channel_id",
+   "events.finance_id"
+  ],
+  "entity": "an event",
+  "phrases": [
+   "event details",
+   "event setup",
+   "event information",
+   "event attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_type_code",
+   "products.product_name"
+  ],
+  "entity": "a product",
+  "phrases": [
+   "product description",
+   "what it is",
+   "item details",
+   "product info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "assets_in_events",
+   "products_in_events"
+  ],
+  "entity": "things associated with an event",
+  "phrases": [
+   "items in an event",
+   "event resources",
+   "things used for an event",
+   "event-related items"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "addresses",
+   "locations"
+  ],
+  "entity": "where an event is held or associated place information",
+  "phrases": [
+   "place",
+   "location",
+   "venue",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "agreements",
+   "parties_in_events"
+  ],
+  "entity": "records linking organizations or documents to events",
+  "phrases": [
+   "event associations",
+   "event records",
+   "event links",
+   "related event information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "events.event_type_code",
+   "events.channel_id"
+  ],
+  "entity": "event",
+  "phrases": [
+   "event classification",
+   "event type details",
+   "kind of event"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "events.event_type_code",
+   "events.finance_id"
+  ],
+  "entity": "event",
+  "phrases": [
+   "event classification",
+   "event type details",
+   "kind of event"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "events.channel_id",
+   "events.finance_id",
+   "events.event_type_code"
+  ],
+  "entity": "event",
+  "phrases": [
+   "event details",
+   "event setup",
+   "event information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_type_code",
+   "products.product_name",
+   "products.product_price"
+  ],
+  "entity": "product",
+  "phrases": [
+   "product details",
+   "item information",
+   "product info"
+  ]
+ }
+]

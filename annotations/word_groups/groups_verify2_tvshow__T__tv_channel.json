@@ -1,0 +1,652 @@
+{
+ "broadcasting_channel.country|broadcasting_channel.language": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "broadcasting_channel.content|broadcasting_channel.package_option": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.47,
+   0.57,
+   0.63
+  ],
+  "questions": [
+   "What format is the channel in?",
+   "What format is this channel in?",
+   "What are the channel's technical specs?"
+  ],
+  "strength": 0.5566666666666666
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.pay_per_view_ppv": {
+  "votes": [
+   0.58,
+   0.47,
+   0.55
+  ],
+  "questions": [
+   "What features does the channel have?",
+   "What features does this channel have?",
+   "What features does the channel have?"
+  ],
+  "strength": 0.5333333333333333
+ },
+ "broadcasting_channel.package_option|broadcasting_channel.pay_per_view_ppv": {
+  "votes": [
+   0.52,
+   0.0,
+   0.46
+  ],
+  "questions": [
+   "What subscription option does this channel have?",
+   "",
+   "What subscription option does this channel have?"
+  ],
+  "strength": 0.32666666666666666
+ },
+ "cartoon.directed_by|cartoon.written_by": {
+  "votes": [
+   0.78,
+   0.84,
+   0.9
+  ],
+  "questions": [
+   "Who made this episode?",
+   "Who made this episode?",
+   "Who made this cartoon episode?"
+  ],
+  "strength": 0.84
+ },
+ "cartoon.original_air_date|cartoon.production_code": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.country|television_channel.language": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.content|television_channel.package_option": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.hight_definition_tv|television_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.47,
+   0.57,
+   0.63
+  ],
+  "questions": [
+   "What format is the channel in?",
+   "What format is this channel in?",
+   "What are the channel's technical specs?"
+  ],
+  "strength": 0.5566666666666666
+ },
+ "television_channel.hight_definition_tv|television_channel.pay_per_view_ppv": {
+  "votes": [
+   0.58,
+   0.47,
+   0.55
+  ],
+  "questions": [
+   "What features does the channel have?",
+   "What features does this channel have?",
+   "What features does the channel have?"
+  ],
+  "strength": 0.5333333333333333
+ },
+ "television_channel.package_option|television_channel.pay_per_view_ppv": {
+  "votes": [
+   0.52,
+   0.0,
+   0.46
+  ],
+  "questions": [
+   "What subscription option does this channel have?",
+   "",
+   "What subscription option does this channel have?"
+  ],
+  "strength": 0.32666666666666666
+ },
+ "tv_series.air_date|tv_series.weekly_rank": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.73,
+   0.82,
+   0.88
+  ],
+  "questions": [
+   "What are the ratings for this episode?",
+   "What were this episode's ratings?",
+   "What were the episode's ratings?"
+  ],
+  "strength": 0.8099999999999999
+ },
+ "broadcasting_channel|television_channel": {
+  "votes": [
+   0.98,
+   0.96,
+   0.98
+  ],
+  "questions": [
+   "What channel is it on?",
+   "Which channel is it on?",
+   "What are the TV channels?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "broadcasting_channel.content|broadcasting_channel.country|broadcasting_channel.language": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "broadcasting_channel.content|broadcasting_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "broadcasting_channel.content|broadcasting_channel.hight_definition_tv": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "broadcasting_channel.content|broadcasting_channel.pay_per_view_ppv": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "broadcasting_channel.pay_per_view_ppv|broadcasting_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.22,
+   0.28,
+   0.22
+  ],
+  "questions": [
+   "What format is the channel in?",
+   "What format is this channel in?",
+   "What are the channel's technical specs?"
+  ],
+  "strength": 0.24
+ },
+ "broadcasting_channel.package_option|broadcasting_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "broadcasting_channel.hight_definition_tv|broadcasting_channel.package_option": {
+  "votes": [
+   0.42,
+   0.0,
+   0.42
+  ],
+  "questions": [
+   "What options does this channel have?",
+   "",
+   "What features does the channel have?"
+  ],
+  "strength": 0.27999999999999997
+ },
+ "cartoon.original_air_date|cartoon.title": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "cartoon.production_code|cartoon.title": {
+  "votes": [
+   0.45,
+   0.46,
+   0.43
+  ],
+  "questions": [
+   "What identifier does this episode have?",
+   "What is this episode's identifier?",
+   "What identifier does this cartoon episode have?"
+  ],
+  "strength": 0.4466666666666667
+ },
+ "cartoon.directed_by|cartoon.production_code|cartoon.written_by": {
+  "votes": [
+   0.36,
+   0.0,
+   0.3
+  ],
+  "questions": [
+   "What production details are there for this episode?",
+   "",
+   "Who made this cartoon episode?"
+  ],
+  "strength": 0.21999999999999997
+ },
+ "television_channel.content|television_channel.country|television_channel.language": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.content|television_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.content|television_channel.hight_definition_tv": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.content|television_channel.pay_per_view_ppv": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.pay_per_view_ppv|television_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.22,
+   0.28,
+   0.22
+  ],
+  "questions": [
+   "What format is the channel in?",
+   "What format is this channel in?",
+   "What are the channel's technical specs?"
+  ],
+  "strength": 0.24
+ },
+ "television_channel.package_option|television_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "television_channel.hight_definition_tv|television_channel.package_option": {
+  "votes": [
+   0.42,
+   0.0,
+   0.42
+  ],
+  "questions": [
+   "What options does this channel have?",
+   "",
+   "What features does the channel have?"
+  ],
+  "strength": 0.27999999999999997
+ },
+ "tv_series.air_date|tv_series.rating": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_series.air_date|tv_series.share": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_series.18_49_rating_share|tv_series.air_date": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_series.air_date|tv_series.viewers_m": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_series.rating|tv_series.share": {
+  "votes": [
+   0.76,
+   0.72,
+   0.7
+  ],
+  "questions": [
+   "What were this episode's ratings?",
+   "What were this episode's ratings?",
+   "What were the episode's ratings?"
+  ],
+  "strength": 0.7266666666666666
+ },
+ "tv_series.18_49_rating_share|tv_series.rating": {
+  "votes": [
+   0.9,
+   0.89,
+   0.95
+  ],
+  "questions": [
+   "What were this episode's ratings?",
+   "What were this episode's ratings?",
+   "What were the episode's ratings?"
+  ],
+  "strength": 0.9133333333333334
+ },
+ "tv_series.rating|tv_series.viewers_m": {
+  "votes": [
+   0.55,
+   0.76,
+   0.58
+  ],
+  "questions": [
+   "How did this episode perform?",
+   "What were this episode's ratings?",
+   "What were the episode's ratings?"
+  ],
+  "strength": 0.63
+ },
+ "tv_series.18_49_rating_share|tv_series.share": {
+  "votes": [
+   0.82,
+   0.83,
+   0.83
+  ],
+  "questions": [
+   "What was this episode's share?",
+   "What were this episode's ratings?",
+   "What were the episode's ratings?"
+  ],
+  "strength": 0.8266666666666667
+ },
+ "tv_series.share|tv_series.viewers_m": {
+  "votes": [
+   0.56,
+   0.74,
+   0.55
+  ],
+  "questions": [
+   "How did this episode perform?",
+   "What were this episode's ratings?",
+   "What were the episode's ratings?"
+  ],
+  "strength": 0.6166666666666667
+ },
+ "tv_series.18_49_rating_share|tv_series.viewers_m": {
+  "votes": [
+   0.62,
+   0.81,
+   0.62
+  ],
+  "questions": [
+   "What were this episode's audience numbers?",
+   "What were this episode's ratings?",
+   "What were the episode's ratings?"
+  ],
+  "strength": 0.6833333333333335
+ },
+ "broadcasting_channel.series_name|television_channel.series_name": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What is the channel's name?",
+   "What is the channel name?",
+   "What is the channel name?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "broadcasting_channel.country|television_channel.country": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What country is the channel from?",
+   "What is the channel country?",
+   "What country is the channel from?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "broadcasting_channel.language|television_channel.language": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What language is the channel in?",
+   "What is the channel language?",
+   "What language is the channel in?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "broadcasting_channel.content|television_channel.content": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What content does the channel carry?",
+   "What is the channel content?",
+   "What content does the channel show?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "broadcasting_channel.pixel_aspect_ratio_par|television_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What is the channel's aspect ratio?",
+   "What is the channel format?",
+   "What is the channel's aspect ratio?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "broadcasting_channel.hight_definition_tv|television_channel.hight_definition_tv": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "Is the channel in HD?",
+   "Is the channel in HD?",
+   "Is the channel in HD?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "broadcasting_channel.pay_per_view_ppv|television_channel.pay_per_view_ppv": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "Is the channel pay-per-view?",
+   "Is the channel pay-per-view?",
+   "Is the channel pay-per-view?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "broadcasting_channel.package_option|television_channel.package_option": {
+  "votes": [
+   0.98,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What package is the channel in?",
+   "What is the channel package?",
+   "What package is the channel in?"
+  ],
+  "strength": 0.9833333333333334
+ }
+}

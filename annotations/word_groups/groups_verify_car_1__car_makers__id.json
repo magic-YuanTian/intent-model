@@ -1,0 +1,58 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "car_names.make|car_names.model": {
+  "strength": 0.9,
+  "word": "name"
+ },
+ "cars_data.accelerate|cars_data.mpg": {
+  "strength": 0.0,
+  "word": "specs"
+ },
+ "cars_data.edispl|cars_data.horsepower": {
+  "strength": 0.15,
+  "word": "engine"
+ },
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": {
+  "strength": 0.75,
+  "word": "engine"
+ },
+ "cars_data.accelerate|cars_data.weight": {
+  "strength": 0.0,
+  "word": "specs"
+ },
+ "car_makers|model_list": {
+  "strength": 0.0,
+  "word": "manufacturer"
+ },
+ "car_names|model_list": {
+  "strength": 0.7,
+  "word": "model"
+ },
+ "continents|countries": {
+  "strength": 0.0,
+  "word": "origin"
+ },
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": {
+  "strength": 0.0,
+  "word": "car specs"
+ },
+ "continents.continent|countries.countryname": {
+  "strength": 0.35,
+  "word": "origin"
+ },
+ "car_makers.country|car_makers.fullname|car_makers.maker": {
+  "strength": 0.0,
+  "word": "manufacturer info"
+ },
+ "car_names.make|car_names.makeid|car_names.model": {
+  "strength": 0.0,
+  "word": "model info"
+ },
+ "cars_data.id|cars_data.year": {
+  "strength": 0.0,
+  "word": "record info"
+ }
+}

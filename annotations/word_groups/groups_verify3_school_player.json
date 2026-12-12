@@ -1,0 +1,128 @@
+{
+ "school.day_or_boarding|school.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "school type"
+ },
+ "school.boys_or_girls|school.day_or_boarding|school.denomination": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "school type"
+ },
+ "school.enrollment|school.founded": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.76,
+  "word": "school stats"
+ },
+ "school.year_entered_competition|school_performance.school_year": {
+  "duplicates": 0.02,
+  "alternatives": 0.56,
+  "parts": 0.06,
+  "different": 0.36,
+  "word": "year"
+ },
+ "school.school_colors|school_details.colors": {
+  "duplicates": 0.9,
+  "alternatives": 0.05,
+  "parts": 0.03,
+  "different": 0.02,
+  "word": "colors"
+ },
+ "school.school|school_details.nickname": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "name"
+ },
+ "school_details.class|school_details.division": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.29,
+  "word": "classification"
+ },
+ "school_performance.class_a|school_performance.class_aa": {
+  "duplicates": 0.01,
+  "alternatives": 0.88,
+  "parts": 0.03,
+  "different": 0.08,
+  "word": "class"
+ },
+ "school|school_details": {
+  "duplicates": 0.06,
+  "alternatives": 0.04,
+  "parts": 0.12,
+  "different": 0.78,
+  "word": "school info"
+ },
+ "school.location|school.school_colors": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "school info"
+ },
+ "school.enrollment|school.founded|school.year_entered_competition": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.03,
+  "different": 0.69,
+  "word": "school history"
+ },
+ "school.founded|school.year_entered_competition": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.22,
+  "word": "year"
+ },
+ "school_details.colors|school_details.nickname": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.04,
+  "different": 0.84,
+  "word": "identity"
+ },
+ "school_details.class|school_details.league": {
+  "duplicates": 0.0,
+  "alternatives": 0.46,
+  "parts": 0.05,
+  "different": 0.49,
+  "word": "classification"
+ },
+ "school_details.division|school_details.league": {
+  "duplicates": 0.0,
+  "alternatives": 0.52,
+  "parts": 0.05,
+  "different": 0.43,
+  "word": "classification"
+ },
+ "school_details.class|school_details.division|school_details.league": {
+  "duplicates": 0.0,
+  "alternatives": 0.58,
+  "parts": 0.08,
+  "different": 0.34,
+  "word": "classification"
+ },
+ "school_performance.class_a|school_performance.class_aa|school_performance.school_year": {
+  "duplicates": 0.0,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.10000000000000002,
+  "word": "performance record"
+ },
+ "school_details|school_performance": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.08,
+  "different": 0.87,
+  "word": "school info"
+ }
+}

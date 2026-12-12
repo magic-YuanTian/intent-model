@@ -1,0 +1,37 @@
+{
+ "transactions_1k.amount|transactions_1k.price|yearmonth.consumption": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.4,
+  "word": "amount spent"
+ },
+ "transactions_1k.date|transactions_1k.time": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.8,
+  "different": 0.1,
+  "word": "date and time"
+ },
+ "gasstations.chainid|gasstations.country|gasstations.segment": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "station category"
+ },
+ "customers.currency|customers.segment": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "customer type"
+ },
+ "customers|gasstations": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "customer"
+ }
+}

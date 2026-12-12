@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "claims.date_claim_made",
+   "claims.date_claim_settled"
+  ],
+  "entity": "claim",
+  "phrases": [
+   "date",
+   "timing",
+   "when it happened",
+   "claim timeline"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "claims.amount_claimed",
+   "claims.amount_settled"
+  ],
+  "entity": "claim",
+  "phrases": [
+   "amount",
+   "money",
+   "claim value",
+   "payout amount"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_policies.start_date",
+   "customer_policies.end_date"
+  ],
+  "entity": "customer policy",
+  "phrases": [
+   "date",
+   "coverage period",
+   "policy term",
+   "when the policy was active"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "settlements.date_claim_made",
+   "settlements.date_claim_settled"
+  ],
+  "entity": "settlement record",
+  "phrases": [
+   "date",
+   "timing",
+   "when it happened",
+   "settlement timeline"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "settlements.amount_claimed",
+   "settlements.amount_settled"
+  ],
+  "entity": "settlement record",
+  "phrases": [
+   "amount",
+   "money",
+   "claim value",
+   "payout amount"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "claims",
+   "settlements"
+  ],
+  "entity": "insurance claim record",
+  "phrases": [
+   "claim",
+   "claim record",
+   "case",
+   "insurance loss record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "payments.date_payment_made",
+   "payments.amount_payment"
+  ],
+  "entity": "payment",
+  "phrases": [
+   "payment details",
+   "payment info"
+  ]
+ }
+]

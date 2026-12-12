@@ -1,0 +1,115 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "instructor.name",
+   "instructor.hometown"
+  ],
+  "entity": "instructor",
+  "phrases": [
+   "background",
+   "personal details",
+   "profile",
+   "information about the teacher"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professor.name",
+   "professor.hometown"
+  ],
+  "entity": "professor",
+  "phrases": [
+   "background",
+   "personal details",
+   "profile",
+   "information about the teacher"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "instructor",
+   "professor"
+  ],
+  "entity": "teacher",
+  "phrases": [
+   "teacher",
+   "educator",
+   "faculty member",
+   "staff member",
+   "person teaching"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "course.staring_date",
+   "course.course"
+  ],
+  "entity": "course",
+  "phrases": [
+   "course details",
+   "course information",
+   "class details",
+   "class information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "instructor.name",
+   "instructor.age"
+  ],
+  "entity": "instructor",
+  "phrases": [
+   "personal details",
+   "profile",
+   "basic information",
+   "information about the teacher"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "instructor.age",
+   "instructor.hometown"
+  ],
+  "entity": "instructor",
+  "phrases": [
+   "background",
+   "personal details",
+   "profile",
+   "information about the teacher"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professor.name",
+   "professor.age"
+  ],
+  "entity": "professor",
+  "phrases": [
+   "personal details",
+   "profile",
+   "basic information",
+   "information about the teacher"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "professor.age",
+   "professor.hometown"
+  ],
+  "entity": "professor",
+  "phrases": [
+   "background",
+   "personal details",
+   "profile",
+   "information about the teacher"
+  ]
+ }
+]

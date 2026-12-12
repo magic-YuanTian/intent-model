@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "airports.city",
+   "airports.airportname",
+   "airports.country"
+  ],
+  "entity": "airport",
+  "phrases": [
+   "location",
+   "where",
+   "place",
+   "site"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "airports.country",
+   "airports.countryabbrev"
+  ],
+  "entity": "airport",
+  "phrases": [
+   "nation",
+   "country",
+   "where in the world"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "airlines.airline",
+   "airlines.abbreviation"
+  ],
+  "entity": "airline",
+  "phrases": [
+   "name",
+   "carrier",
+   "label",
+   "brand"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "airports.airportname",
+   "airports.airportcode"
+  ],
+  "entity": "airport",
+  "phrases": [
+   "airport",
+   "identifier",
+   "name",
+   "designation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "flights.sourceairport",
+   "flights.destairport"
+  ],
+  "entity": "flight",
+  "phrases": [
+   "airport",
+   "endpoint",
+   "route",
+   "stop"
+  ]
+ }
+]

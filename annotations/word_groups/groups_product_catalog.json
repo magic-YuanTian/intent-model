@@ -1,0 +1,137 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "catalog_contents.price_in_dollars",
+   "catalog_contents.price_in_euros",
+   "catalog_contents.price_in_pounds"
+  ],
+  "entity": "catalog entry",
+  "phrases": [
+   "price",
+   "cost",
+   "amount",
+   "how much it costs",
+   "selling price"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "catalog_contents.capacity",
+   "catalog_contents.length",
+   "catalog_contents.height",
+   "catalog_contents.width"
+  ],
+  "entity": "catalog entry",
+  "phrases": [
+   "size",
+   "dimensions",
+   "measurements",
+   "physical specs",
+   "how big it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "catalog_contents.parent_entry_id",
+   "catalog_contents.previous_entry_id",
+   "catalog_contents.next_entry_id"
+  ],
+  "entity": "catalog entry",
+  "phrases": [
+   "position in the catalog",
+   "catalog relationship",
+   "where it sits",
+   "navigation link",
+   "place in the hierarchy"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "catalogs.date_of_publication",
+   "catalogs.date_of_latest_revision"
+  ],
+  "entity": "catalog",
+  "phrases": [
+   "date",
+   "timestamp",
+   "when it was updated or released",
+   "catalog timing",
+   "publication history"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "catalog_contents",
+   "catalog_contents_additional_attributes"
+  ],
+  "entity": "catalog entry information",
+  "phrases": [
+   "product details",
+   "item information",
+   "catalog entry data",
+   "product specs",
+   "entry attributes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "catalogs.catalog_name",
+   "catalogs.catalog_publisher"
+  ],
+  "entity": "catalog metadata",
+  "phrases": [
+   "catalog information",
+   "catalog details",
+   "catalog identity",
+   "catalog profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "catalog_structure.catalog_id",
+   "catalog_structure.catalog_level_name"
+  ],
+  "entity": "catalog level definition",
+  "phrases": [
+   "catalog level",
+   "level definition",
+   "catalog structure info",
+   "hierarchy level details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "attribute_definitions.attribute_name",
+   "attribute_definitions.attribute_data_type"
+  ],
+  "entity": "attribute definition",
+  "phrases": [
+   "attribute details",
+   "attribute information",
+   "attribute spec",
+   "property definition"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "catalog_contents.catalog_entry_name",
+   "catalog_contents.product_stock_number"
+  ],
+  "entity": "catalog entry identity",
+  "phrases": [
+   "product identification",
+   "item identity",
+   "product details",
+   "item info"
+  ]
+ }
+]

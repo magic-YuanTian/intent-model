@@ -1,0 +1,236 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "characteristics.characteristic_type_code",
+    "characteristics.characteristic_data_type",
+    "characteristics.characteristic_name",
+    "characteristics.other_characteristic_details"
+   ],
+   "entity": "a characteristic",
+   "phrases": [
+    "characteristic info",
+    "characteristic details",
+    "characteristic description",
+    "characteristic attributes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.color_code",
+    "products.product_category_code"
+   ],
+   "entity": "a product",
+   "phrases": [
+    "classification",
+    "type",
+    "kind",
+    "grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.typical_buying_price",
+    "products.typical_selling_price"
+   ],
+   "entity": "a product",
+   "phrases": [
+    "price",
+    "cost",
+    "amount",
+    "value"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_description",
+    "products.other_product_details"
+   ],
+   "entity": "a product",
+   "phrases": [
+    "product info",
+    "product details",
+    "description",
+    "about the product"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_product_categories.product_category_description",
+    "ref_product_categories.unit_of_measure"
+   ],
+   "entity": "a product category",
+   "phrases": [
+    "category details",
+    "category info",
+    "specification",
+    "category description"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "characteristics",
+    "ref_characteristic_types"
+   ],
+   "entity": "characteristic-related reference information",
+   "phrases": [
+    "characteristic info",
+    "characteristic definitions",
+    "characteristic reference",
+    "characteristic details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_colors.color_code",
+    "ref_colors.color_description"
+   ],
+   "entity": "color",
+   "phrases": [
+    "color info",
+    "color details",
+    "color description",
+    "color reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_characteristic_types.characteristic_type_code",
+    "ref_characteristic_types.characteristic_type_description"
+   ],
+   "entity": "characteristic type",
+   "phrases": [
+    "characteristic type info",
+    "characteristic type details",
+    "characteristic type description",
+    "type reference"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "characteristics.characteristic_type_code",
+    "characteristics.characteristic_data_type",
+    "characteristics.characteristic_name",
+    "characteristics.other_characteristic_details"
+   ],
+   "entity": "a characteristic",
+   "phrases": [
+    "characteristic info",
+    "characteristic details",
+    "characteristic description",
+    "characteristic attributes"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.color_code",
+    "products.product_category_code"
+   ],
+   "entity": "a product",
+   "phrases": [
+    "classification",
+    "type",
+    "kind",
+    "grouping"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.typical_buying_price",
+    "products.typical_selling_price"
+   ],
+   "entity": "a product",
+   "phrases": [
+    "price",
+    "cost",
+    "amount",
+    "value"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_description",
+    "products.other_product_details"
+   ],
+   "entity": "a product",
+   "phrases": [
+    "product info",
+    "product details",
+    "description",
+    "about the product"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_product_categories.product_category_description",
+    "ref_product_categories.unit_of_measure"
+   ],
+   "entity": "a product category",
+   "phrases": [
+    "category details",
+    "category info",
+    "specification",
+    "category description"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "characteristics",
+    "ref_characteristic_types"
+   ],
+   "entity": "characteristic-related reference information",
+   "phrases": [
+    "characteristic info",
+    "characteristic definitions",
+    "characteristic reference",
+    "characteristic details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_colors.color_code",
+    "ref_colors.color_description"
+   ],
+   "entity": "color",
+   "phrases": [
+    "color info",
+    "color details",
+    "color description",
+    "color reference"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ref_characteristic_types.characteristic_type_code",
+    "ref_characteristic_types.characteristic_type_description"
+   ],
+   "entity": "characteristic type",
+   "phrases": [
+    "characteristic type info",
+    "characteristic type details",
+    "characteristic type description",
+    "type reference"
+   ]
+  }
+ ]
+}

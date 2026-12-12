@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "charges",
+   "treatment_types"
+  ],
+  "entity": "treatments",
+  "phrases": [
+   "type"
+  ],
+  "source": "siblings"
+ }
+]

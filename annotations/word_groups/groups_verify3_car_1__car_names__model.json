@@ -1,0 +1,170 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "duplicates": 0.88,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.02,
+  "word": "maker name"
+ },
+ "car_names.designation|car_names.vehicle_model": {
+  "duplicates": 0.72,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.07,
+  "word": "model name"
+ },
+ "car_names.designation|car_names.make": {
+  "duplicates": 0.08000000000000002,
+  "alternatives": 0.7200000000000001,
+  "parts": 0.12000000000000001,
+  "different": 0.08000000000000002,
+  "word": "car name"
+ },
+ "car_names.designation|car_names.make|car_names.vehicle_model": {
+  "duplicates": 0.10000000000000002,
+  "alternatives": 0.6200000000000001,
+  "parts": 0.18000000000000002,
+  "different": 0.10000000000000002,
+  "word": "car name"
+ },
+ "cars_data.horsepower|cars_data.mpg": {
+  "duplicates": 0.01,
+  "alternatives": 0.42,
+  "parts": 0.02,
+  "different": 0.55,
+  "word": "performance"
+ },
+ "cars_data.edispl|cars_data.horsepower": {
+  "duplicates": 0.01,
+  "alternatives": 0.46,
+  "parts": 0.03,
+  "different": 0.5,
+  "word": "engine specs"
+ },
+ "cars_data.accelerate|cars_data.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.02,
+  "different": 0.7,
+  "word": "car specs"
+ },
+ "car_makers|countries": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.0,
+  "different": 0.87,
+  "word": "origin"
+ },
+ "car_makers|continents": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.91,
+  "word": "origin"
+ },
+ "continents|countries": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "location"
+ },
+ "car_names|model_list": {
+  "duplicates": 0.32,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.48,
+  "word": "model"
+ },
+ "car_makers.country|car_makers.maker": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.94,
+  "word": "maker"
+ },
+ "car_makers.country|car_makers.fullname": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.0,
+  "different": 0.96,
+  "word": "maker details"
+ },
+ "car_makers.country|car_makers.fullname|car_makers.maker": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "maker details"
+ },
+ "cars_data.accelerate|cars_data.mpg": {
+  "duplicates": 0.0,
+  "alternatives": 0.34,
+  "parts": 0.02,
+  "different": 0.64,
+  "word": "performance"
+ },
+ "cars_data.edispl|cars_data.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.02,
+  "different": 0.68,
+  "word": "car specs"
+ },
+ "cars_data.accelerate|cars_data.edispl": {
+  "duplicates": 0.0,
+  "alternatives": 0.26,
+  "parts": 0.02,
+  "different": 0.72,
+  "word": "car specs"
+ },
+ "cars_data.horsepower|cars_data.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.32,
+  "parts": 0.02,
+  "different": 0.66,
+  "word": "car specs"
+ },
+ "cars_data.cylinders|cars_data.edispl": {
+  "duplicates": 0.0,
+  "alternatives": 0.52,
+  "parts": 0.04,
+  "different": 0.44,
+  "word": "engine specs"
+ },
+ "cars_data.cylinders|cars_data.horsepower": {
+  "duplicates": 0.0,
+  "alternatives": 0.56,
+  "parts": 0.03,
+  "different": 0.41,
+  "word": "engine specs"
+ },
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": {
+  "duplicates": 0.0,
+  "alternatives": 0.38,
+  "parts": 0.22,
+  "different": 0.4,
+  "word": "engine specs"
+ },
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.24,
+  "parts": 0.08,
+  "different": 0.68,
+  "word": "car performance"
+ },
+ "countries.continent|countries.countryname": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.7,
+  "word": "origin"
+ },
+ "car_makers|model_list": {
+  "duplicates": 0.06,
+  "alternatives": 0.12,
+  "parts": 0.0,
+  "different": 0.82,
+  "word": "maker/model"
+ }
+}

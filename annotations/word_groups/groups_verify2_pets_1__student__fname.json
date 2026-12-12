@@ -1,0 +1,15 @@
+{
+ "student.first_name|student.given_name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's first name?",
+   "What is the student's first name?",
+   "What is the student's first name?"
+  ],
+  "strength": 0.9899999999999999
+ }
+}

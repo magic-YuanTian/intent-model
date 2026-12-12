@@ -1,0 +1,340 @@
+{
+ "addresses.line_1|addresses.line_2|addresses.line_3": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the address?",
+   "What is the address?",
+   "What is the address?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "learners.current_address_id|learners.permanent_address_id": {
+  "votes": [
+   0.92,
+   0.93,
+   0.92
+  ],
+  "questions": [
+   "What is the student's address?",
+   "What is the student's address?",
+   "What is the student's address?"
+  ],
+  "strength": 0.9233333333333333
+ },
+ "learners.first_name|learners.last_name|learners.middle_name": {
+  "votes": [
+   0.93,
+   0.96,
+   0.96
+  ],
+  "questions": [
+   "What is the student's name?",
+   "What is the student's name?",
+   "What is the student's name?"
+  ],
+  "strength": 0.9500000000000001
+ },
+ "learners.cell_mobile_number|learners.email_address": {
+  "votes": [
+   0.62,
+   0.76,
+   0.72
+  ],
+  "questions": [
+   "What is the student's contact information?",
+   "What is the student's contact information?",
+   "What is the student's contact information?"
+  ],
+  "strength": 0.6999999999999998
+ },
+ "learners.date_first_registered|learners.date_left": {
+  "votes": [
+   0.88,
+   0.55,
+   0.88
+  ],
+  "questions": [
+   "What is the student's date?",
+   "What are the student's dates?",
+   "What is the student's date?"
+  ],
+  "strength": 0.77
+ },
+ "pupils.current_address_id|pupils.permanent_address_id": {
+  "votes": [
+   0.92,
+   0.93,
+   0.92
+  ],
+  "questions": [
+   "What is the student's address?",
+   "What is the student's address?",
+   "What is the student's address?"
+  ],
+  "strength": 0.9233333333333333
+ },
+ "pupils.first_name|pupils.last_name|pupils.middle_name": {
+  "votes": [
+   0.93,
+   0.96,
+   0.96
+  ],
+  "questions": [
+   "What is the student's name?",
+   "What is the student's name?",
+   "What is the student's name?"
+  ],
+  "strength": 0.9500000000000001
+ },
+ "pupils.cell_mobile_number|pupils.email_address": {
+  "votes": [
+   0.62,
+   0.76,
+   0.72
+  ],
+  "questions": [
+   "What is the student's contact information?",
+   "What is the student's contact information?",
+   "What is the student's contact information?"
+  ],
+  "strength": 0.6999999999999998
+ },
+ "pupils.date_first_registered|pupils.date_left": {
+  "votes": [
+   0.88,
+   0.55,
+   0.88
+  ],
+  "questions": [
+   "What is the student's date?",
+   "What are the student's dates?",
+   "What is the student's date?"
+  ],
+  "strength": 0.77
+ },
+ "learners|pupils": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are the students?",
+   "Which students are there?",
+   "Which students are in the database?"
+  ],
+  "strength": 0.98
+ },
+ "addresses.city|addresses.country|addresses.state_province_county|addresses.zip_postcode": {
+  "votes": [
+   0.9,
+   0.88,
+   0.9
+  ],
+  "questions": [
+   "What is the address?",
+   "What is the address?",
+   "What is the address?"
+  ],
+  "strength": 0.8933333333333334
+ },
+ "courses.course_description|courses.course_name": {
+  "votes": [
+   0.52,
+   0.62,
+   0.58
+  ],
+  "questions": [
+   "What is the course information?",
+   "What is the course information?",
+   "What is the course information?"
+  ],
+  "strength": 0.5733333333333334
+ },
+ "degree_programs.degree_summary_description|degree_programs.degree_summary_name": {
+  "votes": [
+   0.52,
+   0.62,
+   0.58
+  ],
+  "questions": [
+   "What is the degree program information?",
+   "What is the degree program information?",
+   "What is the degree program information?"
+  ],
+  "strength": 0.5733333333333334
+ },
+ "departments.department_description|departments.department_name": {
+  "votes": [
+   0.52,
+   0.62,
+   0.58
+  ],
+  "questions": [
+   "What is the department information?",
+   "What is the department information?",
+   "What is the department information?"
+  ],
+  "strength": 0.5733333333333334
+ },
+ "sections.section_description|sections.section_name": {
+  "votes": [
+   0.52,
+   0.62,
+   0.58
+  ],
+  "questions": [
+   "What is the section information?",
+   "What is the section information?",
+   "What is the section information?"
+  ],
+  "strength": 0.5733333333333334
+ },
+ "semesters.semester_description|semesters.semester_name": {
+  "votes": [
+   0.52,
+   0.62,
+   0.58
+  ],
+  "questions": [
+   "What is the semester information?",
+   "What is the semester information?",
+   "What is the semester information?"
+  ],
+  "strength": 0.5733333333333334
+ },
+ "transcripts.other_details|transcripts.transcript_date": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "learners.first_name|pupils.first_name": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's first name?",
+   "What is the student's first name?",
+   "What is the student's first name?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.middle_name|pupils.middle_name": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's middle name?",
+   "What is the student's middle name?",
+   "What is the student's middle name?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.last_name|pupils.last_name": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's last name?",
+   "What is the student's last name?",
+   "What is the student's last name?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.cell_mobile_number|pupils.cell_mobile_number": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's mobile number?",
+   "What is the student's phone number?",
+   "What is the student's mobile number?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.email_address|pupils.email_address": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's email address?",
+   "What is the student's email address?",
+   "What is the student's email address?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.ssn|pupils.ssn": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the student's SSN?",
+   "What is the student's SSN?",
+   "What is the student's SSN?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.date_first_registered|pupils.date_first_registered": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "When did the student first register?",
+   "When was the student first registered?",
+   "When did the student first register?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.date_left|pupils.date_left": {
+  "votes": [
+   0.98,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "When did the student leave?",
+   "When did the student leave?",
+   "When did the student leave?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "learners.other_student_details|pupils.other_student_details": {
+  "votes": [
+   0.2,
+   0.85,
+   0.0
+  ],
+  "questions": [
+   "What are the student's details?",
+   "What are the student's other details?",
+   ""
+  ],
+  "strength": 0.35000000000000003
+ }
+}

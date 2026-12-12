@@ -1,0 +1,12 @@
+{
+ "review.rank|review.rating": [
+  "stars",
+  "grade",
+  "mark",
+  "opinion",
+  "verdict",
+  "how people rated it",
+  "standing",
+  "points"
+ ]
+}

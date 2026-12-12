@@ -1,0 +1,10 @@
+{
+ "templates.date_effective_from|templates.date_effective_to": {
+  "strength": 0.1,
+  "word": "validity period"
+ },
+ "documents.document_description|documents.document_name": {
+  "strength": 0.15,
+  "word": "title"
+ }
+}

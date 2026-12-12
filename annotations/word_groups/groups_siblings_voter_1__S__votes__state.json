@@ -1,0 +1,15 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "area_code_state",
+   "votes_state"
+  ],
+  "entity": "votes",
+  "phrases": [
+   "state",
+   "where from"
+  ],
+  "source": "siblings"
+ }
+]

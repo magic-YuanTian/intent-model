@@ -1,0 +1,724 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "schools.street",
+    "schools.city",
+    "schools.zip",
+    "schools.county",
+    "schools.latitude",
+    "schools.longitude"
+   ],
+   "entity": "school location",
+   "phrases": [
+    "location",
+    "where it is",
+    "address",
+    "place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.street",
+    "schools.mailstreet",
+    "schools.city",
+    "schools.mailcity",
+    "schools.zip",
+    "schools.mailzip"
+   ],
+   "entity": "school address",
+   "phrases": [
+    "address",
+    "where it is located",
+    "school address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.admfname1",
+    "schools.admlname1",
+    "schools.admemail1",
+    "schools.admfname2",
+    "schools.admlname2",
+    "schools.admemail2",
+    "schools.admfname3",
+    "schools.admlname3",
+    "schools.admemail3"
+   ],
+   "entity": "school administrator",
+   "phrases": [
+    "administrator",
+    "principal",
+    "head of the school",
+    "contact person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.phone",
+    "schools.website",
+    "schools.admemail1",
+    "schools.ext"
+   ],
+   "entity": "school contact",
+   "phrases": [
+    "contact",
+    "how to reach it",
+    "contact details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.opendate",
+    "schools.closeddate",
+    "schools.lastupdate"
+   ],
+   "entity": "school dates",
+   "phrases": [
+    "date",
+    "when",
+    "timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.doctype",
+    "schools.soctype",
+    "schools.edopsname",
+    "schools.eilname"
+   ],
+   "entity": "school type",
+   "phrases": [
+    "type",
+    "kind of school",
+    "category",
+    "school level"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.gsoffered",
+    "schools.gsserved",
+    "frpm.low grade",
+    "frpm.high grade"
+   ],
+   "entity": "grade span",
+   "phrases": [
+    "grades",
+    "grade levels",
+    "grade range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "satscores.avgscrread",
+    "satscores.avgscrmath",
+    "satscores.avgscrwrite"
+   ],
+   "entity": "SAT scores",
+   "phrases": [
+    "SAT score",
+    "test score",
+    "average score",
+    "performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "frpm.enrollment (k-12)",
+    "frpm.enrollment (ages 5-17)",
+    "satscores.enroll12"
+   ],
+   "entity": "enrollment",
+   "phrases": [
+    "enrollment",
+    "number of students",
+    "student count",
+    "school size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "frpm.free meal count (k-12)",
+    "frpm.frpm count (k-12)",
+    "frpm.free meal count (ages 5-17)",
+    "frpm.frpm count (ages 5-17)"
+   ],
+   "entity": "subsidized meal count",
+   "phrases": [
+    "students getting free meals",
+    "meal program participants",
+    "low-income students"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "frpm.percent (%) eligible free (k-12)",
+    "frpm.percent (%) eligible frpm (k-12)",
+    "frpm.percent (%) eligible free (ages 5-17)",
+    "frpm.percent (%) eligible frpm (ages 5-17)"
+   ],
+   "entity": "meal eligibility rate",
+   "phrases": [
+    "eligibility rate",
+    "share of students eligible",
+    "percentage eligible"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "satscores.numtsttakr",
+    "satscores.numge1500"
+   ],
+   "entity": "SAT participation",
+   "phrases": [
+    "number of students",
+    "how many students",
+    "test takers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.charternum",
+    "schools.fundingtype",
+    "frpm.charter funding type",
+    "frpm.charter school number"
+   ],
+   "entity": "charter info",
+   "phrases": [
+    "charter",
+    "charter status",
+    "funding"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "satscores.sname",
+    "satscores.dname",
+    "satscores.cname"
+   ],
+   "entity": "SAT record name",
+   "phrases": [
+    "name",
+    "where",
+    "institution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.school",
+    "schools.district",
+    "schools.county"
+   ],
+   "entity": "school organization",
+   "phrases": [
+    "name",
+    "institution",
+    "administrative unit"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "frpm",
+    "satscores"
+   ],
+   "entity": "school statistics",
+   "phrases": [
+    "school statistics",
+    "student data",
+    "school figures",
+    "numbers about the school"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.school",
+    "frpm.school name",
+    "satscores.sname"
+   ],
+   "entity": "school",
+   "phrases": [
+    "school name",
+    "name of the school",
+    "what the school is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.district",
+    "frpm.district name",
+    "satscores.dname"
+   ],
+   "entity": "district",
+   "phrases": [
+    "district",
+    "school district name",
+    "which district"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.county",
+    "frpm.county name",
+    "satscores.cname",
+    "frpm.county code"
+   ],
+   "entity": "county",
+   "phrases": [
+    "county",
+    "which county",
+    "county name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.charter",
+    "frpm.charter school (y/n)"
+   ],
+   "entity": "school",
+   "phrases": [
+    "is it a charter school",
+    "charter school",
+    "charter or not"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.edopsname",
+    "frpm.educational option type",
+    "schools.edopscode"
+   ],
+   "entity": "school",
+   "phrases": [
+    "educational option",
+    "program type",
+    "type of education offered"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.soctype",
+    "frpm.school type",
+    "schools.doctype",
+    "frpm.district type"
+   ],
+   "entity": "school",
+   "phrases": [
+    "school type",
+    "kind of school",
+    "type of institution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.eilname",
+    "schools.eilcode",
+    "schools.gsoffered",
+    "schools.gsserved"
+   ],
+   "entity": "school",
+   "phrases": [
+    "school level",
+    "elementary or high school",
+    "grade span"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.virtual",
+    "schools.magnet"
+   ],
+   "entity": "school",
+   "phrases": [
+    "special school format",
+    "online or magnet",
+    "school program kind"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "schools.street",
+    "schools.city",
+    "schools.zip",
+    "schools.county",
+    "schools.latitude",
+    "schools.longitude"
+   ],
+   "entity": "school location",
+   "phrases": [
+    "location",
+    "where it is",
+    "address",
+    "place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.street",
+    "schools.mailstreet",
+    "schools.city",
+    "schools.mailcity",
+    "schools.zip",
+    "schools.mailzip"
+   ],
+   "entity": "school address",
+   "phrases": [
+    "address",
+    "where it is located",
+    "school address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.admfname1",
+    "schools.admlname1",
+    "schools.admemail1",
+    "schools.admfname2",
+    "schools.admlname2",
+    "schools.admemail2",
+    "schools.admfname3",
+    "schools.admlname3",
+    "schools.admemail3"
+   ],
+   "entity": "school administrator",
+   "phrases": [
+    "administrator",
+    "principal",
+    "head of the school",
+    "contact person"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.phone",
+    "schools.website",
+    "schools.admemail1",
+    "schools.ext"
+   ],
+   "entity": "school contact",
+   "phrases": [
+    "contact",
+    "how to reach it",
+    "contact details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.opendate",
+    "schools.closeddate",
+    "schools.lastupdate"
+   ],
+   "entity": "school dates",
+   "phrases": [
+    "date",
+    "when",
+    "timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.doctype",
+    "schools.soctype",
+    "schools.edopsname",
+    "schools.eilname"
+   ],
+   "entity": "school type",
+   "phrases": [
+    "type",
+    "kind of school",
+    "category",
+    "school level"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.gsoffered",
+    "schools.gsserved",
+    "frpm.low grade",
+    "frpm.high grade"
+   ],
+   "entity": "grade span",
+   "phrases": [
+    "grades",
+    "grade levels",
+    "grade range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "satscores.avgscrread",
+    "satscores.avgscrmath",
+    "satscores.avgscrwrite"
+   ],
+   "entity": "SAT scores",
+   "phrases": [
+    "SAT score",
+    "test score",
+    "average score",
+    "performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "frpm.enrollment (k-12)",
+    "frpm.enrollment (ages 5-17)",
+    "satscores.enroll12"
+   ],
+   "entity": "enrollment",
+   "phrases": [
+    "enrollment",
+    "number of students",
+    "student count",
+    "school size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "frpm.free meal count (k-12)",
+    "frpm.frpm count (k-12)",
+    "frpm.free meal count (ages 5-17)",
+    "frpm.frpm count (ages 5-17)"
+   ],
+   "entity": "subsidized meal count",
+   "phrases": [
+    "students getting free meals",
+    "meal program participants",
+    "low-income students"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "frpm.percent (%) eligible free (k-12)",
+    "frpm.percent (%) eligible frpm (k-12)",
+    "frpm.percent (%) eligible free (ages 5-17)",
+    "frpm.percent (%) eligible frpm (ages 5-17)"
+   ],
+   "entity": "meal eligibility rate",
+   "phrases": [
+    "eligibility rate",
+    "share of students eligible",
+    "percentage eligible"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "satscores.numtsttakr",
+    "satscores.numge1500"
+   ],
+   "entity": "SAT participation",
+   "phrases": [
+    "number of students",
+    "how many students",
+    "test takers"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.charternum",
+    "schools.fundingtype",
+    "frpm.charter funding type",
+    "frpm.charter school number"
+   ],
+   "entity": "charter info",
+   "phrases": [
+    "charter",
+    "charter status",
+    "funding"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "satscores.sname",
+    "satscores.dname",
+    "satscores.cname"
+   ],
+   "entity": "SAT record name",
+   "phrases": [
+    "name",
+    "where",
+    "institution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.school",
+    "schools.district",
+    "schools.county"
+   ],
+   "entity": "school organization",
+   "phrases": [
+    "name",
+    "institution",
+    "administrative unit"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "frpm",
+    "satscores"
+   ],
+   "entity": "school statistics",
+   "phrases": [
+    "school statistics",
+    "student data",
+    "school figures",
+    "numbers about the school"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.school",
+    "frpm.school name",
+    "satscores.sname"
+   ],
+   "entity": "school",
+   "phrases": [
+    "school name",
+    "name of the school",
+    "what the school is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.district",
+    "frpm.district name",
+    "satscores.dname"
+   ],
+   "entity": "district",
+   "phrases": [
+    "district",
+    "school district name",
+    "which district"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.county",
+    "frpm.county name",
+    "satscores.cname",
+    "frpm.county code"
+   ],
+   "entity": "county",
+   "phrases": [
+    "county",
+    "which county",
+    "county name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.charter",
+    "frpm.charter school (y/n)"
+   ],
+   "entity": "school",
+   "phrases": [
+    "is it a charter school",
+    "charter school",
+    "charter or not"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.edopsname",
+    "frpm.educational option type",
+    "schools.edopscode"
+   ],
+   "entity": "school",
+   "phrases": [
+    "educational option",
+    "program type",
+    "type of education offered"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.soctype",
+    "frpm.school type",
+    "schools.doctype",
+    "frpm.district type"
+   ],
+   "entity": "school",
+   "phrases": [
+    "school type",
+    "kind of school",
+    "type of institution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.eilname",
+    "schools.eilcode",
+    "schools.gsoffered",
+    "schools.gsserved"
+   ],
+   "entity": "school",
+   "phrases": [
+    "school level",
+    "elementary or high school",
+    "grade span"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "schools.virtual",
+    "schools.magnet"
+   ],
+   "entity": "school",
+   "phrases": [
+    "special school format",
+    "online or magnet",
+    "school program kind"
+   ]
+  }
+ ]
+}

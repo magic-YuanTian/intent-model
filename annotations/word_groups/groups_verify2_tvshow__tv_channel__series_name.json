@@ -1,0 +1,158 @@
+{
+ "cartoon.directed_by|cartoon.written_by": {
+  "votes": [
+   0.88,
+   0.61,
+   0.84
+  ],
+  "questions": [
+   "Who worked on it?",
+   "Who worked on it?",
+   "Who worked on it?"
+  ],
+  "strength": 0.7766666666666667
+ },
+ "cartoon.original_air_date|cartoon.production_code": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_channel.country|tv_channel.language": {
+  "votes": [
+   0.0,
+   0.18,
+   0.18
+  ],
+  "questions": [
+   "",
+   "What is it in?",
+   "What is the channel's background?"
+  ],
+  "strength": 0.12
+ },
+ "tv_channel.program_name|tv_channel.show_name": {
+  "votes": [
+   0.96,
+   0.95,
+   0.97
+  ],
+  "questions": [
+   "What is the name of the channel?",
+   "What is its name?",
+   "What is the channel's name?"
+  ],
+  "strength": 0.96
+ },
+ "tv_channel.hight_definition_tv|tv_channel.pixel_aspect_ratio_par": {
+  "votes": [
+   0.49,
+   0.56,
+   0.58
+  ],
+  "questions": [
+   "What format is the channel in?",
+   "What format is it in?",
+   "What is the channel's format?"
+  ],
+  "strength": 0.5433333333333333
+ },
+ "tv_channel.package_option|tv_channel.pay_per_view_ppv": {
+  "votes": [
+   0.44,
+   0.47,
+   0.48
+  ],
+  "questions": [
+   "What subscription option does it have?",
+   "What package is it in?",
+   "What subscription option does the channel have?"
+  ],
+  "strength": 0.4633333333333333
+ },
+ "tv_series.18_49_rating_share|tv_series.rating|tv_series.share|tv_series.viewers_m|tv_series.weekly_rank": {
+  "votes": [
+   0.84,
+   0.69,
+   0.82
+  ],
+  "questions": [
+   "What were its ratings?",
+   "How did it do?",
+   "What are the episode's ratings?"
+  ],
+  "strength": 0.7833333333333332
+ },
+ "cartoon|tv_series": {
+  "votes": [
+   0.58,
+   0.12,
+   0.55
+  ],
+  "questions": [
+   "What episodes are there?",
+   "What episodes are there?",
+   "Can you show me the series?"
+  ],
+  "strength": 0.4166666666666667
+ },
+ "cartoon.channel|cartoon.title": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_channel.content|tv_channel.package_option": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "tv_series.air_date|tv_series.episode": {
+  "votes": [
+   0.46,
+   0.41,
+   0.12
+  ],
+  "questions": [
+   "When was the episode?",
+   "When was the episode?",
+   "What is the episode information?"
+  ],
+  "strength": 0.33
+ },
+ "tv_series.air_date|tv_series.weekly_rank": {
+  "votes": [
+   0.0,
+   0.08,
+   0.28
+  ],
+  "questions": [
+   "",
+   "When did it air?",
+   "How did it do that week?"
+  ],
+  "strength": 0.12000000000000001
+ }
+}

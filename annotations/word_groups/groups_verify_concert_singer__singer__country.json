@@ -1,0 +1,18 @@
+{
+ "singer.citizenship|singer.nationality": {
+  "strength": 0.78,
+  "word": "country"
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "strength": 0.88,
+  "word": "attendance"
+ },
+ "concert.year|singer.song_release_year": {
+  "strength": 0.3,
+  "word": "year"
+ },
+ "concert.concert_name|singer.name|stadium.name": {
+  "strength": 0.3,
+  "word": "name"
+ }
+}

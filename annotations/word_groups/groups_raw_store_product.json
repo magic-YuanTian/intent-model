@@ -1,0 +1,344 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "district.headquartered_city",
+    "district.city_population",
+    "district.city_area"
+   ],
+   "entity": "district's headquarters city",
+   "phrases": [
+    "city details",
+    "headquarters city info",
+    "about the city",
+    "city characteristics",
+    "city stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.dimensions",
+    "product.max_page_size"
+   ],
+   "entity": "product's physical size and paper size capacity",
+   "phrases": [
+    "size",
+    "dimensions and capacity",
+    "physical specs",
+    "how big it is",
+    "format size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.dpi",
+    "product.pages_per_minute_color"
+   ],
+   "entity": "product's scanning performance",
+   "phrases": [
+    "performance",
+    "speed and quality",
+    "scan specs",
+    "how well it scans",
+    "technical performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.type",
+    "store.area_size",
+    "store.number_of_product_category",
+    "store.ranking"
+   ],
+   "entity": "store's business profile and scale",
+   "phrases": [
+    "store details",
+    "store profile",
+    "about the store",
+    "store characteristics",
+    "store stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.area_size",
+    "store.number_of_product_category"
+   ],
+   "entity": "store's size and scale",
+   "phrases": [
+    "size",
+    "scale",
+    "capacity",
+    "how large it is",
+    "store extent"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "store_district",
+    "store_product"
+   ],
+   "entity": "associations involving a store",
+   "phrases": [
+    "store links",
+    "store relationships",
+    "store mapping",
+    "store connections",
+    "store assignments"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.district_name",
+    "district.headquartered_city"
+   ],
+   "entity": "district",
+   "phrases": [
+    "place name and headquarters",
+    "district identity",
+    "district and its main city"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.product",
+    "product.dimensions",
+    "product.dpi",
+    "product.pages_per_minute_color",
+    "product.max_page_size",
+    "product.interface"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product details",
+    "product profile",
+    "scanner specs",
+    "about the product",
+    "item characteristics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.dimensions",
+    "product.max_page_size",
+    "product.interface"
+   ],
+   "entity": "product",
+   "phrases": [
+    "physical and connectivity specs",
+    "hardware specs",
+    "device setup details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.store_name",
+    "store.type"
+   ],
+   "entity": "store",
+   "phrases": [
+    "store identity",
+    "store basics",
+    "name and type"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.store_name",
+    "store.type",
+    "store.area_size",
+    "store.number_of_product_category",
+    "store.ranking"
+   ],
+   "entity": "store",
+   "phrases": [
+    "store information",
+    "store overview",
+    "full store profile",
+    "about this store"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "district.headquartered_city",
+    "district.city_population",
+    "district.city_area"
+   ],
+   "entity": "district's headquarters city",
+   "phrases": [
+    "city details",
+    "headquarters city info",
+    "about the city",
+    "city characteristics",
+    "city stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.dimensions",
+    "product.max_page_size"
+   ],
+   "entity": "product's physical size and paper size capacity",
+   "phrases": [
+    "size",
+    "dimensions and capacity",
+    "physical specs",
+    "how big it is",
+    "format size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.dpi",
+    "product.pages_per_minute_color"
+   ],
+   "entity": "product's scanning performance",
+   "phrases": [
+    "performance",
+    "speed and quality",
+    "scan specs",
+    "how well it scans",
+    "technical performance"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.type",
+    "store.area_size",
+    "store.number_of_product_category",
+    "store.ranking"
+   ],
+   "entity": "store's business profile and scale",
+   "phrases": [
+    "store details",
+    "store profile",
+    "about the store",
+    "store characteristics",
+    "store stats"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.area_size",
+    "store.number_of_product_category"
+   ],
+   "entity": "store's size and scale",
+   "phrases": [
+    "size",
+    "scale",
+    "capacity",
+    "how large it is",
+    "store extent"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "store_district",
+    "store_product"
+   ],
+   "entity": "associations involving a store",
+   "phrases": [
+    "store links",
+    "store relationships",
+    "store mapping",
+    "store connections",
+    "store assignments"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "district.district_name",
+    "district.headquartered_city"
+   ],
+   "entity": "district",
+   "phrases": [
+    "place name and headquarters",
+    "district identity",
+    "district and its main city"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.product",
+    "product.dimensions",
+    "product.dpi",
+    "product.pages_per_minute_color",
+    "product.max_page_size",
+    "product.interface"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product details",
+    "product profile",
+    "scanner specs",
+    "about the product",
+    "item characteristics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "product.dimensions",
+    "product.max_page_size",
+    "product.interface"
+   ],
+   "entity": "product",
+   "phrases": [
+    "physical and connectivity specs",
+    "hardware specs",
+    "device setup details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.store_name",
+    "store.type"
+   ],
+   "entity": "store",
+   "phrases": [
+    "store identity",
+    "store basics",
+    "name and type"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "store.store_name",
+    "store.type",
+    "store.area_size",
+    "store.number_of_product_category",
+    "store.ranking"
+   ],
+   "entity": "store",
+   "phrases": [
+    "store information",
+    "store overview",
+    "full store profile",
+    "about this store"
+   ]
+  }
+ ]
+}

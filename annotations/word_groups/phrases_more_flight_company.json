@@ -1,0 +1,22 @@
+{
+ "airport.iata|airport.icao": [
+  "short code",
+  "ID",
+  "letters",
+  "designator",
+  "tag",
+  "symbol",
+  "ticket code",
+  "three letters"
+ ],
+ "airport.iata|airport.icao|airport.name": [
+  "called",
+  "named",
+  "code or name",
+  "how it's known",
+  "title",
+  "handle",
+  "tag",
+  "ID"
+ ]
+}

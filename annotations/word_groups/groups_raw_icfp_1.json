@@ -1,0 +1,131 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "authors.lname",
+    "authors.fname"
+   ],
+   "entity": "author",
+   "phrases": [
+    "name",
+    "author name",
+    "who the author is",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "authorship.instid",
+    "authorship.authorder"
+   ],
+   "entity": "authorship record for an author's contribution to a paper",
+   "phrases": [
+    "author details",
+    "contribution information",
+    "author record",
+    "participation details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "authors",
+    "inst"
+   ],
+   "entity": "party associated with a paper through authorship",
+   "phrases": [
+    "participant",
+    "person or organization",
+    "who was involved",
+    "contributor side"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "inst.name",
+    "inst.country"
+   ],
+   "entity": "institution",
+   "phrases": [
+    "institution details",
+    "organization information",
+    "affiliation details",
+    "where the institution is"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "authors",
+    "inst"
+   ],
+   "entity": "authorship party",
+   "phrases": [
+    "affiliation side",
+    "author and institution",
+    "people and organizations involved"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "authors.lname",
+    "authors.fname"
+   ],
+   "entity": "author",
+   "phrases": [
+    "name",
+    "author name",
+    "who the author is",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "authorship.instid",
+    "authorship.authorder"
+   ],
+   "entity": "authorship record for an author's contribution to a paper",
+   "phrases": [
+    "author details",
+    "contribution information",
+    "author record",
+    "participation details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "authors",
+    "inst"
+   ],
+   "entity": "party associated with a paper through authorship",
+   "phrases": [
+    "participant",
+    "person or organization",
+    "who was involved",
+    "contributor side"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "inst.name",
+    "inst.country"
+   ],
+   "entity": "institution",
+   "phrases": [
+    "institution details",
+    "organization information",
+    "affiliation details",
+    "where the institution is"
+   ]
+  }
+ ]
+}

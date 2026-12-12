@@ -1,0 +1,121 @@
+{
+ "comments|posthistory": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "edit"
+ },
+ "posts.closeddate|posts.communityowneddate|posts.creaiondate|posts.lasactivitydate|posts.lasteditdate": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.05,
+  "different": 0.25,
+  "word": "post date"
+ },
+ "posts.lasteditordisplayname|posts.lasteditoruserid|posts.ownerdisplayname|posts.owneruserid": {
+  "duplicates": 0.1,
+  "alternatives": 0.6,
+  "parts": 0.1,
+  "different": 0.2,
+  "word": "author"
+ },
+ "posts.answercount|posts.commentcount|posts.favoritecount|posts.score|posts.viewcount": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.05,
+  "different": 0.25,
+  "word": "popularity"
+ },
+ "posts.body|posts.tags|posts.title": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.15,
+  "different": 0.5,
+  "word": "post text"
+ },
+ "users.downvotes|users.reputation|users.upvotes|users.views": {
+  "duplicates": 0.0,
+  "alternatives": 0.6,
+  "parts": 0.05,
+  "different": 0.35,
+  "word": "reputation"
+ },
+ "users.creationdate|users.lastaccessdate": {
+  "duplicates": 0.0,
+  "alternatives": 0.5,
+  "parts": 0.1,
+  "different": 0.4,
+  "word": "user date"
+ },
+ "users.aboutme|users.displayname|users.profileimageurl|users.websiteurl": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "profile"
+ },
+ "users.age|users.location": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.1,
+  "different": 0.7,
+  "word": "background"
+ },
+ "badges|comments|votes": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.0,
+  "different": 0.7,
+  "word": "user activity"
+ },
+ "comments.text|posthistory.comment|posthistory.text": {
+  "duplicates": 0.05,
+  "alternatives": 0.6,
+  "parts": 0.0,
+  "different": 0.35,
+  "word": "comment"
+ },
+ "badges.date|comments.creationdate|posthistory.creationdate|postlinks.creationdate|votes.creationdate": {
+  "duplicates": 0.1,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.4,
+  "word": "date"
+ },
+ "comments.userdisplayname|posthistory.userdisplayname|users.displayname": {
+  "duplicates": 0.4,
+  "alternatives": 0.45,
+  "parts": 0.0,
+  "different": 0.15,
+  "word": "user name"
+ },
+ "tags.excerptpostid|tags.wikipostid": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.1,
+  "different": 0.5,
+  "word": "tag description"
+ },
+ "comments.score|posts.score": {
+  "duplicates": 0.0,
+  "alternatives": 0.55,
+  "parts": 0.0,
+  "different": 0.45,
+  "word": "score"
+ },
+ "posts.tags|tags.tagname": {
+  "duplicates": 0.4,
+  "alternatives": 0.4,
+  "parts": 0.0,
+  "different": 0.2,
+  "word": "tag"
+ },
+ "postlinks.postid|postlinks.relatedpostid": {
+  "duplicates": 0.0,
+  "alternatives": 0.15,
+  "parts": 0.4,
+  "different": 0.45,
+  "word": "linked posts"
+ }
+}

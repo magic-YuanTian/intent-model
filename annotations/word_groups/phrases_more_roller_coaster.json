@@ -1,0 +1,21 @@
+{
+ "country.area|country.population": [
+  "dimensions",
+  "how large",
+  "extent",
+  "footprint",
+  "how many and how wide",
+  "figures",
+  "numbers"
+ ],
+ "roller_coaster.height|roller_coaster.length|roller_coaster.speed": [
+  "dimensions",
+  "figures",
+  "numbers",
+  "vital stats",
+  "thrill factors",
+  "power",
+  "how big and fast",
+  "performance"
+ ]
+}

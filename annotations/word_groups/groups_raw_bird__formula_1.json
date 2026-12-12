@@ -1,0 +1,424 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "circuits.location",
+    "circuits.country"
+   ],
+   "entity": "circuit",
+   "phrases": [
+    "where it is",
+    "place",
+    "venue location",
+    "whereabouts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "circuits.lat",
+    "circuits.lng",
+    "circuits.alt"
+   ],
+   "entity": "circuit",
+   "phrases": [
+    "coordinates",
+    "position on the map",
+    "geographic position"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "drivers.forename",
+    "drivers.surname",
+    "drivers.code"
+   ],
+   "entity": "driver",
+   "phrases": [
+    "driver's name",
+    "who the driver is",
+    "what the driver is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "drivers.nationality",
+    "drivers.dob"
+   ],
+   "entity": "driver",
+   "phrases": [
+    "background",
+    "origin of the driver",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "results.time",
+    "results.milliseconds",
+    "results.fastestlaptime"
+   ],
+   "entity": "race result",
+   "phrases": [
+    "how fast",
+    "finishing time",
+    "race duration"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "results.position",
+    "results.positionorder",
+    "results.grid",
+    "results.rank"
+   ],
+   "entity": "race result",
+   "phrases": [
+    "placing",
+    "ranking",
+    "standing",
+    "finish order"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "qualifying.q1",
+    "qualifying.q2",
+    "qualifying.q3"
+   ],
+   "entity": "qualifying entry",
+   "phrases": [
+    "qualifying time",
+    "lap time in qualifying",
+    "session time"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pitstops.duration",
+    "pitstops.milliseconds",
+    "pitstops.time"
+   ],
+   "entity": "pit stop",
+   "phrases": [
+    "how long the stop took",
+    "pit time",
+    "stop length"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "driverstandings",
+    "constructorstandings"
+   ],
+   "entity": "championship standings",
+   "phrases": [
+    "standings",
+    "championship table",
+    "points table"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "drivers",
+    "constructors"
+   ],
+   "entity": "competitor",
+   "phrases": [
+    "competitor",
+    "entrant",
+    "racing participant"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "races.year",
+    "races.round",
+    "races.date",
+    "races.time"
+   ],
+   "entity": "race",
+   "phrases": [
+    "when the race was held",
+    "race date",
+    "season and timing",
+    "schedule"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "results.fastestlap",
+    "results.fastestlapspeed",
+    "results.rank"
+   ],
+   "entity": "result",
+   "phrases": [
+    "fastest lap performance",
+    "best lap",
+    "top speed in the race"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "laptimes.time",
+    "laptimes.milliseconds"
+   ],
+   "entity": "lap time",
+   "phrases": [
+    "lap time",
+    "how long the lap took",
+    "lap duration"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "circuits.name",
+    "circuits.circuitref"
+   ],
+   "entity": "circuit",
+   "phrases": [
+    "circuit name",
+    "track name",
+    "what the track is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "constructors.name",
+    "constructors.constructorref",
+    "constructors.nationality"
+   ],
+   "entity": "constructor",
+   "phrases": [
+    "team identity",
+    "team name and origin",
+    "which team"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "circuits.location",
+    "circuits.country"
+   ],
+   "entity": "circuit",
+   "phrases": [
+    "where it is",
+    "place",
+    "venue location",
+    "whereabouts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "circuits.lat",
+    "circuits.lng",
+    "circuits.alt"
+   ],
+   "entity": "circuit",
+   "phrases": [
+    "coordinates",
+    "position on the map",
+    "geographic position"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "drivers.forename",
+    "drivers.surname",
+    "drivers.code"
+   ],
+   "entity": "driver",
+   "phrases": [
+    "driver's name",
+    "who the driver is",
+    "what the driver is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "drivers.nationality",
+    "drivers.dob"
+   ],
+   "entity": "driver",
+   "phrases": [
+    "background",
+    "origin of the driver",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "results.time",
+    "results.milliseconds",
+    "results.fastestlaptime"
+   ],
+   "entity": "race result",
+   "phrases": [
+    "how fast",
+    "finishing time",
+    "race duration"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "results.position",
+    "results.positionorder",
+    "results.grid",
+    "results.rank"
+   ],
+   "entity": "race result",
+   "phrases": [
+    "placing",
+    "ranking",
+    "standing",
+    "finish order"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "qualifying.q1",
+    "qualifying.q2",
+    "qualifying.q3"
+   ],
+   "entity": "qualifying entry",
+   "phrases": [
+    "qualifying time",
+    "lap time in qualifying",
+    "session time"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pitstops.duration",
+    "pitstops.milliseconds",
+    "pitstops.time"
+   ],
+   "entity": "pit stop",
+   "phrases": [
+    "how long the stop took",
+    "pit time",
+    "stop length"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "driverstandings",
+    "constructorstandings"
+   ],
+   "entity": "championship standings",
+   "phrases": [
+    "standings",
+    "championship table",
+    "points table"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "drivers",
+    "constructors"
+   ],
+   "entity": "competitor",
+   "phrases": [
+    "competitor",
+    "entrant",
+    "racing participant"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "races.year",
+    "races.round",
+    "races.date",
+    "races.time"
+   ],
+   "entity": "race",
+   "phrases": [
+    "when the race was held",
+    "race date",
+    "season and timing",
+    "schedule"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "results.fastestlap",
+    "results.fastestlapspeed",
+    "results.rank"
+   ],
+   "entity": "result",
+   "phrases": [
+    "fastest lap performance",
+    "best lap",
+    "top speed in the race"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "laptimes.time",
+    "laptimes.milliseconds"
+   ],
+   "entity": "lap time",
+   "phrases": [
+    "lap time",
+    "how long the lap took",
+    "lap duration"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "circuits.name",
+    "circuits.circuitref"
+   ],
+   "entity": "circuit",
+   "phrases": [
+    "circuit name",
+    "track name",
+    "what the track is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "constructors.name",
+    "constructors.constructorref",
+    "constructors.nationality"
+   ],
+   "entity": "constructor",
+   "phrases": [
+    "team identity",
+    "team name and origin",
+    "which team"
+   ]
+  }
+ ]
+}

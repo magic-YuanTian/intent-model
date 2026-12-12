@@ -1,0 +1,106 @@
+{
+ "documents.file_name|documents.record_name": {
+  "votes": [
+   0.96,
+   0.96,
+   0.96
+  ],
+  "questions": [
+   "What is the document name?",
+   "What is the name of the document?",
+   "What is the name of the document?"
+  ],
+  "strength": 0.96
+ },
+ "documents.document_description|documents.file_name|documents.record_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "documents.document_description|documents.other_details": {
+  "votes": [
+   0.56,
+   0.62,
+   0.47
+  ],
+  "questions": [
+   "What is the description?",
+   "What is the description of the document?",
+   "What is the description?"
+  ],
+  "strength": 0.55
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "votes": [
+   0.93,
+   0.93,
+   0.95
+  ],
+  "questions": [
+   "What is the effective date?",
+   "What is the effective date of the template?",
+   "What is the effective date of the template?"
+  ],
+  "strength": 0.9366666666666666
+ },
+ "documents|templates": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "documents.document_description|documents.file_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "templates.template_details|templates.template_type_code": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "paragraphs.other_details|paragraphs.paragraph_text": {
+  "votes": [
+   0.0,
+   0.0,
+   0.42
+  ],
+  "questions": [
+   "",
+   "",
+   "What are the paragraph details?"
+  ],
+  "strength": 0.13999999999999999
+ }
+}

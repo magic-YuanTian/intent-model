@@ -1,0 +1,37 @@
+{
+ "manufacturer.num_of_factories|manufacturer.num_of_shops": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.19,
+  "word": "facilities"
+ },
+ "furniture|manufacturer": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "records"
+ },
+ "furniture.market_rate|furniture.num_of_component": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "details"
+ },
+ "manufacturer.num_of_factories|manufacturer.num_of_shops|manufacturer.open_year": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "company details"
+ },
+ "furniture_manufacte.manufacturer_id|furniture_manufacte.price_in_dollar": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "manufacturer info"
+ }
+}

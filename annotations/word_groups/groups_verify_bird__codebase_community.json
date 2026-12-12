@@ -1,0 +1,70 @@
+{
+ "comments|posthistory": {
+  "strength": 0.1,
+  "word": "edit"
+ },
+ "posts.closeddate|posts.communityowneddate|posts.creaiondate|posts.lasactivitydate|posts.lasteditdate": {
+  "strength": 0.5,
+  "word": "post date"
+ },
+ "posts.lasteditordisplayname|posts.lasteditoruserid|posts.ownerdisplayname|posts.owneruserid": {
+  "strength": 0.45,
+  "word": "author"
+ },
+ "posts.answercount|posts.commentcount|posts.favoritecount|posts.score|posts.viewcount": {
+  "strength": 0.6,
+  "word": "popularity"
+ },
+ "posts.body|posts.tags|posts.title": {
+  "strength": 0.3,
+  "word": "post text"
+ },
+ "users.downvotes|users.reputation|users.upvotes|users.views": {
+  "strength": 0.45,
+  "word": "reputation"
+ },
+ "users.creationdate|users.lastaccessdate": {
+  "strength": 0.3,
+  "word": "user date"
+ },
+ "users.aboutme|users.displayname|users.profileimageurl|users.websiteurl": {
+  "strength": 0.1,
+  "word": "profile"
+ },
+ "users.age|users.location": {
+  "strength": 0.05,
+  "word": "background"
+ },
+ "badges|comments|votes": {
+  "strength": 0.1,
+  "word": "feedback"
+ },
+ "comments.text|posthistory.comment|posthistory.text": {
+  "strength": 0.3,
+  "word": "comment"
+ },
+ "badges.date|comments.creationdate|posthistory.creationdate|postlinks.creationdate|votes.creationdate": {
+  "strength": 0.3,
+  "word": "date"
+ },
+ "comments.userdisplayname|posthistory.userdisplayname|users.displayname": {
+  "strength": 0.5,
+  "word": "user name"
+ },
+ "tags.excerptpostid|tags.wikipostid": {
+  "strength": 0.1,
+  "word": "tag description"
+ },
+ "comments.score|posts.score": {
+  "strength": 0.3,
+  "word": "score"
+ },
+ "posts.tags|tags.tagname": {
+  "strength": 0.5,
+  "word": "tag"
+ },
+ "postlinks.postid|postlinks.relatedpostid": {
+  "strength": 0.15,
+  "word": "linked posts"
+ }
+}

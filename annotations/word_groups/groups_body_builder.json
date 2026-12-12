@@ -1,0 +1,59 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "body_builder.snatch",
+   "body_builder.clean_jerk"
+  ],
+  "entity": "a body builder's lift results",
+  "phrases": [
+   "lift",
+   "event",
+   "discipline",
+   "performance",
+   "weightlifting result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.height",
+   "people.weight"
+  ],
+  "entity": "a person",
+  "phrases": [
+   "size",
+   "build",
+   "physical stats",
+   "measurements",
+   "body metrics"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "body_builder.snatch",
+   "body_builder.clean_jerk",
+   "body_builder.total"
+  ],
+  "entity": "body_builder",
+  "phrases": [
+   "results",
+   "competition results",
+   "lifting totals"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.birth_date",
+   "people.birth_place"
+  ],
+  "entity": "people",
+  "phrases": [
+   "birth details",
+   "birth information",
+   "birth record"
+  ]
+ }
+]

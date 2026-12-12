@@ -1,0 +1,75 @@
+{
+ "documents.file_name|documents.record_name": {
+  "alone": [
+   6.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "documents.document_description|documents.file_name|documents.record_name": {
+  "alone": [
+   0.0,
+   2.0,
+   3.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "documents.document_description|documents.other_details": {
+  "alone": [
+   4.0,
+   3.0
+  ],
+  "all": 1.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "documents|templates": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "documents.document_description|documents.file_name": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 6.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "templates.template_details|templates.template_type_code": {
+  "alone": [
+   2.0,
+   4.0
+  ],
+  "all": 3.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "paragraphs.other_details|paragraphs.paragraph_text": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ }
+}

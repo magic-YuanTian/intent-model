@@ -1,0 +1,51 @@
+{
+ "festival_detail.chair_name|festival_detail.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "festival details"
+ },
+ "festival_detail.num_of_audience|festival_detail.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.05,
+  "different": 0.82,
+  "word": "festival stats"
+ },
+ "artwork|festival_detail": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "entertainment awards data"
+ },
+ "artwork.name|artwork.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.9,
+  "different": 0.0,
+  "word": "artwork"
+ },
+ "festival_detail.festival_name|festival_detail.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.72,
+  "different": 0.15,
+  "word": "festival"
+ },
+ "festival_detail.festival_name|festival_detail.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.18,
+  "different": 0.71,
+  "word": "festival"
+ },
+ "festival_detail.chair_name|festival_detail.festival_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.12,
+  "different": 0.78,
+  "word": "festival"
+ }
+}

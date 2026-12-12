@@ -1,0 +1,36 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "singer.earnings_millions",
+    "singer.income_millions"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "money made",
+    "financial amount",
+    "how much they made",
+    "annual money",
+    "monetary figure"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "singer.earnings_millions",
+    "singer.income_millions"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "money made",
+    "financial amount",
+    "how much they made",
+    "annual money",
+    "monetary figure"
+   ]
+  }
+ ]
+}

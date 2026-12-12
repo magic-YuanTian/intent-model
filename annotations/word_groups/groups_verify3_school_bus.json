@@ -1,0 +1,51 @@
+{
+ "driver.home_city|driver.party": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "affiliation"
+ },
+ "school.grade|school.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.04,
+  "different": 0.77,
+  "word": "school info"
+ },
+ "school.location|school.school": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.78,
+  "different": 0.15,
+  "word": "school"
+ },
+ "school_bus.if_full_time|school_bus.years_working": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.69,
+  "word": "job status"
+ },
+ "driver|school": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "entity"
+ },
+ "driver.age|driver.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "driver info"
+ },
+ "school.grade|school.location|school.school|school.type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.73,
+  "word": "school info"
+ }
+}

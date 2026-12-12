@@ -1,0 +1,70 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "transactions_1k.amount",
+   "transactions_1k.price",
+   "yearmonth.consumption"
+  ],
+  "entity": "purchase quantity or spending",
+  "phrases": [
+   "how much",
+   "spending",
+   "total",
+   "consumption"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "transactions_1k.date",
+   "transactions_1k.time"
+  ],
+  "entity": "transaction timing",
+  "phrases": [
+   "when",
+   "timestamp",
+   "time of purchase"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "gasstations.segment",
+   "gasstations.chainid",
+   "gasstations.country"
+  ],
+  "entity": "gas station category",
+  "phrases": [
+   "type of station",
+   "category",
+   "classification"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.segment",
+   "customers.currency"
+  ],
+  "entity": "customer category",
+  "phrases": [
+   "type of customer",
+   "category",
+   "customer class"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customers",
+   "gasstations"
+  ],
+  "entity": "transaction parties",
+  "phrases": [
+   "party",
+   "buyer or seller",
+   "entity involved"
+  ]
+ }
+]

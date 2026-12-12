@@ -1,0 +1,303 @@
+{
+ "estates.date_on_market|estates.date_sold": {
+  "duplicates": 0.01,
+  "alternatives": 0.84,
+  "parts": 0.12,
+  "different": 0.03,
+  "word": "dates"
+ },
+ "estates.agreed_selling_price|estates.buyer_offered_price|estates.vendor_requested_price": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.02,
+  "different": 0.02,
+  "word": "price"
+ },
+ "estates.apt_feature_1|estates.apt_feature_2|estates.apt_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "apartment features"
+ },
+ "estates.fld_feature_1|estates.fld_feature_2|estates.fld_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "field features"
+ },
+ "estates.hse_feature_1|estates.hse_feature_2|estates.hse_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "house features"
+ },
+ "estates.oth_feature_1|estates.oth_feature_2|estates.oth_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "other-property features"
+ },
+ "estates.shp_feature_1|estates.shp_feature_2|estates.shp_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "shop features"
+ },
+ "real_estate_listings.date_on_market|real_estate_listings.date_sold": {
+  "duplicates": 0.01,
+  "alternatives": 0.84,
+  "parts": 0.12,
+  "different": 0.03,
+  "word": "dates"
+ },
+ "real_estate_listings.agreed_selling_price|real_estate_listings.buyer_offered_price|real_estate_listings.vendor_requested_price": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.02,
+  "different": 0.02,
+  "word": "price"
+ },
+ "real_estate_listings.apt_feature_1|real_estate_listings.apt_feature_2|real_estate_listings.apt_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "apartment features"
+ },
+ "real_estate_listings.fld_feature_1|real_estate_listings.fld_feature_2|real_estate_listings.fld_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "field features"
+ },
+ "real_estate_listings.hse_feature_1|real_estate_listings.hse_feature_2|real_estate_listings.hse_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "house features"
+ },
+ "real_estate_listings.oth_feature_1|real_estate_listings.oth_feature_2|real_estate_listings.oth_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "other-property features"
+ },
+ "real_estate_listings.shp_feature_1|real_estate_listings.shp_feature_2|real_estate_listings.shp_feature_3": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.17,
+  "different": 0.03,
+  "word": "shop features"
+ },
+ "estates|real_estate_listings": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "properties"
+ },
+ "estates.property_address|estates.property_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.86,
+  "different": 0.05,
+  "word": "property details"
+ },
+ "real_estate_listings.property_address|real_estate_listings.property_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.86,
+  "different": 0.05,
+  "word": "property details"
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "duplicates": 0.020000000000000004,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.08000000000000002,
+  "word": "feature"
+ },
+ "estates.property_type_code|real_estate_listings.property_type_code": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "property type"
+ },
+ "estates.date_on_market|real_estate_listings.date_on_market": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "date on market"
+ },
+ "estates.date_sold|real_estate_listings.date_sold": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "date sold"
+ },
+ "estates.property_name|real_estate_listings.property_name": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "property name"
+ },
+ "estates.property_address|real_estate_listings.property_address": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "property address"
+ },
+ "estates.room_count|real_estate_listings.room_count": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "room count"
+ },
+ "estates.vendor_requested_price|real_estate_listings.vendor_requested_price": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "vendor requested price"
+ },
+ "estates.buyer_offered_price|real_estate_listings.buyer_offered_price": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "buyer offered price"
+ },
+ "estates.agreed_selling_price|real_estate_listings.agreed_selling_price": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "agreed selling price"
+ },
+ "estates.apt_feature_1|real_estate_listings.apt_feature_1": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "apartment feature 1"
+ },
+ "estates.apt_feature_2|real_estate_listings.apt_feature_2": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "apartment feature 2"
+ },
+ "estates.apt_feature_3|real_estate_listings.apt_feature_3": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "apartment feature 3"
+ },
+ "estates.fld_feature_1|real_estate_listings.fld_feature_1": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "field feature 1"
+ },
+ "estates.fld_feature_2|real_estate_listings.fld_feature_2": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "field feature 2"
+ },
+ "estates.fld_feature_3|real_estate_listings.fld_feature_3": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "field feature 3"
+ },
+ "estates.hse_feature_1|real_estate_listings.hse_feature_1": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "house feature 1"
+ },
+ "estates.hse_feature_2|real_estate_listings.hse_feature_2": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "house feature 2"
+ },
+ "estates.hse_feature_3|real_estate_listings.hse_feature_3": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "house feature 3"
+ },
+ "estates.oth_feature_1|real_estate_listings.oth_feature_1": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "other property feature 1"
+ },
+ "estates.oth_feature_2|real_estate_listings.oth_feature_2": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "other property feature 2"
+ },
+ "estates.oth_feature_3|real_estate_listings.oth_feature_3": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "other property feature 3"
+ },
+ "estates.shp_feature_1|real_estate_listings.shp_feature_1": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "shop feature 1"
+ },
+ "estates.shp_feature_2|real_estate_listings.shp_feature_2": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "shop feature 2"
+ },
+ "estates.shp_feature_3|real_estate_listings.shp_feature_3": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "shop feature 3"
+ },
+ "estates.other_property_details|real_estate_listings.other_property_details": {
+  "duplicates": 0.99,
+  "alternatives": 0.005,
+  "parts": 0.0,
+  "different": 0.005,
+  "word": "other property details"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "commander"
+ },
+ "death.injured|death.killed": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "casualties"
+ },
+ "ship.disposition_of_ship|ship.location": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "ship status"
+ },
+ "death|ship": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "incident records"
+ },
+ "battle.date|battle.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.22,
+  "different": 0.68,
+  "word": "battle"
+ },
+ "ship.name|ship.ship_type": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.73,
+  "word": "ship"
+ },
+ "ship.ship_type|ship.tonnage": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "ship details"
+ },
+ "death.killed|death.note": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "death record"
+ },
+ "death.injured|death.note": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "death record"
+ },
+ "death.injured|death.killed|death.note": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.18,
+  "different": 0.77,
+  "word": "casualty details"
+ },
+ "battle|ship": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "battle-related records"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "minor_in.dno|student.major": [
+  "subject",
+  "area of study",
+  "discipline",
+  "studying",
+  "specialization",
+  "department",
+  "concentration",
+  "track"
+ ],
+ "course.instructor|student.advisor": [
+  "teacher",
+  "supervisor",
+  "mentor",
+  "lecturer",
+  "staff",
+  "guide",
+  "tutor",
+  "academic"
+ ]
+}

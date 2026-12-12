@@ -1,0 +1,22 @@
+{
+ "student.fname|student.lname": {
+  "strength": 0.1,
+  "word": "name"
+ },
+ "student.advisor|student.major": {
+  "strength": 0.25,
+  "word": "affiliation"
+ },
+ "pets.pet_age|pets.weight": {
+  "strength": 0.15,
+  "word": "size"
+ },
+ "student.age|student.city_code|student.sex": {
+  "strength": 0.1,
+  "word": "demographics"
+ },
+ "pets.pet_age|pets.pettype|pets.weight": {
+  "strength": 0.1,
+  "word": "pet details"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "market.num_of_employees|market.num_of_shops": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.21,
+  "word": "size"
+ },
+ "phone.memory_in_g|phone.price": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.03,
+  "different": 0.62,
+  "word": "specification"
+ },
+ "phone|phone_market": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.86,
+  "word": "phone inventory"
+ },
+ "market.district|market.ranking": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "market info"
+ },
+ "phone.carrier|phone.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.81,
+  "word": "phone details"
+ },
+ "phone_market.market_id|phone_market.phone_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.18,
+  "different": 0.75,
+  "word": "identifier"
+ },
+ "phone_market.market_id|phone_market.num_of_stock": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "market inventory"
+ },
+ "phone_market.num_of_stock|phone_market.phone_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "phone inventory"
+ }
+}

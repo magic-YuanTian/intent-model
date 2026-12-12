@@ -1,0 +1,116 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "device.package_version",
+    "device.applications"
+   ],
+   "entity": "device software/version details",
+   "phrases": [
+    "software version",
+    "system version",
+    "release version",
+    "firmware details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "shop",
+    "stock"
+   ],
+   "entity": "device availability at shops",
+   "phrases": [
+    "inventory",
+    "store availability",
+    "shop records",
+    "device listings"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.open_date",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "store details",
+    "shop information",
+    "branch details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.open_date",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "opening date",
+    "opened on",
+    "launch date"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "device.package_version",
+    "device.applications"
+   ],
+   "entity": "device software/version details",
+   "phrases": [
+    "software version",
+    "system version",
+    "release version",
+    "firmware details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "shop",
+    "stock"
+   ],
+   "entity": "device availability at shops",
+   "phrases": [
+    "inventory",
+    "store availability",
+    "shop records",
+    "device listings"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.location",
+    "shop.open_date",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "store details",
+    "shop information",
+    "branch details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shop.open_date",
+    "shop.open_year"
+   ],
+   "entity": "shop",
+   "phrases": [
+    "opening date",
+    "opened on",
+    "launch date"
+   ]
+  }
+ ]
+}

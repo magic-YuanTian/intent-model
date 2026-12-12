@@ -1,0 +1,149 @@
+{
+ "documents.receipt_date|documents.receipt_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.86,
+  "different": 0.05,
+  "word": "receipt"
+ },
+ "documents.document_status_code|documents.document_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "document code"
+ },
+ "documents.document_status_code|documents.shipping_agent_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.86,
+  "word": "document code"
+ },
+ "documents.document_type_code|documents.shipping_agent_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.16,
+  "parts": 0.01,
+  "different": 0.82,
+  "word": "code"
+ },
+ "circulation_history.copy_number|circulation_history.draft_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.72,
+  "different": 0.15,
+  "word": "copy reference"
+ },
+ "document_drafts.draft_details|document_drafts.draft_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.24,
+  "different": 0.67,
+  "word": "draft"
+ },
+ "draft_copies.copy_number|draft_copies.draft_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.74,
+  "different": 0.13,
+  "word": "copy reference"
+ },
+ "employees.employee_name|employees.role_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.06,
+  "different": 0.79,
+  "word": "employee"
+ },
+ "document_drafts|draft_copies": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.18,
+  "different": 0.57,
+  "word": "draft"
+ },
+ "circulation_history|documents_mailed": {
+  "duplicates": 0.02,
+  "alternatives": 0.34,
+  "parts": 0.06,
+  "different": 0.58,
+  "word": "document movement"
+ },
+ "addresses|employees": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.86,
+  "word": "people/contact records"
+ },
+ "ref_document_status|ref_document_types|ref_shipping_agents": {
+  "duplicates": 0.02,
+  "alternatives": 0.46,
+  "parts": 0.02,
+  "different": 0.5,
+  "word": "reference codes"
+ },
+ "documents.other_details|documents.receipt_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.04,
+  "different": 0.89,
+  "word": "document info"
+ },
+ "documents.other_details|documents.receipt_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.04,
+  "different": 0.89,
+  "word": "document info"
+ },
+ "document_drafts.document_id|document_drafts.draft_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.88,
+  "different": 0.05,
+  "word": "draft identifier"
+ },
+ "draft_copies.document_id|draft_copies.draft_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.88,
+  "different": 0.05,
+  "word": "draft identifier"
+ },
+ "draft_copies.copy_number|draft_copies.document_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.84,
+  "different": 0.07,
+  "word": "copy identifier"
+ },
+ "employees.employee_name|employees.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.05,
+  "different": 0.86,
+  "word": "employee info"
+ },
+ "circulation_history|document_drafts": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "draft activity"
+ },
+ "documents_mailed|draft_copies": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "distribution"
+ },
+ "documents_mailed|employees": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.05,
+  "different": 0.72,
+  "word": "recipient"
+ }
+}

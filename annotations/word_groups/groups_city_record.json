@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "city.city",
+   "city.hanzi",
+   "city.hanyu_pinyin"
+  ],
+  "entity": "city",
+  "phrases": [
+   "name",
+   "city name",
+   "what it's called",
+   "designation"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.regional_population",
+   "city.gdp"
+  ],
+  "entity": "city",
+  "phrases": [
+   "size",
+   "scale",
+   "overall stats",
+   "city figures"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "match.score",
+   "match.result"
+  ],
+  "entity": "match",
+  "phrases": [
+   "outcome",
+   "final numbers",
+   "match result",
+   "how it ended"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "hosting_city",
+   "temperature"
+  ],
+  "entity": "city",
+  "phrases": [
+   "city details",
+   "city information",
+   "facts about the city",
+   "city data"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "temperature.jan",
+   "temperature.feb",
+   "temperature.mar",
+   "temperature.apr",
+   "temperature.jun",
+   "temperature.jul",
+   "temperature.aug",
+   "temperature.sep",
+   "temperature.oct",
+   "temperature.nov",
+   "temperature.dec"
+  ],
+  "entity": "temperature",
+  "phrases": [
+   "monthly temperatures",
+   "temperatures by month",
+   "climate",
+   "weather"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "match.date",
+   "match.venue",
+   "match.competition"
+  ],
+  "entity": "match",
+  "phrases": [
+   "match details",
+   "game information",
+   "event details"
+  ]
+ }
+]

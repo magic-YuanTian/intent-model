@@ -1,0 +1,44 @@
+{
+ "shop.district|shop.location": {
+  "duplicates": 0.1,
+  "alternatives": 0.5,
+  "parts": 0.15,
+  "different": 0.25,
+  "word": "place"
+ },
+ "shop.manager_name|shop.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.4,
+  "parts": 0.05,
+  "different": 0.55,
+  "word": "name"
+ },
+ "evaluation.year_awarded|hiring.start_from": {
+  "duplicates": 0.0,
+  "alternatives": 0.35,
+  "parts": 0.05,
+  "different": 0.6,
+  "word": "year"
+ },
+ "employee.age|employee.city": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "personal details"
+ },
+ "hiring.is_full_time|hiring.start_from": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.05,
+  "different": 0.9,
+  "word": "employment terms"
+ },
+ "evaluation.bonus|evaluation.year_awarded": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.05,
+  "different": 0.85,
+  "word": "reward"
+ }
+}

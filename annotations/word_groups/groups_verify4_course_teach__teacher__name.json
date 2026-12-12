@@ -1,0 +1,11 @@
+{
+ "teacher.full_name|teacher.title": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "apartment_buildings.building_full_name|apartment_buildings.building_short_name": [
+  "called",
+  "title",
+  "label",
+  "known as",
+  "named",
+  "handle"
+ ],
+ "apartment_buildings.building_description|apartments.apt_type_code": [
+  "layout",
+  "category",
+  "sort",
+  "variety",
+  "format",
+  "class"
+ ]
+}

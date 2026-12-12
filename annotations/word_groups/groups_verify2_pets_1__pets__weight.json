@@ -1,0 +1,15 @@
+{
+ "pets.body_weight|pets.mass": {
+  "votes": [
+   0.99,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What is the pet's weight?",
+   "What is the pet's weight?",
+   "What is the pet's weight?"
+  ],
+  "strength": 0.9866666666666667
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "pets.body_weight|pets.mass": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

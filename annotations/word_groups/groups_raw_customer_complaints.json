@@ -1,0 +1,396 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "complaints.complaint_outcome_code",
+    "complaints.complaint_status_code"
+   ],
+   "entity": "complaint",
+   "phrases": [
+    "result",
+    "state",
+    "standing",
+    "what happened",
+    "resolution status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "complaints.complaint_status_code",
+    "complaints.complaint_type_code"
+   ],
+   "entity": "complaint",
+   "phrases": [
+    "details",
+    "classification",
+    "kind of issue",
+    "case info",
+    "issue category"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "complaints.date_complaint_raised",
+    "complaints.date_complaint_closed"
+   ],
+   "entity": "complaint",
+   "phrases": [
+    "timing",
+    "dates",
+    "when it happened",
+    "case timeline",
+    "important dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.address_line_1",
+    "customers.address_line_2",
+    "customers.town_city",
+    "customers.state"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "address",
+    "location",
+    "where they live",
+    "mailing details",
+    "place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.email_address",
+    "customers.phone_number"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact",
+    "contact details",
+    "how to reach them",
+    "contact info",
+    "communication details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.date_product_first_available",
+    "products.date_product_discontinued"
+   ],
+   "entity": "product",
+   "phrases": [
+    "availability period",
+    "dates",
+    "lifecycle",
+    "when it was sold",
+    "time on market"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_description"
+   ],
+   "entity": "product",
+   "phrases": [
+    "details",
+    "information",
+    "what it is",
+    "description info",
+    "product info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.first_name",
+    "staff.last_name"
+   ],
+   "entity": "staff member",
+   "phrases": [
+    "name",
+    "full name",
+    "who they are",
+    "person's name",
+    "identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.email_address",
+    "staff.phone_number"
+   ],
+   "entity": "staff member",
+   "phrases": [
+    "contact",
+    "contact details",
+    "how to reach them",
+    "contact info",
+    "communication details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "staff"
+   ],
+   "entity": "person linked to a complaint",
+   "phrases": [
+    "person",
+    "individual",
+    "contact",
+    "party involved",
+    "who it relates to"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_category_code"
+   ],
+   "entity": "products",
+   "phrases": [
+    "product type",
+    "what product",
+    "item category",
+    "product classification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_category_code",
+    "products.product_description"
+   ],
+   "entity": "products",
+   "phrases": [
+    "product details",
+    "item information",
+    "what kind of product",
+    "product summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.gender",
+    "staff.first_name",
+    "staff.last_name"
+   ],
+   "entity": "staff",
+   "phrases": [
+    "personal details",
+    "staff identity",
+    "who the staff member is",
+    "person details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "complaints.complaint_outcome_code",
+    "complaints.complaint_status_code"
+   ],
+   "entity": "complaint",
+   "phrases": [
+    "result",
+    "state",
+    "standing",
+    "what happened",
+    "resolution status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "complaints.complaint_status_code",
+    "complaints.complaint_type_code"
+   ],
+   "entity": "complaint",
+   "phrases": [
+    "details",
+    "classification",
+    "kind of issue",
+    "case info",
+    "issue category"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "complaints.date_complaint_raised",
+    "complaints.date_complaint_closed"
+   ],
+   "entity": "complaint",
+   "phrases": [
+    "timing",
+    "dates",
+    "when it happened",
+    "case timeline",
+    "important dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.address_line_1",
+    "customers.address_line_2",
+    "customers.town_city",
+    "customers.state"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "address",
+    "location",
+    "where they live",
+    "mailing details",
+    "place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.email_address",
+    "customers.phone_number"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact",
+    "contact details",
+    "how to reach them",
+    "contact info",
+    "communication details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.date_product_first_available",
+    "products.date_product_discontinued"
+   ],
+   "entity": "product",
+   "phrases": [
+    "availability period",
+    "dates",
+    "lifecycle",
+    "when it was sold",
+    "time on market"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_description"
+   ],
+   "entity": "product",
+   "phrases": [
+    "details",
+    "information",
+    "what it is",
+    "description info",
+    "product info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.first_name",
+    "staff.last_name"
+   ],
+   "entity": "staff member",
+   "phrases": [
+    "name",
+    "full name",
+    "who they are",
+    "person's name",
+    "identity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.email_address",
+    "staff.phone_number"
+   ],
+   "entity": "staff member",
+   "phrases": [
+    "contact",
+    "contact details",
+    "how to reach them",
+    "contact info",
+    "communication details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "staff"
+   ],
+   "entity": "person linked to a complaint",
+   "phrases": [
+    "person",
+    "individual",
+    "contact",
+    "party involved",
+    "who it relates to"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_category_code"
+   ],
+   "entity": "products",
+   "phrases": [
+    "product type",
+    "what product",
+    "item category",
+    "product classification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_category_code",
+    "products.product_description"
+   ],
+   "entity": "products",
+   "phrases": [
+    "product details",
+    "item information",
+    "what kind of product",
+    "product summary"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "staff.gender",
+    "staff.first_name",
+    "staff.last_name"
+   ],
+   "entity": "staff",
+   "phrases": [
+    "personal details",
+    "staff identity",
+    "who the staff member is",
+    "person details"
+   ]
+  }
+ ]
+}

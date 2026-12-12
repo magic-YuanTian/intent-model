@@ -1,0 +1,34 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "strength": 0.5,
+  "word": "manufacturer name"
+ },
+ "car_names.make|car_names.model": {
+  "strength": 0.5,
+  "word": "car name"
+ },
+ "cars_data.accelerate|cars_data.cylinders|cars_data.edispl|cars_data.horsepower|cars_data.mpg": {
+  "strength": 0.15,
+  "word": "specs"
+ },
+ "cars_data.edispl|cars_data.weight": {
+  "strength": 0.3,
+  "word": "size"
+ },
+ "car_names|model_list": {
+  "strength": 0.35,
+  "word": "model"
+ },
+ "continents|countries": {
+  "strength": 0.25,
+  "word": "region"
+ },
+ "car_makers|model_list": {
+  "strength": 0.2,
+  "word": "manufacturer"
+ },
+ "car_names.model|model_list.model": {
+  "strength": 0.3,
+  "word": "model"
+ }
+}

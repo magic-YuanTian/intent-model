@@ -1,0 +1,292 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.age",
+    "conductor.year_of_work"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "experience",
+    "background",
+    "career details",
+    "professional profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ensemble.record_company",
+    "ensemble.major_record_format"
+   ],
+   "entity": "ensemble",
+   "phrases": [
+    "recording details",
+    "release information",
+    "music distribution",
+    "recording profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.weekly_rank",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "popularity",
+    "audience metrics",
+    "performance statistics",
+    "viewership results",
+    "ratings information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.result",
+    "show.attendance"
+   ],
+   "entity": "show",
+   "phrases": [
+    "event details",
+    "show information",
+    "match details",
+    "event outcome"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "symphony.record_company",
+    "symphony.major_record_format"
+   ],
+   "entity": "symphony",
+   "phrases": [
+    "recording details",
+    "release information",
+    "music distribution",
+    "recording profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "ensemble",
+    "symphony"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "orchestra",
+    "ensemble",
+    "musical group",
+    "performing group"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.name",
+    "conductor.nationality"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "personal details",
+    "identity",
+    "biographical information",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ensemble.orchestra",
+    "ensemble.year_of_founded"
+   ],
+   "entity": "ensemble",
+   "phrases": [
+    "orchestra background",
+    "organization profile",
+    "ensemble details",
+    "founding information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.type",
+    "performance.date"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "performance details",
+    "event schedule",
+    "broadcast information",
+    "program details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "symphony.orchestra",
+    "symphony.year_of_founded"
+   ],
+   "entity": "symphony",
+   "phrases": [
+    "orchestra background",
+    "organization profile",
+    "ensemble details",
+    "founding information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.age",
+    "conductor.year_of_work"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "experience",
+    "background",
+    "career details",
+    "professional profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ensemble.record_company",
+    "ensemble.major_record_format"
+   ],
+   "entity": "ensemble",
+   "phrases": [
+    "recording details",
+    "release information",
+    "music distribution",
+    "recording profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.weekly_rank",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "popularity",
+    "audience metrics",
+    "performance statistics",
+    "viewership results",
+    "ratings information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.result",
+    "show.attendance"
+   ],
+   "entity": "show",
+   "phrases": [
+    "event details",
+    "show information",
+    "match details",
+    "event outcome"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "symphony.record_company",
+    "symphony.major_record_format"
+   ],
+   "entity": "symphony",
+   "phrases": [
+    "recording details",
+    "release information",
+    "music distribution",
+    "recording profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "ensemble",
+    "symphony"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "orchestra",
+    "ensemble",
+    "musical group",
+    "performing group"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.name",
+    "conductor.nationality"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "personal details",
+    "identity",
+    "biographical information",
+    "profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "ensemble.orchestra",
+    "ensemble.year_of_founded"
+   ],
+   "entity": "ensemble",
+   "phrases": [
+    "orchestra background",
+    "organization profile",
+    "ensemble details",
+    "founding information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.type",
+    "performance.date"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "performance details",
+    "event schedule",
+    "broadcast information",
+    "program details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "symphony.orchestra",
+    "symphony.year_of_founded"
+   ],
+   "entity": "symphony",
+   "phrases": [
+    "orchestra background",
+    "organization profile",
+    "ensemble details",
+    "founding information"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.country",
+   "broadcasting_channel.language"
+  ],
+  "entity": "broadcasting channel",
+  "phrases": [
+   "origin",
+   "background",
+   "where it's from",
+   "regional identity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.content",
+   "broadcasting_channel.package_option"
+  ],
+  "entity": "broadcasting channel",
+  "phrases": [
+   "offering",
+   "service details",
+   "what it provides",
+   "subscription details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.pixel_aspect_ratio_par",
+   "broadcasting_channel.hight_definition_tv"
+  ],
+  "entity": "broadcasting channel",
+  "phrases": [
+   "picture format",
+   "screen setup",
+   "display quality",
+   "technical format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.hight_definition_tv",
+   "broadcasting_channel.pay_per_view_ppv"
+  ],
+  "entity": "broadcasting channel",
+  "phrases": [
+   "service type",
+   "access format",
+   "how it's offered",
+   "viewing option"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.pay_per_view_ppv",
+   "broadcasting_channel.package_option"
+  ],
+  "entity": "broadcasting channel",
+  "phrases": [
+   "subscription",
+   "purchase option",
+   "access plan",
+   "billing setup"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.directed_by",
+   "cartoon.written_by"
+  ],
+  "entity": "cartoon episode",
+  "phrases": [
+   "creator",
+   "who made it",
+   "production staff",
+   "creative team"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.original_air_date",
+   "cartoon.production_code"
+  ],
+  "entity": "cartoon episode",
+  "phrases": [
+   "release details",
+   "publication info",
+   "episode record",
+   "production details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.country",
+   "television_channel.language"
+  ],
+  "entity": "television channel",
+  "phrases": [
+   "origin",
+   "background",
+   "where it's from",
+   "regional identity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.content",
+   "television_channel.package_option"
+  ],
+  "entity": "television channel",
+  "phrases": [
+   "offering",
+   "service details",
+   "what it provides",
+   "subscription details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.pixel_aspect_ratio_par",
+   "television_channel.hight_definition_tv"
+  ],
+  "entity": "television channel",
+  "phrases": [
+   "picture format",
+   "screen setup",
+   "display quality",
+   "technical format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.hight_definition_tv",
+   "television_channel.pay_per_view_ppv"
+  ],
+  "entity": "television channel",
+  "phrases": [
+   "service type",
+   "access format",
+   "how it's offered",
+   "viewing option"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.pay_per_view_ppv",
+   "television_channel.package_option"
+  ],
+  "entity": "television channel",
+  "phrases": [
+   "subscription",
+   "purchase option",
+   "access plan",
+   "billing setup"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.air_date",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv series episode",
+  "phrases": [
+   "broadcast performance period",
+   "release standing",
+   "when it aired and how it placed",
+   "schedule results"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.share",
+   "tv_series.18_49_rating_share",
+   "tv_series.viewers_m",
+   "tv_series.weekly_rank"
+  ],
+  "entity": "tv series episode",
+  "phrases": [
+   "ratings",
+   "audience performance",
+   "viewing figures",
+   "popularity metrics",
+   "how well it did"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "broadcasting_channel",
+   "television_channel"
+  ],
+  "entity": "channel",
+  "phrases": [
+   "channel",
+   "station",
+   "network",
+   "broadcaster"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.country",
+   "broadcasting_channel.language",
+   "broadcasting_channel.content"
+  ],
+  "entity": "broadcasting_channel",
+  "phrases": [
+   "channel profile",
+   "station identity",
+   "broadcast profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.content",
+   "broadcasting_channel.pixel_aspect_ratio_par"
+  ],
+  "entity": "broadcasting_channel",
+  "phrases": [
+   "broadcast format",
+   "channel format",
+   "service format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.content",
+   "broadcasting_channel.hight_definition_tv"
+  ],
+  "entity": "broadcasting_channel",
+  "phrases": [
+   "broadcast format",
+   "channel format",
+   "service format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.content",
+   "broadcasting_channel.pay_per_view_ppv"
+  ],
+  "entity": "broadcasting_channel",
+  "phrases": [
+   "service model",
+   "distribution model",
+   "offering type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.pixel_aspect_ratio_par",
+   "broadcasting_channel.pay_per_view_ppv"
+  ],
+  "entity": "broadcasting_channel",
+  "phrases": [
+   "technical and access setup",
+   "service configuration",
+   "channel setup"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.pixel_aspect_ratio_par",
+   "broadcasting_channel.package_option"
+  ],
+  "entity": "broadcasting_channel",
+  "phrases": [
+   "channel setup",
+   "service configuration",
+   "technical and package details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "broadcasting_channel.hight_definition_tv",
+   "broadcasting_channel.package_option"
+  ],
+  "entity": "broadcasting_channel",
+  "phrases": [
+   "service tier",
+   "channel package setup",
+   "offering configuration"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.title",
+   "cartoon.original_air_date"
+  ],
+  "entity": "cartoon",
+  "phrases": [
+   "episode listing",
+   "broadcast entry",
+   "release listing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.title",
+   "cartoon.production_code"
+  ],
+  "entity": "cartoon",
+  "phrases": [
+   "episode identification",
+   "episode record",
+   "production listing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "cartoon.directed_by",
+   "cartoon.written_by",
+   "cartoon.production_code"
+  ],
+  "entity": "cartoon",
+  "phrases": [
+   "production credits",
+   "episode production details",
+   "creation record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.country",
+   "television_channel.language",
+   "television_channel.content"
+  ],
+  "entity": "television_channel",
+  "phrases": [
+   "channel profile",
+   "station identity",
+   "broadcast profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.content",
+   "television_channel.pixel_aspect_ratio_par"
+  ],
+  "entity": "television_channel",
+  "phrases": [
+   "broadcast format",
+   "channel format",
+   "service format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.content",
+   "television_channel.hight_definition_tv"
+  ],
+  "entity": "television_channel",
+  "phrases": [
+   "broadcast format",
+   "channel format",
+   "service format"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.content",
+   "television_channel.pay_per_view_ppv"
+  ],
+  "entity": "television_channel",
+  "phrases": [
+   "service model",
+   "distribution model",
+   "offering type"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.pixel_aspect_ratio_par",
+   "television_channel.pay_per_view_ppv"
+  ],
+  "entity": "television_channel",
+  "phrases": [
+   "technical and access setup",
+   "service configuration",
+   "channel setup"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.pixel_aspect_ratio_par",
+   "television_channel.package_option"
+  ],
+  "entity": "television_channel",
+  "phrases": [
+   "channel setup",
+   "service configuration",
+   "technical and package details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "television_channel.hight_definition_tv",
+   "television_channel.package_option"
+  ],
+  "entity": "television_channel",
+  "phrases": [
+   "service tier",
+   "channel package setup",
+   "offering configuration"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.air_date",
+   "tv_series.rating"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "airing results",
+   "broadcast result",
+   "episode performance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.air_date",
+   "tv_series.share"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "airing results",
+   "broadcast result",
+   "episode performance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.air_date",
+   "tv_series.18_49_rating_share"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "airing results",
+   "broadcast result",
+   "demographic performance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.air_date",
+   "tv_series.viewers_m"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "airing results",
+   "broadcast result",
+   "viewing result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.share"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "ratings",
+   "audience metrics",
+   "performance figures"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.18_49_rating_share"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "ratings",
+   "audience metrics",
+   "demographic ratings"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.rating",
+   "tv_series.viewers_m"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "ratings",
+   "audience metrics",
+   "viewership figures"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.share",
+   "tv_series.18_49_rating_share"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "ratings",
+   "audience metrics",
+   "share figures"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.share",
+   "tv_series.viewers_m"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "audience metrics",
+   "viewership figures",
+   "performance figures"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "tv_series.18_49_rating_share",
+   "tv_series.viewers_m"
+  ],
+  "entity": "tv_series",
+  "phrases": [
+   "audience metrics",
+   "demographic and viewer figures",
+   "performance figures"
+  ]
+ }
+]

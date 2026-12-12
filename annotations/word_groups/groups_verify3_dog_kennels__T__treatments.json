@@ -1,0 +1,121 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.08,
+  "different": 0.12,
+  "word": "date"
+ },
+ "owners.cell_number|owners.home_phone": {
+  "duplicates": 0.03,
+  "alternatives": 0.9,
+  "parts": 0.02,
+  "different": 0.05,
+  "word": "phone"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "duplicates": 0.03,
+  "alternatives": 0.9,
+  "parts": 0.02,
+  "different": 0.05,
+  "word": "phone"
+ },
+ "procedures|therapies": {
+  "duplicates": 0.96,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "treatments"
+ },
+ "owners.first_name|owners.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.97,
+  "different": 0.02,
+  "word": "address"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.97,
+  "different": 0.02,
+  "word": "address"
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "duplicates": 0.18,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.17,
+  "word": "age"
+ },
+ "procedures.treatment_type_code|therapies.treatment_type_code": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "treatment type"
+ },
+ "procedures.date_of_treatment|therapies.date_of_treatment": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "treatment date"
+ },
+ "procedures.cost_of_treatment|therapies.cost_of_treatment": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "treatment cost"
+ },
+ "procedures.dog_id|therapies.dog_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "dog"
+ },
+ "procedures.professional_id|therapies.professional_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "professional"
+ },
+ "procedures.treatment_id|therapies.treatment_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "treatment"
+ },
+ "breeds|sizes": {
+  "duplicates": 0.01,
+  "alternatives": 0.45,
+  "parts": 0.1,
+  "different": 0.44,
+  "word": "kind of dog"
+ },
+ "charges|treatment_types": {
+  "duplicates": 0.01,
+  "alternatives": 0.25,
+  "parts": 0.1,
+  "different": 0.64,
+  "word": "type"
+ }
+}

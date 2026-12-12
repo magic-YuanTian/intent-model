@@ -1,0 +1,114 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "player.ycard",
+    "player.hs"
+   ],
+   "entity": "player",
+   "phrases": [
+    "background",
+    "player profile",
+    "player details",
+    "qualifications"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tryout.ppos",
+    "tryout.decision"
+   ],
+   "entity": "tryout",
+   "phrases": [
+    "tryout result",
+    "evaluation",
+    "tryout details",
+    "outcome"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "college.state",
+    "college.enr"
+   ],
+   "entity": "college",
+   "phrases": [
+    "college details",
+    "school profile",
+    "college information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tryout.cname",
+    "tryout.ppos"
+   ],
+   "entity": "tryout",
+   "phrases": [
+    "tryout placement",
+    "team fit",
+    "assignment details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "player.ycard",
+    "player.hs"
+   ],
+   "entity": "player",
+   "phrases": [
+    "background",
+    "player profile",
+    "player details",
+    "qualifications"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tryout.ppos",
+    "tryout.decision"
+   ],
+   "entity": "tryout",
+   "phrases": [
+    "tryout result",
+    "evaluation",
+    "tryout details",
+    "outcome"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "college.state",
+    "college.enr"
+   ],
+   "entity": "college",
+   "phrases": [
+    "college details",
+    "school profile",
+    "college information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tryout.cname",
+    "tryout.ppos"
+   ],
+   "entity": "tryout",
+   "phrases": [
+    "tryout placement",
+    "team fit",
+    "assignment details"
+   ]
+  }
+ ]
+}

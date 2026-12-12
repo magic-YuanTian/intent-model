@@ -1,0 +1,484 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1",
+    "addresses.line_2",
+    "addresses.line_3"
+   ],
+   "entity": "address",
+   "phrases": [
+    "address",
+    "street address",
+    "location details",
+    "mailing address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.current_address_id",
+    "learners.permanent_address_id"
+   ],
+   "entity": "student",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.first_name",
+    "learners.middle_name",
+    "learners.last_name"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "student name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.cell_mobile_number",
+    "learners.email_address"
+   ],
+   "entity": "student",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.date_first_registered",
+    "learners.date_left"
+   ],
+   "entity": "student",
+   "phrases": [
+    "dates at school",
+    "attendance period",
+    "time enrolled",
+    "student timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.current_address_id",
+    "pupils.permanent_address_id"
+   ],
+   "entity": "student",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.first_name",
+    "pupils.middle_name",
+    "pupils.last_name"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "student name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.cell_mobile_number",
+    "pupils.email_address"
+   ],
+   "entity": "student",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.date_first_registered",
+    "pupils.date_left"
+   ],
+   "entity": "student",
+   "phrases": [
+    "dates at school",
+    "attendance period",
+    "time enrolled",
+    "student timeline"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "learners",
+    "pupils"
+   ],
+   "entity": "student",
+   "phrases": [
+    "students",
+    "student records",
+    "people enrolled",
+    "student list"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.country",
+    "addresses.zip_postcode"
+   ],
+   "entity": "addresses",
+   "phrases": [
+    "location",
+    "region",
+    "place",
+    "address location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "courses.course_name",
+    "courses.course_description"
+   ],
+   "entity": "courses",
+   "phrases": [
+    "course details",
+    "course information",
+    "course description",
+    "class details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "degree_programs.degree_summary_name",
+    "degree_programs.degree_summary_description"
+   ],
+   "entity": "degree_programs",
+   "phrases": [
+    "degree program details",
+    "degree information",
+    "program summary",
+    "program details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "departments.department_name",
+    "departments.department_description"
+   ],
+   "entity": "departments",
+   "phrases": [
+    "department details",
+    "department information",
+    "department description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "sections.section_name",
+    "sections.section_description"
+   ],
+   "entity": "sections",
+   "phrases": [
+    "section details",
+    "section information",
+    "class section details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "semesters.semester_name",
+    "semesters.semester_description"
+   ],
+   "entity": "semesters",
+   "phrases": [
+    "semester details",
+    "term information",
+    "semester information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "transcripts.transcript_date",
+    "transcripts.other_details"
+   ],
+   "entity": "transcripts",
+   "phrases": [
+    "transcript details",
+    "transcript information",
+    "record details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.line_1",
+    "addresses.line_2",
+    "addresses.line_3"
+   ],
+   "entity": "address",
+   "phrases": [
+    "address",
+    "street address",
+    "location details",
+    "mailing address"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.current_address_id",
+    "learners.permanent_address_id"
+   ],
+   "entity": "student",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.first_name",
+    "learners.middle_name",
+    "learners.last_name"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "student name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.cell_mobile_number",
+    "learners.email_address"
+   ],
+   "entity": "student",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "learners.date_first_registered",
+    "learners.date_left"
+   ],
+   "entity": "student",
+   "phrases": [
+    "dates at school",
+    "attendance period",
+    "time enrolled",
+    "student timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.current_address_id",
+    "pupils.permanent_address_id"
+   ],
+   "entity": "student",
+   "phrases": [
+    "address",
+    "where they live",
+    "location",
+    "residence"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.first_name",
+    "pupils.middle_name",
+    "pupils.last_name"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "full name",
+    "student name",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.cell_mobile_number",
+    "pupils.email_address"
+   ],
+   "entity": "student",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "pupils.date_first_registered",
+    "pupils.date_left"
+   ],
+   "entity": "student",
+   "phrases": [
+    "dates at school",
+    "attendance period",
+    "time enrolled",
+    "student timeline"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "learners",
+    "pupils"
+   ],
+   "entity": "student",
+   "phrases": [
+    "students",
+    "student records",
+    "people enrolled",
+    "student list"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.country",
+    "addresses.zip_postcode"
+   ],
+   "entity": "addresses",
+   "phrases": [
+    "location",
+    "region",
+    "place",
+    "address location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "courses.course_name",
+    "courses.course_description"
+   ],
+   "entity": "courses",
+   "phrases": [
+    "course details",
+    "course information",
+    "course description",
+    "class details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "degree_programs.degree_summary_name",
+    "degree_programs.degree_summary_description"
+   ],
+   "entity": "degree_programs",
+   "phrases": [
+    "degree program details",
+    "degree information",
+    "program summary",
+    "program details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "departments.department_name",
+    "departments.department_description"
+   ],
+   "entity": "departments",
+   "phrases": [
+    "department details",
+    "department information",
+    "department description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "sections.section_name",
+    "sections.section_description"
+   ],
+   "entity": "sections",
+   "phrases": [
+    "section details",
+    "section information",
+    "class section details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "semesters.semester_name",
+    "semesters.semester_description"
+   ],
+   "entity": "semesters",
+   "phrases": [
+    "semester details",
+    "term information",
+    "semester information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "transcripts.transcript_date",
+    "transcripts.other_details"
+   ],
+   "entity": "transcripts",
+   "phrases": [
+    "transcript details",
+    "transcript information",
+    "record details"
+   ]
+  }
+ ]
+}

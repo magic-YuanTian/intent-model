@@ -1,0 +1,17 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "singer.nationality",
+   "singer.country_of_origin"
+  ],
+  "entity": "singer",
+  "phrases": [
+   "country",
+   "where they're from",
+   "origin",
+   "home country",
+   "citizenship"
+  ]
+ }
+]

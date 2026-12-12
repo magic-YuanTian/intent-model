@@ -1,0 +1,21 @@
+{
+ "singer.citizenship|singer.nationality": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "alone": [
+   4.0,
+   1.0,
+   2.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

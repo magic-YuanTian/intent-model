@@ -1,0 +1,92 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "climber.time",
+    "climber.points"
+   ],
+   "entity": "a climber's competition result/performance",
+   "phrases": [
+    "result",
+    "performance",
+    "score",
+    "how well they did"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mountain.height",
+    "mountain.prominence"
+   ],
+   "entity": "a mountain's size/elevation characteristics",
+   "phrases": [
+    "elevation",
+    "size",
+    "vertical measure",
+    "how tall it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mountain.name",
+    "mountain.range",
+    "mountain.country"
+   ],
+   "entity": "mountain",
+   "phrases": [
+    "where it is",
+    "place",
+    "geographic identity",
+    "location details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "climber.time",
+    "climber.points"
+   ],
+   "entity": "a climber's competition result/performance",
+   "phrases": [
+    "result",
+    "performance",
+    "score",
+    "how well they did"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mountain.height",
+    "mountain.prominence"
+   ],
+   "entity": "a mountain's size/elevation characteristics",
+   "phrases": [
+    "elevation",
+    "size",
+    "vertical measure",
+    "how tall it is"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "mountain.name",
+    "mountain.range",
+    "mountain.country"
+   ],
+   "entity": "mountain",
+   "phrases": [
+    "where it is",
+    "place",
+    "geographic identity",
+    "location details"
+   ]
+  }
+ ]
+}

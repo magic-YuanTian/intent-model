@@ -1,0 +1,98 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "strength": 0.88,
+  "word": "manufacturer name"
+ },
+ "car_names.designation|car_names.vehicle_model": {
+  "strength": 0.72,
+  "word": "make"
+ },
+ "car_names.designation|car_names.make": {
+  "strength": 0.18,
+  "word": "name"
+ },
+ "car_names.designation|car_names.make|car_names.vehicle_model": {
+  "strength": 0.08,
+  "word": "name"
+ },
+ "cars_data.horsepower|cars_data.mpg": {
+  "strength": 0.0,
+  "word": "performance"
+ },
+ "cars_data.edispl|cars_data.horsepower": {
+  "strength": 0.22,
+  "word": "engine specs"
+ },
+ "cars_data.accelerate|cars_data.weight": {
+  "strength": 0.0,
+  "word": "performance"
+ },
+ "car_makers|countries": {
+  "strength": 0.0,
+  "word": "origin"
+ },
+ "car_makers|continents": {
+  "strength": 0.0,
+  "word": "origin"
+ },
+ "continents|countries": {
+  "strength": 0.35,
+  "word": "location"
+ },
+ "car_names|model_list": {
+  "strength": 0.42,
+  "word": "model"
+ },
+ "car_makers.country|car_makers.maker": {
+  "strength": 0.0,
+  "word": "manufacturer"
+ },
+ "car_makers.country|car_makers.fullname": {
+  "strength": 0.0,
+  "word": "manufacturer"
+ },
+ "car_makers.country|car_makers.fullname|car_makers.maker": {
+  "strength": 0.0,
+  "word": "manufacturer"
+ },
+ "cars_data.accelerate|cars_data.mpg": {
+  "strength": 0.0,
+  "word": "performance"
+ },
+ "cars_data.edispl|cars_data.weight": {
+  "strength": 0.0,
+  "word": "size"
+ },
+ "cars_data.accelerate|cars_data.edispl": {
+  "strength": 0.0,
+  "word": "performance"
+ },
+ "cars_data.horsepower|cars_data.weight": {
+  "strength": 0.0,
+  "word": "performance"
+ },
+ "cars_data.cylinders|cars_data.edispl": {
+  "strength": 0.78,
+  "word": "engine specs"
+ },
+ "cars_data.cylinders|cars_data.horsepower": {
+  "strength": 0.45,
+  "word": "engine specs"
+ },
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": {
+  "strength": 0.9,
+  "word": "engine specs"
+ },
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": {
+  "strength": 0.0,
+  "word": "performance"
+ },
+ "countries.continent|countries.countryname": {
+  "strength": 0.0,
+  "word": "location"
+ },
+ "car_makers|model_list": {
+  "strength": 0.0,
+  "word": "car catalog"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "transactions.amount_of_transaction|transactions.share_count": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.72,
+  "word": "transaction amount"
+ },
+ "purchases|sales": {
+  "duplicates": 0.06,
+  "alternatives": 0.88,
+  "parts": 0.02,
+  "different": 0.04,
+  "word": "transaction"
+ },
+ "transactions.date_of_transaction|transactions.other_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.06,
+  "different": 0.84,
+  "word": "transaction details"
+ },
+ "lots.investor_id|lots.lot_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "lot information"
+ },
+ "ref_transaction_types.transaction_type_code|ref_transaction_types.transaction_type_description": {
+  "duplicates": 0.7200000000000001,
+  "alternatives": 0.12000000000000001,
+  "parts": 0.08000000000000002,
+  "different": 0.08000000000000002,
+  "word": "transaction type"
+ }
+}

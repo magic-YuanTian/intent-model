@@ -1,0 +1,311 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.sent_date",
+    "documents.response_received_date"
+   ],
+   "entity": "a document's timeline",
+   "phrases": [
+    "date",
+    "timing",
+    "when it happened",
+    "document timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "grants.grant_start_date",
+    "grants.grant_end_date"
+   ],
+   "entity": "a grant's duration",
+   "phrases": [
+    "date",
+    "time period",
+    "schedule",
+    "grant timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "project_staff.date_from",
+    "project_staff.date_to"
+   ],
+   "entity": "a staff member's assignment period on a project",
+   "phrases": [
+    "date",
+    "time period",
+    "assignment timeline",
+    "when they worked on it"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "document_types",
+    "organisation_types",
+    "research_outcomes",
+    "staff_roles"
+   ],
+   "entity": "code lists / classifications used by the system",
+   "phrases": [
+    "type",
+    "category",
+    "classification",
+    "lookup list",
+    "reference data"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "research_staff",
+    "project_staff"
+   ],
+   "entity": "people involved in research projects",
+   "phrases": [
+    "staff",
+    "researchers",
+    "people on the project",
+    "personnel"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "project_outcomes",
+    "research_outcomes"
+   ],
+   "entity": "research results and their classification",
+   "phrases": [
+    "outcome",
+    "result",
+    "research output",
+    "project result"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "grants",
+    "projects"
+   ],
+   "entity": "funded research work",
+   "phrases": [
+    "initiative",
+    "funded work",
+    "research effort",
+    "program"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_type_code",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document information",
+    "document details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "grants.grant_amount",
+    "grants.other_details"
+   ],
+   "entity": "grant",
+   "phrases": [
+    "grant information",
+    "grant details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "organisations.organisation_type",
+    "organisations.organisation_details"
+   ],
+   "entity": "organisation",
+   "phrases": [
+    "organisation information",
+    "organisation details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "project_staff.role_code",
+    "project_staff.other_details"
+   ],
+   "entity": "project staff assignment",
+   "phrases": [
+    "assignment information",
+    "staff assignment details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tasks.task_details",
+    "tasks.eg agree objectives"
+   ],
+   "entity": "task",
+   "phrases": [
+    "task information",
+    "task details"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "documents.sent_date",
+    "documents.response_received_date"
+   ],
+   "entity": "a document's timeline",
+   "phrases": [
+    "date",
+    "timing",
+    "when it happened",
+    "document timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "grants.grant_start_date",
+    "grants.grant_end_date"
+   ],
+   "entity": "a grant's duration",
+   "phrases": [
+    "date",
+    "time period",
+    "schedule",
+    "grant timeline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "project_staff.date_from",
+    "project_staff.date_to"
+   ],
+   "entity": "a staff member's assignment period on a project",
+   "phrases": [
+    "date",
+    "time period",
+    "assignment timeline",
+    "when they worked on it"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "research_staff",
+    "project_staff"
+   ],
+   "entity": "people involved in research projects",
+   "phrases": [
+    "staff",
+    "researchers",
+    "people on the project",
+    "personnel"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "project_outcomes",
+    "research_outcomes"
+   ],
+   "entity": "research results and their classification",
+   "phrases": [
+    "outcome",
+    "result",
+    "research output",
+    "project result"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "grants",
+    "projects"
+   ],
+   "entity": "funded research work",
+   "phrases": [
+    "initiative",
+    "funded work",
+    "research effort",
+    "program"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "documents.document_type_code",
+    "documents.other_details"
+   ],
+   "entity": "document",
+   "phrases": [
+    "document information",
+    "document details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "grants.grant_amount",
+    "grants.other_details"
+   ],
+   "entity": "grant",
+   "phrases": [
+    "grant information",
+    "grant details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "organisations.organisation_type",
+    "organisations.organisation_details"
+   ],
+   "entity": "organisation",
+   "phrases": [
+    "organisation information",
+    "organisation details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "project_staff.role_code",
+    "project_staff.other_details"
+   ],
+   "entity": "project staff assignment",
+   "phrases": [
+    "assignment information",
+    "staff assignment details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "tasks.task_details",
+    "tasks.eg agree objectives"
+   ],
+   "entity": "task",
+   "phrases": [
+    "task information",
+    "task details"
+   ]
+  }
+ ]
+}

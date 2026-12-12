@@ -1,0 +1,18 @@
+{
+ "teacher.dob|teacher.years_old": {
+  "strength": 0.15,
+  "word": "age"
+ },
+ "course|teacher": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "teacher.hometown|teacher.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "course.course|course.staring_date": {
+  "strength": 0.0,
+  "word": ""
+ }
+}

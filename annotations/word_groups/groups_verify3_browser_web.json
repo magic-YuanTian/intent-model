@@ -1,0 +1,44 @@
+{
+ "web_client_accelerator.connection|web_client_accelerator.operating_system": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.08,
+  "different": 0.57,
+  "word": "requirements"
+ },
+ "browser|web_client_accelerator": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "software"
+ },
+ "browser.market_share|browser.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "browser info"
+ },
+ "web_client_accelerator.client|web_client_accelerator.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.76,
+  "word": "user info"
+ },
+ "web_client_accelerator.client|web_client_accelerator.connection|web_client_accelerator.operating_system": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.18,
+  "different": 0.62,
+  "word": "platform requirements"
+ },
+ "accelerator_compatible_browser.accelerator_id|accelerator_compatible_browser.browser_id|accelerator_compatible_browser.compatible_since_year": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.18,
+  "different": 0.8,
+  "word": "compatibility record"
+ }
+}

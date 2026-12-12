@@ -1,0 +1,318 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1",
+   "addresses.line_2",
+   "addresses.line_3",
+   "addresses.city",
+   "addresses.zip_postcode",
+   "addresses.state_province_county",
+   "addresses.country"
+  ],
+  "entity": "address",
+  "phrases": [
+   "location",
+   "where it is",
+   "place",
+   "street",
+   "region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.city",
+   "addresses.state_province_county",
+   "addresses.country"
+  ],
+  "entity": "address area",
+  "phrases": [
+   "region",
+   "area",
+   "where they are from",
+   "location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.first_name",
+   "students.middle_name",
+   "students.last_name"
+  ],
+  "entity": "student",
+  "phrases": [
+   "name",
+   "full name",
+   "who the student is",
+   "surname"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.cell_mobile_number",
+   "students.email_address"
+  ],
+  "entity": "student contact",
+  "phrases": [
+   "contact",
+   "how to reach",
+   "contact details",
+   "phone or email"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.date_first_registered",
+   "students.date_left"
+  ],
+  "entity": "student",
+  "phrases": [
+   "dates",
+   "enrollment period",
+   "when",
+   "time at school"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.current_address_id",
+   "students.permanent_address_id"
+  ],
+  "entity": "student address",
+  "phrases": [
+   "address",
+   "home",
+   "where they live",
+   "residence"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "courses.course_name",
+   "courses.course_description"
+  ],
+  "entity": "course",
+  "phrases": [
+   "course info",
+   "title",
+   "what the course is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "departments.department_name",
+   "departments.department_description"
+  ],
+  "entity": "department",
+  "phrases": [
+   "department info",
+   "title",
+   "what it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "degree_programs.degree_summary_name",
+   "degree_programs.degree_summary_description"
+  ],
+  "entity": "degree program",
+  "phrases": [
+   "degree",
+   "program info",
+   "qualification",
+   "title"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "sections.section_name",
+   "sections.section_description"
+  ],
+  "entity": "section",
+  "phrases": [
+   "section info",
+   "class group",
+   "title"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "semesters.semester_name",
+   "semesters.semester_description"
+  ],
+  "entity": "semester",
+  "phrases": [
+   "term",
+   "period",
+   "session",
+   "title"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "courses",
+   "sections"
+  ],
+  "entity": "teaching unit",
+  "phrases": [
+   "class",
+   "subject",
+   "course offering",
+   "module"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "departments",
+   "degree_programs"
+  ],
+  "entity": "academic unit",
+  "phrases": [
+   "major",
+   "field of study",
+   "program",
+   "subject area"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "semesters",
+   "transcripts"
+  ],
+  "entity": "time record",
+  "phrases": [
+   "term",
+   "period",
+   "date"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1",
+   "addresses.line_2",
+   "addresses.line_3"
+  ],
+  "entity": "address",
+  "phrases": [
+   "street address",
+   "street",
+   "address lines",
+   "mailing address"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.city",
+   "addresses.zip_postcode"
+  ],
+  "entity": "address",
+  "phrases": [
+   "town and postal code",
+   "locality",
+   "area code",
+   "where"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.cell_mobile_number",
+   "students.email_address",
+   "students.current_address_id",
+   "students.permanent_address_id"
+  ],
+  "entity": "student",
+  "phrases": [
+   "contact info",
+   "how to reach",
+   "get in touch",
+   "mail or call"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "students.first_name",
+   "students.middle_name",
+   "students.last_name",
+   "students.ssn"
+  ],
+  "entity": "student",
+  "phrases": [
+   "identity",
+   "who the student is",
+   "personal details",
+   "identification"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "student_enrolment",
+   "student_enrolment_courses"
+  ],
+  "entity": "enrollment",
+  "phrases": [
+   "enrollment",
+   "registration",
+   "signed up",
+   "taking"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "transcripts",
+   "transcript_contents"
+  ],
+  "entity": "transcript",
+  "phrases": [
+   "transcript",
+   "grade record",
+   "academic record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "courses",
+   "departments",
+   "degree_programs"
+  ],
+  "entity": "academic unit",
+  "phrases": [
+   "subject",
+   "academic area",
+   "field of study",
+   "program"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "courses",
+   "semesters"
+  ],
+  "entity": "schedule",
+  "phrases": [
+   "when taught",
+   "schedule",
+   "term offering"
+  ]
+ }
+]

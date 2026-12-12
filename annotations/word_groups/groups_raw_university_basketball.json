@@ -1,0 +1,232 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.acc_regular_season",
+    "basketball_match.acc_percent"
+   ],
+   "entity": "a basketball team's ACC regular-season performance",
+   "phrases": [
+    "conference record",
+    "conference performance",
+    "league results",
+    "ACC standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.acc_home",
+    "basketball_match.acc_road"
+   ],
+   "entity": "a basketball team's ACC game results split by venue",
+   "phrases": [
+    "conference record by venue",
+    "ACC performance location split",
+    "league home and away results",
+    "conference venue results"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.all_games",
+    "basketball_match.all_games_percent"
+   ],
+   "entity": "a basketball team's overall season performance",
+   "phrases": [
+    "overall record",
+    "season performance",
+    "total results",
+    "how the team did overall"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.all_home",
+    "basketball_match.all_road",
+    "basketball_match.all_neutral"
+   ],
+   "entity": "a basketball team's overall game results split by venue",
+   "phrases": [
+    "record by venue",
+    "home away neutral results",
+    "location-based performance",
+    "where they played best"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "university.location",
+    "university.primary_conference"
+   ],
+   "entity": "a university's broader placement or setting",
+   "phrases": [
+    "where it belongs",
+    "its setting",
+    "its place",
+    "where it is based or aligned"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.team_id",
+    "basketball_match.team_name"
+   ],
+   "entity": "basketball team",
+   "phrases": [
+    "team identity",
+    "which team",
+    "team information",
+    "team designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "university.school",
+    "university.nickname"
+   ],
+   "entity": "university",
+   "phrases": [
+    "school identity",
+    "school name and mascot",
+    "what the school is called",
+    "institution branding"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "university.founded",
+    "university.enrollment"
+   ],
+   "entity": "university",
+   "phrases": [
+    "school profile",
+    "institution stats",
+    "basic university facts",
+    "college overview"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.acc_regular_season",
+    "basketball_match.acc_percent"
+   ],
+   "entity": "a basketball team's ACC regular-season performance",
+   "phrases": [
+    "conference record",
+    "conference performance",
+    "league results",
+    "ACC standing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.acc_home",
+    "basketball_match.acc_road"
+   ],
+   "entity": "a basketball team's ACC game results split by venue",
+   "phrases": [
+    "conference record by venue",
+    "ACC performance location split",
+    "league home and away results",
+    "conference venue results"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.all_games",
+    "basketball_match.all_games_percent"
+   ],
+   "entity": "a basketball team's overall season performance",
+   "phrases": [
+    "overall record",
+    "season performance",
+    "total results",
+    "how the team did overall"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.all_home",
+    "basketball_match.all_road",
+    "basketball_match.all_neutral"
+   ],
+   "entity": "a basketball team's overall game results split by venue",
+   "phrases": [
+    "record by venue",
+    "home away neutral results",
+    "location-based performance",
+    "where they played best"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "university.location",
+    "university.primary_conference"
+   ],
+   "entity": "a university's broader placement or setting",
+   "phrases": [
+    "where it belongs",
+    "its setting",
+    "its place",
+    "where it is based or aligned"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "basketball_match.team_id",
+    "basketball_match.team_name"
+   ],
+   "entity": "basketball team",
+   "phrases": [
+    "team identity",
+    "which team",
+    "team information",
+    "team designation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "university.school",
+    "university.nickname"
+   ],
+   "entity": "university",
+   "phrases": [
+    "school identity",
+    "school name and mascot",
+    "what the school is called",
+    "institution branding"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "university.founded",
+    "university.enrollment"
+   ],
+   "entity": "university",
+   "phrases": [
+    "school profile",
+    "institution stats",
+    "basic university facts",
+    "college overview"
+   ]
+  }
+ ]
+}

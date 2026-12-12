@@ -1,0 +1,32 @@
+{
+ "events.address_id|events.location_id": [
+  "site",
+  "whereabouts",
+  "where",
+  "spot",
+  "setting",
+  "premises",
+  "position",
+  "held at"
+ ],
+ "assets_in_events|products_in_events": [
+  "materials",
+  "gear",
+  "inventory",
+  "supplies",
+  "kit",
+  "provisions",
+  "equipment",
+  "goods"
+ ],
+ "addresses|locations": [
+  "site",
+  "whereabouts",
+  "spot",
+  "premises",
+  "position",
+  "setting",
+  "address book",
+  "area"
+ ]
+}

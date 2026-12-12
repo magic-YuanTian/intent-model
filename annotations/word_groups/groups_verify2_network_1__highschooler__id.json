@@ -1,0 +1,54 @@
+{
+ "friend|likes": {
+  "votes": [
+   0.62,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What are the relationships between students?",
+   "",
+   ""
+  ],
+  "strength": 0.20666666666666667
+ },
+ "highschooler.enrollment_id|highschooler.student_id": {
+  "votes": [
+   0.95,
+   0.96,
+   0.96
+  ],
+  "questions": [
+   "What is the student's ID?",
+   "What is the student's ID?",
+   "What is the student's ID?"
+  ],
+  "strength": 0.9566666666666667
+ },
+ "likes.liked_id|likes.student_id": {
+  "votes": [
+   0.52,
+   0.52,
+   0.54
+  ],
+  "questions": [
+   "Which student is involved?",
+   "Who is involved?",
+   "Who is involved in the like?"
+  ],
+  "strength": 0.5266666666666667
+ },
+ "friend.friend_id|friend.student_id": {
+  "votes": [
+   0.6,
+   0.58,
+   0.62
+  ],
+  "questions": [
+   "Which student is involved in the friendship?",
+   "Which students are in the friendship?",
+   "Who is involved in the friendship?"
+  ],
+  "strength": 0.6
+ }
+}

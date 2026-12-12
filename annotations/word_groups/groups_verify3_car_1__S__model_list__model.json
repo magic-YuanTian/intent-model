@@ -1,0 +1,30 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "duplicates": 0.78,
+  "alternatives": 0.17,
+  "parts": 0.02,
+  "different": 0.03,
+  "word": "maker name"
+ },
+ "car_names.make|car_names.model": {
+  "duplicates": 0.08,
+  "alternatives": 0.22,
+  "parts": 0.66,
+  "different": 0.04,
+  "word": "car name"
+ },
+ "model_list|model_list_model": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "model list"
+ },
+ "model_list.model|model_list_model.model": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "model"
+ }
+}

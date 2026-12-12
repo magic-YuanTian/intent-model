@@ -1,0 +1,50 @@
+{
+ "orchestra.band_name|orchestra.ensemble_name": {
+  "strength": 0.98,
+  "word": "name"
+ },
+ "performance.official_ratings_(millions)|performance.share": {
+  "strength": 0.35,
+  "word": "ratings"
+ },
+ "performance.official_ratings_(millions)|performance.weekly_rank": {
+  "strength": 0.08,
+  "word": "performance"
+ },
+ "performance.share|performance.weekly_rank": {
+  "strength": 0.12,
+  "word": "performance"
+ },
+ "performance|show": {
+  "strength": 0.02,
+  "word": "event"
+ },
+ "conductor.age|conductor.year_of_work": {
+  "strength": 0.0,
+  "word": "experience"
+ },
+ "orchestra.major_record_format|orchestra.record_company": {
+  "strength": 0.0,
+  "word": "recording details"
+ },
+ "performance.date|performance.type": {
+  "strength": 0.0,
+  "word": "schedule"
+ },
+ "show.attendance|show.if_first_show": {
+  "strength": 0.0,
+  "word": "show details"
+ },
+ "show.attendance|show.result": {
+  "strength": 0.0,
+  "word": "show outcome"
+ },
+ "show.if_first_show|show.result": {
+  "strength": 0.0,
+  "word": "show status"
+ },
+ "conductor|orchestra": {
+  "strength": 0.0,
+  "word": "performer"
+ }
+}

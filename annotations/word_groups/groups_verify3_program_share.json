@@ -1,0 +1,79 @@
+{
+ "channel.rating_in_percent|channel.share_in_percent": {
+  "duplicates": 0.03,
+  "alternatives": 0.82,
+  "parts": 0.05,
+  "different": 0.1,
+  "word": "audience metric"
+ },
+ "program.origin|program.owner": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "program details"
+ },
+ "channel|program": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "entity"
+ },
+ "broadcast.channel_id|broadcast.program_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "broadcast identifiers"
+ },
+ "broadcast.channel_id|broadcast.time_of_day": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.95,
+  "word": "broadcast details"
+ },
+ "broadcast.program_id|broadcast.time_of_day": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.03,
+  "different": 0.95,
+  "word": "broadcast details"
+ },
+ "broadcast_share.channel_id|broadcast_share.program_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "broadcast share identifiers"
+ },
+ "broadcast_share.date|broadcast_share.share_in_percent": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "share record"
+ },
+ "channel.name|channel.owner": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.07,
+  "different": 0.8,
+  "word": "channel details"
+ },
+ "program.launch|program.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.86,
+  "word": "program details"
+ },
+ "broadcast|broadcast_share": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.65,
+  "word": "broadcast data"
+ }
+}

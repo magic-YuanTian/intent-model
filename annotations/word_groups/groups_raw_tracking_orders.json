@@ -1,0 +1,314 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "orders.order_status",
+    "orders.date_order_placed"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order info",
+    "order details",
+    "order record",
+    "order status or timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shipments.shipment_tracking_number",
+    "shipments.shipment_date"
+   ],
+   "entity": "shipment",
+   "phrases": [
+    "shipping info",
+    "delivery details",
+    "shipment record",
+    "tracking or timing"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "orders",
+    "shipments"
+   ],
+   "entity": "fulfillment record for a purchase",
+   "phrases": [
+    "delivery record",
+    "fulfillment info",
+    "shipping record",
+    "purchase progress"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "order_items",
+    "shipment_items"
+   ],
+   "entity": "line items associated with a purchase/dispatch",
+   "phrases": [
+    "items",
+    "line items",
+    "item records",
+    "goods in the order or shipment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_name",
+    "customers.customer_details"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer info",
+    "customer details",
+    "customer record",
+    "customer profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoices.invoice_date",
+    "invoices.invoice_details"
+   ],
+   "entity": "invoice",
+   "phrases": [
+    "invoice info",
+    "invoice details",
+    "billing record",
+    "invoice record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "order_items.order_item_status",
+    "order_items.order_item_details"
+   ],
+   "entity": "order item",
+   "phrases": [
+    "item info",
+    "order item details",
+    "line item record",
+    "item status or details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_details"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product info",
+    "product details",
+    "product record",
+    "item description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shipments.shipment_date",
+    "shipments.other_shipment_details"
+   ],
+   "entity": "shipment",
+   "phrases": [
+    "shipment info",
+    "shipment details",
+    "delivery record",
+    "shipping details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "orders",
+    "invoices"
+   ],
+   "entity": "purchase",
+   "phrases": [
+    "purchase records",
+    "order and billing records",
+    "transaction records",
+    "purchase paperwork"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "products"
+   ],
+   "entity": "catalog party",
+   "phrases": [
+    "people or products",
+    "business entities",
+    "catalog records",
+    "master records"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "orders.order_status",
+    "orders.date_order_placed"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order info",
+    "order details",
+    "order record",
+    "order status or timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shipments.shipment_tracking_number",
+    "shipments.shipment_date"
+   ],
+   "entity": "shipment",
+   "phrases": [
+    "shipping info",
+    "delivery details",
+    "shipment record",
+    "tracking or timing"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "orders",
+    "shipments"
+   ],
+   "entity": "fulfillment record for a purchase",
+   "phrases": [
+    "delivery record",
+    "fulfillment info",
+    "shipping record",
+    "purchase progress"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "order_items",
+    "shipment_items"
+   ],
+   "entity": "line items associated with a purchase/dispatch",
+   "phrases": [
+    "items",
+    "line items",
+    "item records",
+    "goods in the order or shipment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_name",
+    "customers.customer_details"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer info",
+    "customer details",
+    "customer record",
+    "customer profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "invoices.invoice_date",
+    "invoices.invoice_details"
+   ],
+   "entity": "invoice",
+   "phrases": [
+    "invoice info",
+    "invoice details",
+    "billing record",
+    "invoice record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "order_items.order_item_status",
+    "order_items.order_item_details"
+   ],
+   "entity": "order item",
+   "phrases": [
+    "item info",
+    "order item details",
+    "line item record",
+    "item status or details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "products.product_name",
+    "products.product_details"
+   ],
+   "entity": "product",
+   "phrases": [
+    "product info",
+    "product details",
+    "product record",
+    "item description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "shipments.shipment_date",
+    "shipments.other_shipment_details"
+   ],
+   "entity": "shipment",
+   "phrases": [
+    "shipment info",
+    "shipment details",
+    "delivery record",
+    "shipping details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "orders",
+    "invoices"
+   ],
+   "entity": "purchase",
+   "phrases": [
+    "purchase records",
+    "order and billing records",
+    "transaction records",
+    "purchase paperwork"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customers",
+    "products"
+   ],
+   "entity": "catalog party",
+   "phrases": [
+    "people or products",
+    "business entities",
+    "catalog records",
+    "master records"
+   ]
+  }
+ ]
+}

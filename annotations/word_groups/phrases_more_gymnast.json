@@ -1,0 +1,21 @@
+{
+ "gymnast.floor_exercise_points|gymnast.horizontal_bar_points|gymnast.parallel_bars_points|gymnast.pommel_horse_points|gymnast.rings_points|gymnast.vault_points": [
+  "marks",
+  "grades",
+  "ratings",
+  "judges' marks",
+  "tallies",
+  "how they did",
+  "scoring"
+ ],
+ "gymnast.floor_exercise_points|gymnast.horizontal_bar_points|gymnast.parallel_bars_points|gymnast.pommel_horse_points|gymnast.rings_points|gymnast.total_points|gymnast.vault_points": [
+  "marks",
+  "grades",
+  "ratings",
+  "standing",
+  "tallies",
+  "judges' marks",
+  "how they did",
+  "scoring"
+ ]
+}

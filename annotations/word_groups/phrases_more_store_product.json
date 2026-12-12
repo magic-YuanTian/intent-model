@@ -1,0 +1,26 @@
+{
+ "product.dimensions|product.max_page_size": [
+  "how large",
+  "measurements",
+  "footprint",
+  "proportions",
+  "scale",
+  "bulk"
+ ],
+ "product.dpi|product.pages_per_minute_color": [
+  "capability",
+  "power",
+  "output",
+  "throughput",
+  "efficiency",
+  "how good it is"
+ ],
+ "store.area_size|store.number_of_product_category": [
+  "how big",
+  "scope",
+  "breadth",
+  "magnitude",
+  "how large",
+  "how much it has"
+ ]
+}

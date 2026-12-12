@@ -1,0 +1,392 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.director"
+   ],
+   "entity": "film",
+   "phrases": [
+    "what movie it is",
+    "which movie",
+    "the film",
+    "what it was called or who made it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.studio",
+    "film.director"
+   ],
+   "entity": "film",
+   "phrases": [
+    "who made it",
+    "the makers",
+    "production side",
+    "the people or company behind it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.studio"
+   ],
+   "entity": "film",
+   "phrases": [
+    "film details",
+    "movie information",
+    "which film",
+    "what movie it was"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.low_estimate",
+    "film_market_estimation.high_estimate"
+   ],
+   "entity": "film market estimation",
+   "phrases": [
+    "estimate",
+    "estimated range",
+    "projection",
+    "approximate number",
+    "expected amount"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.type",
+    "film_market_estimation.year"
+   ],
+   "entity": "film market estimation",
+   "phrases": [
+    "historical event details",
+    "what happened",
+    "incident information",
+    "event description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "market.country",
+    "market.number_cities"
+   ],
+   "entity": "market",
+   "phrases": [
+    "market location",
+    "where the market is",
+    "market geography",
+    "place information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "film_market_estimation",
+    "market"
+   ],
+   "entity": "market-related information connected to a film",
+   "phrases": [
+    "market",
+    "market information",
+    "regional details",
+    "where it played",
+    "distribution area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.gross_in_dollar"
+   ],
+   "entity": "film",
+   "phrases": [
+    "movie performance",
+    "film result",
+    "box office movie info",
+    "how the movie did"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.studio",
+    "film.gross_in_dollar"
+   ],
+   "entity": "film",
+   "phrases": [
+    "business side",
+    "commercial performance",
+    "studio and revenue",
+    "production and earnings"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.director",
+    "film.gross_in_dollar"
+   ],
+   "entity": "film",
+   "phrases": [
+    "director and box office",
+    "creative and commercial side",
+    "who made it and how it performed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.low_estimate",
+    "film_market_estimation.type"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate details",
+    "projection details",
+    "event estimate information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.low_estimate",
+    "film_market_estimation.year"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate timing",
+    "projection year details",
+    "when the estimate applies"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.high_estimate",
+    "film_market_estimation.type"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate details",
+    "projection details",
+    "event estimate information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.high_estimate",
+    "film_market_estimation.year"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate timing",
+    "projection year details",
+    "when the estimate applies"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.director"
+   ],
+   "entity": "film",
+   "phrases": [
+    "what movie it is",
+    "which movie",
+    "the film",
+    "what it was called or who made it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.studio",
+    "film.director"
+   ],
+   "entity": "film",
+   "phrases": [
+    "who made it",
+    "the makers",
+    "production side",
+    "the people or company behind it"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.studio"
+   ],
+   "entity": "film",
+   "phrases": [
+    "film details",
+    "movie information",
+    "which film",
+    "what movie it was"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.low_estimate",
+    "film_market_estimation.high_estimate"
+   ],
+   "entity": "film market estimation",
+   "phrases": [
+    "estimate",
+    "estimated range",
+    "projection",
+    "approximate number",
+    "expected amount"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.type",
+    "film_market_estimation.year"
+   ],
+   "entity": "film market estimation",
+   "phrases": [
+    "historical event details",
+    "what happened",
+    "incident information",
+    "event description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "market.country",
+    "market.number_cities"
+   ],
+   "entity": "market",
+   "phrases": [
+    "market location",
+    "where the market is",
+    "market geography",
+    "place information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "film_market_estimation",
+    "market"
+   ],
+   "entity": "market-related information connected to a film",
+   "phrases": [
+    "market",
+    "market information",
+    "regional details",
+    "where it played",
+    "distribution area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.title",
+    "film.gross_in_dollar"
+   ],
+   "entity": "film",
+   "phrases": [
+    "movie performance",
+    "film result",
+    "box office movie info",
+    "how the movie did"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.studio",
+    "film.gross_in_dollar"
+   ],
+   "entity": "film",
+   "phrases": [
+    "business side",
+    "commercial performance",
+    "studio and revenue",
+    "production and earnings"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film.director",
+    "film.gross_in_dollar"
+   ],
+   "entity": "film",
+   "phrases": [
+    "director and box office",
+    "creative and commercial side",
+    "who made it and how it performed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.low_estimate",
+    "film_market_estimation.type"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate details",
+    "projection details",
+    "event estimate information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.low_estimate",
+    "film_market_estimation.year"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate timing",
+    "projection year details",
+    "when the estimate applies"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.high_estimate",
+    "film_market_estimation.type"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate details",
+    "projection details",
+    "event estimate information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "film_market_estimation.high_estimate",
+    "film_market_estimation.year"
+   ],
+   "entity": "film_market_estimation",
+   "phrases": [
+    "estimate timing",
+    "projection year details",
+    "when the estimate applies"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "customer_event_notes.property_id|customer_event_notes.resident_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "resident/property reference"
+ },
+ "customer_events.date_moved_in|customer_events.property_id|customer_events.resident_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.28,
+  "different": 0.57,
+  "word": "residency"
+ },
+ "properties.property_address|properties.property_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.7,
+  "word": "property"
+ },
+ "residents.date_moved_in|residents.date_moved_out|residents.property_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.72,
+  "different": 0.2,
+  "word": "residency period"
+ },
+ "residents_services.date_provided|residents_services.date_requested": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.28,
+  "different": 0.1,
+  "word": "service date"
+ },
+ "residents_services.date_moved_in|residents_services.property_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.7,
+  "word": "residency reference"
+ },
+ "services.service_details|services.service_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.7,
+  "word": "service"
+ },
+ "things.service_details|things.service_type_code|things.type_of_thing_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.34,
+  "parts": 0.06,
+  "different": 0.6,
+  "word": "thing/service info"
+ },
+ "timed_locations_of_things.date_and_time|timed_locations_of_things.location_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8400000000000001,
+  "different": 0.08000000000000002,
+  "word": "location record"
+ },
+ "timed_status_of_things.date_and_date|timed_status_of_things.status_of_thing_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8400000000000001,
+  "different": 0.08000000000000002,
+  "word": "status record"
+ },
+ "customer_event_notes|residents_services": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.04,
+  "different": 0.76,
+  "word": "resident service/event record"
+ },
+ "services|things": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.74,
+  "word": "organization offering"
+ },
+ "timed_locations_of_things|timed_status_of_things": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.2,
+  "word": "thing history"
+ },
+ "customer_event_notes.date_moved_in|customer_event_notes.service_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "event info"
+ },
+ "customer_events.property_id|customer_events.resident_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.14,
+  "different": 0.75,
+  "word": "resident/property reference"
+ },
+ "organizations.organization_details|organizations.parent_organization_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.1,
+  "different": 0.82,
+  "word": "organization"
+ },
+ "residents.date_moved_in|residents.date_moved_out": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.04,
+  "word": "residency period"
+ },
+ "residents_services.date_provided|residents_services.date_requested|residents_services.other_details": {
+  "duplicates": 0.0,
+  "alternatives": 0.34,
+  "parts": 0.18,
+  "different": 0.48,
+  "word": "service fulfillment"
+ },
+ "services.organization_id|services.service_details|services.service_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.2,
+  "parts": 0.16,
+  "different": 0.64,
+  "word": "service"
+ },
+ "things.service_type_code|things.type_of_thing_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.68,
+  "parts": 0.04,
+  "different": 0.28,
+  "word": "type"
+ },
+ "things.service_details|things.service_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.7,
+  "word": "service info"
+ },
+ "customer_event_notes|customer_events": {
+  "duplicates": 0.06,
+  "alternatives": 0.12,
+  "parts": 0.62,
+  "different": 0.2,
+  "word": "customer event"
+ },
+ "customers|residents": {
+  "duplicates": 0.02,
+  "alternatives": 0.42,
+  "parts": 0.02,
+  "different": 0.54,
+  "word": "person"
+ },
+ "properties|timed_locations_of_things": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "location"
+ },
+ "residents_services|services": {
+  "duplicates": 0.02,
+  "alternatives": 0.56,
+  "parts": 0.04,
+  "different": 0.38,
+  "word": "service"
+ },
+ "customer_event_notes.date_moved_in|customer_events.date_moved_in|residents.date_moved_in|residents_services.date_moved_in": {
+  "duplicates": 0.96,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "move-in date"
+ }
+}

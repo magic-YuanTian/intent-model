@@ -1,0 +1,30 @@
+{
+ "gymnast.floor_exercise_points|gymnast.horizontal_bar_points|gymnast.parallel_bars_points|gymnast.pommel_horse_points|gymnast.rings_points|gymnast.vault_points": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.03,
+  "different": 0.01,
+  "word": "event points"
+ },
+ "people.age|people.height": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "physical stats"
+ },
+ "gymnast.floor_exercise_points|gymnast.horizontal_bar_points|gymnast.parallel_bars_points|gymnast.pommel_horse_points|gymnast.rings_points|gymnast.total_points|gymnast.vault_points": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.7200000000000001,
+  "parts": 0.18000000000000002,
+  "different": 0.09000000000000001,
+  "word": "points"
+ },
+ "people.age|people.height|people.hometown|people.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "personal details"
+ }
+}

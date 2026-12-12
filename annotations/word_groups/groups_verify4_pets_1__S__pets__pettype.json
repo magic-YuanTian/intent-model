@@ -1,0 +1,95 @@
+{
+ "student.age|student.sex": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "student.advisor|student.major": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "student.fname|student.lname": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "pets.pet_age|pets.weight": {
+  "alone": [
+   0.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 2.0,
+  "strength": 0.2
+ },
+ "pets|pets_pettype": {
+  "alone": [
+   7.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.2
+ },
+ "student.age|student.city_code|student.sex": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 2.0,
+  "strength": 0.0
+ },
+ "student.advisor|student.city_code|student.major": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 6.0,
+  "other": 4.0,
+  "strength": 0.0
+ },
+ "pets.pet_age|pets.pettype|pets.weight": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 1.0,
+  "strength": 0.0
+ },
+ "pets_pettype.petid|pets_pettype.pettype": {
+  "alone": [
+   0.0,
+   8.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "pets.pettype|pets_pettype.pettype": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ }
+}

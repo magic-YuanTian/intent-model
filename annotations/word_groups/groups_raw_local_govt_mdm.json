@@ -1,0 +1,198 @@
+{
+ "raw": [
+  {
+   "kind": "tables",
+   "members": [
+    "benefits_overpayments",
+    "council_tax",
+    "parking_fines",
+    "rent_arrears",
+    "business_rates"
+   ],
+   "entity": "a customer's local-government account, charge, debt, or liability record in a particular service area",
+   "phrases": [
+    "account",
+    "case",
+    "debt",
+    "charge",
+    "liability"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "benefits_overpayments",
+    "rent_arrears",
+    "parking_fines",
+    "business_rates",
+    "council_tax"
+   ],
+   "entity": "types of money owed or payable associated with a customer",
+   "phrases": [
+    "amount owed",
+    "money due",
+    "bill",
+    "balance",
+    "what they owe"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "council_tax",
+    "electoral_register",
+    "rent_arrears"
+   ],
+   "entity": "service-specific records directly tied to the same person in the master customer index",
+   "phrases": [
+    "customer record",
+    "person's record",
+    "account record",
+    "entry",
+    "profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "benefits_overpayments",
+    "parking_fines"
+   ],
+   "entity": "penalty or overpayment issue",
+   "phrases": [
+    "penalty",
+    "fine",
+    "overpayment issue",
+    "recoverable issue"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "council_tax",
+    "business_rates"
+   ],
+   "entity": "local tax account",
+   "phrases": [
+    "tax account",
+    "tax bill",
+    "local tax charge"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "benefits_overpayments",
+    "rent_arrears"
+   ],
+   "entity": "arrears or recovery case",
+   "phrases": [
+    "arrears case",
+    "recovery case",
+    "debt recovery"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_master_index",
+    "cmi_cross_references"
+   ],
+   "entity": "customer index or reference record",
+   "phrases": [
+    "customer reference",
+    "index record",
+    "master record link"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "tables",
+   "members": [
+    "benefits_overpayments",
+    "council_tax",
+    "parking_fines",
+    "rent_arrears",
+    "business_rates"
+   ],
+   "entity": "a customer's local-government account, charge, debt, or liability record in a particular service area",
+   "phrases": [
+    "account",
+    "case",
+    "debt",
+    "charge",
+    "liability"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "council_tax",
+    "electoral_register",
+    "rent_arrears"
+   ],
+   "entity": "service-specific records directly tied to the same person in the master customer index",
+   "phrases": [
+    "customer record",
+    "person's record",
+    "account record",
+    "entry",
+    "profile"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "benefits_overpayments",
+    "parking_fines"
+   ],
+   "entity": "penalty or overpayment issue",
+   "phrases": [
+    "penalty",
+    "fine",
+    "overpayment issue",
+    "recoverable issue"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "council_tax",
+    "business_rates"
+   ],
+   "entity": "local tax account",
+   "phrases": [
+    "tax account",
+    "tax bill",
+    "local tax charge"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "benefits_overpayments",
+    "rent_arrears"
+   ],
+   "entity": "arrears or recovery case",
+   "phrases": [
+    "arrears case",
+    "recovery case",
+    "debt recovery"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_master_index",
+    "cmi_cross_references"
+   ],
+   "entity": "customer index or reference record",
+   "phrases": [
+    "customer reference",
+    "index record",
+    "master record link"
+   ]
+  }
+ ]
+}

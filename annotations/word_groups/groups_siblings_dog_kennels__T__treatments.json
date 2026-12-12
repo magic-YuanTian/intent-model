@@ -1,0 +1,29 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "breeds",
+   "sizes"
+  ],
+  "entity": "dogs",
+  "phrases": [
+   "kind of dog",
+   "type",
+   "category"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "charges",
+   "treatment_types"
+  ],
+  "entity": "procedures",
+  "phrases": [
+   "type",
+   "cost"
+  ],
+  "source": "siblings"
+ }
+]

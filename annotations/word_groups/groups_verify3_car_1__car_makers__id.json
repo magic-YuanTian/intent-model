@@ -1,0 +1,100 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "duplicates": 0.82,
+  "alternatives": 0.1,
+  "parts": 0.06,
+  "different": 0.02,
+  "word": "maker name"
+ },
+ "car_names.make|car_names.model": {
+  "duplicates": 0.18,
+  "alternatives": 0.22,
+  "parts": 0.56,
+  "different": 0.04,
+  "word": "car name"
+ },
+ "cars_data.accelerate|cars_data.mpg": {
+  "duplicates": 0.01,
+  "alternatives": 0.62,
+  "parts": 0.03,
+  "different": 0.34,
+  "word": "performance"
+ },
+ "cars_data.edispl|cars_data.horsepower": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.04,
+  "different": 0.23,
+  "word": "engine specs"
+ },
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": {
+  "duplicates": 0.01,
+  "alternatives": 0.54,
+  "parts": 0.3,
+  "different": 0.15,
+  "word": "engine specs"
+ },
+ "cars_data.accelerate|cars_data.weight": {
+  "duplicates": 0.01,
+  "alternatives": 0.58,
+  "parts": 0.02,
+  "different": 0.39,
+  "word": "performance"
+ },
+ "car_makers|model_list": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.78,
+  "word": "car maker"
+ },
+ "car_names|model_list": {
+  "duplicates": 0.18,
+  "alternatives": 0.22,
+  "parts": 0.04,
+  "different": 0.56,
+  "word": "model"
+ },
+ "continents|countries": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "location"
+ },
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.03,
+  "different": 0.22,
+  "word": "performance"
+ },
+ "continents.continent|countries.countryname": {
+  "duplicates": 0.02,
+  "alternatives": 0.68,
+  "parts": 0.01,
+  "different": 0.29,
+  "word": "place name"
+ },
+ "car_makers.country|car_makers.fullname|car_makers.maker": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.46,
+  "different": 0.34,
+  "word": "maker info"
+ },
+ "car_names.make|car_names.makeid|car_names.model": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.52,
+  "different": 0.38,
+  "word": "car identification"
+ },
+ "cars_data.id|cars_data.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "car record"
+ }
+}

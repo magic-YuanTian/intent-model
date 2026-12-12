@@ -1,0 +1,15 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "friend",
+   "likes"
+  ],
+  "entity": "student",
+  "phrases": [
+   "connections",
+   "relationships"
+  ],
+  "source": "siblings"
+ }
+]

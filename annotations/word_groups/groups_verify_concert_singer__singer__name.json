@@ -1,0 +1,62 @@
+{
+ "concert.concert_name|concert.theme": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.artist_name|singer.performer_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "singer.artist_name|singer.song_name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.age|singer.country|singer.is_male": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.location|stadium.name": {
+  "strength": 0.15,
+  "word": "venue"
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "strength": 0.9,
+  "word": "attendance"
+ },
+ "concert|stadium": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "concert.concert_name|concert.year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "concert.theme|concert.year": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "singer.song_name|singer.song_release_year": {
+  "strength": 0.35,
+  "word": "song"
+ },
+ "stadium.capacity|stadium.highest": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.capacity|stadium.lowest": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "stadium.average|stadium.capacity": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "concert.year|singer.song_release_year": {
+  "strength": 0.3,
+  "word": "year"
+ },
+ "concert.concert_name|singer.song_name|stadium.name": {
+  "strength": 0.3,
+  "word": "name"
+ }
+}

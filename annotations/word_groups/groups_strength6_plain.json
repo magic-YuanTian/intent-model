@@ -1,0 +1,1444 @@
+{
+ "amb__vague_2cols_amenities": {
+  "condobuildings.city|condobuildings.state|condobuildings.zipcode": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.85,
+   "different": 0.1,
+   "word": "address"
+  },
+  "facilitiesandservices.facilities|facilitiesandservices.services": {
+   "duplicates": 0.1,
+   "alternatives": 0.6,
+   "parts": 0.05,
+   "different": 0.25,
+   "word": "amenities"
+  }
+ },
+ "amb__vague_2cols_audience": {
+  "authors.firstname|authors.lastname": {
+   "duplicates": 0.0,
+   "alternatives": 0.0,
+   "parts": 0.97,
+   "different": 0.03,
+   "word": "name"
+  },
+  "demographics.demographic_group|demographics.professional_field": {
+   "duplicates": 0.03,
+   "alternatives": 0.4,
+   "parts": 0.15,
+   "different": 0.42,
+   "word": "audience"
+  },
+  "magazines.name|magazines.publisher": {
+   "duplicates": 0.02,
+   "alternatives": 0.15,
+   "parts": 0.1,
+   "different": 0.73,
+   "word": "magazine info"
+  },
+  "subscriptions.customeremail|subscriptions.customername": {
+   "duplicates": 0.02,
+   "alternatives": 0.28,
+   "parts": 0.25,
+   "different": 0.45,
+   "word": "customer contact"
+  },
+  "subscriptions.enddate|subscriptions.startdate": {
+   "duplicates": 0.0,
+   "alternatives": 0.02,
+   "parts": 0.93,
+   "different": 0.05,
+   "word": "period"
+  },
+  "articles.content|articles.title": {
+   "duplicates": 0.03,
+   "alternatives": 0.1,
+   "parts": 0.2,
+   "different": 0.67,
+   "word": "article text"
+  },
+  "magazinearticles.publicationmonth|magazinearticles.publicationyear": {
+   "duplicates": 0.0,
+   "alternatives": 0.02,
+   "parts": 0.93,
+   "different": 0.05,
+   "word": "date"
+  },
+  "demographics|subscriptions": {
+   "duplicates": 0.02,
+   "alternatives": 0.08,
+   "parts": 0.0,
+   "different": 0.9,
+   "word": "subscriber details"
+  }
+ },
+ "amb__vague_2cols_background": {
+  "author.email|author.name": {
+   "duplicates": 0.02,
+   "alternatives": 0.3,
+   "parts": 0.2,
+   "different": 0.48,
+   "word": "author contact"
+  },
+  "journalist.email|journalist.name": {
+   "duplicates": 0.02,
+   "alternatives": 0.3,
+   "parts": 0.2,
+   "different": 0.48,
+   "word": "journalist contact"
+  },
+  "journalist.education|journalist.experience": {
+   "duplicates": 0.0,
+   "alternatives": 0.35,
+   "parts": 0.15,
+   "different": 0.5,
+   "word": "background"
+  },
+  "publication.publication_name|publication.start_year": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.1,
+   "different": 0.85,
+   "word": "publication info"
+  },
+  "publication.end_year|publication.publication_name": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.1,
+   "different": 0.85,
+   "word": "publication info"
+  },
+  "publication.end_year|publication.start_year": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.85,
+   "different": 0.1,
+   "word": "years active"
+  },
+  "publisher.address|publisher.name": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.25,
+   "different": 0.65,
+   "word": "publisher info"
+  },
+  "publisher.contact_email|publisher.name": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.2,
+   "different": 0.7,
+   "word": "publisher info"
+  },
+  "publisher.address|publisher.contact_email": {
+   "duplicates": 0.03,
+   "alternatives": 0.5,
+   "parts": 0.15,
+   "different": 0.32,
+   "word": "contact"
+  },
+  "author|journalist": {
+   "duplicates": 0.3,
+   "alternatives": 0.5,
+   "parts": 0.0,
+   "different": 0.2,
+   "word": "writer"
+  },
+  "article.content|article.title": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.15,
+   "different": 0.73,
+   "word": "article text"
+  },
+  "journalist.name|journalist.photojournalist": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "journalist info"
+  },
+  "journalist.education|journalist.photojournalist": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "journalist info"
+  },
+  "journalist.experience|journalist.photojournalist": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "journalist info"
+  },
+  "publication.publication_name|publication.publisher_id": {
+   "duplicates": 0.0,
+   "alternatives": 0.02,
+   "parts": 0.03,
+   "different": 0.95,
+   "word": "publication info"
+  }
+ },
+ "amb__vague_2cols_compensation": {
+  "employer.email|employer.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.7,
+   "parts": 0.13,
+   "different": 0.15,
+   "word": "contact"
+  },
+  "salarydetails.hourly_rate|salarydetails.salary_range": {
+   "duplicates": 0.03,
+   "alternatives": 0.9,
+   "parts": 0.02,
+   "different": 0.05,
+   "word": "pay"
+  },
+  "applicationdeadline|salarydetails": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.0,
+   "different": 0.95,
+   "word": "position details"
+  },
+  "applicant.firstname|applicant.lastname": {
+   "duplicates": 0.0,
+   "alternatives": 0.0,
+   "parts": 0.97,
+   "different": 0.03,
+   "word": "name"
+  },
+  "position.description|position.title": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.13,
+   "different": 0.75,
+   "word": "position info"
+  }
+ },
+ "amb__vague_2cols_creator__journalism": {
+  "articles.publicationdate|articles.wordcount": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.05,
+   "different": 0.92,
+   "word": "article info"
+  },
+  "authors.firstname|authors.lastname": {
+   "duplicates": 0.0,
+   "alternatives": 0.0,
+   "parts": 0.97,
+   "different": 0.03,
+   "word": "name"
+  },
+  "documentaries.director|documentaries.producer": {
+   "duplicates": 0.0,
+   "alternatives": 0.55,
+   "parts": 0.25,
+   "different": 0.2,
+   "word": "crew"
+  },
+  "articles|documentaries": {
+   "duplicates": 0.1,
+   "alternatives": 0.4,
+   "parts": 0.0,
+   "different": 0.5,
+   "word": "publication"
+  },
+  "authors.emailaddress|authors.firstname|authors.lastname": {
+   "duplicates": 0.0,
+   "alternatives": 0.15,
+   "parts": 0.25,
+   "different": 0.6,
+   "word": "author contact"
+  },
+  "documentaries.lengthinminutes|documentaries.releaseyear": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "documentary info"
+  },
+  "publishers.address|publishers.name": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.25,
+   "different": 0.65,
+   "word": "publisher info"
+  }
+ },
+ "amb__vague_2cols_demographics": {
+  "advertisements.enddate|advertisements.startdate": {
+   "duplicates": 0.0,
+   "alternatives": 0.02,
+   "parts": 0.93,
+   "different": 0.05,
+   "word": "period"
+  },
+  "authors.firstname|authors.lastname": {
+   "duplicates": 0.0,
+   "alternatives": 0.0,
+   "parts": 0.97,
+   "different": 0.03,
+   "word": "name"
+  },
+  "advertisements|articles": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.0,
+   "different": 0.95,
+   "word": "content"
+  },
+  "audience.age_group|audience.income_level": {
+   "duplicates": 0.0,
+   "alternatives": 0.35,
+   "parts": 0.2,
+   "different": 0.45,
+   "word": "demographics"
+  },
+  "newsoutlets.location|newsoutlets.name": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.3,
+   "different": 0.6,
+   "word": "outlet info"
+  }
+ },
+ "amb__vague_2cols_editor": {
+  "articles.copy_editor|articles.managing_editor": {
+   "duplicates": 0.03,
+   "alternatives": 0.85,
+   "parts": 0.05,
+   "different": 0.07,
+   "word": "editor"
+  },
+  "articles.copy_editor|articles.final_draft|articles.managing_editor": {
+   "duplicates": 0.02,
+   "alternatives": 0.6,
+   "parts": 0.05,
+   "different": 0.33,
+   "word": "editor"
+  },
+  "advertisements.enddate|advertisements.startdate": {
+   "duplicates": 0.0,
+   "alternatives": 0.02,
+   "parts": 0.93,
+   "different": 0.05,
+   "word": "period"
+  },
+  "authors.firstname|authors.lastname": {
+   "duplicates": 0.0,
+   "alternatives": 0.0,
+   "parts": 0.97,
+   "different": 0.03,
+   "word": "name"
+  },
+  "readers.name|readers.preferredemail": {
+   "duplicates": 0.02,
+   "alternatives": 0.25,
+   "parts": 0.2,
+   "different": 0.53,
+   "word": "reader contact"
+  },
+  "comments.commenttext|comments.rating": {
+   "duplicates": 0.0,
+   "alternatives": 0.55,
+   "parts": 0.1,
+   "different": 0.35,
+   "word": "feedback"
+  },
+  "advertisements.description|advertisements.imgurl": {
+   "duplicates": 0.0,
+   "alternatives": 0.2,
+   "parts": 0.1,
+   "different": 0.7,
+   "word": "ad info"
+  },
+  "articles.content|articles.title": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.15,
+   "different": 0.73,
+   "word": "article text"
+  }
+ },
+ "amb__vague_2cols_employment_start": {
+  "reporters.start_month|reporters.start_year": {
+   "duplicates": 0.0,
+   "alternatives": 0.02,
+   "parts": 0.93,
+   "different": 0.05,
+   "word": "start date"
+  },
+  "reporters.name|reporters.reportername": {
+   "duplicates": 0.6,
+   "alternatives": 0.2,
+   "parts": 0.05,
+   "different": 0.15,
+   "word": "name"
+  },
+  "articles|stories": {
+   "duplicates": 0.3,
+   "alternatives": 0.5,
+   "parts": 0.0,
+   "different": 0.2,
+   "word": "article"
+  }
+ },
+ "amb__vague_2cols_experience": {
+  "educationrequirements.degreelevel|educationrequirements.fieldofstudy": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.5,
+   "different": 0.4,
+   "word": "education"
+  },
+  "jobs.minimum_years|jobs.preferred_years": {
+   "duplicates": 0.05,
+   "alternatives": 0.55,
+   "parts": 0.2,
+   "different": 0.2,
+   "word": "experience required"
+  }
+ },
+ "amb__vague_2cols_experience_level": {
+  "applicants.email|applicants.phone": {
+   "duplicates": 0.02,
+   "alternatives": 0.75,
+   "parts": 0.08,
+   "different": 0.15,
+   "word": "contact"
+  },
+  "experiences.number_of_completed_projects|experiences.years_of_experience": {
+   "duplicates": 0.0,
+   "alternatives": 0.4,
+   "parts": 0.15,
+   "different": 0.45,
+   "word": "experience"
+  },
+  "experiences.additional_skills|experiences.job": {
+   "duplicates": 0.0,
+   "alternatives": 0.3,
+   "parts": 0.1,
+   "different": 0.6,
+   "word": "experience details"
+  },
+  "jobs.description|jobs.location": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.1,
+   "different": 0.85,
+   "word": "job info"
+  },
+  "jobs.description|jobs.salary": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "job info"
+  },
+  "jobs.location|jobs.salary": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "job info"
+  },
+  "applicants.email|applicants.name": {
+   "duplicates": 0.02,
+   "alternatives": 0.15,
+   "parts": 0.15,
+   "different": 0.68,
+   "word": "applicant info"
+  },
+  "applicants.name|applicants.phone": {
+   "duplicates": 0.02,
+   "alternatives": 0.15,
+   "parts": 0.13,
+   "different": 0.7,
+   "word": "applicant info"
+  },
+  "applicants.email|applicants.resume": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.05,
+   "different": 0.85,
+   "word": "applicant info"
+  },
+  "applicants.phone|applicants.resume": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.05,
+   "different": 0.85,
+   "word": "applicant info"
+  },
+  "companies.industry|companies.name": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.05,
+   "different": 0.9,
+   "word": "company info"
+  },
+  "companies.name|companies.size": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.05,
+   "different": 0.9,
+   "word": "company info"
+  },
+  "companies.industry|companies.size": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.2,
+   "different": 0.7,
+   "word": "company info"
+  },
+  "experiences.job|experiences.years_of_experience": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.05,
+   "different": 0.85,
+   "word": "experience"
+  },
+  "experiences.additional_skills|experiences.years_of_experience": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.05,
+   "different": 0.85,
+   "word": "experience"
+  },
+  "experiences.job|experiences.number_of_completed_projects": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.05,
+   "different": 0.85,
+   "word": "experience"
+  },
+  "experiences.additional_skills|experiences.number_of_completed_projects": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.05,
+   "different": 0.85,
+   "word": "experience"
+  },
+  "jobs.description|jobs.title": {
+   "duplicates": 0.02,
+   "alternatives": 0.08,
+   "parts": 0.1,
+   "different": 0.8,
+   "word": "job info"
+  },
+  "jobs.location|jobs.title": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.07,
+   "different": 0.9,
+   "word": "job info"
+  },
+  "jobs.salary|jobs.title": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "job info"
+  },
+  "applicants|companies": {
+   "duplicates": 0.03,
+   "alternatives": 0.1,
+   "parts": 0.0,
+   "different": 0.87,
+   "word": "person or organization"
+  }
+ },
+ "amb__vague_2cols_extras": {
+  "house.bathrooms|house.bedrooms|house.square_footage": {
+   "duplicates": 0.0,
+   "alternatives": 0.2,
+   "parts": 0.45,
+   "different": 0.35,
+   "word": "size"
+  },
+  "house.fees|house.house_price|house.taxes": {
+   "duplicates": 0.0,
+   "alternatives": 0.6,
+   "parts": 0.1,
+   "different": 0.3,
+   "word": "cost"
+  },
+  "location.city|location.country|location.state": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.85,
+   "different": 0.1,
+   "word": "location"
+  },
+  "mortgage.loan_amount|mortgage.monthly_payment": {
+   "duplicates": 0.0,
+   "alternatives": 0.35,
+   "parts": 0.1,
+   "different": 0.55,
+   "word": "amount"
+  },
+  "mortgage.interest_rate|mortgage.monthly_payment|mortgage.mortgage_term": {
+   "duplicates": 0.0,
+   "alternatives": 0.2,
+   "parts": 0.15,
+   "different": 0.65,
+   "word": "loan terms"
+  },
+  "mortgage.end_date|mortgage.start_date": {
+   "duplicates": 0.0,
+   "alternatives": 0.02,
+   "parts": 0.93,
+   "different": 0.05,
+   "word": "period"
+  },
+  "salerecord.purchase_price|salerecord.sale_date": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.15,
+   "different": 0.8,
+   "word": "sale info"
+  },
+  "house|mortgage": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.0,
+   "different": 0.95,
+   "word": "property record"
+  },
+  "house.address|house.neighborhood_id": {
+   "duplicates": 0.0,
+   "alternatives": 0.15,
+   "parts": 0.15,
+   "different": 0.7,
+   "word": "location"
+  },
+  "house.address|house.property_type_id": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.05,
+   "different": 0.9,
+   "word": "house info"
+  },
+  "house.address|house.bathrooms|house.bedrooms|house.square_footage": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.25,
+   "different": 0.65,
+   "word": "house details"
+  },
+  "house.bathrooms|house.bedrooms|house.property_type_id|house.square_footage": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.3,
+   "different": 0.6,
+   "word": "house details"
+  },
+  "house.fees|house.taxes": {
+   "duplicates": 0.0,
+   "alternatives": 0.45,
+   "parts": 0.35,
+   "different": 0.2,
+   "word": "costs"
+  },
+  "mortgage.interest_rate|mortgage.loan_amount|mortgage.monthly_payment|mortgage.mortgage_term": {
+   "duplicates": 0.0,
+   "alternatives": 0.2,
+   "parts": 0.2,
+   "different": 0.6,
+   "word": "loan details"
+  },
+  "mortgage.end_date|mortgage.mortgage_term|mortgage.start_date": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.2,
+   "different": 0.7,
+   "word": "loan period"
+  },
+  "location.city|location.state": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.75,
+   "different": 0.15,
+   "word": "location"
+  },
+  "house|salerecord": {
+   "duplicates": 0.02,
+   "alternatives": 0.08,
+   "parts": 0.0,
+   "different": 0.9,
+   "word": "property record"
+  },
+  "mortgage|salerecord": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.0,
+   "different": 0.88,
+   "word": "transaction"
+  },
+  "house|propertytype": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.0,
+   "different": 0.95,
+   "word": "property"
+  },
+  "house|neighborhood": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.0,
+   "different": 0.9,
+   "word": "location"
+  },
+  "location|neighborhood": {
+   "duplicates": 0.02,
+   "alternatives": 0.25,
+   "parts": 0.03,
+   "different": 0.7,
+   "word": "location"
+  },
+  "house.house_price|salerecord.purchase_price": {
+   "duplicates": 0.3,
+   "alternatives": 0.55,
+   "parts": 0.0,
+   "different": 0.15,
+   "word": "price"
+  }
+ },
+ "amb__vague_2cols_location__housing_market": {
+  "clients.email|clients.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.75,
+   "parts": 0.08,
+   "different": 0.15,
+   "word": "contact"
+  },
+  "properties.city|properties.street_address": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.85,
+   "different": 0.12,
+   "word": "address"
+  },
+  "properties.price|properties.square_feet": {
+   "duplicates": 0.0,
+   "alternatives": 0.1,
+   "parts": 0.02,
+   "different": 0.88,
+   "word": "property size or cost"
+  },
+  "realestateoffices.address|realestateoffices.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.5,
+   "parts": 0.2,
+   "different": 0.28,
+   "word": "contact"
+  },
+  "clientproperties|transactions": {
+   "duplicates": 0.05,
+   "alternatives": 0.1,
+   "parts": 0.0,
+   "different": 0.85,
+   "word": "client property record"
+  },
+  "clients.email|clients.name": {
+   "duplicates": 0.02,
+   "alternatives": 0.25,
+   "parts": 0.2,
+   "different": 0.53,
+   "word": "client contact"
+  },
+  "clients.name|clients.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.25,
+   "parts": 0.2,
+   "different": 0.53,
+   "word": "client contact"
+  },
+  "properties.price|properties.property_type": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "property info"
+  },
+  "properties.price|properties.real_estate_offices": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "property info"
+  },
+  "properties.property_type|properties.square_feet": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.05,
+   "different": 0.9,
+   "word": "property info"
+  },
+  "properties.real_estate_offices|properties.square_feet": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "property info"
+  },
+  "properties.property_type|properties.real_estate_offices": {
+   "duplicates": 0.0,
+   "alternatives": 0.03,
+   "parts": 0.02,
+   "different": 0.95,
+   "word": "property info"
+  },
+  "realestateoffices.address|realestateoffices.name": {
+   "duplicates": 0.0,
+   "alternatives": 0.08,
+   "parts": 0.27,
+   "different": 0.65,
+   "word": "office info"
+  },
+  "realestateoffices.name|realestateoffices.phonenumber": {
+   "duplicates": 0.0,
+   "alternatives": 0.08,
+   "parts": 0.2,
+   "different": 0.72,
+   "word": "office info"
+  },
+  "transactions.transactiondate|transactions.typeoftransaction": {
+   "duplicates": 0.0,
+   "alternatives": 0.05,
+   "parts": 0.05,
+   "different": 0.9,
+   "word": "transaction info"
+  }
+ },
+ "amb__vague_2cols_location__job_postings": {
+  "applicant.email|applicant.phone_number": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  },
+  "employee.first_name|employee.last_name": {
+   "duplicates": 0.01,
+   "alternatives": 0.02,
+   "parts": 0.95,
+   "different": 0.02,
+   "word": "name"
+  },
+  "employee.email|employee.phone_number": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  },
+  "job_posting.description|job_posting.title": {
+   "duplicates": 0.02,
+   "alternatives": 0.15,
+   "parts": 0.08,
+   "different": 0.75,
+   "word": "details"
+  },
+  "job_posting.application_deadline|job_posting.salary": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "details"
+  },
+  "office.city|office.office_address": {
+   "duplicates": 0.05,
+   "alternatives": 0.1,
+   "parts": 0.7,
+   "different": 0.15,
+   "word": "address"
+  },
+  "internship_position|job_posting": {
+   "duplicates": 0.1,
+   "alternatives": 0.6,
+   "parts": 0.02,
+   "different": 0.28,
+   "word": "position"
+  },
+  "applicant.full_name|applicant.resume_url": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.08,
+   "different": 0.8,
+   "word": "applicant info"
+  },
+  "job_posting.departments_id|job_posting.office_id": {
+   "duplicates": 0.01,
+   "alternatives": 0.1,
+   "parts": 0.04,
+   "different": 0.85,
+   "word": "id"
+  },
+  "department|internship_position": {
+   "duplicates": 0.02,
+   "alternatives": 0.2,
+   "parts": 0.03,
+   "different": 0.75,
+   "word": "department"
+  }
+ },
+ "amb__vague_2cols_offer": {
+  "applicants.emailaddress|applicants.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  },
+  "applicationstatuses.dateapplied|applicationstatuses.status": {
+   "duplicates": 0.01,
+   "alternatives": 0.05,
+   "parts": 0.1,
+   "different": 0.84,
+   "word": "status"
+  },
+  "employers.companyname|employers.contactnumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.08,
+   "different": 0.8,
+   "word": "company info"
+  },
+  "jobs.base_pay_range|jobs.benefits": {
+   "duplicates": 0.02,
+   "alternatives": 0.45,
+   "parts": 0.13,
+   "different": 0.4,
+   "word": "compensation"
+  },
+  "jobs.base_pay_range|jobs.job_post": {
+   "duplicates": 0.01,
+   "alternatives": 0.1,
+   "parts": 0.04,
+   "different": 0.85,
+   "word": "details"
+  },
+  "jobs.benefits|jobs.job_post": {
+   "duplicates": 0.02,
+   "alternatives": 0.12,
+   "parts": 0.06,
+   "different": 0.8,
+   "word": "details"
+  },
+  "applicants|employers": {
+   "duplicates": 0.04,
+   "alternatives": 0.15,
+   "parts": 0.01,
+   "different": 0.8,
+   "word": "people"
+  },
+  "jobtypes|locations": {
+   "duplicates": 0.01,
+   "alternatives": 0.1,
+   "parts": 0.04,
+   "different": 0.85,
+   "word": "details"
+  },
+  "applicants.emailaddress|applicants.fullname": {
+   "duplicates": 0.01,
+   "alternatives": 0.15,
+   "parts": 0.1,
+   "different": 0.74,
+   "word": "applicant info"
+  },
+  "applicants.fullname|applicants.phonenumber": {
+   "duplicates": 0.01,
+   "alternatives": 0.15,
+   "parts": 0.1,
+   "different": 0.74,
+   "word": "applicant info"
+  },
+  "applicationstatuses.applicationid|applicationstatuses.status": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "id"
+  },
+  "applicationstatuses.applicationid|applicationstatuses.dateapplied": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "application"
+  },
+  "employers.companyname|employers.id": {
+   "duplicates": 0.02,
+   "alternatives": 0.05,
+   "parts": 0.03,
+   "different": 0.9,
+   "word": "employer"
+  },
+  "jobs.jobtypeid|jobs.locationid": {
+   "duplicates": 0.01,
+   "alternatives": 0.1,
+   "parts": 0.04,
+   "different": 0.85,
+   "word": "details"
+  },
+  "jobs.base_pay_range|jobs.jobtypeid": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "details"
+  },
+  "jobs.benefits|jobs.jobtypeid": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "details"
+  },
+  "jobs.job_post|jobs.jobtypeid": {
+   "duplicates": 0.01,
+   "alternatives": 0.05,
+   "parts": 0.04,
+   "different": 0.9,
+   "word": "details"
+  },
+  "jobs.base_pay_range|jobs.locationid": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "details"
+  },
+  "jobs.benefits|jobs.locationid": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "details"
+  },
+  "jobs.job_post|jobs.locationid": {
+   "duplicates": 0.01,
+   "alternatives": 0.05,
+   "parts": 0.04,
+   "different": 0.9,
+   "word": "details"
+  },
+  "applicants|applicationstatuses": {
+   "duplicates": 0.02,
+   "alternatives": 0.05,
+   "parts": 0.03,
+   "different": 0.9,
+   "word": "applicant"
+  },
+  "employers|jobs": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "employer"
+  }
+ },
+ "amb__vague_2cols_opening_date": {
+  "guests.firstname|guests.lastname": {
+   "duplicates": 0.01,
+   "alternatives": 0.02,
+   "parts": 0.95,
+   "different": 0.02,
+   "word": "name"
+  },
+  "hotels.opening_month|hotels.opening_year": {
+   "duplicates": 0.01,
+   "alternatives": 0.02,
+   "parts": 0.92,
+   "different": 0.05,
+   "word": "opening date"
+  },
+  "hotels.address|hotels.city|hotels.country": {
+   "duplicates": 0.020000000000000004,
+   "alternatives": 0.05000000000000001,
+   "parts": 0.8500000000000001,
+   "different": 0.08000000000000002,
+   "word": "address"
+  },
+  "staffmembers.department|staffmembers.position": {
+   "duplicates": 0.02,
+   "alternatives": 0.25,
+   "parts": 0.08,
+   "different": 0.65,
+   "word": "role"
+  },
+  "bookings.checkindate|bookings.checkoutdate": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.8,
+   "different": 0.15,
+   "word": "stay period"
+  },
+  "guests.email|guests.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  }
+ },
+ "amb__vague_2cols_qualifications": {
+  "applicants.email|applicants.phone_number": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  },
+  "companies.industry|companies.location": {
+   "duplicates": 0.01,
+   "alternatives": 0.1,
+   "parts": 0.09,
+   "different": 0.8,
+   "word": "company info"
+  },
+  "degrees.certification|degrees.degree_level": {
+   "duplicates": 0.02,
+   "alternatives": 0.55,
+   "parts": 0.08,
+   "different": 0.35,
+   "word": "qualification"
+  },
+  "jobs.description|jobs.salary": {
+   "duplicates": 0.01,
+   "alternatives": 0.08,
+   "parts": 0.04,
+   "different": 0.87,
+   "word": "details"
+  },
+  "applicants|companies": {
+   "duplicates": 0.03,
+   "alternatives": 0.1,
+   "parts": 0.01,
+   "different": 0.86,
+   "word": "entity"
+  },
+  "applicants.applicant_name|applicants.email": {
+   "duplicates": 0.01,
+   "alternatives": 0.12,
+   "parts": 0.07,
+   "different": 0.8,
+   "word": "applicant info"
+  },
+  "applicants.applicant_name|applicants.phone_number": {
+   "duplicates": 0.01,
+   "alternatives": 0.12,
+   "parts": 0.07,
+   "different": 0.8,
+   "word": "applicant info"
+  },
+  "applications.status|applications.submission_date": {
+   "duplicates": 0.01,
+   "alternatives": 0.05,
+   "parts": 0.1,
+   "different": 0.84,
+   "word": "application info"
+  },
+  "companies.company_name|companies.location": {
+   "duplicates": 0.01,
+   "alternatives": 0.08,
+   "parts": 0.1,
+   "different": 0.81,
+   "word": "company info"
+  },
+  "companies.company_name|companies.industry": {
+   "duplicates": 0.01,
+   "alternatives": 0.08,
+   "parts": 0.06,
+   "different": 0.85,
+   "word": "company info"
+  },
+  "degrees.degree_level|degrees.job_post": {
+   "duplicates": 0.02,
+   "alternatives": 0.08,
+   "parts": 0.04,
+   "different": 0.86,
+   "word": "job"
+  },
+  "degrees.certification|degrees.job_post": {
+   "duplicates": 0.02,
+   "alternatives": 0.08,
+   "parts": 0.04,
+   "different": 0.86,
+   "word": "job"
+  },
+  "jobs.description|jobs.title": {
+   "duplicates": 0.02,
+   "alternatives": 0.15,
+   "parts": 0.08,
+   "different": 0.75,
+   "word": "job info"
+  },
+  "jobs.salary|jobs.title": {
+   "duplicates": 0.01,
+   "alternatives": 0.06,
+   "parts": 0.03,
+   "different": 0.9,
+   "word": "job info"
+  },
+  "degrees.job_post|jobs.title": {
+   "duplicates": 0.65,
+   "alternatives": 0.15,
+   "parts": 0.01,
+   "different": 0.19,
+   "word": "job title"
+  }
+ },
+ "amb__vague_2cols_rating1": {
+  "customers.emailaddress|customers.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  },
+  "hotels.address|hotels.city|hotels.country|hotels.postalcode|hotels.state": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.9,
+   "different": 0.05,
+   "word": "address"
+  },
+  "reservations.checkindate|reservations.checkoutdate": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.8,
+   "different": 0.15,
+   "word": "stay period"
+  },
+  "reviews.customer_reviews|reviews.number_of_stars": {
+   "duplicates": 0.01,
+   "alternatives": 0.75,
+   "parts": 0.04,
+   "different": 0.2,
+   "word": "rating"
+  },
+  "customers.emailaddress|customers.fullname|customers.phonenumber": {
+   "duplicates": 0.01,
+   "alternatives": 0.3,
+   "parts": 0.15,
+   "different": 0.54,
+   "word": "customer info"
+  },
+  "reviews.customerid|reviews.hotelid": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "id"
+  }
+ },
+ "amb__vague_2cols_rating2": {
+  "bookings.checkin|bookings.checkout": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.8,
+   "different": 0.15,
+   "word": "stay period"
+  },
+  "customers.email|customers.phone_number": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  },
+  "reviews.customer_review|reviews.difficulty_level": {
+   "duplicates": 0.01,
+   "alternatives": 0.3,
+   "parts": 0.04,
+   "different": 0.65,
+   "word": "feedback"
+  },
+  "customers.first_name|customers.last_name": {
+   "duplicates": 0.01,
+   "alternatives": 0.02,
+   "parts": 0.95,
+   "different": 0.02,
+   "word": "name"
+  }
+ },
+ "amb__vague_2cols_recruiter": {
+  "applications.coverletterpath|applications.resumepath": {
+   "duplicates": 0.02,
+   "alternatives": 0.68,
+   "parts": 0.15,
+   "different": 0.15,
+   "word": "application documents"
+  },
+  "employees.email|employees.phonenumber": {
+   "duplicates": 0.02,
+   "alternatives": 0.8,
+   "parts": 0.08,
+   "different": 0.1,
+   "word": "contact"
+  },
+  "positions.company|positions.recruitment_agency": {
+   "duplicates": 0.02,
+   "alternatives": 0.88,
+   "parts": 0.02,
+   "different": 0.08,
+   "word": "recruiter"
+  },
+  "applications|employees": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.01,
+   "different": 0.87,
+   "word": "person"
+  },
+  "employees.firstname|employees.lastname": {
+   "duplicates": 0.01,
+   "alternatives": 0.02,
+   "parts": 0.95,
+   "different": 0.02,
+   "word": "name"
+  },
+  "positions.description|positions.position": {
+   "duplicates": 0.01,
+   "alternatives": 0.05,
+   "parts": 0.04,
+   "different": 0.9,
+   "word": "position info"
+  }
+ },
+ "amb__vague_2tabs_chef": {
+  "menu_items.description|menu_items.item_name": {
+   "duplicates": 0.02,
+   "alternatives": 0.2,
+   "parts": 0.1,
+   "different": 0.68,
+   "word": "dish info"
+  },
+  "restaurant.address|restaurant.name": {
+   "duplicates": 0.01,
+   "alternatives": 0.1,
+   "parts": 0.12,
+   "different": 0.77,
+   "word": "restaurant info"
+  },
+  "executive_chef|sous_chef": {
+   "duplicates": 0.05,
+   "alternatives": 0.88,
+   "parts": 0.01,
+   "different": 0.06,
+   "word": "chef"
+  },
+  "orders.customer_name|orders.date": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.05,
+   "different": 0.9,
+   "word": "order info"
+  },
+  "restaurant.executive_chef_id|restaurant.sous_chef_id": {
+   "duplicates": 0.02,
+   "alternatives": 0.65,
+   "parts": 0.05,
+   "different": 0.28,
+   "word": "chef"
+  }
+ },
+ "amb__vague_2tabs_docking_location": {
+  "cities.country|cities.name": {
+   "duplicates": 0.02,
+   "alternatives": 0.1,
+   "parts": 0.3,
+   "different": 0.58,
+   "word": "location"
+  },
+  "cruiseships.city|cruiseships.port": {
+   "duplicates": 0.05,
+   "alternatives": 0.25,
+   "parts": 0.15,
+   "different": 0.55,
+   "word": "location"
+  },
+  "payments.amountpaid|payments.paymentmethod": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.1,
+   "different": 0.85,
+   "word": "payment"
+  },
+  "reservations.checkindate|reservations.checkoutdate": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.8,
+   "different": 0.15,
+   "word": "stay period"
+  },
+  "roomtypes.capacity|roomtypes.pricepernight": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "room details"
+  },
+  "cities|ports": {
+   "duplicates": 0.1,
+   "alternatives": 0.3,
+   "parts": 0.02,
+   "different": 0.58,
+   "word": "place"
+  },
+  "payments.id|payments.reservationid": {
+   "duplicates": 0.01,
+   "alternatives": 0.03,
+   "parts": 0.03,
+   "different": 0.93,
+   "word": "id"
+  },
+  "reservations.customerid|reservations.id|reservations.roomtypeid": {
+   "duplicates": 0.01,
+   "alternatives": 0.04,
+   "parts": 0.03,
+   "different": 0.92,
+   "word": "id"
+  },
+  "roomtypes.capacity|roomtypes.typename": {
+   "duplicates": 0.01,
+   "alternatives": 0.03,
+   "parts": 0.04,
+   "different": 0.92,
+   "word": "room details"
+  },
+  "roomtypes.pricepernight|roomtypes.typename": {
+   "duplicates": 0.01,
+   "alternatives": 0.03,
+   "parts": 0.03,
+   "different": 0.93,
+   "word": "room details"
+  },
+  "cruiseships.maxcapacity|cruiseships.shipname": {
+   "duplicates": 0.01,
+   "alternatives": 0.03,
+   "parts": 0.04,
+   "different": 0.92,
+   "word": "ship details"
+  },
+  "cities.name|cruiseships.city": {
+   "duplicates": 0.75,
+   "alternatives": 0.08,
+   "parts": 0.01,
+   "different": 0.16,
+   "word": "city"
+  },
+  "cruiseships.port|ports.name": {
+   "duplicates": 0.75,
+   "alternatives": 0.08,
+   "parts": 0.01,
+   "different": 0.16,
+   "word": "port"
+  }
+ }
+}

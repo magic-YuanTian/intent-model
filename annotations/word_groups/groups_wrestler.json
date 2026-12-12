@@ -1,0 +1,32 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "elimination.eliminated_by",
+   "elimination.elimination_move"
+  ],
+  "entity": "an elimination in a wrestling match",
+  "phrases": [
+   "how they were put out",
+   "what caused the elimination",
+   "the finish",
+   "the way they lost",
+   "how it happened"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "wrestler.location",
+   "wrestler.event"
+  ],
+  "entity": "a wrestler's title reign record",
+  "phrases": [
+   "where it happened",
+   "the occasion",
+   "the setting",
+   "the show details",
+   "the circumstances"
+  ]
+ }
+]

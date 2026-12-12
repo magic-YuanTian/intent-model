@@ -1,0 +1,62 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.cash_ranking",
+    "poker_player.financial_position"
+   ],
+   "entity": "poker player",
+   "phrases": [
+    "ranking",
+    "standing",
+    "position",
+    "place on the money list"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.final_table_made",
+    "poker_player.best_finish"
+   ],
+   "entity": "poker player performance/results",
+   "phrases": [
+    "performance",
+    "results",
+    "tournament results",
+    "achievement"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.cash_ranking",
+    "poker_player.financial_position"
+   ],
+   "entity": "poker player",
+   "phrases": [
+    "ranking",
+    "standing",
+    "position",
+    "place on the money list"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.final_table_made",
+    "poker_player.best_finish"
+   ],
+   "entity": "poker player performance/results",
+   "phrases": [
+    "performance",
+    "results",
+    "tournament results",
+    "achievement"
+   ]
+  }
+ ]
+}

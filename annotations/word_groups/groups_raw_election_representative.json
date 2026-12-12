@@ -1,0 +1,92 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "election.votes",
+    "election.vote_percent"
+   ],
+   "entity": "an election result for a representative",
+   "phrases": [
+    "support",
+    "backing",
+    "result",
+    "how well they did",
+    "vote total"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.seats",
+    "election.place"
+   ],
+   "entity": "an election outcome for a representative",
+   "phrases": [
+    "standing",
+    "ranking",
+    "finish",
+    "position",
+    "how they placed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "representative.state",
+    "representative.party"
+   ],
+   "entity": "representative",
+   "phrases": [
+    "political affiliation",
+    "political identity",
+    "background"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "election.votes",
+    "election.vote_percent"
+   ],
+   "entity": "an election result for a representative",
+   "phrases": [
+    "support",
+    "backing",
+    "result",
+    "how well they did",
+    "vote total"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "election.seats",
+    "election.place"
+   ],
+   "entity": "an election outcome for a representative",
+   "phrases": [
+    "standing",
+    "ranking",
+    "finish",
+    "position",
+    "how they placed"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "representative.state",
+    "representative.party"
+   ],
+   "entity": "representative",
+   "phrases": [
+    "political affiliation",
+    "political identity",
+    "background"
+   ]
+  }
+ ]
+}

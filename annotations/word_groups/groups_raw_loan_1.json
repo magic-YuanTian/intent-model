@@ -1,0 +1,172 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "bank.city",
+    "bank.state"
+   ],
+   "entity": "bank branch",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer.acc_type",
+    "customer.acc_bal"
+   ],
+   "entity": "customer account",
+   "phrases": [
+    "account details",
+    "account information",
+    "banking profile",
+    "account status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer.no_of_loans",
+    "customer.credit_score"
+   ],
+   "entity": "customer borrowing profile",
+   "phrases": [
+    "credit profile",
+    "borrowing history",
+    "financial standing",
+    "loanworthiness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "loan.loan_type",
+    "loan.amount"
+   ],
+   "entity": "loan",
+   "phrases": [
+    "loan details",
+    "financing information",
+    "borrowing terms",
+    "credit arrangement"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bank.no_of_customers",
+    "bank.city",
+    "bank.state"
+   ],
+   "entity": "bank",
+   "phrases": [
+    "branch profile",
+    "branch information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer.acc_type",
+    "customer.acc_bal",
+    "customer.no_of_loans",
+    "customer.credit_score"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer financial profile",
+    "financial information"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "bank.city",
+    "bank.state"
+   ],
+   "entity": "bank branch",
+   "phrases": [
+    "location",
+    "where it is",
+    "place",
+    "area"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer.acc_type",
+    "customer.acc_bal"
+   ],
+   "entity": "customer account",
+   "phrases": [
+    "account details",
+    "account information",
+    "banking profile",
+    "account status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer.no_of_loans",
+    "customer.credit_score"
+   ],
+   "entity": "customer borrowing profile",
+   "phrases": [
+    "credit profile",
+    "borrowing history",
+    "financial standing",
+    "loanworthiness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "loan.loan_type",
+    "loan.amount"
+   ],
+   "entity": "loan",
+   "phrases": [
+    "loan details",
+    "financing information",
+    "borrowing terms",
+    "credit arrangement"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "bank.no_of_customers",
+    "bank.city",
+    "bank.state"
+   ],
+   "entity": "bank",
+   "phrases": [
+    "branch profile",
+    "branch information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer.acc_type",
+    "customer.acc_bal",
+    "customer.no_of_loans",
+    "customer.credit_score"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer financial profile",
+    "financial information"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "singer.nationality",
+    "singer.citizenship"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "country",
+    "where they're from",
+    "national background",
+    "home nation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.highest",
+    "stadium.lowest",
+    "stadium.average"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "attendance",
+    "crowd size",
+    "turnout",
+    "number of spectators"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "singer.nationality",
+    "singer.citizenship"
+   ],
+   "entity": "singer",
+   "phrases": [
+    "country",
+    "where they're from",
+    "national background",
+    "home nation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stadium.highest",
+    "stadium.lowest",
+    "stadium.average"
+   ],
+   "entity": "stadium",
+   "phrases": [
+    "attendance",
+    "crowd size",
+    "turnout",
+    "number of spectators"
+   ]
+  }
+ ]
+}

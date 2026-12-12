@@ -1,0 +1,44 @@
+{
+ "buildings.height|buildings.stories": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.18,
+  "word": "size"
+ },
+ "companies.assets_billion|companies.market_value_billion|companies.profits_billion|companies.sales_billion": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "financials"
+ },
+ "buildings|companies": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "entities"
+ },
+ "buildings.city|buildings.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.72,
+  "different": 0.13,
+  "word": "location"
+ },
+ "buildings.height|buildings.status|buildings.stories": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.88,
+  "word": "building details"
+ },
+ "companies.headquarters|companies.industry|companies.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.86,
+  "word": "company details"
+ }
+}

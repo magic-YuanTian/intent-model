@@ -1,0 +1,5 @@
+{
+ "singer.artist_name|singer.performer_name": 0.4,
+ "stadium.location|stadium.name": 0.35,
+ "stadium.average|stadium.highest|stadium.lowest": 0.85
+}

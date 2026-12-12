@@ -1,0 +1,688 @@
+{
+ "all_star.game_id|all_star.game_num|all_star.year": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.55,
+  "different": 0.25,
+  "word": "All-Star game identifier"
+ },
+ "all_star.league_id|all_star.team_id": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.08,
+  "different": 0.62,
+  "word": "league/team"
+ },
+ "appearances.g_all|appearances.g_batting|appearances.g_defense|appearances.gs": {
+  "duplicates": 0.05,
+  "alternatives": 0.7,
+  "parts": 0.05,
+  "different": 0.2,
+  "word": "games played"
+ },
+ "appearances.g_1b|appearances.g_2b|appearances.g_3b|appearances.g_c|appearances.g_cf|appearances.g_dh|appearances.g_lf|appearances.g_of|appearances.g_p|appearances.g_ph|appearances.g_pr|appearances.g_rf|appearances.g_ss": {
+  "duplicates": 0.01,
+  "alternatives": 0.93,
+  "parts": 0.03,
+  "different": 0.03,
+  "word": "position appearances"
+ },
+ "batting.r|batting.rbi": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "runs"
+ },
+ "batting.double|batting.h|batting.hr|batting.triple": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.15,
+  "different": 0.05,
+  "word": "hits"
+ },
+ "batting.cs|batting.sb": {
+  "duplicates": 0.01,
+  "alternatives": 0.82,
+  "parts": 0.12,
+  "different": 0.05,
+  "word": "base stealing"
+ },
+ "batting.bb|batting.hbp|batting.ibb": {
+  "duplicates": 0.03,
+  "alternatives": 0.8,
+  "parts": 0.05,
+  "different": 0.12,
+  "word": "times on base by pitch/walk"
+ },
+ "batting.g_idp|batting.so": {
+  "duplicates": 0.01,
+  "alternatives": 0.35,
+  "parts": 0.02,
+  "different": 0.62,
+  "word": "outs made"
+ },
+ "batting.sf|batting.sh": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.04,
+  "different": 0.05,
+  "word": "sacrifice"
+ },
+ "batting_postseason.r|batting_postseason.rbi": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "runs"
+ },
+ "batting_postseason.double|batting_postseason.h|batting_postseason.hr|batting_postseason.triple": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.15,
+  "different": 0.05,
+  "word": "hits"
+ },
+ "batting_postseason.cs|batting_postseason.sb": {
+  "duplicates": 0.01,
+  "alternatives": 0.82,
+  "parts": 0.12,
+  "different": 0.05,
+  "word": "base stealing"
+ },
+ "batting_postseason.bb|batting_postseason.hbp|batting_postseason.ibb": {
+  "duplicates": 0.03,
+  "alternatives": 0.8,
+  "parts": 0.05,
+  "different": 0.12,
+  "word": "times on base by pitch/walk"
+ },
+ "batting_postseason.g_idp|batting_postseason.so": {
+  "duplicates": 0.01,
+  "alternatives": 0.35,
+  "parts": 0.02,
+  "different": 0.62,
+  "word": "outs made"
+ },
+ "batting_postseason.sf|batting_postseason.sh": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.04,
+  "different": 0.05,
+  "word": "sacrifice"
+ },
+ "college.city|college.country|college.state": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.88,
+  "different": 0.03,
+  "word": "location"
+ },
+ "fielding.g|fielding.gs|fielding.inn_outs": {
+  "duplicates": 0.02,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.28,
+  "word": "playing time"
+ },
+ "fielding.cs|fielding.pb|fielding.sb|fielding.wp": {
+  "duplicates": 0.01,
+  "alternatives": 0.42,
+  "parts": 0.03,
+  "different": 0.54,
+  "word": "catcher baserunning stats"
+ },
+ "fielding_outfield.gcf|fielding_outfield.glf|fielding_outfield.grf": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.02,
+  "different": 0.02,
+  "word": "outfield appearances"
+ },
+ "fielding_postseason.g|fielding_postseason.gs|fielding_postseason.inn_outs": {
+  "duplicates": 0.02,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.28,
+  "word": "playing time"
+ },
+ "fielding_postseason.a|fielding_postseason.dp|fielding_postseason.e|fielding_postseason.po|fielding_postseason.tp": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.04,
+  "different": 0.23,
+  "word": "fielding stats"
+ },
+ "fielding_postseason.cs|fielding_postseason.pb|fielding_postseason.sb": {
+  "duplicates": 0.01,
+  "alternatives": 0.7,
+  "parts": 0.05,
+  "different": 0.24,
+  "word": "catcher baserunning stats"
+ },
+ "hall_of_fame.ballots|hall_of_fame.needed|hall_of_fame.votes": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.78,
+  "different": 0.03,
+  "word": "Hall of Fame voting"
+ },
+ "hall_of_fame.category|hall_of_fame.votedby": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.02,
+  "different": 0.75,
+  "word": "Hall of Fame election details"
+ },
+ "home_game.span_first|home_game.span_last": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "date range"
+ },
+ "home_game.attendance|home_game.games|home_game.openings": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.19,
+  "word": "home game stats"
+ },
+ "manager.g|manager.l|manager.rank|manager.w": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.3,
+  "word": "manager record"
+ },
+ "manager_award.award_id|manager_award.notes|manager_award.tie": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "award details"
+ },
+ "manager_award_vote.points_max|manager_award_vote.points_won|manager_award_vote.votes_first": {
+  "duplicates": 0.0,
+  "alternatives": 0.7000000000000001,
+  "parts": 0.08000000000000002,
+  "different": 0.22000000000000003,
+  "word": "award voting"
+ },
+ "manager_half.g|manager_half.l|manager_half.rank|manager_half.w": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.3,
+  "word": "manager record"
+ },
+ "park.park_alias|park.park_name": {
+  "duplicates": 0.18,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.04,
+  "word": "park name"
+ },
+ "park.city|park.country|park.state": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "location"
+ },
+ "pitching.l|pitching.sv|pitching.w": {
+  "duplicates": 0.0,
+  "alternatives": 0.76,
+  "parts": 0.04,
+  "different": 0.2,
+  "word": "pitching result"
+ },
+ "pitching.cg|pitching.g|pitching.gf|pitching.gs": {
+  "duplicates": 0.0,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.17,
+  "word": "pitching appearances"
+ },
+ "pitching.er|pitching.era|pitching.r|pitching.sho": {
+  "duplicates": 0.0,
+  "alternatives": 0.58,
+  "parts": 0.12,
+  "different": 0.3,
+  "word": "runs allowed"
+ },
+ "pitching.bfp|pitching.ipouts": {
+  "duplicates": 0.0,
+  "alternatives": 0.68,
+  "parts": 0.06,
+  "different": 0.26,
+  "word": "workload"
+ },
+ "pitching.bb|pitching.g_idp|pitching.h|pitching.hbp|pitching.hr|pitching.ibb|pitching.sf|pitching.sh|pitching.so": {
+  "duplicates": 0.0,
+  "alternatives": 0.83,
+  "parts": 0.02,
+  "different": 0.15,
+  "word": "pitching outcomes"
+ },
+ "pitching.bk|pitching.wp": {
+  "duplicates": 0.0,
+  "alternatives": 0.74,
+  "parts": 0.03,
+  "different": 0.23,
+  "word": "pitching miscues"
+ },
+ "pitching_postseason.l|pitching_postseason.sv|pitching_postseason.w": {
+  "duplicates": 0.0,
+  "alternatives": 0.76,
+  "parts": 0.04,
+  "different": 0.2,
+  "word": "pitching result"
+ },
+ "pitching_postseason.cg|pitching_postseason.g|pitching_postseason.gf|pitching_postseason.gs": {
+  "duplicates": 0.0,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.17,
+  "word": "pitching appearances"
+ },
+ "pitching_postseason.er|pitching_postseason.era|pitching_postseason.r|pitching_postseason.sho": {
+  "duplicates": 0.0,
+  "alternatives": 0.58,
+  "parts": 0.12,
+  "different": 0.3,
+  "word": "runs allowed"
+ },
+ "pitching_postseason.bfp|pitching_postseason.ipouts": {
+  "duplicates": 0.0,
+  "alternatives": 0.68,
+  "parts": 0.06,
+  "different": 0.26,
+  "word": "workload"
+ },
+ "pitching_postseason.bb|pitching_postseason.g_idp|pitching_postseason.h|pitching_postseason.hbp|pitching_postseason.hr|pitching_postseason.ibb|pitching_postseason.sf|pitching_postseason.sh|pitching_postseason.so": {
+  "duplicates": 0.0,
+  "alternatives": 0.83,
+  "parts": 0.02,
+  "different": 0.15,
+  "word": "pitching outcomes"
+ },
+ "pitching_postseason.bk|pitching_postseason.wp": {
+  "duplicates": 0.0,
+  "alternatives": 0.74,
+  "parts": 0.03,
+  "different": 0.23,
+  "word": "pitching miscues"
+ },
+ "player.birth_day|player.birth_month|player.birth_year": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.97,
+  "different": 0.01,
+  "word": "birth date"
+ },
+ "player.birth_city|player.birth_country|player.birth_state": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "birthplace"
+ },
+ "player.death_day|player.death_month|player.death_year": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.97,
+  "different": 0.01,
+  "word": "death date"
+ },
+ "player.death_city|player.death_country|player.death_state": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "deathplace"
+ },
+ "player.name_first|player.name_given|player.name_last": {
+  "duplicates": 0.020000000000000004,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.08000000000000002,
+  "word": "name"
+ },
+ "player.height|player.weight": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.22,
+  "different": 0.05,
+  "word": "size"
+ },
+ "player.bats|player.throws": {
+  "duplicates": 0.01,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.06,
+  "word": "handedness"
+ },
+ "player.debut|player.final_game": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.78,
+  "different": 0.04,
+  "word": "career dates"
+ },
+ "player_award.award_id|player_award.notes|player_award.tie": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "award details"
+ },
+ "player_award_vote.points_max|player_award_vote.points_won|player_award_vote.votes_first": {
+  "duplicates": 0.0,
+  "alternatives": 0.22000000000000003,
+  "parts": 0.7000000000000001,
+  "different": 0.08000000000000002,
+  "word": "award voting"
+ },
+ "postseason.league_id_loser|postseason.league_id_winner|postseason.team_id_loser|postseason.team_id_winner": {
+  "duplicates": 0.0,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.10000000000000002,
+  "word": "postseason matchup"
+ },
+ "postseason.losses|postseason.ties|postseason.wins": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.84,
+  "different": 0.04,
+  "word": "series record"
+ },
+ "team.div_win|team.lg_win|team.rank|team.wc_win|team.ws_win": {
+  "duplicates": 0.0,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.3,
+  "word": "season results"
+ },
+ "team.g|team.ghome|team.l|team.w": {
+  "duplicates": 0.0,
+  "alternatives": 0.28,
+  "parts": 0.62,
+  "different": 0.1,
+  "word": "record"
+ },
+ "team.ab|team.bb|team.cs|team.double|team.h|team.hbp|team.hr|team.r|team.sb|team.sf|team.so|team.triple": {
+  "duplicates": 0.0,
+  "alternatives": 0.78,
+  "parts": 0.06,
+  "different": 0.16,
+  "word": "batting stats"
+ },
+ "team.bba|team.cg|team.er|team.era|team.ha|team.hra|team.ipouts|team.ra|team.sho|team.soa|team.sv": {
+  "duplicates": 0.0,
+  "alternatives": 0.8,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "pitching stats"
+ },
+ "team.dp|team.e|team.fp": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.06,
+  "different": 0.22,
+  "word": "fielding stats"
+ },
+ "team.attendance|team.name|team.park": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.82,
+  "word": "team info"
+ },
+ "team.bpf|team.ppf": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "park factor"
+ },
+ "team_half.div_id|team_half.div_win|team_half.rank": {
+  "duplicates": 0.0,
+  "alternatives": 0.58,
+  "parts": 0.12,
+  "different": 0.3,
+  "word": "division standing"
+ },
+ "team_half.g|team_half.l|team_half.w": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.78,
+  "different": 0.04,
+  "word": "record"
+ },
+ "appearances|batting|fielding|pitching": {
+  "duplicates": 0.0,
+  "alternatives": 0.82,
+  "parts": 0.03,
+  "different": 0.15,
+  "word": "player stats"
+ },
+ "batting_postseason|fielding_postseason|pitching_postseason": {
+  "duplicates": 0.0,
+  "alternatives": 0.9,
+  "parts": 0.02,
+  "different": 0.08,
+  "word": "postseason stats"
+ },
+ "manager_award|manager_award_vote": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.68,
+  "word": "manager awards"
+ },
+ "player_award|player_award_vote": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.68,
+  "word": "player awards"
+ },
+ "manager|manager_half": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.62,
+  "word": "manager record"
+ },
+ "team|team_half": {
+  "duplicates": 0.06,
+  "alternatives": 0.14,
+  "parts": 0.16,
+  "different": 0.64,
+  "word": "team record"
+ },
+ "all_star.gp|all_star.starting_pos": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.18,
+  "different": 0.6,
+  "word": "all-star appearance"
+ },
+ "batting.ab|batting.g": {
+  "duplicates": 0.0,
+  "alternatives": 0.7200000000000001,
+  "parts": 0.18000000000000002,
+  "different": 0.10000000000000002,
+  "word": "batting stats"
+ },
+ "batting_postseason.ab|batting_postseason.g": {
+  "duplicates": 0.0,
+  "alternatives": 0.7200000000000001,
+  "parts": 0.18000000000000002,
+  "different": 0.10000000000000002,
+  "word": "postseason batting stats"
+ },
+ "fielding.g|fielding.gs|fielding.inn_outs|fielding.pos": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.79,
+  "word": "fielding record"
+ },
+ "fielding_postseason.g|fielding_postseason.gs|fielding_postseason.inn_outs|fielding_postseason.pos": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.79,
+  "word": "postseason fielding record"
+ },
+ "home_game.league_id|home_game.park_id|home_game.team_id|home_game.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.18,
+  "different": 0.78,
+  "word": "home game context"
+ },
+ "manager.inseason|manager.league_id|manager.team_id|manager.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.72,
+  "different": 0.24,
+  "word": "manager stint"
+ },
+ "manager_half.half|manager_half.inseason|manager_half.league_id|manager_half.team_id|manager_half.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.83,
+  "different": 0.14,
+  "word": "manager half-season stint"
+ },
+ "pitching.baopp|pitching.bb|pitching.g_idp|pitching.h|pitching.hbp|pitching.hr|pitching.ibb|pitching.sf|pitching.sh|pitching.so": {
+  "duplicates": 0.02,
+  "alternatives": 0.66,
+  "parts": 0.04,
+  "different": 0.28,
+  "word": "opponent batting against"
+ },
+ "pitching_postseason.baopp|pitching_postseason.bb|pitching_postseason.g_idp|pitching_postseason.h|pitching_postseason.hbp|pitching_postseason.hr|pitching_postseason.ibb|pitching_postseason.sf|pitching_postseason.sh|pitching_postseason.so": {
+  "duplicates": 0.02,
+  "alternatives": 0.66,
+  "parts": 0.04,
+  "different": 0.28,
+  "word": "postseason opponent batting against"
+ },
+ "player.birth_city|player.birth_country|player.birth_day|player.birth_month|player.birth_state|player.birth_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "birthplace and birth date"
+ },
+ "player.death_city|player.death_country|player.death_day|player.death_month|player.death_state|player.death_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "deathplace and death date"
+ },
+ "salary.league_id|salary.salary|salary.team_id|salary.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.74,
+  "different": 0.22,
+  "word": "salary record"
+ },
+ "team.div_id|team.franchise_id|team.league_id|team.team_id|team.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.62,
+  "different": 0.32,
+  "word": "team season identity"
+ },
+ "team_half.half|team_half.league_id|team_half.team_id|team_half.year": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.84,
+  "different": 0.12,
+  "word": "team half-season"
+ },
+ "all_star|hall_of_fame|player_award|player_award_vote": {
+  "duplicates": 0.02,
+  "alternatives": 0.74,
+  "parts": 0.02,
+  "different": 0.22,
+  "word": "honors"
+ },
+ "batting|batting_postseason": {
+  "duplicates": 0.03,
+  "alternatives": 0.82,
+  "parts": 0.02,
+  "different": 0.13,
+  "word": "batting stats"
+ },
+ "pitching|pitching_postseason": {
+  "duplicates": 0.03,
+  "alternatives": 0.82,
+  "parts": 0.02,
+  "different": 0.13,
+  "word": "pitching stats"
+ },
+ "fielding|fielding_postseason": {
+  "duplicates": 0.03,
+  "alternatives": 0.82,
+  "parts": 0.02,
+  "different": 0.13,
+  "word": "fielding stats"
+ },
+ "appearances|fielding_outfield": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.78,
+  "word": "defensive appearances"
+ },
+ "college|player_college": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "college"
+ },
+ "home_game|park": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "ballpark"
+ },
+ "team|team_franchise": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "franchise"
+ },
+ "player.bbref_id|player.player_id": {
+  "duplicates": 0.88,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "player ID"
+ },
+ "team.team_id|team.team_id_br|team.team_id_lahman45|team.team_id_retro": {
+  "duplicates": 0.9,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "team ID"
+ },
+ "appearances.g_batting|batting.g": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "games batting"
+ }
+}

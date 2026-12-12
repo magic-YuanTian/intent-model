@@ -1,0 +1,286 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "department.room",
+    "department.building"
+   ],
+   "entity": "a department's physical location",
+   "phrases": [
+    "location",
+    "where it is",
+    "office location",
+    "place on campus"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "faculty.room",
+    "faculty.building"
+   ],
+   "entity": "a faculty member's office location",
+   "phrases": [
+    "location",
+    "where the office is",
+    "office location",
+    "place on campus"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "minor_in.dno"
+   ],
+   "entity": "a student's field(s) of study",
+   "phrases": [
+    "program",
+    "field of study",
+    "academic focus",
+    "department affiliation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "student",
+    "minor_in"
+   ],
+   "entity": "students' academic department affiliations",
+   "phrases": [
+    "field of study",
+    "program",
+    "department affiliation",
+    "area of study"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.lname",
+    "student.fname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "full name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "faculty.lname",
+    "faculty.fname"
+   ],
+   "entity": "faculty",
+   "phrases": [
+    "name",
+    "faculty name",
+    "instructor name",
+    "professor name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "department.room",
+    "department.building",
+    "department.dphone"
+   ],
+   "entity": "department",
+   "phrases": [
+    "contact information",
+    "department contact",
+    "office contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "faculty.room",
+    "faculty.building",
+    "faculty.phone"
+   ],
+   "entity": "faculty",
+   "phrases": [
+    "contact information",
+    "faculty contact",
+    "instructor contact",
+    "office contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "course.days",
+    "course.hours"
+   ],
+   "entity": "course",
+   "phrases": [
+    "schedule",
+    "meeting time",
+    "class time",
+    "when it meets"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "course.instructor",
+    "student.advisor"
+   ],
+   "entity": "faculty",
+   "phrases": [
+    "faculty member",
+    "professor",
+    "instructor",
+    "advisor"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "department.room",
+    "department.building"
+   ],
+   "entity": "a department's physical location",
+   "phrases": [
+    "location",
+    "where it is",
+    "office location",
+    "place on campus"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "faculty.room",
+    "faculty.building"
+   ],
+   "entity": "a faculty member's office location",
+   "phrases": [
+    "location",
+    "where the office is",
+    "office location",
+    "place on campus"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.major",
+    "minor_in.dno"
+   ],
+   "entity": "a student's field(s) of study",
+   "phrases": [
+    "program",
+    "field of study",
+    "academic focus",
+    "department affiliation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "student",
+    "minor_in"
+   ],
+   "entity": "students' academic department affiliations",
+   "phrases": [
+    "field of study",
+    "program",
+    "department affiliation",
+    "area of study"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.lname",
+    "student.fname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "full name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "faculty.lname",
+    "faculty.fname"
+   ],
+   "entity": "faculty",
+   "phrases": [
+    "name",
+    "faculty name",
+    "instructor name",
+    "professor name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "department.room",
+    "department.building",
+    "department.dphone"
+   ],
+   "entity": "department",
+   "phrases": [
+    "contact information",
+    "department contact",
+    "office contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "faculty.room",
+    "faculty.building",
+    "faculty.phone"
+   ],
+   "entity": "faculty",
+   "phrases": [
+    "contact information",
+    "faculty contact",
+    "instructor contact",
+    "office contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "course.days",
+    "course.hours"
+   ],
+   "entity": "course",
+   "phrases": [
+    "schedule",
+    "meeting time",
+    "class time",
+    "when it meets"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "course.instructor",
+    "student.advisor"
+   ],
+   "entity": "faculty",
+   "phrases": [
+    "faculty member",
+    "professor",
+    "instructor",
+    "advisor"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "people.full_name",
+   "people.complete_name"
+  ],
+  "entity": "person",
+  "phrases": [
+   "name",
+   "person's name",
+   "what they are called",
+   "full identity"
+  ]
+ }
+]

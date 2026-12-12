@@ -1,0 +1,107 @@
+{
+ "all_documents.document_description|all_documents.document_name|all_documents.other_details": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.08,
+  "different": 0.32,
+  "word": "document details"
+ },
+ "document_locations.date_in_location_from|document_locations.date_in_locaton_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.83,
+  "different": 0.02,
+  "word": "period"
+ },
+ "documents_to_be_destroyed.destroyed_by_employee_id|documents_to_be_destroyed.destruction_authorised_by_employee_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.86,
+  "parts": 0.02,
+  "different": 0.11,
+  "word": "employee"
+ },
+ "documents_to_be_destroyed.actual_destruction_date|documents_to_be_destroyed.planned_destruction_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.88,
+  "parts": 0.08,
+  "different": 0.03,
+  "word": "destruction date"
+ },
+ "employees.date_of_birth|employees.employee_name|employees.gender_mfu|employees.other_details": {
+  "duplicates": 0.0,
+  "alternatives": 0.22,
+  "parts": 0.08,
+  "different": 0.7,
+  "word": "employee details"
+ },
+ "ref_document_types.document_type_description|ref_document_types.document_type_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.12,
+  "different": 0.53,
+  "word": "document type details"
+ },
+ "ref_locations.location_description|ref_locations.location_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.12,
+  "different": 0.53,
+  "word": "location details"
+ },
+ "roles.role_description|roles.role_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.12,
+  "different": 0.53,
+  "word": "role details"
+ },
+ "document_locations|documents_to_be_destroyed": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "document status"
+ },
+ "all_documents.date_stored|all_documents.document_type_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "document info"
+ },
+ "document_locations.date_in_location_from|document_locations.date_in_locaton_to|document_locations.location_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.10000000000000002,
+  "word": "location history"
+ },
+ "documents_to_be_destroyed.actual_destruction_date|documents_to_be_destroyed.destroyed_by_employee_id|documents_to_be_destroyed.destruction_authorised_by_employee_id|documents_to_be_destroyed.other_details|documents_to_be_destroyed.planned_destruction_date": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.7,
+  "word": "destruction details"
+ },
+ "all_documents|documents_to_be_destroyed": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.72,
+  "word": "documents to be destroyed"
+ },
+ "employees|roles": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "staff roles"
+ },
+ "all_documents.document_id|document_locations.document_id|documents_to_be_destroyed.document_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "document id"
+ }
+}

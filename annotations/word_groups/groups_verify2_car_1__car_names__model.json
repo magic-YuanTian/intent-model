@@ -1,0 +1,314 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "votes": [
+   0.95,
+   0.95,
+   0.94
+  ],
+  "questions": [
+   "What is the car maker's name?",
+   "What is the manufacturer's name?",
+   "What is the manufacturer name?"
+  ],
+  "strength": 0.9466666666666667
+ },
+ "car_names.designation|car_names.vehicle_model": {
+  "votes": [
+   0.75,
+   0.9,
+   0.84
+  ],
+  "questions": [
+   "What is the model name?",
+   "What is the model name?",
+   "What is the model name?"
+  ],
+  "strength": 0.83
+ },
+ "car_names.designation|car_names.make": {
+  "votes": [
+   0.85,
+   0.78,
+   0.72
+  ],
+  "questions": [
+   "What is the car's name?",
+   "What is the car's name?",
+   "What is the car name?"
+  ],
+  "strength": 0.7833333333333332
+ },
+ "car_names.designation|car_names.make|car_names.vehicle_model": {
+  "votes": [
+   0.9,
+   0.92,
+   0.9
+  ],
+  "questions": [
+   "What is the car's name?",
+   "What is the car's name?",
+   "What is the car name?"
+  ],
+  "strength": 0.9066666666666667
+ },
+ "cars_data.horsepower|cars_data.mpg": {
+  "votes": [
+   0.2,
+   0.22,
+   0.24
+  ],
+  "questions": [
+   "What is the car's performance?",
+   "What is the car's performance?",
+   "What is the performance?"
+  ],
+  "strength": 0.22
+ },
+ "cars_data.edispl|cars_data.horsepower": {
+  "votes": [
+   0.25,
+   0.55,
+   0.62
+  ],
+  "questions": [
+   "What is the engine size?",
+   "What is the engine spec?",
+   "What is the engine spec?"
+  ],
+  "strength": 0.47333333333333333
+ },
+ "cars_data.accelerate|cars_data.weight": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "car_makers|countries": {
+  "votes": [
+   0.0,
+   0.0,
+   0.18
+  ],
+  "questions": [
+   "",
+   "",
+   "What are the origins?"
+  ],
+  "strength": 0.06
+ },
+ "car_makers|continents": {
+  "votes": [
+   0.0,
+   0.0,
+   0.12
+  ],
+  "questions": [
+   "",
+   "",
+   "What are the origins?"
+  ],
+  "strength": 0.04
+ },
+ "continents|countries": {
+  "votes": [
+   0.45,
+   0.62,
+   0.58
+  ],
+  "questions": [
+   "What region is it from?",
+   "What region is it from?",
+   "What are the regions?"
+  ],
+  "strength": 0.5499999999999999
+ },
+ "car_names|model_list": {
+  "votes": [
+   0.7,
+   0.72,
+   0.66
+  ],
+  "questions": [
+   "What is the model?",
+   "What models are there?",
+   "What are the models?"
+  ],
+  "strength": 0.6933333333333334
+ },
+ "car_makers.country|car_makers.maker": {
+  "votes": [
+   0.1,
+   0.08,
+   0.08
+  ],
+  "questions": [
+   "What is the maker?",
+   "What is the maker?",
+   "What is the maker?"
+  ],
+  "strength": 0.08666666666666667
+ },
+ "car_makers.country|car_makers.fullname": {
+  "votes": [
+   0.1,
+   0.1,
+   0.06
+  ],
+  "questions": [
+   "What is it from?",
+   "Where is the manufacturer from?",
+   "What is the manufacturer?"
+  ],
+  "strength": 0.08666666666666667
+ },
+ "car_makers.country|car_makers.fullname|car_makers.maker": {
+  "votes": [
+   0.0,
+   0.0,
+   0.22
+  ],
+  "questions": [
+   "",
+   "",
+   "What is the manufacturer?"
+  ],
+  "strength": 0.07333333333333333
+ },
+ "cars_data.accelerate|cars_data.mpg": {
+  "votes": [
+   0.2,
+   0.2,
+   0.2
+  ],
+  "questions": [
+   "How does it perform?",
+   "What is its performance?",
+   "What is the performance?"
+  ],
+  "strength": 0.20000000000000004
+ },
+ "cars_data.edispl|cars_data.weight": {
+  "votes": [
+   0.15,
+   0.45,
+   0.46
+  ],
+  "questions": [
+   "What are the car's specs?",
+   "What size is it?",
+   "What is the size?"
+  ],
+  "strength": 0.35333333333333333
+ },
+ "cars_data.accelerate|cars_data.edispl": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "cars_data.horsepower|cars_data.weight": {
+  "votes": [
+   0.15,
+   0.12,
+   0.12
+  ],
+  "questions": [
+   "What are the car's specs?",
+   "What is its power?",
+   "What is the power?"
+  ],
+  "strength": 0.13
+ },
+ "cars_data.cylinders|cars_data.edispl": {
+  "votes": [
+   0.65,
+   0.68,
+   0.68
+  ],
+  "questions": [
+   "What is the engine size?",
+   "What is the engine size?",
+   "What is the engine size?"
+  ],
+  "strength": 0.67
+ },
+ "cars_data.cylinders|cars_data.horsepower": {
+  "votes": [
+   0.2,
+   0.58,
+   0.67
+  ],
+  "questions": [
+   "What is the engine power?",
+   "What is the engine spec?",
+   "What is the engine spec?"
+  ],
+  "strength": 0.4833333333333334
+ },
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": {
+  "votes": [
+   0.8,
+   0.88,
+   0.86
+  ],
+  "questions": [
+   "What are the engine specs?",
+   "What are the engine specs?",
+   "What is the engine spec?"
+  ],
+  "strength": 0.8466666666666667
+ },
+ "cars_data.accelerate|cars_data.mpg|cars_data.weight": {
+  "votes": [
+   0.6,
+   0.35,
+   0.28
+  ],
+  "questions": [
+   "What are the car's performance stats?",
+   "What are the car's specs?",
+   "What are the specs?"
+  ],
+  "strength": 0.41
+ },
+ "countries.continent|countries.countryname": {
+  "votes": [
+   0.55,
+   0.12,
+   0.42
+  ],
+  "questions": [
+   "Where is it from?",
+   "What region is the country in?",
+   "Where is it from?"
+  ],
+  "strength": 0.36333333333333334
+ },
+ "car_makers|model_list": {
+  "votes": [
+   0.2,
+   0.5,
+   0.14
+  ],
+  "questions": [
+   "What models does the maker have?",
+   "What car makers are listed?",
+   "What are the car models?"
+  ],
+  "strength": 0.27999999999999997
+ }
+}

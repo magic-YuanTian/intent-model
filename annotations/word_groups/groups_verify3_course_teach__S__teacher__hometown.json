@@ -1,0 +1,44 @@
+{
+ "teacher.hometown|teacher.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "teacher details"
+ },
+ "teacher|teacher_hometown": {
+  "duplicates": 0.72,
+  "alternatives": 0.08,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "teacher hometown info"
+ },
+ "course.course|course.staring_date": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.95,
+  "word": "course details"
+ },
+ "teacher.age|teacher.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "teacher details"
+ },
+ "teacher.age|teacher.hometown": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "teacher details"
+ },
+ "teacher.hometown|teacher_hometown.hometown": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "hometown"
+ }
+}

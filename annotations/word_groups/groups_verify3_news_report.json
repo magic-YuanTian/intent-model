@@ -1,0 +1,37 @@
+{
+ "event.date|event.venue": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "event details"
+ },
+ "journalist.age|journalist.years_working": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.08,
+  "different": 0.32,
+  "word": "experience"
+ },
+ "event|journalist": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "people"
+ },
+ "event.event_attendance|event.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.03,
+  "different": 0.92,
+  "word": "event info"
+ },
+ "journalist.name|journalist.nationality": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.09,
+  "different": 0.85,
+  "word": "identity"
+ }
+}

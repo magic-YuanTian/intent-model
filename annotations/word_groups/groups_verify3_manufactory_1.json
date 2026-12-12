@@ -1,0 +1,58 @@
+{
+ "manufacturers.founder|manufacturers.headquarter": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.06,
+  "different": 0.9,
+  "word": "company details"
+ },
+ "manufacturers.headquarter|manufacturers.revenue": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.03,
+  "different": 0.92,
+  "word": "company details"
+ },
+ "manufacturers.founder|manufacturers.revenue": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "company details"
+ },
+ "manufacturers.headquarter|manufacturers.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "company"
+ },
+ "manufacturers.founder|manufacturers.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.04,
+  "different": 0.9,
+  "word": "company details"
+ },
+ "manufacturers.name|manufacturers.revenue": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "company details"
+ },
+ "manufacturers.founder|manufacturers.headquarter|manufacturers.revenue": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.07,
+  "different": 0.9,
+  "word": "company details"
+ },
+ "products.name|products.price": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.07,
+  "different": 0.8,
+  "word": "product"
+ }
+}

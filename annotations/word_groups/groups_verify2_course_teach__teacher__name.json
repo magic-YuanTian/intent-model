@@ -1,0 +1,15 @@
+{
+ "teacher.full_name|teacher.title": {
+  "votes": [
+   0.97,
+   0.99,
+   0.98
+  ],
+  "questions": [
+   "What is the teacher's name?",
+   "What is the teacher's name?",
+   "What is the teacher's name?"
+  ],
+  "strength": 0.98
+ }
+}

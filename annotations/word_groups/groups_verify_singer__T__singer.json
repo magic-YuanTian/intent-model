@@ -1,0 +1,22 @@
+{
+ "musician|vocalist": {
+  "strength": 0.95,
+  "word": "singer"
+ },
+ "musician.name|vocalist.name": {
+  "strength": 0.98,
+  "word": "name"
+ },
+ "musician.birth_year|vocalist.birth_year": {
+  "strength": 0.9,
+  "word": "birth year"
+ },
+ "musician.net_worth_millions|vocalist.net_worth_millions": {
+  "strength": 0.85,
+  "word": "net worth"
+ },
+ "musician.citizenship|vocalist.citizenship": {
+  "strength": 0.9,
+  "word": "citizenship"
+ }
+}

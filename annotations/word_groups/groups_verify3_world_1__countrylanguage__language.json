@@ -1,0 +1,282 @@
+{
+ "country.lifeexpectancy|country.population": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "country stats"
+ },
+ "country.gnp|country.gnpold": {
+  "duplicates": 0.72,
+  "alternatives": 0.2,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "GNP"
+ },
+ "country.localname|country.name": {
+  "duplicates": 0.35,
+  "alternatives": 0.5,
+  "parts": 0.05,
+  "different": 0.1,
+  "word": "country name"
+ },
+ "country.code2|country.name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.77,
+  "word": "country identifier"
+ },
+ "country.code2|country.localname": {
+  "duplicates": 0.02,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.73,
+  "word": "country identifier"
+ },
+ "country.continent|country.region": {
+  "duplicates": 0.05,
+  "alternatives": 0.55,
+  "parts": 0.1,
+  "different": 0.3,
+  "word": "location"
+ },
+ "country.governmentform|country.headofstate": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.12,
+  "different": 0.65,
+  "word": "government"
+ },
+ "country.population|country.surfacearea": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "country stats"
+ },
+ "country.capital|country.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "country info"
+ },
+ "countrylanguage.dialect|countrylanguage.tongue": {
+  "duplicates": 0.78,
+  "alternatives": 0.14,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "language"
+ },
+ "countrylanguage.isofficial|countrylanguage.percentage": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.18,
+  "different": 0.74,
+  "word": "language status"
+ },
+ "city|countrylanguage": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.97,
+  "word": "place/language records"
+ },
+ "city.district|city.name": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.12,
+  "different": 0.58,
+  "word": "city location"
+ },
+ "city.name|city.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "city info"
+ },
+ "city.district|city.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "city info"
+ },
+ "country.lifeexpectancy|country.surfacearea": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "country stats"
+ },
+ "country.gnp|country.surfacearea": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.93,
+  "word": "country stats"
+ },
+ "country.gnpold|country.surfacearea": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.93,
+  "word": "country stats"
+ },
+ "country.indepyear|country.surfacearea": {
+  "duplicates": 0.0,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.95,
+  "word": "country stats"
+ },
+ "country.indepyear|country.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "country stats"
+ },
+ "country.indepyear|country.lifeexpectancy": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "country stats"
+ },
+ "country.gnp|country.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.91,
+  "word": "country stats"
+ },
+ "country.gnp|country.lifeexpectancy": {
+  "duplicates": 0.0,
+  "alternatives": 0.07,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "country stats"
+ },
+ "country.gnpold|country.population": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.01,
+  "different": 0.91,
+  "word": "country stats"
+ },
+ "country.gnpold|country.lifeexpectancy": {
+  "duplicates": 0.0,
+  "alternatives": 0.07,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "country stats"
+ },
+ "country.governmentform|country.indepyear": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.06,
+  "different": 0.75,
+  "word": "government"
+ },
+ "country.headofstate|country.indepyear": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.04,
+  "different": 0.83,
+  "word": "leadership"
+ },
+ "country.capital|country.continent": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.74,
+  "word": "location"
+ },
+ "country.capital|country.region": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.03,
+  "different": 0.68,
+  "word": "location"
+ },
+ "country.capital|country.governmentform": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "country info"
+ },
+ "country.capital|country.headofstate": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "capital or leader"
+ },
+ "country.capital|country.indepyear": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "country info"
+ },
+ "countrylanguage.isofficial|countrylanguage.tongue": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.28,
+  "different": 0.6,
+  "word": "language status"
+ },
+ "countrylanguage.percentage|countrylanguage.tongue": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.35,
+  "different": 0.55,
+  "word": "language info"
+ },
+ "countrylanguage.dialect|countrylanguage.isofficial": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.26,
+  "different": 0.54,
+  "word": "language status"
+ },
+ "countrylanguage.dialect|countrylanguage.percentage": {
+  "duplicates": 0.08,
+  "alternatives": 0.1,
+  "parts": 0.34,
+  "different": 0.48,
+  "word": "language info"
+ },
+ "city|country": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.0,
+  "different": 0.86,
+  "word": "place"
+ },
+ "country.code|country.code2": {
+  "duplicates": 0.72,
+  "alternatives": 0.22,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "country code"
+ },
+ "city.name|country.name": {
+  "duplicates": 0.05,
+  "alternatives": 0.55,
+  "parts": 0.0,
+  "different": 0.4,
+  "word": "name"
+ },
+ "city.population|country.population": {
+  "duplicates": 0.05,
+  "alternatives": 0.5,
+  "parts": 0.0,
+  "different": 0.45,
+  "word": "population"
+ }
+}

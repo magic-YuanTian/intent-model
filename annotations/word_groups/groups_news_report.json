@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "event.date",
+   "event.venue"
+  ],
+  "entity": "event",
+  "phrases": [
+   "details",
+   "when and where",
+   "occasion info",
+   "event information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "journalist.age",
+   "journalist.years_working"
+  ],
+  "entity": "journalist",
+  "phrases": [
+   "experience",
+   "background",
+   "career stage",
+   "professional profile"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "event",
+   "journalist"
+  ],
+  "entity": "participants in a news report relationship",
+  "phrases": [
+   "party involved",
+   "participant",
+   "side",
+   "who or what is connected to the report"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "event.name",
+   "event.event_attendance"
+  ],
+  "entity": "event",
+  "phrases": [
+   "event overview",
+   "event summary"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "journalist.name",
+   "journalist.nationality"
+  ],
+  "entity": "journalist",
+  "phrases": [
+   "identity",
+   "personal details"
+  ]
+ }
+]

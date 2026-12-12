@@ -1,0 +1,10 @@
+{
+ "car_makers.fullname|car_makers.maker": 0.3,
+ "car_names.designation|car_names.vehicle_model": 0.3,
+ "car_names.designation|car_names.make": 0.2,
+ "car_names.designation|car_names.make|car_names.vehicle_model": 0.3,
+ "car_names|model_list": 0.2,
+ "cars_data.cylinders|cars_data.edispl": 0.8,
+ "cars_data.cylinders|cars_data.horsepower": 0.8,
+ "cars_data.cylinders|cars_data.edispl|cars_data.horsepower": 0.85
+}

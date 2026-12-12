@@ -1,0 +1,26 @@
+{
+ "shop.district|shop.location": {
+  "strength": 0.5,
+  "word": "place"
+ },
+ "shop.manager_name|shop.name": {
+  "strength": 0.15,
+  "word": "name"
+ },
+ "evaluation.year_awarded|hiring.start_from": {
+  "strength": 0.3,
+  "word": "year"
+ },
+ "employee.age|employee.city": {
+  "strength": 0.05,
+  "word": "personal details"
+ },
+ "hiring.is_full_time|hiring.start_from": {
+  "strength": 0.05,
+  "word": "employment terms"
+ },
+ "evaluation.bonus|evaluation.year_awarded": {
+  "strength": 0.1,
+  "word": "reward"
+ }
+}

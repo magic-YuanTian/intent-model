@@ -1,0 +1,21 @@
+{
+ "machine.quality_rank|machine.value_points": [
+  "grade",
+  "worth",
+  "merit",
+  "ranking",
+  "how good",
+  "evaluation",
+  "level",
+  "position"
+ ],
+ "technician.age|technician.starting_year": [
+  "seniority",
+  "tenure",
+  "years",
+  "veteran status",
+  "history",
+  "track record",
+  "career length"
+ ]
+}

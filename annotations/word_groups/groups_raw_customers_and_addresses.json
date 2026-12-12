@@ -1,0 +1,510 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.country"
+   ],
+   "entity": "address",
+   "phrases": [
+    "location",
+    "place",
+    "where it is",
+    "area",
+    "region"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.address_content",
+    "addresses.city",
+    "addresses.zip_postcode",
+    "addresses.state_province_county",
+    "addresses.country",
+    "other_address_details"
+   ],
+   "entity": "address",
+   "phrases": [
+    "address",
+    "location details",
+    "where someone lives",
+    "mailing details",
+    "place details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_addresses.date_address_from",
+    "customer_addresses.date_address_to"
+   ],
+   "entity": "customer-address association",
+   "phrases": [
+    "address dates",
+    "time period",
+    "when it was used",
+    "validity period",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_contact_channels.active_from_date",
+    "customer_contact_channels.active_to_date"
+   ],
+   "entity": "customer contact channel",
+   "phrases": [
+    "contact dates",
+    "active period",
+    "when it was used",
+    "availability period",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_status",
+    "customer_orders.order_details"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order info",
+    "order record",
+    "order notes",
+    "order description",
+    "order details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_date",
+    "customer_orders.order_status"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order info",
+    "order progress",
+    "order record",
+    "what happened with it",
+    "order state"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.payment_method",
+    "other_customer_details"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer info",
+    "customer details",
+    "profile",
+    "account details",
+    "customer record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_name",
+    "other_customer_details"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer info",
+    "customer details",
+    "profile",
+    "identity details",
+    "customer record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.date_became_customer",
+    "other_customer_details"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "customer info",
+    "customer details",
+    "profile",
+    "account history",
+    "customer record"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_addresses",
+    "customer_contact_channels"
+   ],
+   "entity": "ways of reaching or locating a customer",
+   "phrases": [
+    "contact information",
+    "how to reach them",
+    "customer details",
+    "where or how to contact them",
+    "contact methods"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_orders",
+    "order_items"
+   ],
+   "entity": "order-related records",
+   "phrases": [
+    "order information",
+    "purchase details",
+    "what was ordered",
+    "sales records",
+    "transaction details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.zip_postcode",
+    "addresses.state_province_county",
+    "addresses.country"
+   ],
+   "entity": "addresses",
+   "phrases": [
+    "postal location",
+    "geographic details",
+    "regional address info",
+    "place information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_contact_channels.channel_code",
+    "customer_contact_channels.contact_number"
+   ],
+   "entity": "customer_contact_channels",
+   "phrases": [
+    "contact channel",
+    "contact method",
+    "how to contact them",
+    "communication details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_date",
+    "customer_orders.order_details"
+   ],
+   "entity": "customer_orders",
+   "phrases": [
+    "order info",
+    "order record",
+    "order summary",
+    "purchase details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_name",
+    "customers.payment_method"
+   ],
+   "entity": "customers",
+   "phrases": [
+    "customer profile",
+    "customer record",
+    "account info",
+    "customer details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_name",
+    "customers.date_became_customer"
+   ],
+   "entity": "customers",
+   "phrases": [
+    "customer profile",
+    "customer record",
+    "membership info",
+    "customer details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "addresses",
+    "customer_contact_channels"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "where or how to contact them"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "addresses",
+    "customer_addresses"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "address information",
+    "location details",
+    "where they live",
+    "mailing information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_orders",
+    "products"
+   ],
+   "entity": "order",
+   "phrases": [
+    "purchase details",
+    "what was ordered",
+    "order contents",
+    "items purchased"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.state_province_county",
+    "addresses.country"
+   ],
+   "entity": "address",
+   "phrases": [
+    "location",
+    "place",
+    "where it is",
+    "area",
+    "region"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_addresses.date_address_from",
+    "customer_addresses.date_address_to"
+   ],
+   "entity": "customer-address association",
+   "phrases": [
+    "address dates",
+    "time period",
+    "when it was used",
+    "validity period",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_contact_channels.active_from_date",
+    "customer_contact_channels.active_to_date"
+   ],
+   "entity": "customer contact channel",
+   "phrases": [
+    "contact dates",
+    "active period",
+    "when it was used",
+    "availability period",
+    "date range"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_status",
+    "customer_orders.order_details"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order info",
+    "order record",
+    "order notes",
+    "order description",
+    "order details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_date",
+    "customer_orders.order_status"
+   ],
+   "entity": "order",
+   "phrases": [
+    "order info",
+    "order progress",
+    "order record",
+    "what happened with it",
+    "order state"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_addresses",
+    "customer_contact_channels"
+   ],
+   "entity": "ways of reaching or locating a customer",
+   "phrases": [
+    "contact information",
+    "how to reach them",
+    "customer details",
+    "where or how to contact them",
+    "contact methods"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_orders",
+    "order_items"
+   ],
+   "entity": "order-related records",
+   "phrases": [
+    "order information",
+    "purchase details",
+    "what was ordered",
+    "sales records",
+    "transaction details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "addresses.city",
+    "addresses.zip_postcode",
+    "addresses.state_province_county",
+    "addresses.country"
+   ],
+   "entity": "addresses",
+   "phrases": [
+    "postal location",
+    "geographic details",
+    "regional address info",
+    "place information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_contact_channels.channel_code",
+    "customer_contact_channels.contact_number"
+   ],
+   "entity": "customer_contact_channels",
+   "phrases": [
+    "contact channel",
+    "contact method",
+    "how to contact them",
+    "communication details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customer_orders.order_date",
+    "customer_orders.order_details"
+   ],
+   "entity": "customer_orders",
+   "phrases": [
+    "order info",
+    "order record",
+    "order summary",
+    "purchase details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_name",
+    "customers.payment_method"
+   ],
+   "entity": "customers",
+   "phrases": [
+    "customer profile",
+    "customer record",
+    "account info",
+    "customer details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "customers.customer_name",
+    "customers.date_became_customer"
+   ],
+   "entity": "customers",
+   "phrases": [
+    "customer profile",
+    "customer record",
+    "membership info",
+    "customer details"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "addresses",
+    "customer_contact_channels"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "contact information",
+    "contact details",
+    "how to reach them",
+    "where or how to contact them"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "addresses",
+    "customer_addresses"
+   ],
+   "entity": "customer",
+   "phrases": [
+    "address information",
+    "location details",
+    "where they live",
+    "mailing information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "customer_orders",
+    "products"
+   ],
+   "entity": "order",
+   "phrases": [
+    "purchase details",
+    "what was ordered",
+    "order contents",
+    "items purchased"
+   ]
+  }
+ ]
+}

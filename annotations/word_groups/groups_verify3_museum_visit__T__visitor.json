@@ -1,0 +1,30 @@
+{
+ "guest|patron": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "visitor"
+ },
+ "guest.name|patron.name": {
+  "duplicates": 0.99,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.0,
+  "word": "name"
+ },
+ "guest.age|patron.age": {
+  "duplicates": 0.99,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.0,
+  "word": "age"
+ },
+ "guest.level_of_membership|patron.level_of_membership": {
+  "duplicates": 0.96,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "membership level"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "wine.name|wine.winery": [
+  "brand",
+  "bottle",
+  "producer",
+  "known as",
+  "vintage name",
+  "maker",
+  "wine title",
+  "cuvee"
+ ]
+}

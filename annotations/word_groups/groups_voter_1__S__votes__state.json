@@ -1,0 +1,71 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "votes.phone_number",
+   "votes.state"
+  ],
+  "entity": "a vote's origin/source",
+  "phrases": [
+   "where it came from",
+   "source",
+   "origin",
+   "caller details",
+   "voter location"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "votes",
+   "votes_state"
+  ],
+  "entity": "vote records",
+  "phrases": [
+   "votes",
+   "ballots",
+   "voting records",
+   "submissions",
+   "entries"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "votes.vote_id",
+   "votes.created"
+  ],
+  "entity": "vote",
+  "phrases": [
+   "vote details",
+   "submission details",
+   "record details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "area_code_state.area_code",
+   "area_code_state.state"
+  ],
+  "entity": "area code mapping",
+  "phrases": [
+   "area code location",
+   "region mapping",
+   "calling region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "contestants.contestant_number",
+   "contestants.contestant_name"
+  ],
+  "entity": "contestant",
+  "phrases": [
+   "contestant details",
+   "candidate info",
+   "performer info"
+  ]
+ }
+]

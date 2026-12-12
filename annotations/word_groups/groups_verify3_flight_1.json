@@ -1,0 +1,23 @@
+{
+ "flight.destination|flight.origin": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.06,
+  "different": 0.15,
+  "word": "location"
+ },
+ "flight.arrival_date|flight.departure_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.24,
+  "parts": 0.68,
+  "different": 0.07,
+  "word": "time"
+ },
+ "aircraft|employee": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.0,
+  "different": 0.97,
+  "word": "entity"
+ }
+}

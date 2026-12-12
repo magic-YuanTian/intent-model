@@ -1,0 +1,15 @@
+{
+ "singer.earnings_millions|singer.income_millions": {
+  "votes": [
+   0.97,
+   0.97,
+   0.97
+  ],
+  "questions": [
+   "What is the singer's income?",
+   "What is the singer's income?",
+   "What is the singer's income?"
+  ],
+  "strength": 0.9700000000000001
+ }
+}

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "museum.num_of_staff",
+   "museum.open_year"
+  ],
+  "entity": "museum",
+  "phrases": [
+   "details",
+   "information",
+   "profile",
+   "background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visit.num_of_ticket",
+   "visit.expenditure_total"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "purchase",
+   "transaction",
+   "spending",
+   "visit details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visit.num_of_ticket",
+   "visit.total_paid"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "purchase",
+   "transaction",
+   "payment details",
+   "visit details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visit.expenditure_total",
+   "visit.total_paid"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "amount spent",
+   "cost",
+   "payment",
+   "charge"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visitor.level_of_membership",
+   "visitor.age"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "personal details",
+   "profile",
+   "visitor information",
+   "background"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "museum.name",
+   "museum.open_year"
+  ],
+  "entity": "museum",
+  "phrases": [
+   "museum details",
+   "background",
+   "profile",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "museum.name",
+   "museum.num_of_staff"
+  ],
+  "entity": "museum",
+  "phrases": [
+   "museum details",
+   "profile",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visit.num_of_ticket",
+   "visit.expenditure_total",
+   "visit.total_paid"
+  ],
+  "entity": "visit",
+  "phrases": [
+   "purchase",
+   "transaction",
+   "spending",
+   "payment details",
+   "visit details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visitor.name",
+   "visitor.age"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "personal details",
+   "profile",
+   "visitor information",
+   "basic information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visitor.name",
+   "visitor.level_of_membership"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "personal details",
+   "profile",
+   "visitor information",
+   "membership information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "visitor.name",
+   "visitor.level_of_membership",
+   "visitor.age"
+  ],
+  "entity": "visitor",
+  "phrases": [
+   "personal details",
+   "profile",
+   "visitor information",
+   "background"
+  ]
+ }
+]

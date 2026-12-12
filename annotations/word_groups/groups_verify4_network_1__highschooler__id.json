@@ -1,0 +1,38 @@
+{
+ "friend|likes": {
+  "alone": [
+   7.0,
+   1.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "highschooler.enrollment_id|highschooler.student_id": {
+  "alone": [
+   9.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.19999999999999996
+ },
+ "likes.liked_id|likes.student_id": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "friend.friend_id|friend.student_id": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ }
+}

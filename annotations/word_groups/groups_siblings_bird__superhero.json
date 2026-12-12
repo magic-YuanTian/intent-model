@@ -1,0 +1,43 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "alignment",
+   "hero_power"
+  ],
+  "entity": "superpower",
+  "phrases": [
+   "trait"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "attribute",
+   "hero_power"
+  ],
+  "entity": "superpower",
+  "phrases": [
+   "ability",
+   "strength",
+   "powers"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "hero_attribute",
+   "hero_power"
+  ],
+  "entity": "superpower",
+  "phrases": [
+   "abilities",
+   "powers",
+   "skills",
+   "strengths"
+  ],
+  "source": "siblings"
+ }
+]

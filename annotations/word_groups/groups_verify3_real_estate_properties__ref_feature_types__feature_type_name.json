@@ -1,0 +1,79 @@
+{
+ "properties.date_on_market|properties.date_sold": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.22,
+  "different": 0.05,
+  "word": "date"
+ },
+ "properties.agreed_selling_price|properties.buyer_offered_price|properties.vendor_requested_price": {
+  "duplicates": 0.01,
+  "alternatives": 0.95,
+  "parts": 0.02,
+  "different": 0.02,
+  "word": "price"
+ },
+ "properties.apt_feature_1|properties.apt_feature_2|properties.apt_feature_3": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "apartment feature"
+ },
+ "properties.fld_feature_1|properties.fld_feature_2|properties.fld_feature_3": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "field feature"
+ },
+ "properties.hse_feature_1|properties.hse_feature_2|properties.hse_feature_3": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "house feature"
+ },
+ "properties.oth_feature_1|properties.oth_feature_2|properties.oth_feature_3": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "other feature"
+ },
+ "properties.shp_feature_1|properties.shp_feature_2|properties.shp_feature_3": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.2,
+  "different": 0.05,
+  "word": "shop feature"
+ },
+ "ref_feature_types.category_name|ref_feature_types.type_name": {
+  "duplicates": 0.9,
+  "alternatives": 0.04,
+  "parts": 0.01,
+  "different": 0.05,
+  "word": "feature type name"
+ },
+ "other_available_features|other_property_features": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.88,
+  "word": "feature"
+ },
+ "properties.property_address|properties.property_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.08,
+  "different": 0.88,
+  "word": "property details"
+ },
+ "other_available_features.feature_description|other_available_features.feature_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.08,
+  "different": 0.12,
+  "word": "feature"
+ }
+}

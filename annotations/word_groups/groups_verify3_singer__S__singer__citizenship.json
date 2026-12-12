@@ -1,0 +1,79 @@
+{
+ "singer.birth_year|singer.citizenship": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "background"
+ },
+ "singer.birth_year|singer.net_worth_millions": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.0,
+  "different": 0.92,
+  "word": "details"
+ },
+ "singer.citizenship|singer.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "identity"
+ },
+ "song.highest_position|song.sales": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.2,
+  "word": "success"
+ },
+ "singer|singer_citizenship": {
+  "duplicates": 0.78,
+  "alternatives": 0.06,
+  "parts": 0.0,
+  "different": 0.16,
+  "word": "citizenship"
+ },
+ "singer.birth_year|singer.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.86,
+  "word": "profile"
+ },
+ "singer.name|singer.net_worth_millions": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.0,
+  "different": 0.9,
+  "word": "profile"
+ },
+ "song.sales|song.title": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.12,
+  "different": 0.8,
+  "word": "song"
+ },
+ "song.highest_position|song.title": {
+  "duplicates": 0.0,
+  "alternatives": 0.1,
+  "parts": 0.08,
+  "different": 0.82,
+  "word": "song"
+ },
+ "singer|song": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.98,
+  "word": "music"
+ },
+ "singer.citizenship|singer_citizenship.citizenship": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "citizenship"
+ }
+}

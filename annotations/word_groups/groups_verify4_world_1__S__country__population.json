@@ -1,0 +1,128 @@
+{
+ "country.lifeexpectancy|country.population": {
+  "alone": [
+   2.0,
+   0.0
+  ],
+  "all": 7.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "country.gnp|country.gnpold": {
+  "alone": [
+   4.0,
+   1.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "country.localname|country.name": {
+  "alone": [
+   3.0,
+   1.0
+  ],
+  "all": 5.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "country.code|country.code2": {
+  "alone": [
+   2.0,
+   6.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "country|country_population": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "city.district|city.name": {
+  "alone": [
+   3.0,
+   2.0
+  ],
+  "all": 3.0,
+  "other": 2.0,
+  "strength": 0.8
+ },
+ "country.continent|country.region": {
+  "alone": [
+   2.0,
+   3.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "country.population|country.surfacearea": {
+  "alone": [
+   5.0,
+   0.0
+  ],
+  "all": 4.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "country.governmentform|country.indepyear": {
+  "alone": [
+   1.0,
+   4.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "country.governmentform|country.headofstate": {
+  "alone": [
+   3.0,
+   4.0
+  ],
+  "all": 3.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "countrylanguage.isofficial|countrylanguage.language": {
+  "alone": [
+   1.0,
+   2.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "city|countrylanguage": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 10.0,
+  "strength": 0.0
+ },
+ "country.code|country_population.code": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "country.population|country_population.population": {
+  "alone": [
+   7.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "student.first_name|student.given_name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "first name"
+ }
+}

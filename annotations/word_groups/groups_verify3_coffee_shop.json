@@ -1,0 +1,142 @@
+{
+ "member.level_of_membership|member.membership_card": {
+  "duplicates": 0.03,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.17,
+  "word": "membership"
+ },
+ "member.address|member.age": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "member details"
+ },
+ "member.level_of_membership|member.time_of_purchase": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "member details"
+ },
+ "shop.address|shop.open_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "shop details"
+ },
+ "shop.num_of_staff|shop.score": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "shop metrics"
+ },
+ "shop.num_of_staff|shop.open_year": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "shop details"
+ },
+ "shop.open_year|shop.score": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "shop info"
+ },
+ "happy_hour.month|happy_hour.num_of_shaff_in_charge": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "happy hour details"
+ },
+ "member|shop": {
+  "duplicates": 0.01,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.96,
+  "word": "entity"
+ },
+ "member.address|member.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.03,
+  "different": 0.93,
+  "word": "member profile"
+ },
+ "member.age|member.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "member profile"
+ },
+ "member.name|member.time_of_purchase": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.94,
+  "word": "member details"
+ },
+ "member.membership_card|member.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "member info"
+ },
+ "member.level_of_membership|member.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.02,
+  "different": 0.87,
+  "word": "member info"
+ },
+ "member.age|member.time_of_purchase": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "member details"
+ },
+ "member.age|member.membership_card": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.91,
+  "word": "member info"
+ },
+ "member.membership_card|member.time_of_purchase": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.89,
+  "word": "member info"
+ },
+ "shop.address|shop.num_of_staff": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.03,
+  "different": 0.93,
+  "word": "shop details"
+ },
+ "shop.address|shop.score": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "shop info"
+ },
+ "happy_hour|happy_hour_member": {
+  "duplicates": 0.02,
+  "alternatives": 0.03,
+  "parts": 0.08,
+  "different": 0.87,
+  "word": "happy hour participation"
+ }
+}

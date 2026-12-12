@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "constructorresults",
+   "constructorstandings"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "points",
+   "position"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "constructorresults",
+   "driverstandings"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "points",
+   "wins"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "constructorresults",
+   "results"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "points",
+   "result",
+   "position"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "constructorstandings",
+   "driverstandings"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "standings",
+   "ranking",
+   "points",
+   "wins",
+   "position"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "constructorstandings",
+   "results"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "points",
+   "position"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "driverstandings",
+   "qualifying"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "position"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "driverstandings",
+   "results"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "points",
+   "position",
+   "wins",
+   "ranking"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "laptimes",
+   "pitstops"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "time",
+   "lap time"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "laptimes",
+   "qualifying"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "time",
+   "position"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "laptimes",
+   "results"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "time",
+   "position"
+  ],
+  "source": "siblings"
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "qualifying",
+   "results"
+  ],
+  "entity": "drivers",
+  "phrases": [
+   "position",
+   "result",
+   "time"
+  ],
+  "source": "siblings"
+ }
+]

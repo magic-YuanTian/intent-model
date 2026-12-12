@@ -1,0 +1,350 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_bookings.booking_start_date",
+    "apartment_bookings.booking_end_date"
+   ],
+   "entity": "an apartment booking",
+   "phrases": [
+    "booking dates",
+    "stay period",
+    "reservation timing",
+    "when the booking is",
+    "dates of the stay"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_short_name",
+    "apartment_buildings.building_full_name"
+   ],
+   "entity": "an apartment building",
+   "phrases": [
+    "building name",
+    "property name",
+    "what it's called",
+    "name of the place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_description",
+    "apartments.apt_type_code"
+   ],
+   "entity": "the kind/style of rental unit or property",
+   "phrases": [
+    "type",
+    "kind of place",
+    "style of unit",
+    "property type"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_manager",
+    "apartment_buildings.building_phone"
+   ],
+   "entity": "building contact information",
+   "phrases": [
+    "contact",
+    "building contact",
+    "who to reach",
+    "management contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartments.bathroom_count",
+    "apartments.bedroom_count",
+    "apartments.room_count"
+   ],
+   "entity": "an apartment's size/layout",
+   "phrases": [
+    "size",
+    "layout",
+    "number of rooms",
+    "how big it is",
+    "room counts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "guests.guest_first_name",
+    "guests.guest_last_name"
+   ],
+   "entity": "a guest",
+   "phrases": [
+    "name",
+    "guest name",
+    "who they are",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "apartment_buildings",
+    "apartments"
+   ],
+   "entity": "places available to rent",
+   "phrases": [
+    "property",
+    "rental place",
+    "unit or building",
+    "accommodation",
+    "place to stay"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_address",
+    "apartment_buildings.building_phone"
+   ],
+   "entity": "apartment_buildings",
+   "phrases": [
+    "building details",
+    "property details",
+    "building information",
+    "contact details for the building"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_bookings.apt_id",
+    "apartment_bookings.guest_id"
+   ],
+   "entity": "apartment_bookings",
+   "phrases": [
+    "who and what the booking is for",
+    "booking parties",
+    "booking participants",
+    "reservation parties"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartments.apt_type_code",
+    "apartments.apt_number"
+   ],
+   "entity": "apartments",
+   "phrases": [
+    "unit details",
+    "apartment details",
+    "which unit",
+    "unit identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_short_name",
+    "apartment_buildings.building_address"
+   ],
+   "entity": "apartment_buildings",
+   "phrases": [
+    "building identity",
+    "property details",
+    "which building",
+    "building information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "apartment_bookings",
+    "view_unit_status"
+   ],
+   "entity": "booking/availability status",
+   "phrases": [
+    "status",
+    "availability and booking status",
+    "reservation status",
+    "unit status"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_bookings.booking_start_date",
+    "apartment_bookings.booking_end_date"
+   ],
+   "entity": "an apartment booking",
+   "phrases": [
+    "booking dates",
+    "stay period",
+    "reservation timing",
+    "when the booking is",
+    "dates of the stay"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_short_name",
+    "apartment_buildings.building_full_name"
+   ],
+   "entity": "an apartment building",
+   "phrases": [
+    "building name",
+    "property name",
+    "what it's called",
+    "name of the place"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_description",
+    "apartments.apt_type_code"
+   ],
+   "entity": "the kind/style of rental unit or property",
+   "phrases": [
+    "type",
+    "kind of place",
+    "style of unit",
+    "property type"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_manager",
+    "apartment_buildings.building_phone"
+   ],
+   "entity": "building contact information",
+   "phrases": [
+    "contact",
+    "building contact",
+    "who to reach",
+    "management contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartments.bathroom_count",
+    "apartments.bedroom_count",
+    "apartments.room_count"
+   ],
+   "entity": "an apartment's size/layout",
+   "phrases": [
+    "size",
+    "layout",
+    "number of rooms",
+    "how big it is",
+    "room counts"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "guests.guest_first_name",
+    "guests.guest_last_name"
+   ],
+   "entity": "a guest",
+   "phrases": [
+    "name",
+    "guest name",
+    "who they are",
+    "person's name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "apartment_buildings",
+    "apartments"
+   ],
+   "entity": "places available to rent",
+   "phrases": [
+    "property",
+    "rental place",
+    "unit or building",
+    "accommodation",
+    "place to stay"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_address",
+    "apartment_buildings.building_phone"
+   ],
+   "entity": "apartment_buildings",
+   "phrases": [
+    "building details",
+    "property details",
+    "building information",
+    "contact details for the building"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_bookings.apt_id",
+    "apartment_bookings.guest_id"
+   ],
+   "entity": "apartment_bookings",
+   "phrases": [
+    "who and what the booking is for",
+    "booking parties",
+    "booking participants",
+    "reservation parties"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartments.apt_type_code",
+    "apartments.apt_number"
+   ],
+   "entity": "apartments",
+   "phrases": [
+    "unit details",
+    "apartment details",
+    "which unit",
+    "unit identification"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "apartment_buildings.building_short_name",
+    "apartment_buildings.building_address"
+   ],
+   "entity": "apartment_buildings",
+   "phrases": [
+    "building identity",
+    "property details",
+    "which building",
+    "building information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "apartment_bookings",
+    "view_unit_status"
+   ],
+   "entity": "booking/availability status",
+   "phrases": [
+    "status",
+    "availability and booking status",
+    "reservation status",
+    "unit status"
+   ]
+  }
+ ]
+}

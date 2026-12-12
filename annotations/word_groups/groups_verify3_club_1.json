@@ -1,0 +1,44 @@
+{
+ "club.clubdesc|club.clubname": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "club info"
+ },
+ "club.clubdesc|club.clublocation": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "club details"
+ },
+ "student.fname|student.lname": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.97,
+  "different": 0.01,
+  "word": "name"
+ },
+ "club.clublocation|club.clubname": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.88,
+  "word": "club info"
+ },
+ "student.age|student.sex": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.8,
+  "word": "demographics"
+ },
+ "student.advisor|student.major": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.85,
+  "word": "academic info"
+ }
+}

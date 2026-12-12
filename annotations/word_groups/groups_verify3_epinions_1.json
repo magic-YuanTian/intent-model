@@ -1,0 +1,16 @@
+{
+ "review.rank|review.rating": {
+  "duplicates": 0.06,
+  "alternatives": 0.72,
+  "parts": 0.08,
+  "different": 0.14,
+  "word": "rating"
+ },
+ "review|trust": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.04,
+  "different": 0.76,
+  "word": "relationships"
+ }
+}

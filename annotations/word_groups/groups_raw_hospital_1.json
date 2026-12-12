@@ -1,0 +1,1202 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.start",
+    "appointment.end"
+   ],
+   "entity": "an appointment",
+   "phrases": [
+    "time",
+    "schedule",
+    "when it happens",
+    "appointment timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.prepnurse",
+    "appointment.physician"
+   ],
+   "entity": "an appointment",
+   "phrases": [
+    "medical staff",
+    "care team",
+    "who handled it",
+    "providers involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.prepnurse",
+    "appointment.examinationroom"
+   ],
+   "entity": "an appointment",
+   "phrases": [
+    "appointment setup",
+    "visit details",
+    "where and by whom it was prepared",
+    "logistics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "department.name",
+    "department.head"
+   ],
+   "entity": "a department",
+   "phrases": [
+    "department info",
+    "department details",
+    "leadership and identity",
+    "about the department"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "medication.name",
+    "medication.brand"
+   ],
+   "entity": "a medication",
+   "phrases": [
+    "drug identity",
+    "medicine details",
+    "what it is called",
+    "product information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "nurse.position",
+    "nurse.registered"
+   ],
+   "entity": "a nurse",
+   "phrases": [
+    "credentials",
+    "professional status",
+    "qualification",
+    "role and licensing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "on_call.oncallstart",
+    "on_call.oncallend"
+   ],
+   "entity": "an on-call shift",
+   "phrases": [
+    "shift time",
+    "on-call schedule",
+    "when the shift was",
+    "coverage period"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.address",
+    "patient.phone"
+   ],
+   "entity": "a patient",
+   "phrases": [
+    "contact information",
+    "how to reach them",
+    "personal contact details",
+    "where or how to contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "procedures.name",
+    "procedures.cost"
+   ],
+   "entity": "a procedure type",
+   "phrases": [
+    "procedure details",
+    "treatment information",
+    "what the procedure is",
+    "service information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "room.blockfloor",
+    "room.blockcode"
+   ],
+   "entity": "a room",
+   "phrases": [
+    "location",
+    "where the room is",
+    "placement in the building",
+    "room location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stay.staystart",
+    "stay.stayend"
+   ],
+   "entity": "a hospital stay",
+   "phrases": [
+    "stay dates",
+    "admission period",
+    "when the stay was",
+    "hospitalization timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trained_in.certificationdate",
+    "trained_in.certificationexpires"
+   ],
+   "entity": "a physician's training certification",
+   "phrases": [
+    "certification dates",
+    "credential timing",
+    "training validity period",
+    "qualification dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "undergoes.dateundergoes",
+    "undergoes.physician",
+    "undergoes.assistingnurse"
+   ],
+   "entity": "a performed procedure event",
+   "phrases": [
+    "procedure details",
+    "treatment event",
+    "who and when for the procedure",
+    "operation record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "undergoes.physician",
+    "undergoes.assistingnurse"
+   ],
+   "entity": "a performed procedure event",
+   "phrases": [
+    "medical staff",
+    "care team",
+    "providers involved",
+    "who performed it"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "physician",
+    "nurse"
+   ],
+   "entity": "hospital staff",
+   "phrases": [
+    "medical staff",
+    "care providers",
+    "hospital personnel",
+    "clinicians"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "stay"
+   ],
+   "entity": "patient encounters with the hospital",
+   "phrases": [
+    "visit",
+    "care episode",
+    "hospital encounter",
+    "patient event"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "procedures",
+    "medication"
+   ],
+   "entity": "types of treatment",
+   "phrases": [
+    "treatment",
+    "care provided",
+    "medical intervention",
+    "therapy or procedure"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "affiliated_with",
+    "trained_in"
+   ],
+   "entity": "a physician's professional associations",
+   "phrases": [
+    "qualifications",
+    "professional background",
+    "medical credentials",
+    "doctor information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.patient",
+    "appointment.appointmentid"
+   ],
+   "entity": "appointment",
+   "phrases": [
+    "appointment info",
+    "visit record",
+    "appointment details",
+    "scheduled visit"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.start",
+    "appointment.end",
+    "appointment.examinationroom"
+   ],
+   "entity": "appointment",
+   "phrases": [
+    "appointment schedule",
+    "visit logistics",
+    "when and where the appointment happened",
+    "appointment arrangement"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "department.departmentid",
+    "department.name"
+   ],
+   "entity": "department",
+   "phrases": [
+    "department identity",
+    "department record",
+    "which department",
+    "department information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "medication.name",
+    "medication.brand",
+    "medication.description"
+   ],
+   "entity": "medication",
+   "phrases": [
+    "medication details",
+    "drug information",
+    "medicine profile",
+    "about the medication"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "nurse.name",
+    "nurse.position"
+   ],
+   "entity": "nurse",
+   "phrases": [
+    "nurse details",
+    "staff profile",
+    "who the nurse is",
+    "nurse information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.name",
+    "patient.address",
+    "patient.phone"
+   ],
+   "entity": "patient",
+   "phrases": [
+    "patient contact details",
+    "patient information",
+    "personal details",
+    "who the patient is and how to reach them"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.name",
+    "patient.insuranceid"
+   ],
+   "entity": "patient",
+   "phrases": [
+    "patient coverage details",
+    "insurance information",
+    "patient insurance record",
+    "coverage info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.name",
+    "patient.pcp"
+   ],
+   "entity": "patient",
+   "phrases": [
+    "primary doctor information",
+    "patient's doctor",
+    "who their doctor is",
+    "care assignment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "physician.name",
+    "physician.position"
+   ],
+   "entity": "physician",
+   "phrases": [
+    "doctor details",
+    "physician profile",
+    "who the doctor is",
+    "physician information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "prescribes.physician",
+    "prescribes.patient",
+    "prescribes.medication"
+   ],
+   "entity": "prescribes",
+   "phrases": [
+    "prescription details",
+    "medication order",
+    "who prescribed what to whom",
+    "prescribing record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "prescribes.date",
+    "prescribes.dose"
+   ],
+   "entity": "prescribes",
+   "phrases": [
+    "prescription instructions",
+    "medication directions",
+    "when and how much",
+    "prescribing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "room.roomnumber",
+    "room.roomtype"
+   ],
+   "entity": "room",
+   "phrases": [
+    "room details",
+    "room information",
+    "room identity",
+    "about the room"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stay.patient",
+    "stay.room",
+    "stay.staystart",
+    "stay.stayend"
+   ],
+   "entity": "stay",
+   "phrases": [
+    "hospital stay details",
+    "admission record",
+    "who stayed where and when",
+    "stay information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trained_in.physician",
+    "trained_in.treatment"
+   ],
+   "entity": "trained_in",
+   "phrases": [
+    "training record",
+    "doctor qualification",
+    "what the physician is trained in",
+    "certified treatment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "undergoes.patient",
+    "undergoes.procedures",
+    "undergoes.stay"
+   ],
+   "entity": "undergoes",
+   "phrases": [
+    "procedure record",
+    "treatment event details",
+    "what procedure the patient underwent",
+    "hospital procedure information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "undergoes"
+   ],
+   "entity": "patient care event",
+   "phrases": [
+    "medical event",
+    "care event",
+    "clinical occurrence",
+    "patient treatment event"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "physician",
+    "patient"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "individuals",
+    "persons",
+    "hospital people"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "nurse",
+    "patient"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "individuals",
+    "persons",
+    "hospital people"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "physician",
+    "nurse",
+    "patient"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "individuals in the hospital",
+    "persons",
+    "hospital population"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "prescribes"
+   ],
+   "entity": "outpatient care record",
+   "phrases": [
+    "visit record",
+    "clinical record",
+    "appointment-related care",
+    "encounter documentation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "stay",
+    "undergoes"
+   ],
+   "entity": "inpatient care record",
+   "phrases": [
+    "hospitalization record",
+    "inpatient event",
+    "admission-related care",
+    "hospital stay documentation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "department",
+    "room"
+   ],
+   "entity": "hospital location",
+   "phrases": [
+    "hospital area",
+    "facility location",
+    "place in the hospital",
+    "hospital unit or room"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "block",
+    "room"
+   ],
+   "entity": "physical location",
+   "phrases": [
+    "location",
+    "place in the building",
+    "hospital layout",
+    "facility space"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "undergoes",
+    "prescribes"
+   ],
+   "entity": "clinical record",
+   "phrases": [
+    "care records",
+    "medical activity",
+    "patient care documentation",
+    "clinical events"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.start",
+    "appointment.end"
+   ],
+   "entity": "an appointment",
+   "phrases": [
+    "time",
+    "schedule",
+    "when it happens",
+    "appointment timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.prepnurse",
+    "appointment.physician"
+   ],
+   "entity": "an appointment",
+   "phrases": [
+    "medical staff",
+    "care team",
+    "who handled it",
+    "providers involved"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.prepnurse",
+    "appointment.examinationroom"
+   ],
+   "entity": "an appointment",
+   "phrases": [
+    "appointment setup",
+    "visit details",
+    "where and by whom it was prepared",
+    "logistics"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "department.name",
+    "department.head"
+   ],
+   "entity": "a department",
+   "phrases": [
+    "department info",
+    "department details",
+    "leadership and identity",
+    "about the department"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "medication.name",
+    "medication.brand"
+   ],
+   "entity": "a medication",
+   "phrases": [
+    "drug identity",
+    "medicine details",
+    "what it is called",
+    "product information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "nurse.position",
+    "nurse.registered"
+   ],
+   "entity": "a nurse",
+   "phrases": [
+    "credentials",
+    "professional status",
+    "qualification",
+    "role and licensing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "on_call.oncallstart",
+    "on_call.oncallend"
+   ],
+   "entity": "an on-call shift",
+   "phrases": [
+    "shift time",
+    "on-call schedule",
+    "when the shift was",
+    "coverage period"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.address",
+    "patient.phone"
+   ],
+   "entity": "a patient",
+   "phrases": [
+    "contact information",
+    "how to reach them",
+    "personal contact details",
+    "where or how to contact"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "procedures.name",
+    "procedures.cost"
+   ],
+   "entity": "a procedure type",
+   "phrases": [
+    "procedure details",
+    "treatment information",
+    "what the procedure is",
+    "service information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "room.blockfloor",
+    "room.blockcode"
+   ],
+   "entity": "a room",
+   "phrases": [
+    "location",
+    "where the room is",
+    "placement in the building",
+    "room location"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stay.staystart",
+    "stay.stayend"
+   ],
+   "entity": "a hospital stay",
+   "phrases": [
+    "stay dates",
+    "admission period",
+    "when the stay was",
+    "hospitalization timing"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trained_in.certificationdate",
+    "trained_in.certificationexpires"
+   ],
+   "entity": "a physician's training certification",
+   "phrases": [
+    "certification dates",
+    "credential timing",
+    "training validity period",
+    "qualification dates"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "undergoes.dateundergoes",
+    "undergoes.physician",
+    "undergoes.assistingnurse"
+   ],
+   "entity": "a performed procedure event",
+   "phrases": [
+    "procedure details",
+    "treatment event",
+    "who and when for the procedure",
+    "operation record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "undergoes.physician",
+    "undergoes.assistingnurse"
+   ],
+   "entity": "a performed procedure event",
+   "phrases": [
+    "medical staff",
+    "care team",
+    "providers involved",
+    "who performed it"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "physician",
+    "nurse"
+   ],
+   "entity": "hospital staff",
+   "phrases": [
+    "medical staff",
+    "care providers",
+    "hospital personnel",
+    "clinicians"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "stay"
+   ],
+   "entity": "patient encounters with the hospital",
+   "phrases": [
+    "visit",
+    "care episode",
+    "hospital encounter",
+    "patient event"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "procedures",
+    "medication"
+   ],
+   "entity": "types of treatment",
+   "phrases": [
+    "treatment",
+    "care provided",
+    "medical intervention",
+    "therapy or procedure"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "affiliated_with",
+    "trained_in"
+   ],
+   "entity": "a physician's professional associations",
+   "phrases": [
+    "qualifications",
+    "professional background",
+    "medical credentials",
+    "doctor information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.patient",
+    "appointment.appointmentid"
+   ],
+   "entity": "appointment",
+   "phrases": [
+    "appointment info",
+    "visit record",
+    "appointment details",
+    "scheduled visit"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "appointment.start",
+    "appointment.end",
+    "appointment.examinationroom"
+   ],
+   "entity": "appointment",
+   "phrases": [
+    "appointment schedule",
+    "visit logistics",
+    "when and where the appointment happened",
+    "appointment arrangement"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "department.departmentid",
+    "department.name"
+   ],
+   "entity": "department",
+   "phrases": [
+    "department identity",
+    "department record",
+    "which department",
+    "department information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "medication.name",
+    "medication.brand",
+    "medication.description"
+   ],
+   "entity": "medication",
+   "phrases": [
+    "medication details",
+    "drug information",
+    "medicine profile",
+    "about the medication"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "nurse.name",
+    "nurse.position"
+   ],
+   "entity": "nurse",
+   "phrases": [
+    "nurse details",
+    "staff profile",
+    "who the nurse is",
+    "nurse information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.name",
+    "patient.address",
+    "patient.phone"
+   ],
+   "entity": "patient",
+   "phrases": [
+    "patient contact details",
+    "patient information",
+    "personal details",
+    "who the patient is and how to reach them"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.name",
+    "patient.insuranceid"
+   ],
+   "entity": "patient",
+   "phrases": [
+    "patient coverage details",
+    "insurance information",
+    "patient insurance record",
+    "coverage info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "patient.name",
+    "patient.pcp"
+   ],
+   "entity": "patient",
+   "phrases": [
+    "primary doctor information",
+    "patient's doctor",
+    "who their doctor is",
+    "care assignment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "physician.name",
+    "physician.position"
+   ],
+   "entity": "physician",
+   "phrases": [
+    "doctor details",
+    "physician profile",
+    "who the doctor is",
+    "physician information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "prescribes.physician",
+    "prescribes.patient",
+    "prescribes.medication"
+   ],
+   "entity": "prescribes",
+   "phrases": [
+    "prescription details",
+    "medication order",
+    "who prescribed what to whom",
+    "prescribing record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "prescribes.date",
+    "prescribes.dose"
+   ],
+   "entity": "prescribes",
+   "phrases": [
+    "prescription instructions",
+    "medication directions",
+    "when and how much",
+    "prescribing details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "room.roomnumber",
+    "room.roomtype"
+   ],
+   "entity": "room",
+   "phrases": [
+    "room details",
+    "room information",
+    "room identity",
+    "about the room"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "stay.patient",
+    "stay.room",
+    "stay.staystart",
+    "stay.stayend"
+   ],
+   "entity": "stay",
+   "phrases": [
+    "hospital stay details",
+    "admission record",
+    "who stayed where and when",
+    "stay information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "trained_in.physician",
+    "trained_in.treatment"
+   ],
+   "entity": "trained_in",
+   "phrases": [
+    "training record",
+    "doctor qualification",
+    "what the physician is trained in",
+    "certified treatment"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "undergoes.patient",
+    "undergoes.procedures",
+    "undergoes.stay"
+   ],
+   "entity": "undergoes",
+   "phrases": [
+    "procedure record",
+    "treatment event details",
+    "what procedure the patient underwent",
+    "hospital procedure information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "undergoes"
+   ],
+   "entity": "patient care event",
+   "phrases": [
+    "medical event",
+    "care event",
+    "clinical occurrence",
+    "patient treatment event"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "physician",
+    "patient"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "individuals",
+    "persons",
+    "hospital people"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "nurse",
+    "patient"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "individuals",
+    "persons",
+    "hospital people"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "physician",
+    "nurse",
+    "patient"
+   ],
+   "entity": "person",
+   "phrases": [
+    "people",
+    "individuals in the hospital",
+    "persons",
+    "hospital population"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "prescribes"
+   ],
+   "entity": "outpatient care record",
+   "phrases": [
+    "visit record",
+    "clinical record",
+    "appointment-related care",
+    "encounter documentation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "stay",
+    "undergoes"
+   ],
+   "entity": "inpatient care record",
+   "phrases": [
+    "hospitalization record",
+    "inpatient event",
+    "admission-related care",
+    "hospital stay documentation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "department",
+    "room"
+   ],
+   "entity": "hospital location",
+   "phrases": [
+    "hospital area",
+    "facility location",
+    "place in the hospital",
+    "hospital unit or room"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "block",
+    "room"
+   ],
+   "entity": "physical location",
+   "phrases": [
+    "location",
+    "place in the building",
+    "hospital layout",
+    "facility space"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "appointment",
+    "undergoes",
+    "prescribes"
+   ],
+   "entity": "clinical record",
+   "phrases": [
+    "care records",
+    "medical activity",
+    "patient care documentation",
+    "clinical events"
+   ]
+  }
+ ]
+}

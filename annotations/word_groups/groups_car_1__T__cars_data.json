@@ -1,0 +1,44 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "car_makers.maker",
+   "car_makers.fullname"
+  ],
+  "entity": "car maker / manufacturer",
+  "phrases": [
+   "brand",
+   "manufacturer",
+   "company",
+   "make name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "car_names.model",
+   "car_names.make"
+  ],
+  "entity": "car naming / designation",
+  "phrases": [
+   "car name",
+   "vehicle name",
+   "model designation",
+   "what it's called"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "auto_data",
+   "vehicle_data"
+  ],
+  "entity": "car / vehicle specifications",
+  "phrases": [
+   "car data",
+   "vehicle specs",
+   "automobile information",
+   "car details"
+  ]
+ }
+]

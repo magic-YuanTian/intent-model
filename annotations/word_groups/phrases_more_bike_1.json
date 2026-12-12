@@ -1,0 +1,70 @@
+{
+ "status.bikes_available|status.docks_available": [
+  "free",
+  "spare",
+  "vacancies",
+  "what's left",
+  "spaces",
+  "room"
+ ],
+ "trip.end_station_name|trip.start_station_name": [
+  "dock",
+  "pick-up and drop-off",
+  "from and to",
+  "terminal",
+  "origin and destination",
+  "spot"
+ ],
+ "trip.end_station_id|trip.start_station_id": [
+  "station number",
+  "stop code",
+  "from and to",
+  "origin and destination",
+  "pick-up and drop-off"
+ ],
+ "weather.max_temperature_f|weather.mean_temperature_f|weather.min_temperature_f": [
+  "degrees",
+  "warmth",
+  "heat",
+  "how warm",
+  "highs and lows",
+  "temp"
+ ],
+ "weather.max_dew_point_f|weather.mean_dew_point_f|weather.min_dew_point_f": [
+  "mugginess",
+  "stickiness",
+  "dampness",
+  "wetness",
+  "clamminess"
+ ],
+ "weather.max_humidity|weather.mean_humidity|weather.min_humidity": [
+  "mugginess",
+  "dampness",
+  "stickiness",
+  "wetness",
+  "how muggy",
+  "clamminess"
+ ],
+ "weather.max_sea_level_pressure_inches|weather.mean_sea_level_pressure_inches|weather.min_sea_level_pressure_inches": [
+  "barometer",
+  "barometer reading",
+  "atmosphere",
+  "weather system",
+  "air weight"
+ ],
+ "weather.max_visibility_miles|weather.mean_visibility_miles|weather.min_visibility_miles": [
+  "how clear",
+  "line of sight",
+  "haze",
+  "how foggy",
+  "seeing range",
+  "clearness"
+ ],
+ "weather.max_gust_speed_mph|weather.max_wind_speed_mph|weather.mean_wind_speed_mph": [
+  "breeze",
+  "blustery",
+  "air movement",
+  "how blowy",
+  "gustiness"
+ ]
+}

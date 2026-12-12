@@ -1,0 +1,197 @@
+{
+ "dogs.date_adopted|dogs.date_departed": {
+  "votes": [
+   0.88,
+   0.84,
+   0.85
+  ],
+  "questions": [
+   "When did the dog leave?",
+   "What is the dog's departure date?",
+   "When did the dog leave?"
+  ],
+  "strength": 0.8566666666666666
+ },
+ "owners.cell_number|owners.home_phone": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the owner's phone number?",
+   "What is the owner's phone number?",
+   "What is the owner's phone number?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "votes": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the professional's phone number?",
+   "What is the professional's phone number?",
+   "What is the professional's phone number?"
+  ],
+  "strength": 0.9499999999999998
+ },
+ "procedures|therapies": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What treatments has the dog had?",
+   "Can you show me the treatments for the dogs?",
+   "What treatments has the dog had?"
+  ],
+  "strength": 0.98
+ },
+ "owners.first_name|owners.last_name": {
+  "votes": [
+   0.96,
+   0.93,
+   0.96
+  ],
+  "questions": [
+   "What is the owner's name?",
+   "What is the owner's name?",
+   "What is the owner's name?"
+  ],
+  "strength": 0.9500000000000001
+ },
+ "professionals.first_name|professionals.last_name": {
+  "votes": [
+   0.96,
+   0.93,
+   0.96
+  ],
+  "questions": [
+   "What is the professional's name?",
+   "What is the professional's name?",
+   "What is the professional's name?"
+  ],
+  "strength": 0.9500000000000001
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "votes": [
+   0.97,
+   0.96,
+   0.97
+  ],
+  "questions": [
+   "What is the owner's address?",
+   "What is the owner's address?",
+   "What is the owner's address?"
+  ],
+  "strength": 0.9666666666666667
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "votes": [
+   0.97,
+   0.96,
+   0.97
+  ],
+  "questions": [
+   "What is the professional's address?",
+   "What is the professional's address?",
+   "What is the professional's address?"
+  ],
+  "strength": 0.9666666666666667
+ },
+ "dogs.age|dogs.date_of_birth": {
+  "votes": [
+   0.18,
+   0.2,
+   0.2
+  ],
+  "questions": [
+   "How old is the dog?",
+   "How old is the dog?",
+   "How old is the dog?"
+  ],
+  "strength": 0.19333333333333336
+ },
+ "procedures.treatment_type_code|therapies.treatment_type_code": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What type of treatment was it?",
+   "What type of treatment was given?",
+   "What type of treatment was it?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "procedures.date_of_treatment|therapies.date_of_treatment": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "When was the treatment?",
+   "When was the treatment done?",
+   "When was the treatment?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "procedures.cost_of_treatment|therapies.cost_of_treatment": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "How much did the treatment cost?",
+   "What did the treatment cost?",
+   "How much did the treatment cost?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "procedures.dog_id|therapies.dog_id": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "Which dog was treated?",
+   "Which dog was treated?",
+   "Which dog was treated?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "procedures.professional_id|therapies.professional_id": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "Which professional treated the dog?",
+   "Which professional performed the treatment?",
+   "Which professional provided the treatment?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "procedures.treatment_id|therapies.treatment_id": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the treatment ID?",
+   "What is the treatment ID?",
+   "What is the treatment ID?"
+  ],
+  "strength": 0.9833333333333334
+ }
+}

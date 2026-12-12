@@ -1,0 +1,132 @@
+{
+ "raw": [
+  {
+   "kind": "tables",
+   "members": [
+    "individuals",
+    "person"
+   ],
+   "entity": "people",
+   "phrases": [
+    "person",
+    "people",
+    "individual",
+    "human record",
+    "someone"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "individuals.birth_date",
+    "individuals.height",
+    "individuals.nationality",
+    "individuals.name"
+   ],
+   "entity": "person details",
+   "phrases": [
+    "details",
+    "profile",
+    "personal information",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "person.birth_date",
+    "person.height",
+    "person.nationality",
+    "person.name"
+   ],
+   "entity": "person details",
+   "phrases": [
+    "details",
+    "profile",
+    "personal information",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.final_table_made",
+    "poker_player.best_finish",
+    "poker_player.money_rank",
+    "poker_player.earnings"
+   ],
+   "entity": "poker player performance",
+   "phrases": [
+    "stats",
+    "performance",
+    "results",
+    "record"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "tables",
+   "members": [
+    "individuals",
+    "person"
+   ],
+   "entity": "people",
+   "phrases": [
+    "person",
+    "people",
+    "individual",
+    "human record",
+    "someone"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "individuals.birth_date",
+    "individuals.height",
+    "individuals.nationality",
+    "individuals.name"
+   ],
+   "entity": "person details",
+   "phrases": [
+    "details",
+    "profile",
+    "personal information",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "person.birth_date",
+    "person.height",
+    "person.nationality",
+    "person.name"
+   ],
+   "entity": "person details",
+   "phrases": [
+    "details",
+    "profile",
+    "personal information",
+    "bio"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "poker_player.final_table_made",
+    "poker_player.best_finish",
+    "poker_player.money_rank",
+    "poker_player.earnings"
+   ],
+   "entity": "poker player performance",
+   "phrases": [
+    "stats",
+    "performance",
+    "results",
+    "record"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "products.color_code|products.product_category_code": [
+  "category",
+  "sort",
+  "variety",
+  "group",
+  "shade or type",
+  "label",
+  "class",
+  "tag"
+ ],
+ "products.typical_buying_price|products.typical_selling_price": [
+  "money",
+  "pricing",
+  "how much",
+  "worth",
+  "rate",
+  "cost to buy or sell",
+  "margin",
+  "what it goes for"
+ ],
+ "ref_characteristic_types.characteristic_type_code|ref_characteristic_types.characteristic_type_description": [
+  "code and meaning",
+  "label",
+  "explanation",
+  "definition",
+  "what it stands for",
+  "legend",
+  "key",
+  "meaning"
+ ]
+}

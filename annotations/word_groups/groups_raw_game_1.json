@@ -1,0 +1,118 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "sportsinfo.hoursperweek",
+    "sportsinfo.gamesplayed"
+   ],
+   "entity": "a student's sports participation",
+   "phrases": [
+    "involvement",
+    "commitment",
+    "activity level",
+    "participation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "plays_games",
+    "sportsinfo"
+   ],
+   "entity": "a student's extracurricular activities",
+   "phrases": [
+    "activities",
+    "pastimes",
+    "things they do",
+    "involvement",
+    "recreation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "full name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "sportsinfo.hoursperweek",
+    "sportsinfo.gamesplayed",
+    "sportsinfo.onscholarship"
+   ],
+   "entity": "sportsinfo",
+   "phrases": [
+    "sports involvement",
+    "athletic participation",
+    "sports commitment"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "sportsinfo.hoursperweek",
+    "sportsinfo.gamesplayed"
+   ],
+   "entity": "a student's sports participation",
+   "phrases": [
+    "involvement",
+    "commitment",
+    "activity level",
+    "participation"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "plays_games",
+    "sportsinfo"
+   ],
+   "entity": "a student's extracurricular activities",
+   "phrases": [
+    "activities",
+    "pastimes",
+    "things they do",
+    "involvement",
+    "recreation"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "student.fname",
+    "student.lname"
+   ],
+   "entity": "student",
+   "phrases": [
+    "name",
+    "student name",
+    "full name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "sportsinfo.hoursperweek",
+    "sportsinfo.gamesplayed",
+    "sportsinfo.onscholarship"
+   ],
+   "entity": "sportsinfo",
+   "phrases": [
+    "sports involvement",
+    "athletic participation",
+    "sports commitment"
+   ]
+  }
+ ]
+}

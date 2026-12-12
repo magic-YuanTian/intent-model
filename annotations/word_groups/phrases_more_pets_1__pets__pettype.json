@@ -1,0 +1,12 @@
+{
+ "pets.kind|pets.type": [
+  "sort",
+  "breed",
+  "variety",
+  "category",
+  "species",
+  "type of pet",
+  "which animal",
+  "kind"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "files.document_description|files.document_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.68,
+  "word": "document info"
+ },
+ "records.document_description|records.document_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.12,
+  "different": 0.68,
+  "word": "document info"
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "effective period"
+ },
+ "ref_template_types.template_type_code|ref_template_types.template_type_description": {
+  "duplicates": 0.08,
+  "alternatives": 0.12,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "template type"
+ },
+ "files|records": {
+  "duplicates": 0.96,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "documents"
+ },
+ "paragraphs.other_details|paragraphs.paragraph_text": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.05,
+  "different": 0.8,
+  "word": "paragraph info"
+ },
+ "templates.template_details|templates.version_number": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.04,
+  "different": 0.87,
+  "word": "template info"
+ },
+ "templates.date_effective_from|templates.date_effective_to|templates.template_details": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.22,
+  "different": 0.74,
+  "word": "template details"
+ },
+ "files.document_name|records.document_name": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "document name"
+ },
+ "files.document_description|records.document_description": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "document description"
+ },
+ "files.other_details|records.other_details": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "other details"
+ }
+}

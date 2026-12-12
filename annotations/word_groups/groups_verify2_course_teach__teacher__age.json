@@ -1,0 +1,54 @@
+{
+ "teacher.dob|teacher.years_old": {
+  "votes": [
+   0.94,
+   0.93,
+   0.84
+  ],
+  "questions": [
+   "What is the teacher's age?",
+   "What is the teacher's age?",
+   "What is the teacher's age?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "course|teacher": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "teacher.hometown|teacher.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "course.course|course.staring_date": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

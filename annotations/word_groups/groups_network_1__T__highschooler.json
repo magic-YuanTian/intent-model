@@ -1,0 +1,17 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "student",
+   "teenager"
+  ],
+  "entity": "people/students in the high school social network",
+  "phrases": [
+   "student",
+   "person",
+   "kid",
+   "teen",
+   "classmate"
+  ]
+ }
+]

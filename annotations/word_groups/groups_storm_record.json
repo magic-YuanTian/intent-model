@@ -1,0 +1,103 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "storm.max_speed",
+   "storm.damage_millions_usd",
+   "storm.number_deaths"
+  ],
+  "entity": "storm",
+  "phrases": [
+   "impact",
+   "severity",
+   "how bad it was",
+   "storm stats",
+   "effects"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "storm.damage_millions_usd",
+   "storm.number_deaths"
+  ],
+  "entity": "storm",
+  "phrases": [
+   "losses",
+   "harm caused",
+   "toll",
+   "damage",
+   "cost"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "region.region_code",
+   "region.region_name"
+  ],
+  "entity": "region",
+  "phrases": [
+   "place",
+   "area",
+   "location",
+   "region identity",
+   "which region"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "region",
+   "affected_region"
+  ],
+  "entity": "region information related to storms",
+  "phrases": [
+   "region",
+   "area",
+   "place affected",
+   "location",
+   "where it happened"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "storm.name",
+   "storm.dates_active"
+  ],
+  "entity": "storm",
+  "phrases": [
+   "storm identity",
+   "which storm",
+   "storm details",
+   "storm info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "storm.dates_active",
+   "storm.max_speed"
+  ],
+  "entity": "storm",
+  "phrases": [
+   "storm activity",
+   "storm characteristics",
+   "storm conditions"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "affected_region.storm_id",
+   "affected_region.number_city_affected"
+  ],
+  "entity": "affected region record",
+  "phrases": [
+   "affected area details",
+   "regional impact",
+   "impact on a region"
+  ]
+ }
+]

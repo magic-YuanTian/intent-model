@@ -1,0 +1,28 @@
+{
+ "poker_player.cash_ranking|poker_player.financial_position": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the player's ranking?",
+   "What is the player's ranking?",
+   "What is this player's ranking?"
+  ],
+  "strength": 0.98
+ },
+ "poker_player.best_finish|poker_player.final_table_made": {
+  "votes": [
+   0.52,
+   0.56,
+   0.56
+  ],
+  "questions": [
+   "What is the player's tournament result?",
+   "What is the player's result?",
+   "What is this player's result?"
+  ],
+  "strength": 0.5466666666666667
+ }
+}

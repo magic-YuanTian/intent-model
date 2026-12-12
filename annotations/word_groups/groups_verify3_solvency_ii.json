@@ -1,0 +1,72 @@
+{
+ "events.address_id|events.location_id": {
+  "duplicates": 0.03,
+  "alternatives": 0.62,
+  "parts": 0.08,
+  "different": 0.27,
+  "word": "place"
+ },
+ "events.channel_id|events.finance_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "event detail"
+ },
+ "products.product_name|products.product_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.28,
+  "different": 0.57,
+  "word": "product"
+ },
+ "assets_in_events|products_in_events": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.03,
+  "different": 0.23,
+  "word": "items in events"
+ },
+ "addresses|locations": {
+  "duplicates": 0.06,
+  "alternatives": 0.66,
+  "parts": 0.06,
+  "different": 0.22,
+  "word": "location"
+ },
+ "agreements|parties_in_events": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.03,
+  "different": 0.84,
+  "word": "event participation"
+ },
+ "events.channel_id|events.event_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.01,
+  "different": 0.86,
+  "word": "event detail"
+ },
+ "events.event_type_code|events.finance_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.1,
+  "parts": 0.01,
+  "different": 0.88,
+  "word": "event detail"
+ },
+ "events.channel_id|events.event_type_code|events.finance_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.01,
+  "different": 0.8,
+  "word": "event detail"
+ },
+ "products.product_name|products.product_price|products.product_type_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.41,
+  "different": 0.5,
+  "word": "product"
+ }
+}

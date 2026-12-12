@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "city.name",
+   "city.district"
+  ],
+  "entity": "city",
+  "phrases": [
+   "place",
+   "location",
+   "area",
+   "where it is",
+   "place name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.name",
+   "country.localname"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country name",
+   "what it is called",
+   "name",
+   "designation",
+   "title"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.continent",
+   "country.region"
+  ],
+  "entity": "country",
+  "phrases": [
+   "location",
+   "area",
+   "part of the world",
+   "where it is",
+   "geographic grouping"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.headcount",
+   "country.citizen_count"
+  ],
+  "entity": "country",
+  "phrases": [
+   "population",
+   "number of people",
+   "inhabitants",
+   "people count",
+   "how many people"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.gnp",
+   "country.gnpold"
+  ],
+  "entity": "country",
+  "phrases": [
+   "economic output",
+   "national income",
+   "economy size",
+   "financial measure",
+   "economic total"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "country.code",
+   "country.code2"
+  ],
+  "entity": "country",
+  "phrases": [
+   "country code",
+   "country abbreviation",
+   "country identifier",
+   "country initials",
+   "short country code"
+  ]
+ }
+]

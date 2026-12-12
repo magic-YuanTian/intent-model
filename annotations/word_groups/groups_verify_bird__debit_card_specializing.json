@@ -1,0 +1,22 @@
+{
+ "transactions_1k.amount|transactions_1k.price|yearmonth.consumption": {
+  "strength": 0.5,
+  "word": "spending"
+ },
+ "transactions_1k.date|transactions_1k.time": {
+  "strength": 0.1,
+  "word": "when"
+ },
+ "gasstations.chainid|gasstations.country|gasstations.segment": {
+  "strength": 0.15,
+  "word": "station type"
+ },
+ "customers.currency|customers.segment": {
+  "strength": 0.1,
+  "word": "customer type"
+ },
+ "customers|gasstations": {
+  "strength": 0.1,
+  "word": "party"
+ }
+}

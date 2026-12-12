@@ -1,0 +1,628 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1",
+   "addresses.line_2"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "street address",
+   "address details",
+   "location lines",
+   "mailing address"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.city_town",
+   "addresses.state_county"
+  ],
+  "entity": "an address",
+  "phrases": [
+   "location",
+   "place",
+   "area",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "bookings.order_date",
+   "bookings.planned_delivery_date",
+   "bookings.actual_delivery_date"
+  ],
+  "entity": "a booking",
+  "phrases": [
+   "date",
+   "timing",
+   "schedule",
+   "when it happened",
+   "delivery timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "clients.customer_name",
+   "clients.customer_phone",
+   "clients.customer_email_address"
+  ],
+  "entity": "a client",
+  "phrases": [
+   "contact details",
+   "contact info",
+   "how to reach them",
+   "client details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customer_orders.order_date",
+   "customer_orders.planned_delivery_date",
+   "customer_orders.actual_delivery_date"
+  ],
+  "entity": "a customer order",
+  "phrases": [
+   "date",
+   "timing",
+   "schedule",
+   "when it happened",
+   "delivery timing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_name",
+   "customers.customer_phone",
+   "customers.customer_email_address"
+  ],
+  "entity": "a customer",
+  "phrases": [
+   "contact details",
+   "contact info",
+   "how to reach them",
+   "customer details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "drama_workshop_groups.currency_code",
+   "drama_workshop_groups.marketing_region_code"
+  ],
+  "entity": "a drama workshop group",
+  "phrases": [
+   "market details",
+   "business region info",
+   "commercial settings",
+   "operating market"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "drama_workshop_groups.store_name",
+   "drama_workshop_groups.store_phone",
+   "drama_workshop_groups.store_email_address"
+  ],
+  "entity": "a drama workshop group",
+  "phrases": [
+   "contact details",
+   "contact info",
+   "how to reach them",
+   "business details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "invoice_items.product_id",
+   "invoice_items.order_quantity"
+  ],
+  "entity": "an invoice line item",
+  "phrases": [
+   "item details",
+   "line item",
+   "what was ordered",
+   "purchase details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "invoices.product_id",
+   "invoices.order_quantity",
+   "invoices.order_item_id"
+  ],
+  "entity": "an invoice entry",
+  "phrases": [
+   "item details",
+   "line item",
+   "what was billed",
+   "purchase details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "marketing_regions.marketing_region_name",
+   "marketing_regions.marketing_region_descriptrion"
+  ],
+  "entity": "a marketing region",
+  "phrases": [
+   "region details",
+   "market info",
+   "about the region",
+   "regional information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "order_items.product_id",
+   "order_items.order_quantity"
+  ],
+  "entity": "an order line item",
+  "phrases": [
+   "item details",
+   "line item",
+   "what was ordered",
+   "purchase details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "performers.customer_name",
+   "performers.customer_phone",
+   "performers.customer_email_address"
+  ],
+  "entity": "a performer",
+  "phrases": [
+   "contact details",
+   "contact info",
+   "how to reach them",
+   "performer details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_name",
+   "products.product_description",
+   "products.other_product_service_details"
+  ],
+  "entity": "a product",
+  "phrases": [
+   "product details",
+   "item information",
+   "about the item",
+   "description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "ref_service_types.service_type_code",
+   "ref_service_types.parent_service_type_code"
+  ],
+  "entity": "a service type",
+  "phrases": [
+   "type classification",
+   "category",
+   "service grouping",
+   "kind of service"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "services.product_name",
+   "services.product_description",
+   "services.other_product_service_details"
+  ],
+  "entity": "a service",
+  "phrases": [
+   "service details",
+   "item information",
+   "about the offering",
+   "description"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stores.store_name",
+   "stores.store_phone",
+   "stores.store_email_address"
+  ],
+  "entity": "a store",
+  "phrases": [
+   "contact details",
+   "contact info",
+   "how to reach them",
+   "business details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "clients",
+   "customers"
+  ],
+  "entity": "people who buy or book",
+  "phrases": [
+   "customer",
+   "client",
+   "buyer",
+   "person placing orders"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "products",
+   "services"
+  ],
+  "entity": "things offered for sale or booking",
+  "phrases": [
+   "offering",
+   "item",
+   "what they sell",
+   "product or service"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "bookings",
+   "customer_orders"
+  ],
+  "entity": "purchase or reservation records",
+  "phrases": [
+   "order",
+   "purchase",
+   "transaction",
+   "booking record"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "drama_workshop_groups",
+   "stores"
+  ],
+  "entity": "business locations or commercial units",
+  "phrases": [
+   "location",
+   "business",
+   "shop",
+   "venue"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "order_items",
+   "invoice_items"
+  ],
+  "entity": "line items tied to a purchase record",
+  "phrases": [
+   "line items",
+   "item entries",
+   "purchase details",
+   "items on the record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "addresses.line_1",
+   "addresses.line_2",
+   "addresses.city_town",
+   "addresses.state_county"
+  ],
+  "entity": "addresses",
+  "phrases": [
+   "address",
+   "full address",
+   "location details",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "bookings.status_code",
+   "bookings.other_order_details"
+  ],
+  "entity": "bookings",
+  "phrases": [
+   "booking details",
+   "order status/details",
+   "booking information",
+   "order notes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "clients.customer_name",
+   "clients.customer_phone",
+   "clients.customer_email_address",
+   "clients.other_details"
+  ],
+  "entity": "clients",
+  "phrases": [
+   "client details",
+   "client information",
+   "contact and notes",
+   "client profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "customers.customer_name",
+   "customers.customer_phone",
+   "customers.customer_email_address",
+   "customers.other_details"
+  ],
+  "entity": "customers",
+  "phrases": [
+   "customer details",
+   "customer information",
+   "contact and notes",
+   "customer profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "drama_workshop_groups.store_name",
+   "drama_workshop_groups.store_phone",
+   "drama_workshop_groups.store_email_address",
+   "drama_workshop_groups.address_id"
+  ],
+  "entity": "drama_workshop_groups",
+  "phrases": [
+   "group contact/location",
+   "business contact and location",
+   "venue details",
+   "where to reach them"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "drama_workshop_groups.currency_code",
+   "drama_workshop_groups.marketing_region_code",
+   "drama_workshop_groups.other_details"
+  ],
+  "entity": "drama_workshop_groups",
+  "phrases": [
+   "business details",
+   "market settings",
+   "commercial details",
+   "operating info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "invoice_items.product_id",
+   "invoice_items.order_item_id",
+   "invoice_items.order_quantity",
+   "invoice_items.other_item_details"
+  ],
+  "entity": "invoice_items",
+  "phrases": [
+   "line item details",
+   "billed item details",
+   "item information",
+   "purchase line details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "invoices.payment_method_code",
+   "invoices.other_item_details"
+  ],
+  "entity": "invoices",
+  "phrases": [
+   "payment details",
+   "billing details",
+   "invoice information",
+   "payment info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "invoices.product_id",
+   "invoices.order_quantity",
+   "invoices.order_item_id",
+   "invoices.other_item_details"
+  ],
+  "entity": "invoices",
+  "phrases": [
+   "invoice item details",
+   "billed item details",
+   "what was billed",
+   "line item information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "marketing_regions.marketing_region_code",
+   "marketing_regions.marketing_region_name",
+   "marketing_regions.marketing_region_descriptrion",
+   "marketing_regions.other_details"
+  ],
+  "entity": "marketing_regions",
+  "phrases": [
+   "region details",
+   "market region information",
+   "regional profile",
+   "about the region"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "order_items.product_id",
+   "order_items.order_quantity",
+   "order_items.other_item_details"
+  ],
+  "entity": "order_items",
+  "phrases": [
+   "order item details",
+   "line item details",
+   "purchase item information",
+   "what was ordered"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "performers.customer_name",
+   "performers.customer_phone",
+   "performers.customer_email_address",
+   "performers.other_details"
+  ],
+  "entity": "performers",
+  "phrases": [
+   "performer details",
+   "performer information",
+   "contact and notes",
+   "performer profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "products.product_name",
+   "products.product_price",
+   "products.product_description",
+   "products.other_product_service_details"
+  ],
+  "entity": "products",
+  "phrases": [
+   "product details",
+   "item information",
+   "product info",
+   "about the product"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "services.product_name",
+   "services.product_price",
+   "services.product_description",
+   "services.other_product_service_details"
+  ],
+  "entity": "services",
+  "phrases": [
+   "service details",
+   "offering information",
+   "service info",
+   "about the service"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stores.store_name",
+   "stores.store_phone",
+   "stores.store_email_address",
+   "stores.address_id"
+  ],
+  "entity": "stores",
+  "phrases": [
+   "store contact/location",
+   "business contact and location",
+   "store details",
+   "where to reach them"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stores.marketing_region_code",
+   "stores.other_details"
+  ],
+  "entity": "stores",
+  "phrases": [
+   "store business details",
+   "market details",
+   "store information",
+   "commercial info"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "clients",
+   "performers"
+  ],
+  "entity": "person",
+  "phrases": [
+   "person",
+   "individual",
+   "contact",
+   "party"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "customers",
+   "performers"
+  ],
+  "entity": "person",
+  "phrases": [
+   "person",
+   "individual",
+   "contact",
+   "party"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "drama_workshop_groups",
+   "stores",
+   "addresses"
+  ],
+  "entity": "place",
+  "phrases": [
+   "place",
+   "location",
+   "venue",
+   "where something is"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "products",
+   "services",
+   "ref_service_types"
+  ],
+  "entity": "offering type",
+  "phrases": [
+   "offering category",
+   "service or product type",
+   "kind of offering",
+   "what they provide"
+  ]
+ }
+]

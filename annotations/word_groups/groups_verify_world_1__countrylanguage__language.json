@@ -1,0 +1,162 @@
+{
+ "country.lifeexpectancy|country.population": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.gnp|country.gnpold": {
+  "strength": 0.55,
+  "word": "national income"
+ },
+ "country.localname|country.name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "country.code2|country.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.code2|country.localname": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.continent|country.region": {
+  "strength": 0.15,
+  "word": "region"
+ },
+ "country.governmentform|country.headofstate": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.population|country.surfacearea": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.capital|country.population": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "countrylanguage.dialect|countrylanguage.tongue": {
+  "strength": 0.9,
+  "word": "language"
+ },
+ "countrylanguage.isofficial|countrylanguage.percentage": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "city|countrylanguage": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "city.district|city.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "city.name|city.population": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "city.district|city.population": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.lifeexpectancy|country.surfacearea": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.gnp|country.surfacearea": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.gnpold|country.surfacearea": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.indepyear|country.surfacearea": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.indepyear|country.population": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.indepyear|country.lifeexpectancy": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.gnp|country.population": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.gnp|country.lifeexpectancy": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.gnpold|country.population": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.gnpold|country.lifeexpectancy": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.governmentform|country.indepyear": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.headofstate|country.indepyear": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.capital|country.continent": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.capital|country.region": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.capital|country.governmentform": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.capital|country.headofstate": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.capital|country.indepyear": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "countrylanguage.isofficial|countrylanguage.tongue": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "countrylanguage.percentage|countrylanguage.tongue": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "countrylanguage.dialect|countrylanguage.isofficial": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "countrylanguage.dialect|countrylanguage.percentage": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "city|country": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "country.code|country.code2": {
+  "strength": 0.85,
+  "word": "code"
+ },
+ "city.name|country.name": {
+  "strength": 0.3,
+  "word": "name"
+ },
+ "city.population|country.population": {
+  "strength": 0.35,
+  "word": "population"
+ }
+}

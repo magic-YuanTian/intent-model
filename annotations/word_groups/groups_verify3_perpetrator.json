@@ -1,0 +1,30 @@
+{
+ "people.height|people.weight": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.25,
+  "word": "measurements"
+ },
+ "perpetrator.date|perpetrator.year": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "date"
+ },
+ "perpetrator.country|perpetrator.location": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.19000000000000003,
+  "parts": 0.7200000000000001,
+  "different": 0.08000000000000002,
+  "word": "place"
+ },
+ "perpetrator.injured|perpetrator.killed": {
+  "duplicates": 0.01,
+  "alternatives": 0.78,
+  "parts": 0.06,
+  "different": 0.15,
+  "word": "casualties"
+ }
+}

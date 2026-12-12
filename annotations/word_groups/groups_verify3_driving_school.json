@@ -1,0 +1,51 @@
+{
+ "addresses.city|addresses.country|addresses.line_1_number_building|addresses.state_province_county|addresses.zip_postcode": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.01,
+  "word": "address"
+ },
+ "customers.cell_mobile_phone_number|customers.phone_number": {
+  "duplicates": 0.08,
+  "alternatives": 0.84,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "phone number"
+ },
+ "staff.first_name|staff.last_name|staff.middle_name|staff.nickname": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.75,
+  "different": 0.05,
+  "word": "name"
+ },
+ "staff.date_joined_staff|staff.date_left_staff": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.8,
+  "different": 0.05,
+  "word": "employment period"
+ },
+ "customers|staff": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.01,
+  "different": 0.25,
+  "word": "people"
+ },
+ "customers.first_name|customers.last_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.93,
+  "different": 0.02,
+  "word": "name"
+ },
+ "lessons.lesson_date|lessons.lesson_time": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.68,
+  "different": 0.07,
+  "word": "lesson time"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "airlines.carrier|airlines.company": [
+  "operator",
+  "flown by",
+  "brand",
+  "airline called",
+  "named",
+  "carrier",
+  "firm",
+  "who flies it"
+ ],
+ "airports.city|airports.country": [
+  "whereabouts",
+  "located",
+  "situated",
+  "region",
+  "address",
+  "spot",
+  "base"
+ ],
+ "airports.airportname|airports.city": [
+  "whereabouts",
+  "called",
+  "situated",
+  "spot",
+  "named",
+  "base",
+  "hub"
+ ],
+ "airports.airportname|airports.country": [
+  "whereabouts",
+  "called",
+  "situated",
+  "spot",
+  "named",
+  "base",
+  "hub"
+ ],
+ "airlines|airports": [
+  "operators",
+  "travel companies",
+  "airline and airport",
+  "aviation",
+  "who operates",
+  "providers",
+  "organizations"
+ ],
+ "airlines.abbreviation|airlines.carrier": [
+  "short name",
+  "code",
+  "tag",
+  "ticker",
+  "brand",
+  "handle",
+  "called"
+ ],
+ "airlines.abbreviation|airlines.company": [
+  "short name",
+  "code",
+  "tag",
+  "brand",
+  "handle",
+  "called",
+  "initials"
+ ],
+ "airports.country|airports.countryabbrev": [
+  "nation",
+  "homeland",
+  "land",
+  "territory",
+  "state",
+  "located in",
+  "short code"
+ ]
+}

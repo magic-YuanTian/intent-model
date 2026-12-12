@@ -1,0 +1,56 @@
+{
+ "teacher.hometown|teacher.name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "teacher|teacher_hometown": {
+  "alone": [
+   8.0,
+   1.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "course.course|course.staring_date": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "teacher.age|teacher.name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "teacher.age|teacher.hometown": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "teacher.hometown|teacher_hometown.hometown": {
+  "alone": [
+   2.0,
+   6.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ }
+}

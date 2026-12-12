@@ -1,0 +1,225 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "city.white",
+   "city.black",
+   "city.amerindian",
+   "city.asian",
+   "city.multiracial",
+   "city.hispanic"
+  ],
+  "entity": "city demographics",
+  "phrases": [
+   "race",
+   "ethnicity",
+   "racial makeup",
+   "demographics",
+   "population composition"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.population",
+   "county_public_safety.residents_per_officer"
+  ],
+  "entity": "county population and policing coverage",
+  "phrases": [
+   "population served",
+   "community size",
+   "how many people",
+   "size of the community",
+   "people served"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.police_officers",
+   "county_public_safety.residents_per_officer"
+  ],
+  "entity": "county police staffing level",
+  "phrases": [
+   "police staffing",
+   "officer coverage",
+   "size of the force",
+   "staffing level",
+   "police presence"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.case_burden",
+   "county_public_safety.crime_rate"
+  ],
+  "entity": "county public safety workload and crime level",
+  "phrases": [
+   "crime",
+   "public safety level",
+   "law enforcement workload",
+   "safety situation",
+   "crime conditions"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.name",
+   "county_public_safety.location"
+  ],
+  "entity": "county public safety jurisdiction",
+  "phrases": [
+   "area",
+   "region",
+   "place",
+   "jurisdiction",
+   "where it is"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.name",
+   "county_public_safety.police_force"
+  ],
+  "entity": "county public safety agency/jurisdiction",
+  "phrases": [
+   "department",
+   "agency",
+   "police organization",
+   "public safety authority",
+   "who handles policing"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.city_id",
+   "city.county_id",
+   "city.name"
+  ],
+  "entity": "city",
+  "phrases": [
+   "city identity",
+   "municipality",
+   "city record",
+   "place identifier",
+   "locality"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.county_id",
+   "county_public_safety.name"
+  ],
+  "entity": "county public safety jurisdiction",
+  "phrases": [
+   "jurisdiction identity",
+   "county area",
+   "service area",
+   "region identifier",
+   "county record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.population",
+   "county_public_safety.police_officers",
+   "county_public_safety.residents_per_officer"
+  ],
+  "entity": "county public safety staffing context",
+  "phrases": [
+   "policing capacity",
+   "service coverage",
+   "staffing relative to population",
+   "officer availability",
+   "public safety resources"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.police_officers",
+   "county_public_safety.case_burden"
+  ],
+  "entity": "county public safety workload",
+  "phrases": [
+   "officer workload",
+   "police workload",
+   "staffing versus caseload",
+   "pressure on officers",
+   "law enforcement demand"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.population",
+   "county_public_safety.case_burden",
+   "county_public_safety.crime_rate"
+  ],
+  "entity": "county public safety conditions",
+  "phrases": [
+   "community safety profile",
+   "public safety picture",
+   "crime situation in the area",
+   "safety metrics",
+   "local safety conditions"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "county_public_safety.name",
+   "county_public_safety.location",
+   "county_public_safety.police_force"
+  ],
+  "entity": "county public safety jurisdiction",
+  "phrases": [
+   "policing jurisdiction",
+   "who polices the area",
+   "local police service",
+   "area and police agency",
+   "jurisdiction and department"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.name",
+   "city.county_id"
+  ],
+  "entity": "city",
+  "phrases": [
+   "city jurisdiction",
+   "which county a city belongs to",
+   "municipal affiliation",
+   "city area",
+   "local jurisdiction"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "city.name",
+   "city.white",
+   "city.black",
+   "city.amerindian",
+   "city.asian",
+   "city.multiracial",
+   "city.hispanic"
+  ],
+  "entity": "city demographics",
+  "phrases": [
+   "city demographics",
+   "population makeup of the city",
+   "who lives there",
+   "demographic profile",
+   "racial and ethnic composition of the city"
+  ]
+ }
+]

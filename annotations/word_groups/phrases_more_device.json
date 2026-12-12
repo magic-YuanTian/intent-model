@@ -1,0 +1,10 @@
+{
+ "device.applications|device.package_version": [
+  "build",
+  "release",
+  "update level",
+  "revision",
+  "edition",
+  "what's installed"
+ ]
+}

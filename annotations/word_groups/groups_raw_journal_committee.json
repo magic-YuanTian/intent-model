@@ -1,0 +1,112 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "journal.date",
+    "journal.theme"
+   ],
+   "entity": "journal",
+   "phrases": [
+    "details",
+    "information",
+    "what it's about",
+    "description"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "editor",
+    "journal"
+   ],
+   "entity": "participant in the journal committee relationship",
+   "phrases": [
+    "party",
+    "side",
+    "participant",
+    "related record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "editor.name",
+    "editor.age"
+   ],
+   "entity": "editor",
+   "phrases": [
+    "profile",
+    "bio",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "journal.date",
+    "journal.sales"
+   ],
+   "entity": "journal",
+   "phrases": [
+    "publication details",
+    "issue info"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "journal.date",
+    "journal.theme"
+   ],
+   "entity": "journal",
+   "phrases": [
+    "details",
+    "information",
+    "what it's about",
+    "description"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "editor",
+    "journal"
+   ],
+   "entity": "participant in the journal committee relationship",
+   "phrases": [
+    "party",
+    "side",
+    "participant",
+    "related record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "editor.name",
+    "editor.age"
+   ],
+   "entity": "editor",
+   "phrases": [
+    "profile",
+    "bio",
+    "personal details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "journal.date",
+    "journal.sales"
+   ],
+   "entity": "journal",
+   "phrases": [
+    "publication details",
+    "issue info"
+   ]
+  }
+ ]
+}

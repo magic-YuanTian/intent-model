@@ -1,0 +1,72 @@
+{
+ "station.local_authority|station.network_name": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.08,
+  "different": 0.62,
+  "word": "area"
+ },
+ "train.destination|train.origin": {
+  "duplicates": 0.01,
+  "alternatives": 0.55,
+  "parts": 0.4,
+  "different": 0.04,
+  "word": "route"
+ },
+ "weekly_weather.high_temperature|weekly_weather.low_temperature": {
+  "duplicates": 0.01,
+  "alternatives": 0.24,
+  "parts": 0.72,
+  "different": 0.03,
+  "word": "temperature"
+ },
+ "weekly_weather.precipitation|weekly_weather.wind_speed_mph": {
+  "duplicates": 0.0,
+  "alternatives": 0.42,
+  "parts": 0.08,
+  "different": 0.5,
+  "word": "weather"
+ },
+ "station|train": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.0,
+  "different": 0.88,
+  "word": "transport"
+ },
+ "station.network_name|station.services": {
+  "duplicates": 0.03,
+  "alternatives": 0.22,
+  "parts": 0.1,
+  "different": 0.65,
+  "word": "station info"
+ },
+ "train.name|train.train_number": {
+  "duplicates": 0.18,
+  "alternatives": 0.46,
+  "parts": 0.06,
+  "different": 0.3,
+  "word": "train name"
+ },
+ "train.interval|train.time": {
+  "duplicates": 0.01,
+  "alternatives": 0.34,
+  "parts": 0.18,
+  "different": 0.47,
+  "word": "schedule"
+ },
+ "weekly_weather.day_of_week|weekly_weather.high_temperature|weekly_weather.low_temperature|weekly_weather.precipitation|weekly_weather.wind_speed_mph": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.9,
+  "different": 0.02,
+  "word": "weather"
+ },
+ "weekly_weather.day_of_week|weekly_weather.precipitation|weekly_weather.wind_speed_mph": {
+  "duplicates": 0.0,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.10000000000000002,
+  "word": "weather"
+ }
+}

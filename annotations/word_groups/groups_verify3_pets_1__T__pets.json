@@ -1,0 +1,51 @@
+{
+ "animals|companions": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "pets"
+ },
+ "animals.pet_age|animals.pettype|animals.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.79,
+  "word": "pet details"
+ },
+ "companions.pet_age|companions.pettype|companions.weight": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.03,
+  "different": 0.79,
+  "word": "pet details"
+ },
+ "student.fname|student.lname": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.97,
+  "different": 0.01,
+  "word": "name"
+ },
+ "animals.pettype|companions.pettype": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "pet type"
+ },
+ "animals.pet_age|companions.pet_age": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "pet age"
+ },
+ "animals.weight|companions.weight": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "weight"
+ }
+}

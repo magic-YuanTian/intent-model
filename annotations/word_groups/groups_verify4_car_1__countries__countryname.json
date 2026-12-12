@@ -1,0 +1,38 @@
+{
+ "car_makers.fullname|car_makers.maker": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "countries.name|countries.nationname": {
+  "alone": [
+   5.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "car_makers|model_list": {
+  "alone": [
+   6.0,
+   3.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.6000000000000001
+ },
+ "car_names.make|car_names.model": {
+  "alone": [
+   4.0,
+   6.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ }
+}

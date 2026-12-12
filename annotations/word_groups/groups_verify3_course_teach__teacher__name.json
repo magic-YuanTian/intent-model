@@ -1,0 +1,9 @@
+{
+ "teacher.full_name|teacher.title": {
+  "duplicates": 0.96,
+  "alternatives": 0.02,
+  "parts": 0.01,
+  "different": 0.01,
+  "word": "name"
+ }
+}

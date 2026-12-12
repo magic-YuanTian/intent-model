@@ -1,0 +1,326 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.ensemble_name",
+    "orchestra.band_name"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "name",
+    "group name",
+    "ensemble name",
+    "what it's called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "ratings",
+    "audience measure",
+    "viewership",
+    "popularity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.weekly_rank"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "performance standing",
+    "how it did",
+    "ranking or rating",
+    "success measure"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.weekly_rank",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "performance standing",
+    "how it did",
+    "audience performance",
+    "success measure"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "performance",
+    "show"
+   ],
+   "entity": "orchestra event or appearance",
+   "phrases": [
+    "event",
+    "appearance",
+    "presentation",
+    "program"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.age",
+    "conductor.year_of_work"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "experience profile",
+    "career details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.record_company",
+    "orchestra.major_record_format"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "recording details",
+    "release information",
+    "music distribution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.type",
+    "performance.date"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "schedule",
+    "event details",
+    "performance info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.attendance"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show details",
+    "appearance details",
+    "event info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.result",
+    "show.attendance"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show outcome",
+    "how the show went",
+    "event results"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.result"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show status",
+    "appearance outcome",
+    "event status"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "conductor",
+    "orchestra"
+   ],
+   "entity": "music group / act",
+   "phrases": [
+    "performer",
+    "musical act",
+    "music group"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.ensemble_name",
+    "orchestra.band_name"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "name",
+    "group name",
+    "ensemble name",
+    "what it's called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "ratings",
+    "audience measure",
+    "viewership",
+    "popularity"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.official_ratings_(millions)",
+    "performance.weekly_rank"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "performance standing",
+    "how it did",
+    "ranking or rating",
+    "success measure"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.weekly_rank",
+    "performance.share"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "performance standing",
+    "how it did",
+    "audience performance",
+    "success measure"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "performance",
+    "show"
+   ],
+   "entity": "orchestra event or appearance",
+   "phrases": [
+    "event",
+    "appearance",
+    "presentation",
+    "program"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "conductor.age",
+    "conductor.year_of_work"
+   ],
+   "entity": "conductor",
+   "phrases": [
+    "experience profile",
+    "career details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "orchestra.record_company",
+    "orchestra.major_record_format"
+   ],
+   "entity": "orchestra",
+   "phrases": [
+    "recording details",
+    "release information",
+    "music distribution"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "performance.type",
+    "performance.date"
+   ],
+   "entity": "performance",
+   "phrases": [
+    "schedule",
+    "event details",
+    "performance info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.attendance"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show details",
+    "appearance details",
+    "event info"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.result",
+    "show.attendance"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show outcome",
+    "how the show went",
+    "event results"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "show.if_first_show",
+    "show.result"
+   ],
+   "entity": "show",
+   "phrases": [
+    "show status",
+    "appearance outcome",
+    "event status"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "conductor",
+    "orchestra"
+   ],
+   "entity": "music group / act",
+   "phrases": [
+    "performer",
+    "musical act",
+    "music group"
+   ]
+  }
+ ]
+}

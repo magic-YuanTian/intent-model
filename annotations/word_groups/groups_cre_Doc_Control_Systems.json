@@ -1,0 +1,288 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "documents.receipt_date",
+   "documents.receipt_number"
+  ],
+  "entity": "document receipt information",
+  "phrases": [
+   "receipt",
+   "receiving details",
+   "intake record",
+   "arrival info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.document_status_code",
+   "documents.document_type_code"
+  ],
+  "entity": "document classification",
+  "phrases": [
+   "document info",
+   "document category",
+   "document details",
+   "document classification"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.document_status_code",
+   "documents.shipping_agent_code"
+  ],
+  "entity": "document handling/status information",
+  "phrases": [
+   "document handling",
+   "processing info",
+   "delivery status",
+   "document details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.document_type_code",
+   "documents.shipping_agent_code"
+  ],
+  "entity": "document delivery/type information",
+  "phrases": [
+   "document details",
+   "delivery info",
+   "shipment details",
+   "document handling"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "circulation_history.draft_number",
+   "circulation_history.copy_number"
+  ],
+  "entity": "a circulated document version",
+  "phrases": [
+   "version",
+   "edition",
+   "copy details",
+   "document instance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "document_drafts.draft_number",
+   "document_drafts.draft_details"
+  ],
+  "entity": "a document draft",
+  "phrases": [
+   "draft",
+   "version",
+   "revision",
+   "draft info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "draft_copies.draft_number",
+   "draft_copies.copy_number"
+  ],
+  "entity": "a draft copy",
+  "phrases": [
+   "copy",
+   "version",
+   "edition",
+   "document instance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employees.employee_name",
+   "employees.role_code"
+  ],
+  "entity": "an employee",
+  "phrases": [
+   "staff member",
+   "person",
+   "employee info",
+   "worker details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "document_drafts",
+   "draft_copies"
+  ],
+  "entity": "document versions and their instances",
+  "phrases": [
+   "versions",
+   "draft materials",
+   "document copies",
+   "working materials"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "circulation_history",
+   "documents_mailed"
+  ],
+  "entity": "document movement/distribution records",
+  "phrases": [
+   "distribution",
+   "delivery records",
+   "where it went",
+   "document movement"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "addresses",
+   "employees"
+  ],
+  "entity": "parties involved with documents",
+  "phrases": [
+   "people or places",
+   "contacts",
+   "destinations",
+   "involved parties"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "ref_document_status",
+   "ref_document_types",
+   "ref_shipping_agents"
+  ],
+  "entity": "reference classifications for documents",
+  "phrases": [
+   "lookup info",
+   "reference data",
+   "categories",
+   "code lists"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.receipt_date",
+   "documents.other_details"
+  ],
+  "entity": "documents",
+  "phrases": [
+   "receipt details",
+   "intake details",
+   "arrival details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "documents.receipt_number",
+   "documents.other_details"
+  ],
+  "entity": "documents",
+  "phrases": [
+   "document details",
+   "receipt details",
+   "record details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "document_drafts.document_id",
+   "document_drafts.draft_number"
+  ],
+  "entity": "document_drafts",
+  "phrases": [
+   "draft version",
+   "document draft",
+   "revision record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "draft_copies.document_id",
+   "draft_copies.draft_number"
+  ],
+  "entity": "draft_copies",
+  "phrases": [
+   "draft copy version",
+   "document version copy",
+   "copy record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "draft_copies.document_id",
+   "draft_copies.copy_number"
+  ],
+  "entity": "draft_copies",
+  "phrases": [
+   "document copy",
+   "copy record",
+   "copy details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "employees.employee_name",
+   "employees.other_details"
+  ],
+  "entity": "employees",
+  "phrases": [
+   "employee details",
+   "staff info",
+   "person details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "document_drafts",
+   "circulation_history"
+  ],
+  "entity": "documents",
+  "phrases": [
+   "draft history",
+   "document versions",
+   "revision tracking"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "draft_copies",
+   "documents_mailed"
+  ],
+  "entity": "documents",
+  "phrases": [
+   "document copies and deliveries",
+   "distribution records",
+   "document handling records"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "employees",
+   "documents_mailed"
+  ],
+  "entity": "documents",
+  "phrases": [
+   "recipients",
+   "destinations",
+   "delivery parties"
+  ]
+ }
+]

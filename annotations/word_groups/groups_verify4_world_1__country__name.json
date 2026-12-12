@@ -1,0 +1,141 @@
+{
+ "city.district|city.name": {
+  "alone": [
+   2.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "country.localname|country.nation|country.title": {
+  "alone": [
+   5.0,
+   3.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "country.population|country.surfacearea": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "country.lifeexpectancy|country.population": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "country.gnp|country.gnpold": {
+  "alone": [
+   2.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "country.governmentform|country.headofstate": {
+  "alone": [
+   1.0,
+   3.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "city|countrylanguage": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 10.0,
+  "strength": 0.0
+ },
+ "country.continent|country.region": {
+  "alone": [
+   3.0,
+   2.0
+  ],
+  "all": 5.0,
+  "other": 0.0,
+  "strength": 1.0
+ },
+ "country.code|country.code2": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "country.localname|country.nation": {
+  "alone": [
+   7.0,
+   1.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "country.gnp|country.gnpold|country.population": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "country.governmentform|country.headofstate|country.indepyear": {
+  "alone": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "countrylanguage.isofficial|countrylanguage.language|countrylanguage.percentage": {
+  "alone": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "city|country": {
+  "alone": [
+   6.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 2.0,
+  "strength": 0.4
+ },
+ "country.nation|country.title": {
+  "alone": [
+   4.0,
+   4.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 1.0
+ }
+}

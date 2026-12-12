@@ -1,0 +1,31 @@
+{
+ "budget.budgeted|budget.invested": [
+  "dollars",
+  "sum",
+  "spending",
+  "how much",
+  "allocation",
+  "capital",
+  "cash"
+ ],
+ "budget.budget_invested_percent|budget.total_budget_percent_budgeted|budget.total_budget_percent_invested": [
+  "proportion",
+  "fraction",
+  "portion",
+  "percent",
+  "relative amount",
+  "how much of the total",
+  "pct",
+  "slice"
+ ],
+ "school.ihsaa_class|school.ihsaa_football_class": [
+  "tier",
+  "grade",
+  "bracket",
+  "category",
+  "league",
+  "level",
+  "group",
+  "rank"
+ ]
+}

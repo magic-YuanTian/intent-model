@@ -1,0 +1,30 @@
+{
+ "friend|likes": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.03,
+  "different": 0.37,
+  "word": "relationship"
+ },
+ "highschooler.enrollment_id|highschooler.student_id": {
+  "duplicates": 0.78,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.08,
+  "word": "student ID"
+ },
+ "likes.liked_id|likes.student_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.25,
+  "word": "student"
+ },
+ "friend.friend_id|friend.student_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.74,
+  "parts": 0.02,
+  "different": 0.23,
+  "word": "student"
+ }
+}

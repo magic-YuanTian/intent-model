@@ -1,0 +1,14 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "strength": 0.88,
+  "word": "commander"
+ },
+ "death.casualties|death.killed|death.wounded": {
+  "strength": 0.18,
+  "word": "casualties"
+ },
+ "battle|ship": {
+  "strength": 0.0,
+  "word": ""
+ }
+}

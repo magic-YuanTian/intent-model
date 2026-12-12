@@ -1,0 +1,51 @@
+{
+ "captain.class|captain.rank": {
+  "duplicates": 0.02,
+  "alternatives": 0.58,
+  "parts": 0.08,
+  "different": 0.32,
+  "word": "position"
+ },
+ "ship.class|ship.type": {
+  "duplicates": 0.08,
+  "alternatives": 0.72,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "classification"
+ },
+ "captain|ship": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.02,
+  "different": 0.93,
+  "word": "ship details"
+ },
+ "captain.age|captain.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.08,
+  "different": 0.85,
+  "word": "personal details"
+ },
+ "ship.flag|ship.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.06,
+  "different": 0.88,
+  "word": "ship details"
+ },
+ "ship.built_year|ship.flag": {
+  "duplicates": 0.01,
+  "alternatives": 0.03,
+  "parts": 0.04,
+  "different": 0.92,
+  "word": "ship details"
+ },
+ "ship.built_year|ship.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.06,
+  "different": 0.89,
+  "word": "ship details"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "college.leader_name",
+    "college.college_location"
+   ],
+   "entity": "college",
+   "phrases": [
+    "college details",
+    "information about the school",
+    "school profile",
+    "about the college"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "college",
+    "member"
+   ],
+   "entity": "people or organizations involved in the competition",
+   "phrases": [
+    "participants",
+    "people involved",
+    "competition entrants",
+    "who took part"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.country"
+   ],
+   "entity": "member",
+   "phrases": [
+    "member details",
+    "person information",
+    "contestant profile",
+    "about the member"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "round.decoration_theme",
+    "round.rank_in_round"
+   ],
+   "entity": "round",
+   "phrases": [
+    "round results",
+    "performance in the round",
+    "round entry details",
+    "competition outcome for the round"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "college.leader_name",
+    "college.college_location"
+   ],
+   "entity": "college",
+   "phrases": [
+    "college details",
+    "information about the school",
+    "school profile",
+    "about the college"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "college",
+    "member"
+   ],
+   "entity": "people or organizations involved in the competition",
+   "phrases": [
+    "participants",
+    "people involved",
+    "competition entrants",
+    "who took part"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "member.name",
+    "member.country"
+   ],
+   "entity": "member",
+   "phrases": [
+    "member details",
+    "person information",
+    "contestant profile",
+    "about the member"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "round.decoration_theme",
+    "round.rank_in_round"
+   ],
+   "entity": "round",
+   "phrases": [
+    "round results",
+    "performance in the round",
+    "round entry details",
+    "competition outcome for the round"
+   ]
+  }
+ ]
+}

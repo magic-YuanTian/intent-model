@@ -1,0 +1,654 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "game.home_team",
+   "game.away_team"
+  ],
+  "entity": "the teams participating in a game",
+  "phrases": [
+   "team",
+   "side",
+   "club",
+   "participant",
+   "who played"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.player",
+   "injury_accident.injury"
+  ],
+  "entity": "the injury incident for a player in a game",
+  "phrases": [
+   "incident details",
+   "what happened",
+   "injury record",
+   "case",
+   "report"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.average_attendance",
+   "stadium.total_attendance"
+  ],
+  "entity": "attendance at a stadium",
+  "phrases": [
+   "attendance",
+   "crowd size",
+   "turnout",
+   "spectators",
+   "fan presence"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "how full or well-attended a stadium is",
+  "phrases": [
+   "attendance",
+   "crowd level",
+   "fill rate",
+   "how packed it was",
+   "turnout"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.average_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "typical occupancy of a stadium",
+  "phrases": [
+   "attendance",
+   "crowd level",
+   "occupancy",
+   "how full it was",
+   "turnout"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "game",
+   "injury_accident"
+  ],
+  "entity": "events associated with a match",
+  "phrases": [
+   "match record",
+   "game event",
+   "what happened in the game",
+   "match information",
+   "game details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "game.date",
+   "game.season",
+   "game.competition"
+  ],
+  "entity": "when/which event",
+  "phrases": [
+   "match context",
+   "event info",
+   "game occasion",
+   "fixture details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "game.date",
+   "game.season"
+  ],
+  "entity": "time",
+  "phrases": [
+   "when",
+   "date info",
+   "timing",
+   "season/date"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "game.date",
+   "game.competition"
+  ],
+  "entity": "occasion",
+  "phrases": [
+   "event context",
+   "match occasion",
+   "competition/date",
+   "fixture context"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "game.season",
+   "game.competition"
+  ],
+  "entity": "tournament context",
+  "phrases": [
+   "competition info",
+   "season competition",
+   "campaign context",
+   "which tournament"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.average_attendance"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium info",
+   "venue details",
+   "ground profile",
+   "arena overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.total_attendance"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium info",
+   "venue details",
+   "ground profile",
+   "arena overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium info",
+   "venue details",
+   "ground profile",
+   "arena overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.home_games",
+   "stadium.average_attendance"
+  ],
+  "entity": "home attendance",
+  "phrases": [
+   "home crowd stats",
+   "attendance at home games",
+   "home turnout",
+   "home support"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.home_games",
+   "stadium.total_attendance"
+  ],
+  "entity": "home attendance",
+  "phrases": [
+   "home crowd stats",
+   "attendance at home games",
+   "home turnout",
+   "home support"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.home_games",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "home venue usage",
+  "phrases": [
+   "home stadium usage",
+   "home crowd level",
+   "home occupancy",
+   "home game fill rate"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.average_attendance",
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "attendance",
+  "phrases": [
+   "crowd stats",
+   "attendance figures",
+   "turnout metrics",
+   "spectator numbers"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.home_games",
+   "stadium.average_attendance",
+   "stadium.total_attendance"
+  ],
+  "entity": "home attendance",
+  "phrases": [
+   "home attendance stats",
+   "crowd totals at home",
+   "home turnout figures",
+   "home spectator stats"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.home_games",
+   "stadium.average_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "home crowd profile",
+  "phrases": [
+   "home crowd stats",
+   "home attendance profile",
+   "home occupancy stats",
+   "home support levels"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.home_games",
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "home crowd profile",
+  "phrases": [
+   "home crowd stats",
+   "home attendance profile",
+   "home occupancy stats",
+   "home support levels"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games"
+  ],
+  "entity": "venue usage",
+  "phrases": [
+   "stadium activity",
+   "venue details",
+   "ground usage",
+   "home venue record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games",
+   "stadium.average_attendance"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium profile",
+   "venue overview",
+   "ground summary",
+   "arena details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games",
+   "stadium.total_attendance"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium profile",
+   "venue overview",
+   "ground summary",
+   "arena details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium profile",
+   "venue overview",
+   "ground summary",
+   "arena details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.average_attendance",
+   "stadium.total_attendance"
+  ],
+  "entity": "venue attendance",
+  "phrases": [
+   "stadium crowd stats",
+   "venue attendance figures",
+   "ground turnout",
+   "arena attendance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.average_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "venue attendance",
+  "phrases": [
+   "stadium crowd stats",
+   "venue attendance figures",
+   "ground turnout",
+   "arena attendance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "venue attendance",
+  "phrases": [
+   "stadium crowd stats",
+   "venue attendance figures",
+   "ground turnout",
+   "arena attendance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games",
+   "stadium.average_attendance",
+   "stadium.total_attendance"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium profile",
+   "venue summary",
+   "ground overview",
+   "arena record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games",
+   "stadium.average_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium profile",
+   "venue summary",
+   "ground overview",
+   "arena record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games",
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "venue profile",
+  "phrases": [
+   "stadium profile",
+   "venue summary",
+   "ground overview",
+   "arena record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.average_attendance",
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "venue attendance",
+  "phrases": [
+   "stadium attendance profile",
+   "venue crowd summary",
+   "ground turnout stats",
+   "arena crowd record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.home_games",
+   "stadium.average_attendance",
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "home crowd stats",
+  "phrases": [
+   "home attendance metrics",
+   "home crowd figures",
+   "home turnout stats",
+   "home venue attendance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "stadium.name",
+   "stadium.home_games",
+   "stadium.average_attendance",
+   "stadium.total_attendance",
+   "stadium.capacity_percentage"
+  ],
+  "entity": "stadium profile",
+  "phrases": [
+   "venue profile",
+   "stadium details",
+   "ground summary",
+   "arena overview"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.injury",
+   "injury_accident.number_of_matches"
+  ],
+  "entity": "injury impact",
+  "phrases": [
+   "severity",
+   "time out",
+   "absence details",
+   "injury consequences"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.player",
+   "injury_accident.number_of_matches"
+  ],
+  "entity": "player absence",
+  "phrases": [
+   "missed games",
+   "availability",
+   "time out",
+   "absence record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.player",
+   "injury_accident.source"
+  ],
+  "entity": "reported case",
+  "phrases": [
+   "report details",
+   "source info",
+   "who was reported",
+   "injury report source"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.injury",
+   "injury_accident.source"
+  ],
+  "entity": "reported injury",
+  "phrases": [
+   "injury report",
+   "reported problem",
+   "medical report",
+   "source details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.number_of_matches",
+   "injury_accident.source"
+  ],
+  "entity": "reported absence",
+  "phrases": [
+   "absence report",
+   "missed games report",
+   "reported time out",
+   "source for absence"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.player",
+   "injury_accident.injury",
+   "injury_accident.number_of_matches"
+  ],
+  "entity": "injury case",
+  "phrases": [
+   "injury details",
+   "player injury record",
+   "absence case",
+   "medical case"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.player",
+   "injury_accident.injury",
+   "injury_accident.source"
+  ],
+  "entity": "injury report",
+  "phrases": [
+   "reported injury case",
+   "medical report",
+   "injury record",
+   "case report"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.player",
+   "injury_accident.number_of_matches",
+   "injury_accident.source"
+  ],
+  "entity": "absence report",
+  "phrases": [
+   "reported absence",
+   "missed games record",
+   "availability report",
+   "time-out report"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.injury",
+   "injury_accident.number_of_matches",
+   "injury_accident.source"
+  ],
+  "entity": "injury impact report",
+  "phrases": [
+   "injury report",
+   "severity report",
+   "absence details",
+   "medical update"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "injury_accident.player",
+   "injury_accident.injury",
+   "injury_accident.number_of_matches",
+   "injury_accident.source"
+  ],
+  "entity": "injury report",
+  "phrases": [
+   "injury case file",
+   "medical report",
+   "player injury details",
+   "absence report"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "game",
+   "stadium"
+  ],
+  "entity": "event venue record",
+  "phrases": [
+   "match venue info",
+   "game and stadium details",
+   "where the game was played",
+   "fixture venue record"
+  ]
+ }
+]

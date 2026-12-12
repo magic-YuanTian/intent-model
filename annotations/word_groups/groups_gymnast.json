@@ -1,0 +1,73 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "gymnast.floor_exercise_points",
+   "gymnast.pommel_horse_points",
+   "gymnast.rings_points",
+   "gymnast.vault_points",
+   "gymnast.parallel_bars_points",
+   "gymnast.horizontal_bar_points"
+  ],
+  "entity": "a gymnast's event-by-event scoring",
+  "phrases": [
+   "event score",
+   "apparatus score",
+   "routine points",
+   "discipline points",
+   "individual event result"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.age",
+   "people.height"
+  ],
+  "entity": "a person's physical characteristics",
+  "phrases": [
+   "physical stats",
+   "personal details",
+   "body measurements",
+   "profile information",
+   "bio details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "gymnast.floor_exercise_points",
+   "gymnast.pommel_horse_points",
+   "gymnast.rings_points",
+   "gymnast.vault_points",
+   "gymnast.parallel_bars_points",
+   "gymnast.horizontal_bar_points",
+   "gymnast.total_points"
+  ],
+  "entity": "gymnast",
+  "phrases": [
+   "scores",
+   "points",
+   "competition results",
+   "performance scores",
+   "meet scores"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "people.name",
+   "people.age",
+   "people.height",
+   "people.hometown"
+  ],
+  "entity": "people",
+  "phrases": [
+   "personal information",
+   "profile",
+   "biographical details",
+   "person details",
+   "athlete information"
+  ]
+ }
+]

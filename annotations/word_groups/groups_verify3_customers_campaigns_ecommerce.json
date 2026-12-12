@@ -1,0 +1,100 @@
+{
+ "customer_addresses.date_address_from|customer_addresses.date_address_to": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.88,
+  "different": 0.02,
+  "word": "address period"
+ },
+ "customer_orders.order_delivered_datetime|customer_orders.order_placed_datetime": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.83,
+  "different": 0.02,
+  "word": "order date"
+ },
+ "customer_orders.order_status_code|customer_orders.shipping_method_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.28,
+  "parts": 0.03,
+  "different": 0.68,
+  "word": "order info"
+ },
+ "customers.customer_address|customers.customer_email|customers.customer_phone": {
+  "duplicates": 0.010000000000000002,
+  "alternatives": 0.7200000000000001,
+  "parts": 0.18000000000000002,
+  "different": 0.09000000000000001,
+  "word": "contact information"
+ },
+ "mailshot_campaigns.mailshot_end_date|mailshot_campaigns.mailshot_start_date": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.89,
+  "different": 0.02,
+  "word": "campaign period"
+ },
+ "order_items.item_status_code|order_items.order_item_status_code": {
+  "duplicates": 0.62,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "item status"
+ },
+ "order_items.item_delivered_datetime|order_items.item_order_quantity": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.92,
+  "word": "item info"
+ },
+ "customer_addresses|premises": {
+  "duplicates": 0.03,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.67,
+  "word": "address"
+ },
+ "customer_orders|order_items": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.72,
+  "different": 0.18,
+  "word": "order"
+ },
+ "mailshot_campaigns|mailshot_customers": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.78,
+  "different": 0.16,
+  "word": "mailshot campaign"
+ },
+ "customers.customer_login|customers.customer_password": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.82,
+  "different": 0.05,
+  "word": "login credentials"
+ },
+ "mailshot_campaigns.mailshot_name|mailshot_campaigns.product_category": {
+  "duplicates": 0.01,
+  "alternatives": 0.12,
+  "parts": 0.02,
+  "different": 0.85,
+  "word": "campaign info"
+ },
+ "mailshot_customers.mailshot_customer_date|mailshot_customers.outcome_code": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.03,
+  "different": 0.88,
+  "word": "mailshot response"
+ },
+ "products.product_category|products.product_name": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.09,
+  "different": 0.72,
+  "word": "product"
+ }
+}

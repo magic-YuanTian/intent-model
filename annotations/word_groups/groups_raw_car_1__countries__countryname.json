@@ -1,0 +1,116 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker / manufacturer",
+   "phrases": [
+    "brand",
+    "manufacturer",
+    "company",
+    "make name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countries.name",
+    "countries.nationname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country",
+    "nation",
+    "place",
+    "state name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_makers",
+    "model_list"
+   ],
+   "entity": "car brand / marque information",
+   "phrases": [
+    "maker",
+    "brand",
+    "manufacturer",
+    "make"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car/model naming",
+   "phrases": [
+    "car name",
+    "model name",
+    "vehicle name"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "car_makers.maker",
+    "car_makers.fullname"
+   ],
+   "entity": "car maker / manufacturer",
+   "phrases": [
+    "brand",
+    "manufacturer",
+    "company",
+    "make name"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "countries.name",
+    "countries.nationname"
+   ],
+   "entity": "country",
+   "phrases": [
+    "country",
+    "nation",
+    "place",
+    "state name"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "car_makers",
+    "model_list"
+   ],
+   "entity": "car brand / marque information",
+   "phrases": [
+    "maker",
+    "brand",
+    "manufacturer",
+    "make"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "car_names.model",
+    "car_names.make"
+   ],
+   "entity": "car/model naming",
+   "phrases": [
+    "car name",
+    "model name",
+    "vehicle name"
+   ]
+  }
+ ]
+}

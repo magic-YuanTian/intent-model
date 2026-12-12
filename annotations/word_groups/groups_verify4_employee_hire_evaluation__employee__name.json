@@ -1,0 +1,155 @@
+{
+ "employee.full_name|employee.given_name": {
+  "alone": [
+   8.0,
+   2.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "employee.city|employee.given_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "employee.city|employee.full_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "shop.district|shop.location": {
+  "alone": [
+   6.0,
+   4.0
+  ],
+  "all": 0.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "evaluation|hiring": {
+  "alone": [
+   2.0,
+   2.0
+  ],
+  "all": 6.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "employee.age|employee.full_name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "employee.age|employee.city": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "shop.location|shop.name": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "shop.district|shop.name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "shop.location|shop.manager_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 10.0,
+  "other": 0.0,
+  "strength": 0.0
+ },
+ "shop.district|shop.manager_name": {
+  "alone": [
+   0.0,
+   0.0
+  ],
+  "all": 9.0,
+  "other": 1.0,
+  "strength": 0.0
+ },
+ "shop.location|shop.number_products": {
+  "alone": [
+   0.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "shop.district|shop.number_products": {
+  "alone": [
+   0.0,
+   1.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "shop.manager_name|shop.name": {
+  "alone": [
+   1.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "shop.name|shop.number_products": {
+  "alone": [
+   1.0,
+   1.0
+  ],
+  "all": 7.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "employee|evaluation": {
+  "alone": [
+   8.0,
+   0.0
+  ],
+  "all": 1.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "employee|hiring": {
+  "alone": [
+   9.0,
+   0.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.0
+ }
+}

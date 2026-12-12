@@ -1,0 +1,19 @@
+{
+ "employees.email|employees.phone_number": [
+  "reach",
+  "get in touch",
+  "get hold of",
+  "call or write",
+  "communication channels",
+  "ways to contact"
+ ],
+ "employees.commission_pct|employees.salary": [
+  "income",
+  "wages",
+  "paycheck",
+  "paid",
+  "remuneration",
+  "take-home",
+  "earned"
+ ]
+}

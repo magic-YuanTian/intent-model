@@ -1,0 +1,120 @@
+{
+ "concert.concert_name|concert.theme": [
+  "title",
+  "billing",
+  "called",
+  "headline",
+  "event name",
+  "subject",
+  "lineup"
+ ],
+ "singer.artist_name|singer.performer_name": [
+  "called",
+  "billed as",
+  "known as",
+  "handle",
+  "moniker",
+  "alias",
+  "title"
+ ],
+ "singer.artist_name|singer.song_name": [
+  "act",
+  "repertoire",
+  "music",
+  "performing",
+  "known for",
+  "billing",
+  "track"
+ ],
+ "singer.age|singer.country|singer.is_male": [
+  "bio",
+  "demographics",
+  "who they are",
+  "about them",
+  "traits",
+  "origin",
+  "characteristics"
+ ],
+ "stadium.location|stadium.name": [
+  "site",
+  "ground",
+  "arena",
+  "where",
+  "address",
+  "setting",
+  "home ground"
+ ],
+ "stadium.average|stadium.highest|stadium.lowest": [
+  "crowd",
+  "visitors",
+  "spectators",
+  "footfall",
+  "how full",
+  "busy",
+  "fans",
+  "numbers"
+ ],
+ "concert|stadium": [
+  "site",
+  "arena",
+  "setting",
+  "hosting",
+  "held at",
+  "spot",
+  "grounds"
+ ],
+ "concert.concert_name|concert.year": [
+  "event",
+  "show",
+  "title and date",
+  "edition",
+  "gig",
+  "when and what",
+  "listing"
+ ],
+ "concert.theme|concert.year": [
+  "occasion",
+  "edition",
+  "when and what",
+  "gig",
+  "season",
+  "schedule",
+  "event type"
+ ],
+ "singer.song_name|singer.song_release_year": [
+  "release",
+  "tune",
+  "single",
+  "hit",
+  "when it came out",
+  "music",
+  "numbers"
+ ],
+ "stadium.capacity|stadium.highest": [
+  "size",
+  "crowd",
+  "full",
+  "busiest",
+  "packed",
+  "room",
+  "max"
+ ],
+ "stadium.capacity|stadium.lowest": [
+  "size",
+  "crowd",
+  "space",
+  "quietest",
+  "room",
+  "emptiest",
+  "fit"
+ ],
+ "stadium.average|stadium.capacity": [
+  "size",
+  "typical crowd",
+  "room",
+  "fill",
+  "space",
+  "usual turnout",
+  "fit"
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "circuits.country|circuits.location": {
+  "duplicates": 0.020000000000000004,
+  "alternatives": 0.18000000000000002,
+  "parts": 0.7200000000000001,
+  "different": 0.08000000000000002,
+  "word": "location"
+ },
+ "circuits.alt|circuits.lat|circuits.lng": {
+  "duplicates": 0.01,
+  "alternatives": 0.09,
+  "parts": 0.84,
+  "different": 0.06,
+  "word": "coordinates"
+ },
+ "constructors.constructorref|constructors.name": {
+  "duplicates": 0.62,
+  "alternatives": 0.22,
+  "parts": 0.03,
+  "different": 0.13,
+  "word": "name"
+ },
+ "drivers.forename|drivers.surname": {
+  "duplicates": 0.01,
+  "alternatives": 0.04,
+  "parts": 0.92,
+  "different": 0.03,
+  "word": "name"
+ },
+ "drivers.code|drivers.number": {
+  "duplicates": 0.08,
+  "alternatives": 0.63,
+  "parts": 0.03,
+  "different": 0.26,
+  "word": "identifier"
+ },
+ "qualifying.q1|qualifying.q2|qualifying.q3": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "qualifying time"
+ },
+ "races.date|races.time": {
+  "duplicates": 0.01,
+  "alternatives": 0.05,
+  "parts": 0.91,
+  "different": 0.03,
+  "word": "datetime"
+ },
+ "results.position|results.positionorder|results.positiontext": {
+  "duplicates": 0.72,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.18,
+  "word": "position"
+ },
+ "results.milliseconds|results.time": {
+  "duplicates": 0.93,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.03,
+  "word": "time"
+ },
+ "results.fastestlap|results.fastestlapspeed|results.fastestlaptime": {
+  "duplicates": 0.0,
+  "alternatives": 0.08000000000000002,
+  "parts": 0.8200000000000001,
+  "different": 0.10000000000000002,
+  "word": "fastest lap"
+ },
+ "driverstandings.points|driverstandings.position|driverstandings.positiontext|driverstandings.wins": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.74,
+  "word": "standing"
+ },
+ "constructorstandings.points|constructorstandings.position|constructorstandings.positiontext|constructorstandings.wins": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.08,
+  "different": 0.74,
+  "word": "standing"
+ },
+ "pitstops.duration|pitstops.milliseconds|pitstops.time": {
+  "duplicates": 0.55,
+  "alternatives": 0.12,
+  "parts": 0.23,
+  "different": 0.1,
+  "word": "pit stop time"
+ },
+ "laptimes.milliseconds|laptimes.time": {
+  "duplicates": 0.94,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "lap time"
+ },
+ "constructorstandings|driverstandings": {
+  "duplicates": 0.0,
+  "alternatives": 0.86,
+  "parts": 0.01,
+  "different": 0.13,
+  "word": "standings"
+ },
+ "constructors|drivers": {
+  "duplicates": 0.0,
+  "alternatives": 0.18,
+  "parts": 0.0,
+  "different": 0.82,
+  "word": "team/driver"
+ },
+ "qualifying|results": {
+  "duplicates": 0.0,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.26,
+  "word": "race result"
+ },
+ "laptimes|pitstops": {
+  "duplicates": 0.0,
+  "alternatives": 0.58,
+  "parts": 0.02,
+  "different": 0.4,
+  "word": "race timing"
+ },
+ "constructorresults|constructorstandings": {
+  "duplicates": 0.08,
+  "alternatives": 0.62,
+  "parts": 0.02,
+  "different": 0.28,
+  "word": "constructor results"
+ },
+ "constructorresults|results": {
+  "duplicates": 0.0,
+  "alternatives": 0.78,
+  "parts": 0.01,
+  "different": 0.21,
+  "word": "results"
+ },
+ "circuits.circuitref|circuits.name": {
+  "duplicates": 0.66,
+  "alternatives": 0.2,
+  "parts": 0.02,
+  "different": 0.12,
+  "word": "circuit name"
+ },
+ "drivers.code|drivers.driverref": {
+  "duplicates": 0.18,
+  "alternatives": 0.67,
+  "parts": 0.01,
+  "different": 0.14,
+  "word": "driver code"
+ },
+ "qualifying.constructorid|qualifying.driverid|qualifying.number": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.06,
+  "different": 0.82,
+  "word": "car entry"
+ },
+ "races.round|races.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.14,
+  "parts": 0.72,
+  "different": 0.14,
+  "word": "season round"
+ },
+ "results.grid|results.position|results.positionorder|results.positiontext": {
+  "duplicates": 0.38,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.42,
+  "word": "position"
+ },
+ "results.constructorid|results.driverid|results.number": {
+  "duplicates": 0.01,
+  "alternatives": 0.18,
+  "parts": 0.02,
+  "different": 0.79,
+  "word": "car/team/number"
+ },
+ "pitstops.lap|pitstops.stop": {
+  "duplicates": 0.02,
+  "alternatives": 0.28,
+  "parts": 0.7,
+  "different": 0.0,
+  "word": "pit stop timing"
+ },
+ "laptimes.lap|laptimes.position": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.0,
+  "different": 0.77,
+  "word": "lap info"
+ },
+ "driverstandings|qualifying|results": {
+  "duplicates": 0.06,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.2,
+  "word": "race results"
+ },
+ "constructorresults|constructorstandings|driverstandings|results": {
+  "duplicates": 0.08,
+  "alternatives": 0.62,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "standings/results"
+ },
+ "constructorstandings.position|constructorstandings.positiontext": {
+  "duplicates": 0.9,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.05,
+  "word": "position"
+ },
+ "driverstandings.position|driverstandings.positiontext": {
+  "duplicates": 0.9,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.05,
+  "word": "position"
+ },
+ "pitstops.duration|pitstops.milliseconds": {
+  "duplicates": 0.94,
+  "alternatives": 0.02,
+  "parts": 0.02,
+  "different": 0.02,
+  "word": "duration"
+ },
+ "results.position|results.positiontext": {
+  "duplicates": 0.92,
+  "alternatives": 0.03,
+  "parts": 0.02,
+  "different": 0.03,
+  "word": "position"
+ }
+}

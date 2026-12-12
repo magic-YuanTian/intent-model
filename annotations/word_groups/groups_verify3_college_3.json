@@ -1,0 +1,72 @@
+{
+ "department.building|department.room": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.8,
+  "different": 0.05,
+  "word": "location"
+ },
+ "faculty.building|faculty.room": {
+  "duplicates": 0.01,
+  "alternatives": 0.14,
+  "parts": 0.8,
+  "different": 0.05,
+  "word": "location"
+ },
+ "minor_in.dno|student.major": {
+  "duplicates": 0.02,
+  "alternatives": 0.72,
+  "parts": 0.02,
+  "different": 0.24,
+  "word": "department"
+ },
+ "minor_in|student": {
+  "duplicates": 0.01,
+  "alternatives": 0.06,
+  "parts": 0.03,
+  "different": 0.9,
+  "word": "student info"
+ },
+ "student.fname|student.lname": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "name"
+ },
+ "faculty.fname|faculty.lname": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.95,
+  "different": 0.02,
+  "word": "name"
+ },
+ "department.building|department.dphone|department.room": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.87,
+  "different": 0.05,
+  "word": "contact information"
+ },
+ "faculty.building|faculty.phone|faculty.room": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.87,
+  "different": 0.05,
+  "word": "contact information"
+ },
+ "course.days|course.hours": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.83,
+  "different": 0.05,
+  "word": "schedule"
+ },
+ "course.instructor|student.advisor": {
+  "duplicates": 0.0,
+  "alternatives": 0.7,
+  "parts": 0.0,
+  "different": 0.3,
+  "word": "faculty member"
+ }
+}

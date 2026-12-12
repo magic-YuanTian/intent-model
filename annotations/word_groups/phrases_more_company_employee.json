@@ -1,0 +1,62 @@
+{
+ "company.profits_in_billion|company.sales_in_billion": [
+  "revenue and profit",
+  "income",
+  "takings",
+  "bottom line",
+  "how it earns",
+  "turnover",
+  "profitability",
+  "returns"
+ ],
+ "company.assets_in_billion|company.sales_in_billion": [
+  "revenue and holdings",
+  "bigness",
+  "resources",
+  "scale",
+  "turnover and wealth",
+  "financial weight",
+  "how big",
+  "worth"
+ ],
+ "company.market_value_in_billion|company.sales_in_billion": [
+  "revenue and valuation",
+  "how big",
+  "bigness",
+  "stock worth",
+  "importance",
+  "prominence",
+  "scale",
+  "clout"
+ ],
+ "company.assets_in_billion|company.profits_in_billion": [
+  "wealth",
+  "solvency",
+  "profit and holdings",
+  "resources",
+  "health",
+  "stability",
+  "how rich",
+  "means"
+ ],
+ "company.market_value_in_billion|company.profits_in_billion": [
+  "profit and valuation",
+  "success",
+  "how well it does",
+  "wealth",
+  "results",
+  "returns",
+  "standing",
+  "prosperity"
+ ],
+ "company.assets_in_billion|company.market_value_in_billion": [
+  "wealth",
+  "net worth",
+  "holdings and valuation",
+  "how rich",
+  "total value",
+  "resources",
+  "stock worth",
+  "capital"
+ ]
+}

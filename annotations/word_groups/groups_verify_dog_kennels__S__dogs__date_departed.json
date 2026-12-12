@@ -1,0 +1,94 @@
+{
+ "dogs.age|dogs.date_of_birth": {
+  "strength": 0.15,
+  "word": "how old"
+ },
+ "dogs.date_adopted|dogs.date_departed": {
+  "strength": 0.35,
+  "word": "left date"
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "dogs.abandoned_yn|dogs.gender": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "dogs.size_code|dogs.weight": {
+  "strength": 0.55,
+  "word": "size"
+ },
+ "owners.first_name|owners.last_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "strength": 0.9,
+  "word": "address"
+ },
+ "owners.cell_number|owners.email_address|owners.home_phone": {
+  "strength": 0.9,
+  "word": "contact"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "strength": 0.9,
+  "word": "address"
+ },
+ "professionals.cell_number|professionals.email_address|professionals.home_phone": {
+  "strength": 0.9,
+  "word": "contact"
+ },
+ "charges.charge_amount|charges.charge_type": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "treatments.cost_of_treatment|treatments.date_of_treatment": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "owners|professionals": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "breeds|sizes": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "charges|treatments": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "dogs|dogs_date_departed": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "dogs.breed_code|dogs.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "owners.cell_number|owners.home_phone": {
+  "strength": 0.98,
+  "word": "phone"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "strength": 0.98,
+  "word": "phone"
+ },
+ "professionals.first_name|professionals.last_name|professionals.role_code": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "treatment_types.treatment_type_code|treatment_types.treatment_type_description": {
+  "strength": 0.85,
+  "word": "treatment type"
+ },
+ "dogs.date_departed|dogs_date_departed.date_departed": {
+  "strength": 1.0,
+  "word": "date departed"
+ }
+}

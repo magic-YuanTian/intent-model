@@ -1,0 +1,982 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "manager.country",
+    "manager.working_year_starts"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "background",
+    "profile",
+    "details about the manager",
+    "manager information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.age",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "seniority",
+    "standing",
+    "manager profile",
+    "career status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.built"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "history",
+    "origin",
+    "how it was made",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.wheels",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "specs",
+    "details",
+    "information about it",
+    "description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "origin",
+    "where it comes from",
+    "background",
+    "history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.from",
+    "train.arrival"
+   ],
+   "entity": "train",
+   "phrases": [
+    "schedule",
+    "trip details",
+    "service information",
+    "journey info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "manager",
+    "train"
+   ],
+   "entity": "railway-related personnel or units associated through railway links",
+   "phrases": [
+    "railway side",
+    "railway entity",
+    "associated party",
+    "railway-related record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.country"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "identity and background",
+    "manager details",
+    "personal profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.working_year_starts"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "career profile",
+    "manager history",
+    "professional background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.age"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "personal details",
+    "manager profile",
+    "basic information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "manager profile",
+    "professional standing",
+    "basic details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.country",
+    "manager.age"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "personal background",
+    "manager details",
+    "personal profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.country",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "background and standing",
+    "manager profile",
+    "career background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.working_year_starts",
+    "manager.age"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "career timeline",
+    "experience profile",
+    "manager background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.working_year_starts",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "career status",
+    "experience and rank",
+    "professional profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.builder"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway identity",
+    "origin details",
+    "railway information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.built"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway history",
+    "identity and history",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.wheels"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway description",
+    "specs",
+    "railway details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway details",
+    "where it is",
+    "railway information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "catalog details",
+    "railway record",
+    "identifying information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.wheels"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "construction details",
+    "specs and build",
+    "technical description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "catalog background",
+    "record details",
+    "museum information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.built",
+    "railway.wheels"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "historical specs",
+    "design history",
+    "technical background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.built",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "historical details",
+    "background",
+    "heritage information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.built",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "archive details",
+    "historical record",
+    "catalog information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.wheels",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "technical record",
+    "catalog details",
+    "railway description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.location",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "museum record",
+    "catalog location",
+    "archive details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.train_num",
+    "train.name"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train identity",
+    "service identification",
+    "train details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.train_num",
+    "train.from"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service details",
+    "route information",
+    "train information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.train_num",
+    "train.arrival"
+   ],
+   "entity": "train",
+   "phrases": [
+    "schedule",
+    "service timing",
+    "train schedule"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.from"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service details",
+    "route info",
+    "train description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.arrival"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service schedule",
+    "trip details",
+    "journey information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "manager",
+    "railway"
+   ],
+   "entity": "railway system entity",
+   "phrases": [
+    "railway-related record",
+    "railway entity",
+    "system record"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "manager",
+    "railway_manage"
+   ],
+   "entity": "management-related entity",
+   "phrases": [
+    "management record",
+    "manager-related data",
+    "railway administration"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "railway",
+    "train"
+   ],
+   "entity": "railway operation entity",
+   "phrases": [
+    "railway-related record",
+    "transport record",
+    "service entity"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "railway",
+    "railway_manage"
+   ],
+   "entity": "railway administration entity",
+   "phrases": [
+    "railway record",
+    "operations data",
+    "railway-related information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "train",
+    "railway_manage"
+   ],
+   "entity": "operations-related entity",
+   "phrases": [
+    "service record",
+    "railway operations",
+    "operational data"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "manager.country",
+    "manager.working_year_starts"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "background",
+    "profile",
+    "details about the manager",
+    "manager information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.age",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "seniority",
+    "standing",
+    "manager profile",
+    "career status"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.built"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "history",
+    "origin",
+    "how it was made",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.wheels",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "specs",
+    "details",
+    "information about it",
+    "description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "origin",
+    "where it comes from",
+    "background",
+    "history"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.from",
+    "train.arrival"
+   ],
+   "entity": "train",
+   "phrases": [
+    "schedule",
+    "trip details",
+    "service information",
+    "journey info"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "manager",
+    "train"
+   ],
+   "entity": "railway-related personnel or units associated through railway links",
+   "phrases": [
+    "railway side",
+    "railway entity",
+    "associated party",
+    "railway-related record"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.country"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "identity and background",
+    "manager details",
+    "personal profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.working_year_starts"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "career profile",
+    "manager history",
+    "professional background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.age"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "personal details",
+    "manager profile",
+    "basic information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.name",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "manager profile",
+    "professional standing",
+    "basic details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.country",
+    "manager.age"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "personal background",
+    "manager details",
+    "personal profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.country",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "background and standing",
+    "manager profile",
+    "career background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.working_year_starts",
+    "manager.age"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "career timeline",
+    "experience profile",
+    "manager background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "manager.working_year_starts",
+    "manager.level"
+   ],
+   "entity": "manager",
+   "phrases": [
+    "career status",
+    "experience and rank",
+    "professional profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.builder"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway identity",
+    "origin details",
+    "railway information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.built"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway history",
+    "identity and history",
+    "background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.wheels"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway description",
+    "specs",
+    "railway details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "railway details",
+    "where it is",
+    "railway information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.railway",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "catalog details",
+    "railway record",
+    "identifying information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.wheels"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "construction details",
+    "specs and build",
+    "technical description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.builder",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "catalog background",
+    "record details",
+    "museum information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.built",
+    "railway.wheels"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "historical specs",
+    "design history",
+    "technical background"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.built",
+    "railway.location"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "historical details",
+    "background",
+    "heritage information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.built",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "archive details",
+    "historical record",
+    "catalog information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.wheels",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "technical record",
+    "catalog details",
+    "railway description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "railway.location",
+    "railway.objectnumber"
+   ],
+   "entity": "railway",
+   "phrases": [
+    "museum record",
+    "catalog location",
+    "archive details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.train_num",
+    "train.name"
+   ],
+   "entity": "train",
+   "phrases": [
+    "train identity",
+    "service identification",
+    "train details"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.train_num",
+    "train.from"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service details",
+    "route information",
+    "train information"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.train_num",
+    "train.arrival"
+   ],
+   "entity": "train",
+   "phrases": [
+    "schedule",
+    "service timing",
+    "train schedule"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.from"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service details",
+    "route info",
+    "train description"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "train.name",
+    "train.arrival"
+   ],
+   "entity": "train",
+   "phrases": [
+    "service schedule",
+    "trip details",
+    "journey information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "manager",
+    "railway"
+   ],
+   "entity": "railway system entity",
+   "phrases": [
+    "railway-related record",
+    "railway entity",
+    "system record"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "manager",
+    "railway_manage"
+   ],
+   "entity": "management-related entity",
+   "phrases": [
+    "management record",
+    "manager-related data",
+    "railway administration"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "railway",
+    "train"
+   ],
+   "entity": "railway operation entity",
+   "phrases": [
+    "railway-related record",
+    "transport record",
+    "service entity"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "railway",
+    "railway_manage"
+   ],
+   "entity": "railway administration entity",
+   "phrases": [
+    "railway record",
+    "operations data",
+    "railway-related information"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "train",
+    "railway_manage"
+   ],
+   "entity": "operations-related entity",
+   "phrases": [
+    "service record",
+    "railway operations",
+    "operational data"
+   ]
+  }
+ ]
+}

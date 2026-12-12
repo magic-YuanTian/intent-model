@@ -1,0 +1,30 @@
+{
+ "animals|companions": {
+  "strength": 0.15,
+  "word": "pets"
+ },
+ "animals.pet_age|animals.pettype|animals.weight": {
+  "strength": 0.0,
+  "word": "characteristic"
+ },
+ "companions.pet_age|companions.pettype|companions.weight": {
+  "strength": 0.0,
+  "word": "characteristic"
+ },
+ "student.fname|student.lname": {
+  "strength": 0.95,
+  "word": "name"
+ },
+ "animals.pettype|companions.pettype": {
+  "strength": 0.0,
+  "word": "pet type"
+ },
+ "animals.pet_age|companions.pet_age": {
+  "strength": 0.0,
+  "word": "age"
+ },
+ "animals.weight|companions.weight": {
+  "strength": 0.0,
+  "word": "weight"
+ }
+}

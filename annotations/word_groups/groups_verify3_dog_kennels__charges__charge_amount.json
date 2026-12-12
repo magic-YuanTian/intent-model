@@ -1,0 +1,79 @@
+{
+ "charges.amount|charges.fee": {
+  "duplicates": 0.97,
+  "alternatives": 0.02,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "charge amount"
+ },
+ "dogs.date_adopted|dogs.date_departed": {
+  "duplicates": 0.02,
+  "alternatives": 0.78,
+  "parts": 0.05,
+  "different": 0.15,
+  "word": "departure date"
+ },
+ "owners.cell_number|owners.home_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.94,
+  "parts": 0.01,
+  "different": 0.04,
+  "word": "phone number"
+ },
+ "professionals.cell_number|professionals.home_phone": {
+  "duplicates": 0.01,
+  "alternatives": 0.94,
+  "parts": 0.01,
+  "different": 0.04,
+  "word": "phone number"
+ },
+ "owners|professionals": {
+  "duplicates": 0.01,
+  "alternatives": 0.72,
+  "parts": 0.0,
+  "different": 0.27,
+  "word": "people"
+ },
+ "dogs.date_adopted|dogs.date_arrived|dogs.date_departed": {
+  "duplicates": 0.0,
+  "alternatives": 0.63,
+  "parts": 0.28,
+  "different": 0.09,
+  "word": "dates"
+ },
+ "owners.first_name|owners.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.96,
+  "different": 0.01,
+  "word": "name"
+ },
+ "professionals.first_name|professionals.last_name": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.96,
+  "different": 0.01,
+  "word": "name"
+ },
+ "owners.city|owners.state|owners.street|owners.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.98,
+  "different": 0.01,
+  "word": "address"
+ },
+ "professionals.city|professionals.state|professionals.street|professionals.zip_code": {
+  "duplicates": 0.0,
+  "alternatives": 0.01,
+  "parts": 0.98,
+  "different": 0.01,
+  "word": "address"
+ },
+ "breeds|sizes": {
+  "duplicates": 0.0,
+  "alternatives": 0.3,
+  "parts": 0.1,
+  "different": 0.6,
+  "word": "type of dog"
+ }
+}

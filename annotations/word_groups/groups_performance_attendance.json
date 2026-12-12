@@ -1,0 +1,58 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "performance.host",
+   "performance.location"
+  ],
+  "entity": "a performance event",
+  "phrases": [
+   "venue details",
+   "where it happened",
+   "event setting",
+   "place information"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "member",
+   "performance"
+  ],
+  "entity": "participants and events connected by attendance records",
+  "phrases": [
+   "attendance side",
+   "who or what was involved",
+   "party in the attendance record",
+   "thing linked by attendance"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "member.name",
+   "member.nationality",
+   "member.role"
+  ],
+  "entity": "member profile",
+  "phrases": [
+   "member details",
+   "musician information",
+   "person profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "performance.date",
+   "performance.host",
+   "performance.location"
+  ],
+  "entity": "performance event details",
+  "phrases": [
+   "event details",
+   "performance information",
+   "show details"
+  ]
+ }
+]

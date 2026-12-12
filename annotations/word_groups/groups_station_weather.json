@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "station.network_name",
+   "station.local_authority"
+  ],
+  "entity": "station",
+  "phrases": [
+   "area",
+   "region",
+   "district",
+   "location"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "train.origin",
+   "train.destination"
+  ],
+  "entity": "train",
+  "phrases": [
+   "route",
+   "journey",
+   "trip endpoints",
+   "where it goes"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weekly_weather.high_temperature",
+   "weekly_weather.low_temperature"
+  ],
+  "entity": "weekly weather for a station on a day",
+  "phrases": [
+   "temperature",
+   "weather",
+   "how warm or cold it is",
+   "temperatures"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weekly_weather.precipitation",
+   "weekly_weather.wind_speed_mph"
+  ],
+  "entity": "weekly weather for a station on a day",
+  "phrases": [
+   "weather conditions",
+   "forecast",
+   "weather",
+   "outdoor conditions"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "station",
+   "train"
+  ],
+  "entity": "transport entities connected by routes and weather records",
+  "phrases": [
+   "service point or service",
+   "transport entity",
+   "railway thing",
+   "network item"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "station.network_name",
+   "station.services"
+  ],
+  "entity": "station",
+  "phrases": [
+   "station details",
+   "station information",
+   "service profile",
+   "rail service details"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "train.train_number",
+   "train.name"
+  ],
+  "entity": "train",
+  "phrases": [
+   "train identity",
+   "train details",
+   "service identification",
+   "train information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "train.time",
+   "train.interval"
+  ],
+  "entity": "train",
+  "phrases": [
+   "schedule",
+   "timetable",
+   "service timing",
+   "running schedule"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weekly_weather.day_of_week",
+   "weekly_weather.high_temperature",
+   "weekly_weather.low_temperature",
+   "weekly_weather.precipitation",
+   "weekly_weather.wind_speed_mph"
+  ],
+  "entity": "weekly_weather",
+  "phrases": [
+   "forecast",
+   "weather report",
+   "daily weather",
+   "weather outlook"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "weekly_weather.day_of_week",
+   "weekly_weather.precipitation",
+   "weekly_weather.wind_speed_mph"
+  ],
+  "entity": "weekly_weather",
+  "phrases": [
+   "forecast conditions",
+   "day's weather",
+   "weather by day",
+   "daily conditions"
+  ]
+ }
+]

@@ -1,0 +1,197 @@
+{
+ "matches.loser_age|matches.winner_age": {
+  "votes": [
+   0.93,
+   0.94,
+   0.94
+  ],
+  "questions": [
+   "What is the player's age?",
+   "What is the player's age?",
+   "What is the player's age?"
+  ],
+  "strength": 0.9366666666666666
+ },
+ "matches.loser_entry|matches.winner_entry": {
+  "votes": [
+   0.91,
+   0.91,
+   0.92
+  ],
+  "questions": [
+   "What is the player's entry?",
+   "What is the player's entry?",
+   "What is the player's entry status?"
+  ],
+  "strength": 0.9133333333333334
+ },
+ "matches.loser_hand|matches.winner_hand": {
+  "votes": [
+   0.92,
+   0.93,
+   0.95
+  ],
+  "questions": [
+   "What is the player's hand?",
+   "What is the player's handedness?",
+   "What is the player's handedness?"
+  ],
+  "strength": 0.9333333333333332
+ },
+ "matches.loser_ht|matches.winner_ht": {
+  "votes": [
+   0.93,
+   0.94,
+   0.95
+  ],
+  "questions": [
+   "What is the player's height?",
+   "What is the player's height?",
+   "What is the player's height?"
+  ],
+  "strength": 0.9400000000000001
+ },
+ "matches.loser_ioc|matches.winner_ioc": {
+  "votes": [
+   0.88,
+   0.9,
+   0.9
+  ],
+  "questions": [
+   "What is the player's country code?",
+   "What is the player's country code?",
+   "What is the player's country code?"
+  ],
+  "strength": 0.8933333333333334
+ },
+ "matches.loser_rank|matches.winner_rank": {
+  "votes": [
+   0.94,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "What is the player's rank?",
+   "What is the player's rank?",
+   "What is the player's rank?"
+  ],
+  "strength": 0.9466666666666667
+ },
+ "matches.loser_rank_points|matches.winner_rank_points": {
+  "votes": [
+   0.94,
+   0.95,
+   0.95
+  ],
+  "questions": [
+   "How many ranking points does the player have?",
+   "How many ranking points did the player have?",
+   "How many ranking points does the player have?"
+  ],
+  "strength": 0.9466666666666667
+ },
+ "matches.loser_seed|matches.winner_seed": {
+  "votes": [
+   0.93,
+   0.94,
+   0.95
+  ],
+  "questions": [
+   "What is the player's seed?",
+   "What was the player's seed?",
+   "What is the player's seed?"
+  ],
+  "strength": 0.9400000000000001
+ },
+ "matches.victorious_player_name|matches.winning_player_name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.99
+  ],
+  "questions": [
+   "What is the winner's name?",
+   "Who was the winner?",
+   "What is the winner's name?"
+  ],
+  "strength": 0.9899999999999999
+ },
+ "players.first_name|players.last_name": {
+  "votes": [
+   0.96,
+   0.97,
+   0.97
+  ],
+  "questions": [
+   "What is the player's name?",
+   "What is the player's name?",
+   "What is the player's name?"
+  ],
+  "strength": 0.9666666666666667
+ },
+ "rankings.ranking|rankings.ranking_points": {
+  "votes": [
+   0.5,
+   0.56,
+   0.58
+  ],
+  "questions": [
+   "What is the player's ranking?",
+   "What is the player's ranking?",
+   "What is the player's ranking?"
+  ],
+  "strength": 0.5466666666666667
+ },
+ "matches.loser_id|matches.winner_id": {
+  "votes": [
+   0.92,
+   0.93,
+   0.94
+  ],
+  "questions": [
+   "What is the player's ID?",
+   "What is the player's ID?",
+   "What is the player's ID?"
+  ],
+  "strength": 0.93
+ },
+ "matches.tourney_id|matches.tourney_name": {
+  "votes": [
+   0.67,
+   0.82,
+   0.63
+  ],
+  "questions": [
+   "What is the tournament?",
+   "What tournament is it?",
+   "What is the tournament?"
+  ],
+  "strength": 0.7066666666666667
+ },
+ "players.birth_date|players.country_code|players.first_name|players.hand|players.last_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "rankings.ranking|rankings.ranking_date|rankings.ranking_points|rankings.tours": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ }
+}

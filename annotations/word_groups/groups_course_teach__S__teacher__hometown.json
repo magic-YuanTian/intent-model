@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "teacher.name",
+   "teacher.hometown"
+  ],
+  "entity": "teacher",
+  "phrases": [
+   "details",
+   "information",
+   "profile",
+   "about the teacher"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "teacher",
+   "teacher_hometown"
+  ],
+  "entity": "teacher-related information",
+  "phrases": [
+   "teacher info",
+   "teacher details",
+   "teacher records",
+   "about the teacher"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "course.staring_date",
+   "course.course"
+  ],
+  "entity": "course",
+  "phrases": [
+   "course details",
+   "course information",
+   "about the course",
+   "course info"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "teacher.name",
+   "teacher.age"
+  ],
+  "entity": "teacher",
+  "phrases": [
+   "teacher details",
+   "teacher information",
+   "about the teacher",
+   "teacher profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "teacher.age",
+   "teacher.hometown"
+  ],
+  "entity": "teacher",
+  "phrases": [
+   "teacher details",
+   "teacher information",
+   "about the teacher",
+   "teacher profile"
+  ]
+ }
+]

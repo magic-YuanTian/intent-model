@@ -1,0 +1,340 @@
+{
+ "concert.concert_name|concert.theme": {
+  "votes": [
+   0.82,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What is the concert title?",
+   "",
+   ""
+  ],
+  "strength": 0.2733333333333333
+ },
+ "singer.country|singer.song_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.country|singer.song_release_year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.age|singer.country": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.country|singer.is_male": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.song_name|singer.song_release_year": {
+  "votes": [
+   0.42,
+   0.62,
+   0.55
+  ],
+  "questions": [
+   "What is the song information?",
+   "What are the song details for each singer?",
+   "What are the song details for the singer?"
+  ],
+  "strength": 0.53
+ },
+ "singer.age|singer.is_male": {
+  "votes": [
+   0.52,
+   0.58,
+   0.52
+  ],
+  "questions": [
+   "What are the singer's stats?",
+   "What are the singer demographics?",
+   "What are the singer's demographics?"
+  ],
+  "strength": 0.54
+ },
+ "stadium.location|stadium.name": {
+  "votes": [
+   0.86,
+   0.74,
+   0.86
+  ],
+  "questions": [
+   "What is the stadium?",
+   "What is the stadium name?",
+   "What stadium is the concert at?"
+  ],
+  "strength": 0.82
+ },
+ "stadium.average|stadium.capacity|stadium.highest|stadium.lowest": {
+  "votes": [
+   0.88,
+   0.87,
+   0.94
+  ],
+  "questions": [
+   "What is the attendance?",
+   "What are the attendance figures for each stadium?",
+   "What are the attendance figures for the stadium?"
+  ],
+  "strength": 0.8966666666666666
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "votes": [
+   0.9,
+   0.92,
+   0.97
+  ],
+  "questions": [
+   "What was the attendance?",
+   "What are the attendance figures for each stadium?",
+   "What are the attendance figures for the stadium?"
+  ],
+  "strength": 0.93
+ },
+ "concert.concert_name|concert.year": {
+  "votes": [
+   0.48,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "Which concert is it?",
+   "",
+   ""
+  ],
+  "strength": 0.16
+ },
+ "concert.theme|concert.year": {
+  "votes": [
+   0.22,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What is the concert detail?",
+   "",
+   ""
+  ],
+  "strength": 0.07333333333333333
+ },
+ "singer.country|singer.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.name|singer.song_name": {
+  "votes": [
+   0.62,
+   0.41,
+   0.42
+  ],
+  "questions": [
+   "What is the singer's name?",
+   "What is the singer's name?",
+   "What is the singer's title?"
+  ],
+  "strength": 0.48333333333333334
+ },
+ "singer.name|singer.song_release_year": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.age|singer.name": {
+  "votes": [
+   0.24,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What is the singer's profile?",
+   "",
+   ""
+  ],
+  "strength": 0.08
+ },
+ "singer.is_male|singer.name": {
+  "votes": [
+   0.08,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What is the singer's gender?",
+   "",
+   ""
+  ],
+  "strength": 0.02666666666666667
+ },
+ "stadium.capacity|stadium.location": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.highest|stadium.location": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.location|stadium.lowest": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.average|stadium.location": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.capacity|stadium.name": {
+  "votes": [
+   0.12,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "What stadium is it?",
+   "",
+   ""
+  ],
+  "strength": 0.04
+ },
+ "stadium.highest|stadium.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.lowest|stadium.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.average|stadium.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "singer.country|singer_country.country": {
+  "votes": [
+   0.97,
+   0.98,
+   0.99
+  ],
+  "questions": [
+   "What country is the singer from?",
+   "What is the singer's country?",
+   "What country is the singer from?"
+  ],
+  "strength": 0.98
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "appearances.g_all|appearances.g_batting|appearances.g_defense|appearances.gs": [
+  "games",
+  "how often he played",
+  "participation",
+  "time on the field",
+  "involvement",
+  "action"
+ ],
+ "appearances.g_1b|appearances.g_2b|appearances.g_3b|appearances.g_c|appearances.g_cf|appearances.g_dh|appearances.g_lf|appearances.g_of|appearances.g_p|appearances.g_ph|appearances.g_pr|appearances.g_rf|appearances.g_ss": [
+  "positions",
+  "versatility",
+  "lineup spot",
+  "field assignments",
+  "jobs on the field",
+  "slots"
+ ],
+ "batting.r|batting.rbi": [
+  "production",
+  "output",
+  "contributions",
+  "run totals",
+  "impact",
+  "points"
+ ],
+ "batting.double|batting.h|batting.hr|batting.triple": [
+  "knocks",
+  "slugging",
+  "power numbers",
+  "hit totals",
+  "contact",
+  "hit breakdown"
+ ],
+ "batting.cs|batting.sb": [
+  "speed",
+  "baserunning",
+  "swipes",
+  "running game",
+  "thefts",
+  "legs"
+ ],
+ "batting.bb|batting.hbp|batting.ibb": [
+  "patience",
+  "on-base",
+  "free bases",
+  "freebies",
+  "eye at the plate",
+  "plate approach"
+ ],
+ "batting.sf|batting.sh": [
+  "sacrifices",
+  "situational hitting",
+  "moving runners",
+  "team-first plays",
+  "giving up an out",
+  "advancing runners"
+ ],
+ "batting_postseason.r|batting_postseason.rbi": [
+  "playoff production",
+  "October output",
+  "playoff contributions",
+  "playoff run totals",
+  "postseason impact",
+  "playoff points"
+ ],
+ "batting_postseason.double|batting_postseason.h|batting_postseason.hr|batting_postseason.triple": [
+  "playoff knocks",
+  "playoff slugging",
+  "playoff power numbers",
+  "postseason hit totals",
+  "October contact",
+  "playoff hit breakdown"
+ ],
+ "batting_postseason.cs|batting_postseason.sb": [
+  "playoff speed",
+  "October baserunning",
+  "playoff swipes",
+  "playoff running game",
+  "playoff thefts",
+  "playoff legs"
+ ],
+ "batting_postseason.bb|batting_postseason.hbp|batting_postseason.ibb": [
+  "playoff patience",
+  "October on-base",
+  "playoff free bases",
+  "playoff freebies",
+  "playoff plate approach",
+  "playoff eye"
+ ],
+ "batting_postseason.sf|batting_postseason.sh": [
+  "playoff sacrifices",
+  "October situational hitting",
+  "moving runners in the playoffs",
+  "playoff team-first plays",
+  "playoff advancing runners"
+ ],
+ "fielding.g|fielding.gs|fielding.inn_outs": [
+  "innings",
+  "field time",
+  "defensive games",
+  "glove time",
+  "defensive usage",
+  "time spent fielding"
+ ],
+ "fielding_outfield.gcf|fielding_outfield.glf|fielding_outfield.grf": [
+  "left, center or right",
+  "outfield games",
+  "which field",
+  "grass",
+  "outfielder usage",
+  "OF slots"
+ ],
+ "fielding_postseason.g|fielding_postseason.gs|fielding_postseason.inn_outs": [
+  "playoff innings",
+  "playoff field time",
+  "defensive games in October",
+  "playoff glove time",
+  "playoff defensive usage",
+  "October fielding time"
+ ],
+ "fielding_postseason.a|fielding_postseason.dp|fielding_postseason.e|fielding_postseason.po|fielding_postseason.tp": [
+  "plays made",
+  "glove work",
+  "fielding chances",
+  "fielding line",
+  "defensive numbers",
+  "defensive plays"
+ ],
+ "fielding_postseason.cs|fielding_postseason.pb|fielding_postseason.sb": [
+  "catcher stats",
+  "behind the plate",
+  "catcher's work",
+  "stopping runners",
+  "steal defense",
+  "battery work"
+ ],
+ "home_game.attendance|home_game.games|home_game.openings": [
+  "crowd",
+  "turnout",
+  "hosting",
+  "home games",
+  "ballpark numbers",
+  "gate"
+ ],
+ "manager.g|manager.l|manager.rank|manager.w": [
+  "track record",
+  "success",
+  "how he did",
+  "coaching results",
+  "tenure",
+  "managerial numbers"
+ ],
+ "manager_award_vote.points_max|manager_award_vote.points_won|manager_award_vote.votes_first": [
+  "tally",
+  "ballot count",
+  "support",
+  "backing",
+  "points and votes",
+  "election numbers"
+ ],
+ "manager_half.g|manager_half.l|manager_half.rank|manager_half.w": [
+  "half-season",
+  "split season",
+  "first or second half",
+  "partial season",
+  "mid-season results",
+  "half results"
+ ],
+ "park.park_alias|park.park_name": [
+  "ballpark",
+  "stadium",
+  "also known as",
+  "nickname",
+  "field name",
+  "called"
+ ],
+ "pitching.l|pitching.sv|pitching.w": [
+  "won-lost",
+  "success",
+  "credits",
+  "outcomes",
+  "ledger",
+  "scorecard"
+ ],
+ "pitching.cg|pitching.g|pitching.gf|pitching.gs": [
+  "outings",
+  "starter or reliever",
+  "deployment",
+  "games pitched",
+  "mound appearances"
+ ],
+ "pitching.er|pitching.era|pitching.r|pitching.sho": [
+  "runs given up",
+  "stinginess",
+  "dominance",
+  "mound success",
+  "damage",
+  "how few runs"
+ ],
+ "pitching.bfp|pitching.ipouts": [
+  "durability",
+  "stamina",
+  "outs recorded",
+  "mound time",
+  "innings",
+  "batters seen"
+ ],
+ "pitching.bb|pitching.g_idp|pitching.h|pitching.hbp|pitching.hr|pitching.ibb|pitching.sf|pitching.sh|pitching.so": [
+  "damage",
+  "results against him",
+  "opposing hitters",
+  "hitter outcomes",
+  "what happened at bat",
+  "plate results"
+ ],
+ "pitching.bk|pitching.wp": [
+  "blunders",
+  "slip-ups",
+  "gaffes",
+  "control issues",
+  "sloppiness",
+  "bad pitches"
+ ],
+ "pitching_postseason.l|pitching_postseason.sv|pitching_postseason.w": [
+  "playoff won-lost",
+  "October success",
+  "playoff credits",
+  "playoff outcomes",
+  "playoff ledger",
+  "playoff scorecard"
+ ],
+ "pitching_postseason.cg|pitching_postseason.g|pitching_postseason.gf|pitching_postseason.gs": [
+  "playoff outings",
+  "starter or reliever in October",
+  "playoff deployment",
+  "playoff games pitched",
+  "October mound appearances"
+ ],
+ "pitching_postseason.er|pitching_postseason.era|pitching_postseason.r|pitching_postseason.sho": [
+  "playoff runs given up",
+  "October stinginess",
+  "playoff dominance",
+  "October mound success",
+  "playoff damage",
+  "how few runs in October"
+ ],
+ "pitching_postseason.bfp|pitching_postseason.ipouts": [
+  "playoff durability",
+  "playoff stamina",
+  "outs recorded in October",
+  "playoff mound time",
+  "playoff innings",
+  "October batters seen"
+ ],
+ "pitching_postseason.bb|pitching_postseason.g_idp|pitching_postseason.h|pitching_postseason.hbp|pitching_postseason.hr|pitching_postseason.ibb|pitching_postseason.sf|pitching_postseason.sh|pitching_postseason.so": [
+  "playoff damage",
+  "results against him in October",
+  "playoff opposing hitters",
+  "October hitter outcomes",
+  "playoff plate results"
+ ],
+ "pitching_postseason.bk|pitching_postseason.wp": [
+  "playoff blunders",
+  "October slip-ups",
+  "playoff gaffes",
+  "October control issues",
+  "playoff sloppiness",
+  "bad pitches in October"
+ ],
+ "player.height|player.weight": [
+  "stature",
+  "frame",
+  "physique",
+  "dimensions",
+  "proportions",
+  "how big"
+ ],
+ "player.bats|player.throws": [
+  "hand",
+  "stance",
+  "dominant side",
+  "left or right",
+  "which hand",
+  "orientation"
+ ],
+ "team.div_win|team.lg_win|team.rank|team.wc_win|team.ws_win": [
+  "ranking",
+  "success",
+  "achievement",
+  "how they did",
+  "playoff outcome",
+  "title hopes"
+ ],
+ "team.ab|team.bb|team.cs|team.double|team.h|team.hbp|team.hr|team.r|team.sb|team.sf|team.so|team.triple": [
+  "run scoring",
+  "bats",
+  "lineup production",
+  "hitters",
+  "attack",
+  "offensive numbers"
+ ],
+ "team.bba|team.cg|team.er|team.era|team.ha|team.hra|team.ipouts|team.ra|team.sho|team.soa|team.sv": [
+  "pitching staff",
+  "mound work",
+  "hurlers",
+  "arms",
+  "bullpen and rotation",
+  "pitchers"
+ ],
+ "team.dp|team.e|team.fp": [
+  "glove work",
+  "fielders",
+  "defensive numbers",
+  "field play",
+  "gloves",
+  "defensive play"
+ ],
+ "team.bpf|team.ppf": [
+  "ballpark",
+  "home park",
+  "hitter-friendly or not",
+  "venue influence",
+  "stadium bias",
+  "park influence"
+ ],
+ "team_half.div_id|team_half.div_win|team_half.rank": [
+  "division race",
+  "position",
+  "place",
+  "ranking",
+  "half-season finish",
+  "first or second half"
+ ],
+ "appearances|batting|fielding|pitching": [
+  "numbers",
+  "performance",
+  "statistics",
+  "yearly line",
+  "playing record",
+  "production"
+ ],
+ "batting_postseason|fielding_postseason|pitching_postseason": [
+  "October numbers",
+  "playoff numbers",
+  "playoff history",
+  "October baseball",
+  "playoff run",
+  "series play"
+ ],
+ "batting.ab|batting.g": [
+  "times up",
+  "plate time",
+  "chances",
+  "plate appearances",
+  "hitting usage"
+ ],
+ "batting_postseason.ab|batting_postseason.g": [
+  "playoff times up",
+  "playoff plate time",
+  "playoff chances",
+  "October at-bats",
+  "playoff hitting usage"
+ ],
+ "pitching.baopp|pitching.bb|pitching.g_idp|pitching.h|pitching.hbp|pitching.hr|pitching.ibb|pitching.sf|pitching.sh|pitching.so": [
+  "opposing hitters",
+  "average against",
+  "hitters' results",
+  "opposition",
+  "batter outcomes",
+  "damage allowed"
+ ],
+ "pitching_postseason.baopp|pitching_postseason.bb|pitching_postseason.g_idp|pitching_postseason.h|pitching_postseason.hbp|pitching_postseason.hr|pitching_postseason.ibb|pitching_postseason.sf|pitching_postseason.sh|pitching_postseason.so": [
+  "playoff opposing hitters",
+  "October average against",
+  "playoff hitters' results",
+  "playoff opposition",
+  "October batter outcomes",
+  "playoff damage allowed"
+ ],
+ "all_star|hall_of_fame|player_award|player_award_vote": [
+  "accolades",
+  "trophies",
+  "prizes",
+  "achievements",
+  "titles",
+  "career highlights",
+  "selections"
+ ],
+ "batting|batting_postseason": [
+  "at the plate",
+  "hitter stats",
+  "bat numbers",
+  "plate stats",
+  "batter records",
+  "swinging"
+ ],
+ "pitching|pitching_postseason": [
+  "pitcher stats",
+  "on the mound",
+  "hurler numbers",
+  "arm stats",
+  "pitchers' record",
+  "throwing numbers"
+ ],
+ "fielding|fielding_postseason": [
+  "defense",
+  "glove work",
+  "fielder stats",
+  "in the field",
+  "glove numbers",
+  "fielder records"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "gig.concert_name|gig.theme": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "performance.concert_name|performance.theme": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "stadium.location|stadium.name": {
+  "votes": [
+   0.91,
+   0.67,
+   0.43
+  ],
+  "questions": [
+   "What is the stadium name?",
+   "What is the stadium's name?",
+   "What is the stadium called?"
+  ],
+  "strength": 0.67
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "votes": [
+   0.95,
+   0.94,
+   0.92
+  ],
+  "questions": [
+   "What was the attendance?",
+   "What was the attendance?",
+   "What was the attendance?"
+  ],
+  "strength": 0.9366666666666666
+ },
+ "gig|performance": {
+  "votes": [
+   0.89,
+   0.95,
+   0.87
+  ],
+  "questions": [
+   "Which concerts are there?",
+   "Which concerts are there?",
+   "What concerts are there?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "singer.country|singer.name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "gig.concert_name|performance.concert_name": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the concert name?",
+   "What is the concert name?",
+   "What is the concert name?"
+  ],
+  "strength": 0.98
+ },
+ "gig.theme|performance.theme": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What is the theme?",
+   "What is the theme?",
+   "What is the theme?"
+  ],
+  "strength": 0.98
+ },
+ "gig.stadium_id|performance.stadium_id": {
+  "votes": [
+   0.86,
+   0.9,
+   0.95
+  ],
+  "questions": [
+   "What is the stadium?",
+   "Which stadium is it at?",
+   "Which stadium is it in?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "gig.year|performance.year": {
+  "votes": [
+   0.97,
+   0.9,
+   0.95
+  ],
+  "questions": [
+   "What year was it?",
+   "What year was it?",
+   "What year was it?"
+  ],
+  "strength": 0.9400000000000001
+ }
+}

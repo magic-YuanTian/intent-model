@@ -1,0 +1,46 @@
+{
+ "instructor.hometown|instructor.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "professor.hometown|professor.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "instructor|professor": {
+  "strength": 0.95,
+  "word": "teacher"
+ },
+ "course.course|course.staring_date": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "instructor.age|instructor.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "instructor.age|instructor.hometown": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "professor.age|professor.name": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "professor.age|professor.hometown": {
+  "strength": 0.0,
+  "word": ""
+ },
+ "instructor.name|professor.name": {
+  "strength": 0.9,
+  "word": "name"
+ },
+ "instructor.age|professor.age": {
+  "strength": 0.9,
+  "word": "age"
+ },
+ "instructor.hometown|professor.hometown": {
+  "strength": 0.9,
+  "word": "hometown"
+ }
+}

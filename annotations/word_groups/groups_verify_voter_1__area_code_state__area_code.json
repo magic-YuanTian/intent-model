@@ -1,0 +1,10 @@
+{
+ "area_code_state.postal_code|area_code_state.zip_code": {
+  "strength": 0.98,
+  "word": "zip code"
+ },
+ "votes.phone_number|votes.state": {
+  "strength": 0.0,
+  "word": ""
+ }
+}

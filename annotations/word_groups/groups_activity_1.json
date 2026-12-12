@@ -1,0 +1,302 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.room",
+   "faculty.building"
+  ],
+  "entity": "faculty office/workplace",
+  "phrases": [
+   "location",
+   "where they are",
+   "office location",
+   "place to find them"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.phone",
+   "faculty.room",
+   "faculty.building"
+  ],
+  "entity": "faculty contact/location details",
+  "phrases": [
+   "contact details",
+   "how to reach them",
+   "where to find them",
+   "office information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.major"
+  ],
+  "entity": "student academic/personal profile",
+  "phrases": [
+   "student details",
+   "background",
+   "profile",
+   "information about the student"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.age"
+  ],
+  "entity": "student personal characteristics",
+  "phrases": [
+   "personal details",
+   "demographics",
+   "basic information",
+   "student profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.advisor"
+  ],
+  "entity": "student academic situation",
+  "phrases": [
+   "academic details",
+   "school information",
+   "program information",
+   "academic profile"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "faculty_participates_in",
+   "participates_in"
+  ],
+  "entity": "participation in activities",
+  "phrases": [
+   "participants",
+   "involvement",
+   "who takes part",
+   "activity membership",
+   "people in the activity"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.lname",
+   "faculty.fname"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "name",
+   "faculty name",
+   "instructor name",
+   "professor name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.lname",
+   "student.fname"
+  ],
+  "entity": "student",
+  "phrases": [
+   "name",
+   "student name",
+   "full name"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.rank",
+   "faculty.sex"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "faculty details",
+   "basic information",
+   "profile",
+   "personal and job information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.rank",
+   "faculty.phone"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "faculty information",
+   "staff details",
+   "contact and job information",
+   "professor profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.rank",
+   "faculty.room"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "faculty information",
+   "office and job information",
+   "professor profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.rank",
+   "faculty.building"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "faculty information",
+   "office and job information",
+   "professor profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.sex",
+   "faculty.phone"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "personal details",
+   "basic information",
+   "faculty profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.sex",
+   "faculty.room"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "faculty details",
+   "basic information",
+   "where to find them",
+   "faculty profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "faculty.sex",
+   "faculty.building"
+  ],
+  "entity": "faculty",
+  "phrases": [
+   "faculty details",
+   "basic information",
+   "where to find them",
+   "faculty profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.major"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student details",
+   "background",
+   "profile",
+   "student information"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student details",
+   "school information",
+   "student profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.advisor"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student details",
+   "background",
+   "student profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.major",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student background",
+   "student information",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.advisor",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "student information",
+   "background",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.sex",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "personal details",
+   "student background",
+   "profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "student.age",
+   "student.city_code"
+  ],
+  "entity": "student",
+  "phrases": [
+   "personal details",
+   "student background",
+   "profile"
+  ]
+ }
+]

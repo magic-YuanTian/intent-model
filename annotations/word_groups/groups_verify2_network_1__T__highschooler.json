@@ -1,0 +1,41 @@
+{
+ "student|teenager": {
+  "votes": [
+   0.97,
+   0.95,
+   0.96
+  ],
+  "questions": [
+   "What are the students?",
+   "Can you show me the students?",
+   "What teenagers are in the database?"
+  ],
+  "strength": 0.96
+ },
+ "student.name|teenager.name": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What are their names?",
+   "What are their names?",
+   "What are their names?"
+  ],
+  "strength": 0.9833333333333334
+ },
+ "student.grade|teenager.grade": {
+  "votes": [
+   0.99,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What grades are they in?",
+   "What grades are they in?",
+   "What grades are they in?"
+  ],
+  "strength": 0.9833333333333334
+ }
+}

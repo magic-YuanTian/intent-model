@@ -1,0 +1,30 @@
+{
+ "battle.bulgarian_commander|battle.latin_commander": {
+  "duplicates": 0.02,
+  "alternatives": 0.9,
+  "parts": 0.03,
+  "different": 0.05,
+  "word": "commander"
+ },
+ "death.injured|death.killed": {
+  "duplicates": 0.01,
+  "alternatives": 0.24,
+  "parts": 0.72,
+  "different": 0.03,
+  "word": "casualties"
+ },
+ "battle|battle_name": {
+  "duplicates": 0.88,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.08,
+  "word": "battle"
+ },
+ "battle.name|battle_name.name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ }
+}

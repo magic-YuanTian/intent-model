@@ -1,0 +1,960 @@
+{
+ "raw": [
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_team_goal",
+    "match.away_team_goal"
+   ],
+   "entity": "match score",
+   "phrases": [
+    "score",
+    "goals scored",
+    "result",
+    "final score"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.goal",
+    "match.shoton",
+    "match.shotoff"
+   ],
+   "entity": "match event records",
+   "phrases": [
+    "goal events",
+    "shots",
+    "match incidents"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.foulcommit",
+    "match.card"
+   ],
+   "entity": "discipline events",
+   "phrases": [
+    "fouls and cards",
+    "misconduct",
+    "discipline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.b365h",
+    "match.bwh",
+    "match.iwh",
+    "match.lbh",
+    "match.psh",
+    "match.whh",
+    "match.sjh",
+    "match.vch",
+    "match.gbh",
+    "match.bsh"
+   ],
+   "entity": "home win betting odds",
+   "phrases": [
+    "odds",
+    "betting odds",
+    "bookmaker price for home win"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.b365d",
+    "match.bwd",
+    "match.iwd",
+    "match.lbd",
+    "match.psd",
+    "match.whd",
+    "match.sjd",
+    "match.vcd",
+    "match.gbd",
+    "match.bsd"
+   ],
+   "entity": "draw betting odds",
+   "phrases": [
+    "odds for a draw",
+    "tie odds",
+    "bookmaker draw price"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.b365a",
+    "match.bwa",
+    "match.iwa",
+    "match.lba",
+    "match.psa",
+    "match.wha",
+    "match.sja",
+    "match.vca",
+    "match.gba",
+    "match.bsa"
+   ],
+   "entity": "away win betting odds",
+   "phrases": [
+    "odds",
+    "away odds",
+    "bookmaker price for away win"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.overall_rating",
+    "player_attributes.potential"
+   ],
+   "entity": "player quality rating",
+   "phrases": [
+    "rating",
+    "how good a player is",
+    "skill level"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.finishing",
+    "player_attributes.shot_power",
+    "player_attributes.long_shots",
+    "player_attributes.volleys",
+    "player_attributes.penalties"
+   ],
+   "entity": "shooting skills",
+   "phrases": [
+    "shooting ability",
+    "scoring skill",
+    "finishing quality"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.short_passing",
+    "player_attributes.long_passing",
+    "player_attributes.crossing",
+    "player_attributes.vision"
+   ],
+   "entity": "passing skills",
+   "phrases": [
+    "passing ability",
+    "distribution",
+    "playmaking"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.acceleration",
+    "player_attributes.sprint_speed",
+    "player_attributes.agility"
+   ],
+   "entity": "pace",
+   "phrases": [
+    "speed",
+    "quickness",
+    "pace"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.marking",
+    "player_attributes.standing_tackle",
+    "player_attributes.sliding_tackle",
+    "player_attributes.interceptions"
+   ],
+   "entity": "defending skills",
+   "phrases": [
+    "defensive ability",
+    "defending",
+    "tackling"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.gk_diving",
+    "player_attributes.gk_handling",
+    "player_attributes.gk_kicking",
+    "player_attributes.gk_positioning",
+    "player_attributes.gk_reflexes"
+   ],
+   "entity": "goalkeeping skills",
+   "phrases": [
+    "goalkeeping ability",
+    "keeper skill",
+    "goalie rating"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.attacking_work_rate",
+    "player_attributes.defensive_work_rate"
+   ],
+   "entity": "work rate",
+   "phrases": [
+    "work rate",
+    "effort",
+    "how hard a player works"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.stamina",
+    "player_attributes.strength",
+    "player_attributes.jumping",
+    "player_attributes.balance"
+   ],
+   "entity": "physical attributes",
+   "phrases": [
+    "fitness",
+    "physical ability",
+    "athleticism"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.height",
+    "player.weight"
+   ],
+   "entity": "player body size",
+   "phrases": [
+    "build",
+    "physique",
+    "body size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team.team_long_name",
+    "team.team_short_name"
+   ],
+   "entity": "team name",
+   "phrases": [
+    "club name",
+    "team name",
+    "what the team is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team_attributes.buildupplayspeed",
+    "team_attributes.buildupplayspeedclass",
+    "team_attributes.buildupplaydribbling",
+    "team_attributes.buildupplaydribblingclass",
+    "team_attributes.buildupplaypassing",
+    "team_attributes.buildupplaypassingclass",
+    "team_attributes.buildupplaypositioningclass"
+   ],
+   "entity": "build-up play style",
+   "phrases": [
+    "build-up style",
+    "how the team builds attacks",
+    "playing style"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team_attributes.chancecreationpassing",
+    "team_attributes.chancecreationpassingclass",
+    "team_attributes.chancecreationcrossing",
+    "team_attributes.chancecreationcrossingclass",
+    "team_attributes.chancecreationshooting",
+    "team_attributes.chancecreationshootingclass",
+    "team_attributes.chancecreationpositioningclass"
+   ],
+   "entity": "chance creation style",
+   "phrases": [
+    "attacking approach",
+    "chance creation",
+    "how the team creates chances"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team_attributes.defencepressure",
+    "team_attributes.defencepressureclass",
+    "team_attributes.defenceaggression",
+    "team_attributes.defenceaggressionclass",
+    "team_attributes.defenceteamwidth",
+    "team_attributes.defenceteamwidthclass",
+    "team_attributes.defencedefenderlineclass"
+   ],
+   "entity": "defensive style",
+   "phrases": [
+    "defensive approach",
+    "defending style",
+    "how the team defends"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "country",
+    "league"
+   ],
+   "entity": "competition geography",
+   "phrases": [
+    "where the league is",
+    "region",
+    "competition location"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "player_attributes",
+    "team_attributes"
+   ],
+   "entity": "rating snapshots",
+   "phrases": [
+    "attributes",
+    "ratings",
+    "skill profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.dribbling",
+    "player_attributes.ball_control",
+    "player_attributes.curve",
+    "player_attributes.free_kick_accuracy",
+    "player_attributes.heading_accuracy"
+   ],
+   "entity": "player",
+   "phrases": [
+    "ball skills",
+    "technique",
+    "technical ability"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.aggression",
+    "player_attributes.reactions",
+    "player_attributes.positioning",
+    "player_attributes.vision"
+   ],
+   "entity": "player",
+   "phrases": [
+    "mental ability",
+    "game intelligence",
+    "awareness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.cross",
+    "match.corner",
+    "match.possession"
+   ],
+   "entity": "match",
+   "phrases": [
+    "match statistics",
+    "game stats",
+    "set pieces and possession"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.date",
+    "match.season",
+    "match.stage"
+   ],
+   "entity": "match",
+   "phrases": [
+    "when the match was played",
+    "season",
+    "matchday"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.date",
+    "team_attributes.date",
+    "match.date",
+    "player.birthday"
+   ],
+   "entity": "record",
+   "phrases": [
+    "date",
+    "when",
+    "as of"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_player_1",
+    "match.home_player_2",
+    "match.home_player_3",
+    "match.home_player_4",
+    "match.home_player_5",
+    "match.home_player_6",
+    "match.home_player_7",
+    "match.home_player_8",
+    "match.home_player_9",
+    "match.home_player_10",
+    "match.home_player_11",
+    "match.away_player_1",
+    "match.away_player_2",
+    "match.away_player_3",
+    "match.away_player_4",
+    "match.away_player_5",
+    "match.away_player_6",
+    "match.away_player_7",
+    "match.away_player_8",
+    "match.away_player_9",
+    "match.away_player_10",
+    "match.away_player_11"
+   ],
+   "entity": "match",
+   "phrases": [
+    "players in the match",
+    "lineup",
+    "starting eleven"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_player_x1",
+    "match.home_player_y1",
+    "match.away_player_x1",
+    "match.away_player_y1"
+   ],
+   "entity": "match",
+   "phrases": [
+    "formation",
+    "player position on pitch",
+    "lineup positions"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_team_api_id",
+    "match.away_team_api_id"
+   ],
+   "entity": "match",
+   "phrases": [
+    "teams playing",
+    "the two sides",
+    "participating teams"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.player_name",
+    "team.team_long_name",
+    "league.name",
+    "country.name"
+   ],
+   "entity": "entity",
+   "phrases": [
+    "name",
+    "what it is called",
+    "title"
+   ]
+  }
+ ],
+ "kept": [
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_team_goal",
+    "match.away_team_goal"
+   ],
+   "entity": "match score",
+   "phrases": [
+    "score",
+    "goals scored",
+    "result",
+    "final score"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.goal",
+    "match.shoton",
+    "match.shotoff"
+   ],
+   "entity": "match event records",
+   "phrases": [
+    "goal events",
+    "shots",
+    "match incidents"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.foulcommit",
+    "match.card"
+   ],
+   "entity": "discipline events",
+   "phrases": [
+    "fouls and cards",
+    "misconduct",
+    "discipline"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.b365h",
+    "match.bwh",
+    "match.iwh",
+    "match.lbh",
+    "match.psh",
+    "match.whh",
+    "match.sjh",
+    "match.vch",
+    "match.gbh",
+    "match.bsh"
+   ],
+   "entity": "home win betting odds",
+   "phrases": [
+    "odds",
+    "betting odds",
+    "bookmaker price for home win"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.b365d",
+    "match.bwd",
+    "match.iwd",
+    "match.lbd",
+    "match.psd",
+    "match.whd",
+    "match.sjd",
+    "match.vcd",
+    "match.gbd",
+    "match.bsd"
+   ],
+   "entity": "draw betting odds",
+   "phrases": [
+    "odds for a draw",
+    "tie odds",
+    "bookmaker draw price"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.b365a",
+    "match.bwa",
+    "match.iwa",
+    "match.lba",
+    "match.psa",
+    "match.wha",
+    "match.sja",
+    "match.vca",
+    "match.gba",
+    "match.bsa"
+   ],
+   "entity": "away win betting odds",
+   "phrases": [
+    "odds",
+    "away odds",
+    "bookmaker price for away win"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.overall_rating",
+    "player_attributes.potential"
+   ],
+   "entity": "player quality rating",
+   "phrases": [
+    "rating",
+    "how good a player is",
+    "skill level"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.finishing",
+    "player_attributes.shot_power",
+    "player_attributes.long_shots",
+    "player_attributes.volleys",
+    "player_attributes.penalties"
+   ],
+   "entity": "shooting skills",
+   "phrases": [
+    "shooting ability",
+    "scoring skill",
+    "finishing quality"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.short_passing",
+    "player_attributes.long_passing",
+    "player_attributes.crossing",
+    "player_attributes.vision"
+   ],
+   "entity": "passing skills",
+   "phrases": [
+    "passing ability",
+    "distribution",
+    "playmaking"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.acceleration",
+    "player_attributes.sprint_speed",
+    "player_attributes.agility"
+   ],
+   "entity": "pace",
+   "phrases": [
+    "speed",
+    "quickness",
+    "pace"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.marking",
+    "player_attributes.standing_tackle",
+    "player_attributes.sliding_tackle",
+    "player_attributes.interceptions"
+   ],
+   "entity": "defending skills",
+   "phrases": [
+    "defensive ability",
+    "defending",
+    "tackling"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.gk_diving",
+    "player_attributes.gk_handling",
+    "player_attributes.gk_kicking",
+    "player_attributes.gk_positioning",
+    "player_attributes.gk_reflexes"
+   ],
+   "entity": "goalkeeping skills",
+   "phrases": [
+    "goalkeeping ability",
+    "keeper skill",
+    "goalie rating"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.attacking_work_rate",
+    "player_attributes.defensive_work_rate"
+   ],
+   "entity": "work rate",
+   "phrases": [
+    "work rate",
+    "effort",
+    "how hard a player works"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.stamina",
+    "player_attributes.strength",
+    "player_attributes.jumping",
+    "player_attributes.balance"
+   ],
+   "entity": "physical attributes",
+   "phrases": [
+    "fitness",
+    "physical ability",
+    "athleticism"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.height",
+    "player.weight"
+   ],
+   "entity": "player body size",
+   "phrases": [
+    "build",
+    "physique",
+    "body size"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team.team_long_name",
+    "team.team_short_name"
+   ],
+   "entity": "team name",
+   "phrases": [
+    "club name",
+    "team name",
+    "what the team is called"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team_attributes.buildupplayspeed",
+    "team_attributes.buildupplayspeedclass",
+    "team_attributes.buildupplaydribbling",
+    "team_attributes.buildupplaydribblingclass",
+    "team_attributes.buildupplaypassing",
+    "team_attributes.buildupplaypassingclass",
+    "team_attributes.buildupplaypositioningclass"
+   ],
+   "entity": "build-up play style",
+   "phrases": [
+    "build-up style",
+    "how the team builds attacks",
+    "playing style"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team_attributes.chancecreationpassing",
+    "team_attributes.chancecreationpassingclass",
+    "team_attributes.chancecreationcrossing",
+    "team_attributes.chancecreationcrossingclass",
+    "team_attributes.chancecreationshooting",
+    "team_attributes.chancecreationshootingclass",
+    "team_attributes.chancecreationpositioningclass"
+   ],
+   "entity": "chance creation style",
+   "phrases": [
+    "attacking approach",
+    "chance creation",
+    "how the team creates chances"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "team_attributes.defencepressure",
+    "team_attributes.defencepressureclass",
+    "team_attributes.defenceaggression",
+    "team_attributes.defenceaggressionclass",
+    "team_attributes.defenceteamwidth",
+    "team_attributes.defenceteamwidthclass",
+    "team_attributes.defencedefenderlineclass"
+   ],
+   "entity": "defensive style",
+   "phrases": [
+    "defensive approach",
+    "defending style",
+    "how the team defends"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "country",
+    "league"
+   ],
+   "entity": "competition geography",
+   "phrases": [
+    "where the league is",
+    "region",
+    "competition location"
+   ]
+  },
+  {
+   "kind": "tables",
+   "members": [
+    "player_attributes",
+    "team_attributes"
+   ],
+   "entity": "rating snapshots",
+   "phrases": [
+    "attributes",
+    "ratings",
+    "skill profile"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.dribbling",
+    "player_attributes.ball_control",
+    "player_attributes.curve",
+    "player_attributes.free_kick_accuracy",
+    "player_attributes.heading_accuracy"
+   ],
+   "entity": "player",
+   "phrases": [
+    "ball skills",
+    "technique",
+    "technical ability"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.aggression",
+    "player_attributes.reactions",
+    "player_attributes.positioning",
+    "player_attributes.vision"
+   ],
+   "entity": "player",
+   "phrases": [
+    "mental ability",
+    "game intelligence",
+    "awareness"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.cross",
+    "match.corner",
+    "match.possession"
+   ],
+   "entity": "match",
+   "phrases": [
+    "match statistics",
+    "game stats",
+    "set pieces and possession"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.date",
+    "match.season",
+    "match.stage"
+   ],
+   "entity": "match",
+   "phrases": [
+    "when the match was played",
+    "season",
+    "matchday"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player_attributes.date",
+    "team_attributes.date",
+    "match.date",
+    "player.birthday"
+   ],
+   "entity": "record",
+   "phrases": [
+    "date",
+    "when",
+    "as of"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_player_1",
+    "match.home_player_2",
+    "match.home_player_3",
+    "match.home_player_4",
+    "match.home_player_5",
+    "match.home_player_6",
+    "match.home_player_7",
+    "match.home_player_8",
+    "match.home_player_9",
+    "match.home_player_10",
+    "match.home_player_11",
+    "match.away_player_1",
+    "match.away_player_2",
+    "match.away_player_3",
+    "match.away_player_4",
+    "match.away_player_5",
+    "match.away_player_6",
+    "match.away_player_7",
+    "match.away_player_8",
+    "match.away_player_9",
+    "match.away_player_10",
+    "match.away_player_11"
+   ],
+   "entity": "match",
+   "phrases": [
+    "players in the match",
+    "lineup",
+    "starting eleven"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_player_x1",
+    "match.home_player_y1",
+    "match.away_player_x1",
+    "match.away_player_y1"
+   ],
+   "entity": "match",
+   "phrases": [
+    "formation",
+    "player position on pitch",
+    "lineup positions"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "match.home_team_api_id",
+    "match.away_team_api_id"
+   ],
+   "entity": "match",
+   "phrases": [
+    "teams playing",
+    "the two sides",
+    "participating teams"
+   ]
+  },
+  {
+   "kind": "columns",
+   "members": [
+    "player.player_name",
+    "team.team_long_name",
+    "league.name",
+    "country.name"
+   ],
+   "entity": "entity",
+   "phrases": [
+    "name",
+    "what it is called",
+    "title"
+   ]
+  }
+ ]
+}

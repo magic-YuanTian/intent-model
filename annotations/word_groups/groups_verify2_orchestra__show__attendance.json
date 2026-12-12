@@ -1,0 +1,119 @@
+{
+ "conductor.age|conductor.year_of_work": {
+  "votes": [
+   0.22,
+   0.31,
+   0.48
+  ],
+  "questions": [
+   "How long has the conductor been working?",
+   "What is the conductor's experience?",
+   "What is the conductor's experience?"
+  ],
+  "strength": 0.33666666666666667
+ },
+ "orchestra.major_record_format|orchestra.record_company": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "performance.official_ratings_(millions)|performance.share|performance.weekly_rank": {
+  "votes": [
+   0.9,
+   0.88,
+   0.9
+  ],
+  "questions": [
+   "What are the performance ratings?",
+   "What are the performance ratings?",
+   "What are the performance's ratings?"
+  ],
+  "strength": 0.8933333333333334
+ },
+ "show.number_of_audience|show.turnout": {
+  "votes": [
+   0.98,
+   0.98,
+   0.98
+  ],
+  "questions": [
+   "What was the attendance for the show?",
+   "What was the attendance?",
+   "What was the attendance?"
+  ],
+  "strength": 0.98
+ },
+ "performance|show": {
+  "votes": [
+   0.58,
+   0.42,
+   0.08
+  ],
+  "questions": [
+   "Can you show me the event?",
+   "What are the events?",
+   "Can you show me the show details?"
+  ],
+  "strength": 0.36000000000000004
+ },
+ "conductor.name|conductor.nationality": {
+  "votes": [
+   0.18,
+   0.22,
+   0.0
+  ],
+  "questions": [
+   "Who is the conductor?",
+   "What is the conductor's background?",
+   ""
+  ],
+  "strength": 0.13333333333333333
+ },
+ "orchestra.orchestra|orchestra.year_of_founded": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "performance.date|performance.type": {
+  "votes": [
+   0.2,
+   0.06,
+   0.28
+  ],
+  "questions": [
+   "When is the performance?",
+   "What are the performance details?",
+   "When is the performance?"
+  ],
+  "strength": 0.18000000000000002
+ },
+ "show.if_first_show|show.result": {
+  "votes": [
+   0.12,
+   0.18,
+   0.12
+  ],
+  "questions": [
+   "What was the show result?",
+   "What was the outcome of the show?",
+   "What was the show result?"
+  ],
+  "strength": 0.13999999999999999
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "musician|vocalist": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "singer"
+ },
+ "musician.name|vocalist.name": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "name"
+ },
+ "musician.birth_year|vocalist.birth_year": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "birth year"
+ },
+ "musician.net_worth_millions|vocalist.net_worth_millions": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "net worth"
+ },
+ "musician.citizenship|vocalist.citizenship": {
+  "duplicates": 0.99,
+  "alternatives": 0.0,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "citizenship"
+ }
+}

@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "columns",
+  "members": [
+   "festival_detail.chair_name",
+   "festival_detail.location"
+  ],
+  "entity": "festival",
+  "phrases": [
+   "festival details",
+   "event information",
+   "festival profile",
+   "about the festival"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "festival_detail.year",
+   "festival_detail.num_of_audience"
+  ],
+  "entity": "festival",
+  "phrases": [
+   "festival stats",
+   "event figures",
+   "festival information",
+   "event details"
+  ]
+ },
+ {
+  "kind": "tables",
+  "members": [
+   "artwork",
+   "festival_detail"
+  ],
+  "entity": "entertainment awards domain items tied together by nominations",
+  "phrases": [
+   "award-related item",
+   "award entity",
+   "thing in the awards data",
+   "awards record"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "artwork.type",
+   "artwork.name"
+  ],
+  "entity": "artwork",
+  "phrases": [
+   "artwork details",
+   "program information",
+   "show details",
+   "artwork profile"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "festival_detail.festival_name",
+   "festival_detail.year"
+  ],
+  "entity": "festival",
+  "phrases": [
+   "festival identity",
+   "event edition",
+   "festival description",
+   "which festival"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "festival_detail.festival_name",
+   "festival_detail.location"
+  ],
+  "entity": "festival",
+  "phrases": [
+   "festival overview",
+   "event description",
+   "festival details",
+   "about the event"
+  ]
+ },
+ {
+  "kind": "columns",
+  "members": [
+   "festival_detail.festival_name",
+   "festival_detail.chair_name"
+  ],
+  "entity": "festival",
+  "phrases": [
+   "festival profile",
+   "event overview",
+   "festival details",
+   "about the festival"
+  ]
+ }
+]

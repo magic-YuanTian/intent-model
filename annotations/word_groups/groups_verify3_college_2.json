@@ -1,0 +1,93 @@
+{
+ "course.dept_name|course.title": {
+  "duplicates": 0.01,
+  "alternatives": 0.08,
+  "parts": 0.06,
+  "different": 0.85,
+  "word": "course info"
+ },
+ "section.building|section.room_number": {
+  "duplicates": 0.02,
+  "alternatives": 0.08,
+  "parts": 0.9,
+  "different": 0.0,
+  "word": "room"
+ },
+ "time_slot.day|time_slot.end_hr|time_slot.end_min|time_slot.start_hr|time_slot.start_min": {
+  "duplicates": 0.0,
+  "alternatives": 0.03,
+  "parts": 0.97,
+  "different": 0.0,
+  "word": "time"
+ },
+ "takes|teaches": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.0,
+  "different": 0.8,
+  "word": "enrollment/assignment records"
+ },
+ "department.budget|department.building": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.02,
+  "different": 0.92,
+  "word": "department info"
+ },
+ "student.dept_name|student.tot_cred": {
+  "duplicates": 0.0,
+  "alternatives": 0.05,
+  "parts": 0.01,
+  "different": 0.94,
+  "word": "student info"
+ },
+ "instructor.dept_name|instructor.salary": {
+  "duplicates": 0.0,
+  "alternatives": 0.06,
+  "parts": 0.01,
+  "different": 0.93,
+  "word": "instructor info"
+ },
+ "section.semester|section.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.98,
+  "different": 0.0,
+  "word": "term"
+ },
+ "takes.grade|takes.semester|takes.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.18,
+  "different": 0.7,
+  "word": "record details"
+ },
+ "teaches.semester|teaches.year": {
+  "duplicates": 0.0,
+  "alternatives": 0.02,
+  "parts": 0.98,
+  "different": 0.0,
+  "word": "term"
+ },
+ "classroom.building|classroom.capacity|classroom.room_number": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.72,
+  "different": 0.2,
+  "word": "classroom"
+ },
+ "advisor.i_id|advisor.s_id": {
+  "duplicates": 0.0,
+  "alternatives": 0.12,
+  "parts": 0.0,
+  "different": 0.88,
+  "word": "advisor relationship"
+ },
+ "prereq.course_id|prereq.prereq_id": {
+  "duplicates": 0.01,
+  "alternatives": 0.22,
+  "parts": 0.0,
+  "different": 0.77,
+  "word": "course"
+ }
+}

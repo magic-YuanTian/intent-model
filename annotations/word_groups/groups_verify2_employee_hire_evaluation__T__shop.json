@@ -1,0 +1,171 @@
+{
+ "boutique.district|boutique.location": {
+  "votes": [
+   0.89,
+   0.92,
+   0.9
+  ],
+  "questions": [
+   "What area is the boutique in?",
+   "What area is the boutique in?",
+   "What area is the boutique in?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "store.district|store.location": {
+  "votes": [
+   0.89,
+   0.92,
+   0.9
+  ],
+  "questions": [
+   "What area is the store in?",
+   "What area is the store in?",
+   "What area is the store in?"
+  ],
+  "strength": 0.9033333333333333
+ },
+ "boutique|store": {
+  "votes": [
+   0.97,
+   0.98,
+   0.95
+  ],
+  "questions": [
+   "What shop is it?",
+   "Can you show me the shops?",
+   "What shops are there?"
+  ],
+  "strength": 0.9666666666666667
+ },
+ "boutique.manager_name|boutique.name": {
+  "votes": [
+   0.12,
+   0.52,
+   0.15
+  ],
+  "questions": [
+   "Who is the boutique person?",
+   "Who is the boutique contact?",
+   "Who is associated with the boutique?"
+  ],
+  "strength": 0.26333333333333336
+ },
+ "store.manager_name|store.name": {
+  "votes": [
+   0.12,
+   0.52,
+   0.15
+  ],
+  "questions": [
+   "Who is the store person?",
+   "Who is the store contact?",
+   "Who is associated with the store?"
+  ],
+  "strength": 0.26333333333333336
+ },
+ "employee.city|employee.name": {
+  "votes": [
+   0.22,
+   0.18,
+   0.1
+  ],
+  "questions": [
+   "Where is the employee from?",
+   "Where is the employee from?",
+   "Where is the employee from?"
+  ],
+  "strength": 0.16666666666666666
+ },
+ "evaluation.bonus|evaluation.year_awarded": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "hiring.is_full_time|hiring.start_from": {
+  "votes": [
+   0.42,
+   0.22,
+   0.2
+  ],
+  "questions": [
+   "What is the hiring status?",
+   "What is the hiring status?",
+   "What is the employee's status?"
+  ],
+  "strength": 0.28
+ },
+ "boutique.name|store.name": {
+  "votes": [
+   0.98,
+   0.96,
+   0.98
+  ],
+  "questions": [
+   "What is the shop name?",
+   "What is the shop name?",
+   "What is the shop called?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "boutique.location|store.location": {
+  "votes": [
+   0.98,
+   0.96,
+   0.98
+  ],
+  "questions": [
+   "What is the shop location?",
+   "What is the shop location?",
+   "Where is the shop?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "boutique.district|store.district": {
+  "votes": [
+   0.98,
+   0.96,
+   0.98
+  ],
+  "questions": [
+   "What district is the shop in?",
+   "What district is the shop in?",
+   "What area is the shop in?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "boutique.number_products|store.number_products": {
+  "votes": [
+   0.98,
+   0.96,
+   0.98
+  ],
+  "questions": [
+   "How many products does the shop have?",
+   "How many products does the shop have?",
+   "How many products does the shop have?"
+  ],
+  "strength": 0.9733333333333333
+ },
+ "boutique.manager_name|store.manager_name": {
+  "votes": [
+   0.98,
+   0.96,
+   0.98
+  ],
+  "questions": [
+   "Who manages the shop?",
+   "Who manages the shop?",
+   "Who manages the shop?"
+  ],
+  "strength": 0.9733333333333333
+ }
+}

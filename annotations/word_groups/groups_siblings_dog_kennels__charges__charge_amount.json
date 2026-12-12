@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "tables",
+  "members": [
+   "breeds",
+   "sizes"
+  ],
+  "entity": "dogs",
+  "phrases": [
+   "type of dog",
+   "kind of dog",
+   "class"
+  ],
+  "source": "siblings"
+ }
+]

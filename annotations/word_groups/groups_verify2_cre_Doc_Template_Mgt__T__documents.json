@@ -1,0 +1,145 @@
+{
+ "files.document_description|files.document_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "records.document_description|records.document_name": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "votes": [
+   0.95,
+   0.95,
+   0.94
+  ],
+  "questions": [
+   "What is the template's effective date?",
+   "What is the effective date for this template?",
+   "What are the dates for this template?"
+  ],
+  "strength": 0.9466666666666667
+ },
+ "ref_template_types.template_type_code|ref_template_types.template_type_description": {
+  "votes": [
+   0.9,
+   0.92,
+   0.9
+  ],
+  "questions": [
+   "What is the template type?",
+   "What is the template type?",
+   "What is the template type?"
+  ],
+  "strength": 0.9066666666666667
+ },
+ "files|records": {
+  "votes": [
+   0.0,
+   0.0,
+   0.96
+  ],
+  "questions": [
+   "",
+   "",
+   "Can you show me the documents?"
+  ],
+  "strength": 0.32
+ },
+ "paragraphs.other_details|paragraphs.paragraph_text": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "templates.template_details|templates.version_number": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "templates.date_effective_from|templates.date_effective_to|templates.template_details": {
+  "votes": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "questions": [
+   "",
+   "",
+   ""
+  ],
+  "strength": 0.0
+ },
+ "files.document_name|records.document_name": {
+  "votes": [
+   0.99,
+   0.99,
+   0.98
+  ],
+  "questions": [
+   "What is the document name?",
+   "What is the document name?",
+   "What is the document name?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "files.document_description|records.document_description": {
+  "votes": [
+   0.99,
+   0.99,
+   0.98
+  ],
+  "questions": [
+   "What is the document description?",
+   "What is the document description?",
+   "What is the document description?"
+  ],
+  "strength": 0.9866666666666667
+ },
+ "files.other_details|records.other_details": {
+  "votes": [
+   0.85,
+   0.75,
+   0.0
+  ],
+  "questions": [
+   "What are the other details?",
+   "What are the other details?",
+   ""
+  ],
+  "strength": 0.5333333333333333
+ }
+}

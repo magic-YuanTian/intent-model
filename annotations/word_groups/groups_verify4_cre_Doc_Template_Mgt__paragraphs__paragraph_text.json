@@ -1,0 +1,94 @@
+{
+ "documents.document_description|documents.document_name|documents.other_details": {
+  "alone": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "paragraphs.other_details|paragraphs.para_content|paragraphs.segment_text": {
+  "alone": [
+   4.0,
+   3.0,
+   0.0
+  ],
+  "all": 2.0,
+  "other": 1.0,
+  "strength": 0.9
+ },
+ "templates.date_effective_from|templates.date_effective_to": {
+  "alone": [
+   2.0,
+   0.0
+  ],
+  "all": 8.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "templates.template_details|templates.version_number": {
+  "alone": [
+   2.0,
+   5.0
+  ],
+  "all": 2.0,
+  "other": 1.0,
+  "strength": 0.7999999999999999
+ },
+ "documents|paragraphs": {
+  "alone": [
+   2.0,
+   7.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.39999999999999997
+ },
+ "ref_template_types|templates": {
+  "alone": [
+   2.0,
+   7.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ },
+ "documents.document_description|documents.document_name": {
+  "alone": [
+   1.0,
+   8.0
+  ],
+  "all": 0.0,
+  "other": 1.0,
+  "strength": 0.2000000000000001
+ },
+ "paragraphs.para_content|paragraphs.segment_text": {
+  "alone": [
+   6.0,
+   3.0
+  ],
+  "all": 1.0,
+  "other": 0.0,
+  "strength": 0.8
+ },
+ "templates.template_details|templates.template_type_code": {
+  "alone": [
+   8.0,
+   0.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.3999999999999999
+ },
+ "documents|templates": {
+  "alone": [
+   1.0,
+   7.0
+  ],
+  "all": 2.0,
+  "other": 0.0,
+  "strength": 0.6000000000000001
+ }
+}

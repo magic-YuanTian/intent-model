@@ -1,0 +1,72 @@
+{
+ "gig.concert_name|gig.theme": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "concert details"
+ },
+ "performance.concert_name|performance.theme": {
+  "duplicates": 0.02,
+  "alternatives": 0.18,
+  "parts": 0.05,
+  "different": 0.75,
+  "word": "concert details"
+ },
+ "stadium.location|stadium.name": {
+  "duplicates": 0.01,
+  "alternatives": 0.24,
+  "parts": 0.35,
+  "different": 0.4,
+  "word": "stadium"
+ },
+ "stadium.average|stadium.highest|stadium.lowest": {
+  "duplicates": 0.0,
+  "alternatives": 0.7200000000000001,
+  "parts": 0.18000000000000002,
+  "different": 0.10000000000000002,
+  "word": "attendance"
+ },
+ "gig|performance": {
+  "duplicates": 0.94,
+  "alternatives": 0.03,
+  "parts": 0.01,
+  "different": 0.02,
+  "word": "concert"
+ },
+ "singer.country|singer.name": {
+  "duplicates": 0.0,
+  "alternatives": 0.08,
+  "parts": 0.02,
+  "different": 0.9,
+  "word": "singer details"
+ },
+ "gig.concert_name|performance.concert_name": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "concert name"
+ },
+ "gig.theme|performance.theme": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "theme"
+ },
+ "gig.stadium_id|performance.stadium_id": {
+  "duplicates": 0.97,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.02,
+  "word": "stadium"
+ },
+ "gig.year|performance.year": {
+  "duplicates": 0.98,
+  "alternatives": 0.01,
+  "parts": 0.0,
+  "different": 0.01,
+  "word": "year"
+ }
+}
