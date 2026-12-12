@@ -49,6 +49,7 @@ def data(seed):
         out.append((x['q'],gtext(x['members'],x['kind'],more(x['db'],x['members'],ph),rng),1))
     n=len(rw)
     named=[r for r in rows if r['label']!='none']; none=[r for r in rows if r['label']=='none']
+    if TAB_FROM: none=[r for r in none if not (r['kind']=='tables' and from_tables(r.get('sql') or '')&{m.lower() for m in r['members']})]
     for r in rng.sample(named,min(len(named),3*n)): out.append((r['q'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng),1))
     for r in rng.sample(none,min(len(none),5*n)): out.append((r['q'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng),0))
     # an open question shown with a different group of the same database is 'none' for that group
@@ -64,6 +65,11 @@ def data(seed):
         extra=json.load(open(os.environ["READ_EXTRA"])); out+=[tuple(x) for x in extra]*int(os.environ.get("READ_EXTRA_X","1"))
         print('extra rows',len(extra),'x',os.environ.get("READ_EXTRA_X","1"),flush=True)
     rng.shuffle(out); return out
+def from_tables(sql):
+    """Tables a query reads (FROM / JOIN), lower case. A query that only counts rows names no column but still uses its table."""
+    import re
+    return {t.lower() for t in re.findall(r'\b(?:from|join)\s+([A-Za-z_]\w*)',sql,flags=re.I)}
+TAB_FROM=os.environ.get("TAB_FROM")=="1"              # table groups: a question is a 'none' row only if its query does not read the table
 def duplicates(rng,cap=6):
     """Duplicate-type groups (AmbiQT TRAIN split, Spider-train databases): one column or table is known
     under two synonymous names; a real question that uses it is 'open', one that does not is 'none'."""
@@ -80,14 +86,23 @@ def duplicates(rng,cap=6):
         if r['db'] not in used:
             try:
                 db=load_database(r['db']); cls=column_classes(db)
-                used[r['db']]=[(q,GR.used_columns(sql,db,cls)) for q,sql in gold[r['db']]]
+                used[r['db']]=[(q,GR.used_columns(sql,db,cls),from_tables(sql)) for q,sql in gold[r['db']]]
             except Exception: used[r['db']]=[]
         t=r['table'].lower(); c=(r['column'] or '').lower()
         mem=[f"{t}.{s}" for s in r['syn']] if r['kind']=='columns' else list(r['syn'])
         ph=(r['column'] or r['table']).replace('_',' ')
         out.append((r['q'],gtext(mem,r['kind'],ph,rng),2))
-        if r['kind']=='columns': neg=[q for q,u in used[r['db']] if u is not None and f"{t}.{c}" not in {x.lower() for x in u}]
-        else: neg=[q for q,u in used[r['db']] if u is not None and t not in {x.lower().split('.')[0] for x in u}]
+        if os.environ.get("DUP_STATED")=="1":              # the same question with the name replaced by one synonym states a reading
+            import re
+            m=re.search(r'\b'+re.escape(ph)+r'(?=(s|es)?\b)',r['q'],flags=re.I)
+            if m: out.append((r['q'][:m.start()]+rng.choice(r['syn']).replace('_',' ')+r['q'][m.end():],gtext(mem,r['kind'],ph,rng),1))
+        if r['kind']=='columns': neg=[q for q,u,_ in used[r['db']] if u is not None and f"{t}.{c}" not in {x.lower() for x in u}]
+        if os.environ.get("DUP_SPLIT")=="1" and r['kind']=='columns' and per[k]<=2:   # the same column stored in a table and in its side table
+            two=[f"{t}.{c}",f"{t}_{c}.{c}"]; rng.shuffle(two)
+            for tx in (f'E any: "{ph}" in several tables ; readings: '+" | ".join(two), gtext(two,'columns',ph,rng)):
+                out.append((r['q'],tx,2))
+                if neg: out.append((rng.choice(neg),tx,0))
+        else: neg=[q for q,u,ft in used[r['db']] if u is not None and t not in {x.lower().split('.')[0] for x in u} and not (TAB_FROM and t in ft)]
         if neg: out.append((rng.choice(neg),gtext(mem,r['kind'],ph,rng),0))
     print('duplicate-type pairs',collections.Counter(y for _,_,y in out),flush=True)
     return out

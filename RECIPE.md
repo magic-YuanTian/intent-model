@@ -1950,3 +1950,45 @@ Observation: the large encoder gains on the re-split test (82.8 against 79.3) an
 AMBROSIA wording, and finds fewer written BIRD questions (51 against 56) with fewer false alarms (6 against 10).
 On AmbiQT and BIRD a zero-shot Claude Opus 5.5 prompt scored higher in earlier measurements on samples (94.0 on 300 AmbiQT
 questions, 86.5 on the BIRD written questions); those were not rerun.
+
+## Closing the gap on AmbiQT and BIRD: diagnosis and first two runs (2026-12-12)
+
+Same sampled questions as the LLM baselines (`baseline_llm2.items("ambiqt")`, 150 + 150), final model EL10:
+
+| Set | Ours (EL10) | Claude Opus 5.5 | Claude Sonnet 5.5 |
+|---|---|---|---|
+| AmbiQT held-out, synonymous columns (150, 29 ambiguous) | 80.0 | 87.9 | 83.6 |
+| AmbiQT tables (150, 65 ambiguous) | 84.0 | 97.0 | 87.1 |
+| AmbiQT both (300) | 82.7 | 94.0 | 85.9 |
+| BIRD written (132) | 70.3 | 86.5 | 83.4 |
+
+Error breakdown of EL10 (full sets): most false flags come from word groups read as left open on clear questions
+(held-out 105 of 145, AMBROSIA word questions 135 of 208); most misses are "no group read as left open" although a strong
+group exists. Simple changes of the score rule (P(open) only, min, geometric mean) do not help on the development sets.
+
+Run ES10 = EL10 recipe + `DUP_STATED=1 DUP_SPLIT=1` (group_read.duplicates): 5,013 'stated' rows for synonym groups (the
+original name in the question replaced by one synonym) and 12,376 rows for "the same column stored in a table and its side
+table". Result: no overall gain.
+
+| Set | EL10 | ES10 |
+|---|---|---|
+| Re-split test, 440 | 82.8 | 81.1 |
+| Same, 100 sampled | 89.5 | 86.5 |
+| AMBROSIA test, original wording | 79.8 | 79.8 |
+| ambiqt-dev / heldout / tables (full) | 59.3 / 67.3 / 84.4 | 60.8 / 69.5 / 86.6 |
+| AmbiQT sample of 300 | 82.7 | 80.2 |
+| BIRD written: recall, false alarms | 51/88, 6/44 | 54/88, 6/44 |
+
+Split-table questions found: 179 -> 229 of 249, false flags on them 80 -> 92. Synonym-table questions unchanged (578 -> 575 of 637).
+Not adopted.
+
+Finding: a labelling error in the training rows of table groups. `GR.used_columns` returns the columns a query names, so a
+query that only counts rows (`SELECT count(*) FROM players`) "uses no table" and its question became a 'none' row for the
+group of that very table: 320 of 3,167 table-group negatives from the AmbiQT train rows and 756 of 9,182 real 'none' rows
+for table groups. Probe of EL10: "How many players are there?" with "tables: athletes | competitors ; words: players" gives
+P(not involved) = 1.00, while "List the names of all players." gives P(left open) = 1.00.
+Fix behind `TAB_FROM=1` (group_read.py): a question is a 'none' row for a table group only if its query does not read the
+table (FROM / JOIN). Run EU10 = EL10 recipe + `TAB_FROM=1` is training.
+
+Second observation from the same probe, not yet acted on: the long word list at inference ("words: players / competitors /
+women players / ...") lowers P(left open) from 1.00 to 0.31 against a single word; training shows one word.
