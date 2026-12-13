@@ -153,13 +153,9 @@ def ours(s, tag):
     I = items(s)
     if s == "amb440":
         F = pickle.load(open(CACHE / f"ext440_ours_{tag}.pkl", "rb")); return {x["id"]: D.score(F[(x["db"], x["q"])]) >= .5 for x in I}
-    if s == "amb3819":
-        import precise_compare as PC, detector_eval as DE, os
-        os.environ["JOINT_TAG"] = tag[:-2]
-        F = {}
-        for f in pickle.load(open(CACHE / f"detfeats_{tag}_ambrosia-test.pkl", "rb")): F[(f["db"], f["q"])] = f
-        T = pickle.load(open(CACHE / f"precise_test_{tag}.pkl", "rb")) if (CACHE / f"precise_test_{tag}.pkl").exists() else PC.test_feats()
-        F.update(T)
+    if s == "amb3819":                                   # vague: detfeats_<tag>_ambrosia-test; scope and attachment: evalkinds_<tag>_scope_att_test
+        F = {(f["db"], f["q"]): f for f in pickle.load(open(CACHE / f"detfeats_{tag}_ambrosia-test.pkl", "rb"))}
+        F.update(pickle.load(open(CACHE / f"evalkinds_{tag}_scope_att_test.pkl", "rb")))
         return {x["id"]: D.score(F[(x["db"], x["q"])]) >= .5 for x in I if (x["db"], x["q"]) in F}
     F = {(f["db"], f["q"]): f for f in pickle.load(open(CACHE / f"detfeats_{tag}_{s}.pkl", "rb"))}
     return {x["id"]: D.score(F[(x["db"], x["q"])]) >= .5 for x in I}

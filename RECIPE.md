@@ -2023,3 +2023,29 @@ Reading: ahead of the LLM by 10 to 12 points on structure, behind by 11 to 26 on
 moved word-level results by 1 to 3 points. The zero-shot Opus number on word questions is 94.2 on this sample and 81.8 on the
 "one word" part of the 100-question sample of the re-split test (12 ambiguous questions), so the 100-question sample
 understates the LLM there.
+
+## Complete evaluation on full test sets (2026-12-13)
+
+Setup and commands: `EXPERIMENTS.md`. Zero-shot LLM answers by Claude Code subagents (`full_llm.py`, one subagent per context,
+no database name in any prompt), IntentRL-4B with vLLM (`full_intentrl.py`), ours = joint_EU10 (DeBERTa-v3-large, label fix).
+`python full_llm.py report`.
+
+| Method | AMBROSIA 440 | AMBROSIA 3,819 | AmbiQT columns 1,534 | AmbiQT tables 2,024 | BIRD written 132 |
+|---|---|---|---|---|---|
+| Ours (EU10) | 80.4 | 80.9 | 70.0 | 87.7 | 70.7 |
+| Zero-shot Claude Opus 5.5 | 83.4 | 76.3 | 88.9 | 98.5 | 86.5 |
+| Zero-shot Claude Sonnet 5.5 | 61.7 | 49.1 | 91.6 | 81.9 | 83.4 |
+| IntentRL-4B | 70.1 | running | 32.6 | running | not run |
+
+AMBROSIA 3,819 by type (ours / Opus / Sonnet): each or shared 90.3 / 70.7 / 31.7; what a condition covers 88.4 / 89.7 / 43.6;
+one word, several columns or tables 65.2 / 71.7 / 66.8. On the 440: 91.7 / 74.1 / 44.2; 88.2 / 92.8 / 60.0; 65.5 / 87.8 / 75.5.
+
+Observations:
+- The earlier sampled AmbiQT LLM runs (94.0) showed the database name, which names the doubled column; without it Opus is
+  88.9 / 98.5 on the full sets, Sonnet 91.6 / 81.9. The leak did not change the conclusion: on AmbiQT the LLMs are ahead.
+- On the 100-question pilot Opus was 76.1; on all 440 it is 83.4. The pilot understated Opus.
+- BIRD LLM numbers are from the earlier run (questions of one database in one context, database names carry no answer).
+- Subagent cost of this evaluation: about 120 subagents, about 22M tokens in total.
+- Two subagents wrote answers in a wrong shape: one 440 answer was wrapped into the numbered form by hand from its own value.
+
+Two kinds of groups, EU10, 440 questions: both 80.4; rule groups only 71.3; word groups only 40.2 (one word: 65.5 / 29.6 / 74.0).
