@@ -2049,3 +2049,31 @@ Observations:
 - Two subagents wrote answers in a wrong shape: one 440 answer was wrapped into the numbered form by hand from its own value.
 
 Two kinds of groups, EU10, 440 questions: both 80.4; rule groups only 71.3; word groups only 40.2 (one word: 65.5 / 29.6 / 74.0).
+
+## Final comparison: four complete sets, pooled, by type, compute (2026-12-13)
+
+The 440-question re-split is dropped from the main table: 398 of its questions are in AMBROSIA's test split (3,819) and 42
+come from AMBROSIA's few-shot split, our development data. BIRD was rerun with the same zero-shot protocol as AmbiQT
+(questions of one database share a job, schema once, no database name): Opus 87.2, Sonnet 79.5.
+
+| Method | Parameters | AMBROSIA 3,819 | AmbiQT columns 1,534 | AmbiQT tables 2,024 | BIRD 132 | Pooled 7,509 |
+|---|---|---|---|---|---|---|
+| Zero-shot Claude Sonnet 5.5 | not public | 49.1 | 91.6 | 81.9 | 79.5 | 67.5 |
+| Zero-shot Claude Opus 5.5 | not public | 76.3 | 88.9 | 98.5 | 87.2 | 85.9 |
+| IntentRL-4B | 4.0B | 69.9 | 32.6 | 44.9 | running | |
+| Ours, DeBERTa-v3-base (AX10, before the label fix) | 184M | 78.3 | 63.9 | 86.1 | 72.5 | 79.4 |
+| Ours, DeBERTa-v3-large (EU10) | 435M | 80.9 | 70.0 | 87.7 | 70.7 | 81.9 |
+
+Pooled = F1 over all 7,509 questions together. A base encoder with the final recipe (EB210) is training.
+
+By ambiguity type (ours large / Opus / Sonnet / IntentRL-4B): each or all (AMBROSIA scope, 1,350) 90.3 / 70.7 / 31.7 / 77.0;
+filter scope (AMBROSIA attachment, 978) 88.4 / 89.7 / 43.6 / 67.0; vague word (AMBROSIA vague, 1,491) 65.2 / 71.7 / 66.8 / 64.7;
+synonym column (AmbiQT, 1,534) 70.0 / 88.9 / 91.6 / 32.6; synonym table (AmbiQT, 2,024) 87.7 / 98.5 / 81.9 / 44.9.
+Unstated cut-off appears only in BIRD (18 questions): ours finds 15, Opus 18, Sonnet 18.
+
+Compute (`flops.py`, forward FLOPs = 2 x non-embedding parameters x tokens; averages over the 7,509 questions): ours reads
+about 2,400 tokens per question (one short pair per group; BIRD 6,700): DeBERTa-v3-base 0.41 TFLOPs, DeBERTa-v3-large 1.47;
+IntentRL-4B about 960 prompt + 1,230 generated tokens, 16.0 TFLOPs. Claude parameter counts are not public.
+
+Two kinds of groups on AMBROSIA 3,819 (EU10): both 80.9; rule groups only 72.4; word groups only 34.5
+(vague word 65.2 / 21.2 / 68.8).

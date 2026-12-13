@@ -24,7 +24,7 @@ import offline_llm as OL
 from vector_index import CACHE
 
 PER_JOB, PER_BUNDLE, AGENT_TOKENS = 20, 2, 100_000   # inputs per job, jobs per bundle file, prompt tokens per subagent
-SETS = ("amb440", "amb3819", "ambiqt-heldout", "ambiqt-tables")
+SETS = ("amb440", "amb3819", "ambiqt-heldout", "ambiqt-tables", "bird")
 
 ZS_DB = """You are a careful data analyst. A user who cannot see the schema asks questions about this database.
 For each question decide whether it is AMBIGUOUS: it has two or more readings that a reasonable user
@@ -56,6 +56,10 @@ def items(s):
             r = R[i]; out.append(dict(id=i, db=r["db"], q=r["question"], y=bool(r["label"]), type=r["ambig_type"], ctx=seen[r["db"]], text=r["db_dump"].strip()))
             seen[r["db"]] += 1
         return out
+    if s == "bird":                                       # 132 questions written for 11 BIRD dev databases (E / O / X, or clear)
+        import bird_eval as BE
+        R = [r for r in BE.rows() if r["src"] == "written"]
+        return [dict(id=i, db=r["db"], q=r["q"], y=bool(r["label"]), type=r["kind"] or "clear", ctx=0, text=None) for i, r in enumerate(R)]
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "eval_sets", f"{s}.json")
     if os.path.exists(p):                                # the question list shipped with the repository (Spider-based, CC BY-SA)
         rows = [tuple(r) for r in json.load(open(p))]
@@ -157,6 +161,12 @@ def ours(s, tag):
         F = {(f["db"], f["q"]): f for f in pickle.load(open(CACHE / f"detfeats_{tag}_ambrosia-test.pkl", "rb"))}
         F.update(pickle.load(open(CACHE / f"evalkinds_{tag}_scope_att_test.pkl", "rb")))
         return {x["id"]: D.score(F[(x["db"], x["q"])]) >= .5 for x in I if (x["db"], x["q"]) in F}
+    if s == "bird":                                       # as tag_report.py: groups whose probe queries give the same result are cut
+        import filter_eval as FE_
+        P = json.load(open(CACHE / "group_probes_bird.json"))
+        FE_.OUT.update({db: ({tuple(g["members"]): g["outcome"] for g in gs if g["source"] != "schema rule"}, {g["name"]: g["outcome"] for g in gs if g["source"] == "schema rule"}) for db, gs in P.items()})
+        Fb = pickle.load(open(CACHE / f"bird_feats_{tag}.pkl", "rb"))
+        return {x["id"]: D.score(FE_.cut(Fb[x["db"], x["q"]], x["db"], ("same",))) >= .5 for x in I}
     F = {(f["db"], f["q"]): f for f in pickle.load(open(CACHE / f"detfeats_{tag}_{s}.pkl", "rb"))}
     return {x["id"]: D.score(F[(x["db"], x["q"])]) >= .5 for x in I}
 
@@ -166,7 +176,7 @@ def report():
     for s in SETS:
         I = {x["id"]: x for x in items(s)}
         systems = {}
-        for tag in ("EU10", "EL10"):
+        for tag in ("EU10", "EL10", "AX10"):
             try: systems[f"ours {tag}"] = ours(s, tag)
             except Exception as e: print(s, tag, "ours not available:", type(e).__name__, e)
         for m in ("opus", "sonnet"):
