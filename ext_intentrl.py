@@ -17,6 +17,9 @@ REPO, W = "data/baselines_ext/repos/intentRL/config", "data/baselines_ext/intent
 def dump(path, rows=True):
     """The authors' dump_database_raw + merge_all_insert_statements, re-written (same output format)."""
     con = sqlite3.connect(f"file:{path}?mode=ro", uri=True); ins, out = {}, ""
+    if not rows:                                                          # CREATE statements only (iterdump would read every row)
+        out = "".join(r[0].strip() + ";\n" for r in con.execute("SELECT sql FROM sqlite_master WHERE sql IS NOT NULL AND name NOT LIKE 'sqlite_%'"))
+        con.close(); return out
     for line in con.iterdump():
         if "INSERT INTO " in line:
             t = line[line.find("INSERT INTO ") + 12:line.find(" VALUES(")]
