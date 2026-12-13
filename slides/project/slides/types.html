@@ -1,15 +1,16 @@
 <section id="types" data-transition="fade">
 <h2>Result · by question type</h2>
-<p class="lead">F1 on the 100 test questions. LLM baselines with Claude Opus 5.5.</p>
-<table class="res">
-<tr class="head"><th style="width:36%">Question type</th><th style="width:12%" class="num">Ours</th><th style="width:12%" class="num">AIR</th><th style="width:14%" class="num">Zero-shot</th><th style="width:13%" class="num">AmbiSQL</th><th style="width:13%" class="num">IntentRL</th></tr>
-<tr><td>Each or shared<br><span class="ex2">found by a rule group</span></td><td class="num best">90.9</td><td class="num">84.8</td><td class="num warn">64.0</td><td class="num">84.8</td><td class="num">85.7</td></tr>
-<tr><td>What a condition covers<br><span class="ex2">found by a rule group</span></td><td class="num best">90.0</td><td class="num">72.0</td><td class="num">83.3</td><td class="num warn">64.3</td><td class="num">72.7</td></tr>
-<tr><td>One word, several columns or tables<br><span class="ex2">found by a word group</span></td><td class="num">87.0</td><td class="num best">88.0</td><td class="num">81.8</td><td class="num">73.3</td><td class="num">77.4</td></tr>
+<p class="lead">F1 on the AMBROSIA test split, 3,819 questions.</p>
+<table class="res-s">
+<tr class="head"><th style="width:40%">Question type</th><th style="width:12%" class="num">Questions</th><th style="width:16%" class="num">Ours</th><th style="width:16%" class="num">Claude Opus 5.5</th><th style="width:16%" class="num">Claude Sonnet 5.5</th></tr>
+<tr><td>Each or shared<br><span class="ex2">“equipment for each facility”: rule groups</span></td><td class="num">1,350</td><td class="num best">90.3</td><td class="num">70.7</td><td class="num warn">31.7</td></tr>
+<tr><td>What a condition covers<br><span class="ex2">“screenwriters and editors with 15 projects”: rule groups</span></td><td class="num">978</td><td class="num">88.4</td><td class="num best">89.7</td><td class="num warn">43.6</td></tr>
+<tr><td>One word, several columns or tables<br><span class="ex2">“safety measures”: equipment or training: word groups</span></td><td class="num">1,491</td><td class="num warn">65.2</td><td class="num best">71.7</td><td class="num">66.8</td></tr>
 </table>
 <div class="split">
-<p class="tag tag-off">Structure in the sentence: rules are ahead of every LLM system</p>
-<p class="tag tag-on">Word meaning: level with the strongest LLM system</p>
+<p class="tag tag-off">Structure: rule groups match or beat the strongest LLM</p>
+<p class="tag tag-on">Word meaning: our weakest type, 6.5 points behind Opus</p>
 </div>
-<aside>The same 100 questions split by type. On the two structural types, where the readings come from how the sentence combines things, the rule groups give 90.9 and 90.0. The LLM systems are uneven there: a zero-shot prompt with Opus reaches only 64.0 on each or shared, and AIR 72.0 on what a condition covers. On questions where one word fits several columns or tables, the LLM systems are at home; ours reaches 87.0 against 88.0 for AIR. The per-type numbers rest on 27 to 39 questions each, so differences of a few points are not reliable.</aside>
+<p class="small note">440 set: each or shared 91.7 vs 74.1 (Opus); condition covers 88.2 vs 92.8; one word 65.5 vs 87.8.</p>
+<aside>The three AMBROSIA question types on the 3,819-question test split. Where the readings come from how the sentence combines things, the rule groups built from the schema and data do the work: ours is 90.3 on each or shared, 20 points above Claude Opus 5.5, and level with Opus on what a condition covers. Claude Sonnet 5.5 is far behind on both. Where one word fits several columns or tables, ours is weakest, 65.2, against 71.7 for Opus. On the 440-question set the pattern is the same, with a larger gap on word questions. This is where the remaining work is.</aside>
 </section>

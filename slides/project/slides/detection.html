@@ -1,16 +1,17 @@
 <section id="detection" data-transition="fade">
-<h2>Result · against baselines</h2>
-<p class="lead">F1 on the same 100 test questions (37 ambiguous, 63 clear).</p>
-<div class="bars bars-w">
-<div class="bar"><p class="name">Ours<br><span class="sub2">DeBERTa-v3-large, no LLM online</span></p><div class="track"><div class="fill" style="width:89.5%"></div></div><p class="val">89.5</p></div>
-<div class="bar"><p class="name">AIR<br><span class="sub2">Claude Opus 5.5</span></p><div class="track"><div class="fill-grey" style="width:81.9%"></div></div><p class="val">81.9</p></div>
-<div class="bar"><p class="name">IntentRL-4B<br><span class="sub2">Qwen3-4B, fine-tuned</span></p><div class="track"><div class="fill-grey" style="width:79.5%"></div></div><p class="val">79.5</p></div>
-<div class="bar"><p class="name">Zero-shot prompt<br><span class="sub2">Claude Opus 5.5</span></p><div class="track"><div class="fill-grey" style="width:76.1%"></div></div><p class="val">76.1</p></div>
-<div class="bar"><p class="name">AmbiSQL<br><span class="sub2">Claude Opus 5.5</span></p><div class="track"><div class="fill-grey" style="width:74.7%"></div></div><p class="val">74.7</p></div>
-</div>
+<h2>Result · complete test sets</h2>
+<p class="lead">F1 on the ambiguous class. Every question of every set.</p>
+<table class="res-s">
+<tr class="head"><th style="width:26%">Method</th><th style="width:14%">LLM at query time</th><th style="width:12%" class="num">AMBROSIA 440</th><th style="width:12%" class="num">AMBROSIA 3,819</th><th style="width:12%" class="num">AmbiQT columns</th><th style="width:12%" class="num">AmbiQT tables</th><th style="width:12%" class="num">BIRD 132</th></tr>
+<tr class="ours"><td>Ours<br><span class="ex2">DeBERTa-v3-large, 435M</span></td><td>none</td><td class="num">80.4</td><td class="num best">80.9</td><td class="num">70.0</td><td class="num">87.7</td><td class="num">70.7</td></tr>
+<tr><td>Zero-shot prompt<br><span class="ex2">Claude Opus 5.5</span></td><td>every question</td><td class="num best">83.4</td><td class="num">76.3</td><td class="num">88.9</td><td class="num best">98.5</td><td class="num best">86.5</td></tr>
+<tr><td>Zero-shot prompt<br><span class="ex2">Claude Sonnet 5.5</span></td><td>every question</td><td class="num">61.7</td><td class="num">49.1</td><td class="num best">91.6</td><td class="num">81.9</td><td class="num">83.4</td></tr>
+<tr><td>IntentRL-4B<br><span class="ex2">Qwen3-4B, fine-tuned</span></td><td>4B model</td><td class="num">70.1</td><td class="num">running</td><td class="num">32.6</td><td class="num">running</td><td class="num">–</td></tr>
+</table>
 <div class="split">
-<p class="tag tag-off">+7.6 F1 over the best baseline</p>
-<p class="tag tag-on">With Sonnet 5.5 or Haiku 5.5 the LLM baselines fall to 27 – 56</p>
+<p class="tag tag-off">AMBROSIA 3,819: best of all systems, no LLM at query time</p>
+<p class="tag tag-on">AmbiQT and BIRD: behind the zero-shot LLMs</p>
 </div>
-<aside>The main comparison. Every system answers the same 100 questions sampled from the test set. Ours uses one encoder and no LLM online and reaches F1 89.5, precision 87.2, recall 91.9. The best baseline is AIR with Claude Opus 5.5 at 81.9, then IntentRL-4B with schema and sample rows at 79.5, a zero-shot prompt with Opus at 76.1 and AmbiSQL with Opus at 74.7. With smaller LLMs the baselines drop: AIR 41.3 with Sonnet and 26.7 with Haiku, zero-shot 56.2 and 51.6. Limits: 100 questions with 37 ambiguous ones, so one question is about 1.5 points of F1; one training run; AIR is our re-implementation from the paper.</aside>
+<p class="small note">BIRD: the LLMs judged the questions of one database in one context. “–”: not run.</p>
+<aside>The main table. Ours uses one encoder and no LLM at query time. On AMBROSIA's original test split, 3,819 questions, ours is the best system at 80.9, ahead of Claude Opus 5.5 at 76.3 and Claude Sonnet 5.5 at 49.1. On the 440-question re-split, Opus is ahead by 3 points. On AmbiQT and BIRD the LLMs are clearly ahead: Opus reaches 98.5 on the table questions and 88.9 on the column questions, Sonnet 91.6 on the column questions. These sets are about one schema element having a synonym, which is world knowledge that a large LLM has and a small encoder only partly has. IntentRL-4B is below ours on every set it was run on. On BIRD the LLM numbers come from an earlier run where all questions of one database were judged in one context.</aside>
 </section>

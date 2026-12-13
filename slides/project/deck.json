@@ -30,14 +30,10 @@
     "example",
     "setup",
     "detection",
-    "cost",
     "types",
-    "full",
-    "others",
     "ablation",
     "encoder",
     "offllm",
-    "hybrid",
     "next"
   ],
   "sections": {

@@ -11,6 +11,6 @@
 <p class="tag tag-off">Size alone does not explain it: bge-large is below DeBERTa-v3-base</p>
 <p class="tag tag-on">Clear questions flagged: 21.7% · 14.2% · 12.3% · 12.6%</p>
 </div>
-<p class="small note">One run each. The two large encoders use a smaller learning rate and batch size to fit one GPU. Training: about 1, 1.3, 2 and 3 hours.</p>
+<p class="small note">One run each, before the label correction of table groups. The two large encoders use a smaller learning rate and batch size to fit one GPU.</p>
 <aside>The method does not depend on one encoder, but the encoder matters. With the same data and recipe, a 23M sentence encoder reaches 70.6; it loses mostly on word questions, 51.6. DeBERTa-v3-base reaches 79.3, bge-large 78.4 and DeBERTa-v3-large 82.8. bge-large has almost twice the parameters of DeBERTa-v3-base and is not better, so the gain of DeBERTa-v3-large is not only size. Caveats: one run per encoder, and the two large encoders were trained with a smaller learning rate and batch size so that they fit on one GPU.</aside>
 </section>

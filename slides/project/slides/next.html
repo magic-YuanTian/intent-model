@@ -1,10 +1,10 @@
 <section id="next">
 <h2>Limits and next steps</h2>
 <div class="cards">
-<div class="step"><p class="n">1</p><h3>Word questions</h3><p class="d">69.6 F1 on the full test set, and most of the false flags. Rule groups fire on clear word questions</p></div>
-<div class="step"><p class="n">2</p><h3>LLM baselines on all 440</h3><p class="d">AIR, AmbiSQL and zero-shot have numbers on 100 questions. The sample is easier than the full set</p></div>
-<div class="step"><p class="n">3</p><h3>One run</h3><p class="d">Every model was trained once. Differences of 1 to 2 points are within run-to-run variation</p></div>
-<div class="step"><p class="n">4</p><h3>Beyond AMBROSIA</h3><p class="d">AmbiQT columns 67.3 and BIRD 70.3, behind a zero-shot LLM. Real user questions and human labels are still to do</p></div>
+<div class="step"><p class="n">1</p><h3>Word-level ambiguity</h3><p class="d">One word, several columns: 65 on AMBROSIA. Synonyms in the schema: 70 and 88 on AmbiQT, where Opus reaches 89 and 99</p></div>
+<div class="step"><p class="n">2</p><h3>AIR on all sets</h3><p class="d">Set up in the repository (EXPERIMENTS.md), running on a separate machine with an API key</p></div>
+<div class="step"><p class="n">3</p><h3>One run</h3><p class="d">Each model was trained once. Three runs of the same encoder span 80.4 to 82.8 on the 440 set</p></div>
+<div class="step"><p class="n">4</p><h3>Beyond benchmarks</h3><p class="d">Real user questions, human labels, and whether the listed readings help a user choose</p></div>
 </div>
-<aside>Four limits. First, questions where one word fits several columns or tables are at 69.6 on the full test set and carry most of our false flags. Second, the LLM baselines were run on 100 sampled questions because of token cost, and our own score is higher on that sample than on the full set, so the comparison with AIR should be repeated on all 440 questions. Third, every model was trained once. Fourth, the test questions come from one benchmark with generated databases; real user questions with human labels, and a study of whether the listed readings help a user, are still to do.</aside>
+<aside>Four limits. First, ambiguity at the level of one word: on AMBROSIA's word questions and on AmbiQT the zero-shot LLMs are ahead, because recognising that two column names mean the same thing is world knowledge. Second, AIR, the strongest published system, still has to be run on all sets; the code and the instructions are in the repository and the runs are on a separate machine. Third, each model was trained once; three trainings of the same encoder differ by up to 2.4 points on the 440 set. Fourth, the test questions come from benchmarks; real user questions with human labels, and a study of whether the listed readings help a user, are still to do.</aside>
 </section>

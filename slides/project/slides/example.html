@@ -1,28 +1,28 @@
 <section id="example" data-transition="fade">
 <h2>Online · worked example</h2>
 <div class="card">
-<p class="k">WORD GROUP, BUILT OFFLINE · TABLE materials · STRENGTH 0.83</p>
-<p class="v mono">month · year</p>
+<p class="k">WORD GROUP, BUILT OFFLINE · TABLE safety · STRENGTH 0.96</p>
+<p class="v mono">personal_protective_equipment · training_programs</p>
 </div>
 <div class="ex">
-<div class="question"><p class="q">When were the computers purchased?</p></div>
+<div class="question"><p class="q">What safety measures will the architect require?</p></div>
 <x-shape kind="arrow-right" class="arrow-on"></x-shape>
-<p class="pill pill-open">left open 0.89</p>
+<p class="pill pill-open">left open 0.75</p>
 <x-shape kind="arrow-right" class="arrow-on"></x-shape>
 <div class="verdict">
-<p class="v">Ambiguous · 0.83</p>
-<p class="small">min(0.89, 0.83) = 0.83 ≥ 0.5</p>
-<p class="small">readings: the month · the year</p>
+<p class="v">Ambiguous · 0.75</p>
+<p class="small">min(0.75, 0.96) = 0.75 ≥ 0.5</p>
+<p class="small">readings: protective equipment · training programs</p>
 </div>
-<div class="question"><p class="q">In what year were the computers purchased?</p></div>
+<div class="question"><p class="q">What training programs are required for the architect?</p></div>
 <x-shape kind="arrow-right" class="arrow-old"></x-shape>
-<p class="pill pill-named">left open 0.01</p>
+<p class="pill pill-named">left open 0.00</p>
 <x-shape kind="arrow-right" class="arrow-old"></x-shape>
 <div class="clear">
-<p class="v">Clear · 0.13</p>
+<p class="v">Clear · 0.11</p>
 <p class="small">the question states a reading</p>
 </div>
 </div>
-<p class="small note">Same database, another group: <span class="mono">month · year · quantity</span>, strength 0.02. The first question leaves it open at 0.54, and min(0.54, 0.02) = 0.02, so it does not flag.</p>
-<aside>Real numbers from the test set, final model. The database has a table of materials with a month column and a year column. Offline, the LLM proposed them as a word group and the judges rated it; its strength is 0.83. The first question asks "when", which fits both columns: the model gives left open 0.89, the group score is the smaller of 0.89 and 0.83, so 0.83, and the question is flagged with the two readings. The second question says "in what year": the model reads the group as stated, left open is 0.01, the highest score of any group in this question is 0.13, so the question is clear. The note shows what strength is for: a looser group with quantity in it is also read as left open by the first question, but its strength is 0.02, so it cannot flag.</aside>
+<p class="small note">Both questions are from the test set. A group with strength below 0.5 can never flag a question, however the question is worded.</p>
+<aside>Real numbers from the test set, final model. The database has a safety table with a column for personal protective equipment and a column for training programs. Offline, the LLM proposed them as a word group that "safety measures" can mean, and rated it strongly: strength 0.96. The first question asks for safety measures, which fits both columns: the reading model gives left open 0.75, the group score is the smaller of 0.75 and 0.96, so 0.75, and the question is flagged with the two readings. The second question names training programs: the model reads the group as stated, left open is 0.00, the highest score of any group is 0.11, so the question is clear.</aside>
 </section>
