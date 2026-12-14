@@ -34,6 +34,6 @@
 <x-shape kind="arrow-right" class="arr off"></x-shape>
 <div class="out clr"><p class="v">Clear</p><p class="code">nothing to ask</p></div>
 </div>
-<p class="small note">Score = how likely the question leaves that group open. Flagged if any score reaches 0.5. Real outputs of the final model.</p>
+<p class="small note">Score = how likely the question is ambiguous about that group. Flagged if any score reaches 0.5. Real outputs of the final model.</p>
 <aside>Three questions against the same gym database, with the real outputs of the final model. The gym database has 38 exclusive groups, 5 word groups and 33 rule groups. The model reads each question together with every group and gives each a score: how likely the question leaves that choice open. Two groups are shown, the other 36 stay below 0.5 for all three questions. "What classes does each gym offer?" leaves the each-or-all group fully open, so it is flagged with its two interpretations: per gym, or shared by all gyms. "How much does Ana Lopez earn?" leaves the vague-word group (hourly rate or monthly salary) open at 0.69, so it is flagged with hourly rate or monthly salary. "List the name and city of every gym" leaves nothing open, so it is clear. One model, one fixed threshold at 0.5, no LLM at query time.</aside>
 </section>

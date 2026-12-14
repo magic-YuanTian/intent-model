@@ -1,23 +1,13 @@
 <section id="training" data-transition="fade">
-<h2>Offline: training data</h2>
-<div class="tr2">
-<div class="tuse">
-<p class="th">WHAT WE TRAIN ON</p>
-<ul class="tlist">
-<li>Groups of the Spider training databases (no test database)</li>
-<li>Real Spider questions, labelled from their reference SQL</li>
-<li>LLM rewrites of them that leave a group open</li>
-<li>30% get a format sentence, e.g. “Just one table please.”</li>
-</ul>
-<p class="tbig">103,039 (question, group) pairs<br><span>one encoder, one run, about 3 hours on one GPU</span></p>
+<h2>Offline: training</h2>
+<p class="lead">A 3-class classifier. Input: a question + one group (here <span class="id">sales_in_billion</span> <b class="orw">OR</b> <span class="id">assets_in_billion</span>). Output: one probability per class.</p>
+<div class="tq3" style="grid-template-columns: 1fr 170px 330px 290px">
+<p class="h">QUESTION</p><p class="h">CORRECT CLASS</p><p class="h">WHY</p><p class="h">MODEL PREDICTION</p>
+<p class="q">“Show the names of employees that work for companies with <b>financials</b> bigger than 200.”</p><p class="a amb">Ambiguous</p><p class="w">“financials” could be sales <b class="orw">OR</b> assets</p><div class="po"><p class="hi">P(ambiguous) = 1.00</p><p>P(clear) = 0.00</p><p>P(unrelated) = 0.00</p></div>
+<p class="q">“List the names of companies by ascending number of <b>sales</b>.”</p><p class="a clr">Clear</p><p class="w">“sales” maps to one column</p><div class="po"><p>P(ambiguous) = 0.00</p><p class="hi">P(clear) = 1.00</p><p>P(unrelated) = 0.00</p></div>
+<p class="q">“Show the names of companies in the <b>banking or retailing industry</b>?”</p><p class="a unr">Unrelated</p><p class="w">needs neither column</p><div class="po"><p>P(ambiguous) = 0.00</p><p>P(clear) = 0.00</p><p class="hi">P(unrelated) = 1.00</p></div>
 </div>
-<div class="tex">
-<p class="th">ONE TRAINING GROUP</p>
-<p class="tg"><span class="id">sales_in_billion</span> <b class="orw">OR</b> <span class="id">assets_in_billion</span></p>
-<div class="trow"><p class="tl open">LEFT OPEN</p><p class="tq">“Show the names of employees that work for companies with financials bigger than 200.”<br><span>LLM rewrite</span></p></div>
-<div class="trow"><p class="tl stated">STATED</p><p class="tq">“List the names of companies by ascending number of sales.”<br><span>real Spider question</span></p></div>
-<div class="trow"><p class="tl none">NOT INVOLVED</p><p class="tq">“Show the names of companies in the banking or retailing industry?”<br><span>real Spider question</span></p></div>
-</div>
-</div>
-<aside>What the encoder is trained on. The groups of the Spider training databases, never a test database. Real Spider questions, labelled automatically against each group from their reference SQL: if the SQL uses one member, the question states it; if it uses none, the question does not involve the group. An LLM rewrites some of these questions so that they leave a group open. In 30 percent of the questions a format sentence such as "Just one table please" is added and the label stays; this fixed questions that end with a format request. Together 103,039 pairs of a question and a group, one encoder, one training run of about three hours on one GPU. The example on the right is one group of a training database, sales or assets of a company, with three of its training questions as they appear in the training data.</aside>
+<p class="small note" style="margin-top:28px">Training: cross-entropy, the target is 1 for the correct class and 0 for the other two. Online: score = P(ambiguous).</p>
+<div class="tsplit" style="width:1293px;box-sizing:border-box;margin-top:36px"><p><b>103,039</b> (question, group) pairs</p><p><b>Train:</b> 140 Spider databases</p><p><b>Test:</b> 842 other databases</p></div>
+<aside>The model is a three-way classifier, trained with cross-entropy. It reads a question together with one group and answers ambiguous, clear or unrelated. Ambiguous: the question needs this choice but does not say which member, like "financials", which could be sales or assets. Clear: the question needs the choice and names one member, like "sales". Unrelated: the question does not need the choice at all. Online only the probability of ambiguous is used as the score, so unrelated and clear questions both get a low score: in both cases there is nothing to ask the user. The three numbers on the slide are the final model's outputs on these three training questions. Why not two classes: separating clear from unrelated gives the model more signal about which questions use a group at all. The training examples come from the Spider training databases. Real Spider questions are labelled automatically from their reference SQL: if the SQL uses one member the question is clear, if it uses none it is unrelated. Ambiguous examples are made by an LLM that rewrites a real question so that the member is no longer named, here "sales" became "financials". In 30 percent of the questions a format sentence such as "Just one table please" is added and the label stays. Together 103,039 pairs, one encoder, one training run of about three hours on one GPU. Training and test are separate: 140 Spider training databases for training, 842 other databases of AMBROSIA, AmbiQT and BIRD for testing, with no database and no question shared.</aside>
 </section>

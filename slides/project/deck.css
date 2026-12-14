@@ -276,3 +276,28 @@ table.compact tr.ours td { font-weight: 600; }
 .tl.open { background: #FBE6D2; color: #8A3F08; } .tl.stated { background: #E4ECF6; color: #17487F; } .tl.none { background: #EEF0F3; color: #55606E; }
 .tq { font-size: 22px; line-height: 1.35; color: #16202E; }
 .tq span { font-size: 17px; color: #8A929C; }
+.g3 .band { padding: 14px 22px; } .g3 .band p { font-size: 30px; letter-spacing: 0.5px; } .g3 .band .ic { width: 44px; height: 44px; }
+.rtab td:first-child, .rtab th:first-child { text-align: left; } .rtab .pend { color: #8A929C; }
+.td { font-size: 15px; color: #8A929C; text-align: center; margin-top: 4px; line-height: 1.25; }
+.tsplit { display: flex; gap: 40px; align-items: center; margin-top: 40px; padding: 16px 24px; border-radius: 14px; background: #F3F5F8; }
+.tsplit p { font-size: 24px; color: #16202E; }
+.tsplit .tz { margin-left: auto; font-weight: 700; color: #1F5FA8; }
+.tgrp { font-size: 26px; font-weight: 700; letter-spacing: 1px; color: #1F5FA8; padding: 14px 22px; border: 2px solid #1F5FA8; border-radius: 14px; align-self: flex-start; }
+.tgrp .id { color: #16202E; font-size: 26px; } .tgrp .tgs { font-size: 20px; font-weight: 400; letter-spacing: 0; color: #55606E; }
+.tq3 { display: grid; grid-template-columns: 1fr 170px 330px 360px; column-gap: 24px; row-gap: 0; margin-top: 24px; align-items: center; }
+.tq3 p { padding: 14px 0; border-bottom: 1px solid #E3E6EA; }
+.tq3 .h { font-size: 16px; font-weight: 700; letter-spacing: 1.5px; color: #55606E; padding: 6px 0; }
+.tq3 .q { font-size: 23px; line-height: 1.35; color: #16202E; }
+.tq3 .q b { color: #B4560F; }
+.tq3 .a { font-size: 20px; font-weight: 700; text-align: center; border-radius: 10px; padding: 8px 0; border-bottom: none; align-self: center; }
+.tq3 .a.amb { background: #FBE6D2; color: #8A3F08; } .tq3 .a.clr { background: #E4ECF6; color: #17487F; } .tq3 .a.unr { background: #EEF0F3; color: #55606E; }
+.tq3 .w { font-size: 21px; color: #16202E; } .tq3 .s { font-size: 18px; color: #8A929C; line-height: 1.35; }
+.tq3 .pv { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 20px; color: #8A929C; display: flex; gap: 14px; }
+.tq3 .pv .hi { color: #16202E; font-weight: 700; }
+.tobj { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+.tobj .card { padding: 16px 22px; gap: 6px; }
+.tobj .card .k { font-size: 17px; letter-spacing: 1.5px; } .tobj .card .v { font-size: 23px; line-height: 1.35; }
+.wcell .wc { font-family: "JetBrains Mono", "Courier New", monospace; font-size: 19px; background: #F3F5F8; border-radius: 10px; padding: 8px 12px; }
+.tq3 .po { padding: 10px 0; border-bottom: 1px solid #E3E6EA; }
+.tq3 .po p { padding: 0; border: none; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 17px; line-height: 1.45; color: #9AA3AE; }
+.tq3 .po p.hi { color: #16202E; font-weight: 700; }

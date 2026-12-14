@@ -42,10 +42,11 @@
     "example",
     "setup",
     "detection",
+    "precision",
+    "recall",
     "types",
-    "cost",
     "ablation",
-    "offllm",
+    "ablation_ft",
     "next"
   ],
   "sections": {

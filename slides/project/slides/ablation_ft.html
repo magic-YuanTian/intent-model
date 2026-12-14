@@ -1,0 +1,11 @@
+<section id="ablation_ft" data-transition="fade">
+<h2>Ablation: fine-tuning the encoder</h2>
+<table class="res-s compact rtab" style="transform:translate(0, 30px)">
+<tr class="head"><th style="width:24%">Encoder</th><th style="width:9%" class="num">Params</th><th style="width:10%" class="num">AMBROSIA F1</th><th style="width:10%" class="num">AmbiQT columns F1</th><th style="width:10%" class="num">AmbiQT tables F1</th><th style="width:8%" class="num">BIRD F1</th><th style="width:10%" class="num">Overall P</th><th style="width:9%" class="num">Overall R</th><th style="width:10%" class="num">Overall F1</th></tr>
+<tr><td>DeBERTa-v3-base, original</td><td class="num">184M</td><td class="num">29.6</td><td class="num">24.3</td><td class="num">60.9</td><td class="num">80.0</td><td class="num">31.6</td><td class="num">65.3</td><td class="num">42.6</td></tr>
+<tr><td>DeBERTa-v3-large, original</td><td class="num">435M</td><td class="num">29.6</td><td class="num">23.6</td><td class="num">60.9</td><td class="num">80.0</td><td class="num">31.5</td><td class="num">65.1</td><td class="num">42.5</td></tr>
+<tr class="ours"><td style="font-weight:400">DeBERTa-v3-base, fine-tuned</td><td class="num" style="font-weight:400">184M</td><td class="num">80.2</td><td class="num">63.7</td><td class="num">87.4</td><td class="num">71.1</td><td class="num">75.7</td><td class="num">86.5</td><td class="num">80.8</td></tr>
+<tr class="ours"><td style="font-weight:400">DeBERTa-v3-large, fine-tuned</td><td class="num" style="font-weight:400">435M</td><td class="num">80.9</td><td class="num">70.0</td><td class="num">87.7</td><td class="num">70.7</td><td class="num">78.3</td><td class="num">85.8</td><td class="num">81.9</td></tr>
+</table>
+<aside>Does the training matter, or would the groups alone do the work? The same pipeline, the same groups and the same rule at 0.5, with the public pretrained DeBERTa-v3 encoder and untrained output heads, against the fine-tuned encoder. The difference is what our training adds. Without fine-tuning the encoder is close to random: overall F1 42.6 and 42.5 against 80.8 and 81.9. Its BIRD F1 of 80.0 comes from flagging every question, recall 100 and precision 66.7, which is just the share of ambiguous questions in BIRD.</aside>
+</section>

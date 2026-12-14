@@ -1,18 +1,18 @@
 <section id="idea" data-transition="fade">
 <h2>Pipeline</h2>
 <div class="lane">
-<p class="lanelab off">Offline<br>once per<br>database</p>
+<p class="lanelab off">Offline</p>
 <div class="step2 off" style="width:300px"><x-icon name="Database" class="ic"></x-icon><h3>Database</h3><p class="code">gym, class<br>gym_class<br>trainer, member</p></div>
 <x-shape kind="arrow-right" class="arr off"></x-shape>
-<div class="step2 off" style="width:300px"><x-icon name="Wrench" class="ic"></x-icon><h3>Rules + LLM</h3><p class="t">find every decision a question can leave open</p></div>
+<div class="step2 off" style="width:300px"><x-icon name="Wrench" class="ic"></x-icon><h3>Rules + LLM</h3></div>
 <x-shape kind="arrow-right" class="arr off"></x-shape>
 <div class="step2 off" style="flex:1"><x-icon name="Link" class="ic"></x-icon><h3>Exclusive group (SQL templates)</h3><p class="code">SELECT hourly_rate FROM trainer</p><p class="or">OR</p><p class="code">SELECT monthly_salary FROM trainer</p></div>
 </div>
 <div class="lane">
-<p class="lanelab on">Online<br>per<br>question</p>
-<div class="step2 on" style="width:300px"><x-icon name="Chat" class="ic"></x-icon><h3>Question</h3><p class="t">“How much does Ana Lopez earn?”</p></div>
+<p class="lanelab on">Online</p>
+<div class="step2 on" style="width:300px"><x-icon name="Chat" class="ic"></x-icon><h3>Question</h3><p class="t">“How much does Ana Lopez <b>earn</b>?”</p></div>
 <x-shape kind="arrow-right" class="arr on"></x-shape>
-<div class="step2 on" style="width:300px"><x-icon name="Lightning" class="ic"></x-icon><h3>Small model</h3><p class="t">reads the question with each group: is it left open?</p></div>
+<div class="step2 on" style="width:300px"><x-icon name="Lightning" class="ic"></x-icon><h3>Small model</h3></div>
 <x-shape kind="arrow-right" class="arr on"></x-shape>
 <div class="verdict2" style="flex:1"><p class="v">Ambiguous (0.69)</p><p class="t">“earn”: <span class="id">hourly_rate</span> <b class="orw">OR</b> <span class="id">monthly_salary</span></p></div>
 </div>

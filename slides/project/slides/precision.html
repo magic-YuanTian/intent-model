@@ -1,0 +1,14 @@
+<section id="precision" data-transition="fade">
+<h2>Result: precision</h2>
+<table class="res-s compact rtab" style="transform:translate(0, 30px)">
+<tr class="head"><th style="width:30%">Method</th><th style="width:10%" class="num">Parameters</th><th style="width:11%" class="num">AMBROSIA</th><th style="width:12%" class="num">AmbiQT columns</th><th style="width:12%" class="num">AmbiQT tables</th><th style="width:10%" class="num">BIRD</th><th style="width:15%" class="num">Overall (pooled)</th></tr>
+<tr><td>Zero-shot, Claude Haiku 5.5</td><td class="num">N/A</td><td class="num">59.7</td><td class="num">28.4</td><td class="num">40.0</td><td class="num best">100.0</td><td class="num">57.3</td></tr>
+<tr><td>Zero-shot, Claude Sonnet 5.5</td><td class="num">N/A</td><td class="num">60.6</td><td class="num best">86.2</td><td class="num">96.3</td><td class="num best">100.0</td><td class="num">79.0</td></tr>
+<tr><td>Zero-shot, Claude Opus 5.5</td><td class="num">N/A</td><td class="num">69.8</td><td class="num">80.0</td><td class="num best">98.1</td><td class="num best">100.0</td><td class="num best">81.3</td></tr>
+<tr><td>IntentRL-4B (Qwen3-4B, fine-tuned)</td><td class="num">4.0B</td><td class="num">55.5</td><td class="num">23.0</td><td class="num">49.3</td><td class="num">88.4</td><td class="num">49.4</td></tr>
+<tr><td>AIR (Claude Opus 5.5)</td><td class="num">N/A</td><td class="num pend">…</td><td class="num pend">…</td><td class="num pend">…</td><td class="num">97.7</td><td class="num pend">…</td></tr>
+<tr class="ours"><td style="font-weight:400">Ours w/ DeBERTa-v3-base (fine-tuned)</td><td class="num" style="font-weight:400">184M</td><td class="num">75.9</td><td class="num">52.8</td><td class="num">82.8</td><td class="num">86.9</td><td class="num">75.7</td></tr>
+<tr class="ours"><td style="font-weight:400">Ours w/ DeBERTa-v3-large (fine-tuned)</td><td class="num" style="font-weight:400">435M</td><td class="num best">76.9</td><td class="num">59.8</td><td class="num">85.9</td><td class="num">88.1</td><td class="num">78.3</td></tr>
+</table>
+<aside>Precision of every system on the same complete test sets as the F1 table. Of the questions a system flags, the share that is really ambiguous. Blank cells: not run yet. AIR has so far been run on BIRD only. The zero-shot LLMs are precise on BIRD and AmbiQT tables, and Claude Opus 5.5 has the highest recall overall. IntentRL-4B flags many questions: high recall on AMBROSIA, low precision. Ours keeps both precision and recall high on AMBROSIA and AmbiQT tables; on AmbiQT columns its precision is lower, and on BIRD its recall is lower.</aside>
+</section>

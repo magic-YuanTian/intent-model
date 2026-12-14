@@ -1,8 +1,8 @@
 <section id="groups" data-transition="fade">
 <h2>Exclusive groups = SQL templates</h2>
 <div class="g3">
-<div class="band w"><x-icon name="Lightbulb" class="ic"></x-icon><p>WORD GROUP, BUILT BY AN LLM, OFFLINE</p></div>
-<div class="band r"><x-icon name="Wrench" class="ic"></x-icon><p>RULE GROUPS, BUILT BY RULES FROM SCHEMA AND DATA, NO LLM</p></div>
+<div class="band w"><x-icon name="Lightbulb" class="ic"></x-icon><p>Word group (LLM)</p></div>
+<div class="band r"><x-icon name="Wrench" class="ic"></x-icon><p>Rule group (Rule-based)</p></div>
 <div class="gc w">
 <h3>Vague word</h3>
 <p class="found"><b>Found:</b> the LLM reads table <span class="id">trainer</span> and sees one everyday word fit <span class="id">hourly_rate</span> and <span class="id">monthly_salary</span></p>
@@ -22,6 +22,5 @@
 <p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">OR</p><p class="code">SELECT * FROM trainer ORDER BY<br>years_experience DESC LIMIT :k</p>
 </div>
 </div>
-<p class="small note">Exclusive: a query uses exactly one template of a group. Every group is kept only if its templates return different results on the data.</p>
 <aside>Three exclusive groups of the gym database, and how each was found. An exclusive group is one decision a query has to make, stored as alternative SQL templates; a query uses exactly one of them. Word groups need knowledge of how people talk, so an LLM builds them once per database: reading the trainer table, it sees that an everyday word like earn fits both the hourly rate and the monthly salary. The LLM also rates the group from 0 to 1 for how real the choice is. Rule groups follow from the structure of the schema and data, so fixed rules build them without an LLM: a many-to-many link between gyms and classes gives each or all, and an ordered number column gives a threshold. There are about four word groups and about 22 rule groups per database. Every group is checked on the data: its templates are run and the group is kept only if they give different results.</aside>
 </section>

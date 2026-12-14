@@ -1,16 +1,11 @@
 <section id="ablation" data-transition="fade">
 <h2>Ablation: two kinds of groups</h2>
-<p class="lead">F1 on the AMBROSIA test split (3,819) when only one kind of group is used. Same model, same rule.</p>
+<p class="lead">F1 on the AMBROSIA test split (3,819)</p>
 <table class="res">
 <tr class="head"><th style="width:34%">Intent space</th><th style="width:12%" class="num">All</th><th style="width:18%" class="num">Each or all</th><th style="width:18%" class="num">Filter scope</th><th style="width:18%" class="num">Vague word</th></tr>
 <tr class="ours"><td>Rule groups + word groups</td><td class="num best">80.9</td><td class="num">90.3</td><td class="num">88.4</td><td class="num">65.2</td></tr>
 <tr><td>Rule groups only</td><td class="num">72.4</td><td class="num">90.3</td><td class="num">88.4</td><td class="num warn">21.2</td></tr>
 <tr><td>Word groups only</td><td class="num">34.5</td><td class="num warn">0.0</td><td class="num warn">0.0</td><td class="num best">68.8</td></tr>
 </table>
-<div class="split">
-<p class="tag tag-off">Both kinds are needed: each covers what the other cannot</p>
-<p class="tag tag-on">On vague words the rule groups add false flags: 68.8 → 65.2</p>
-</div>
-<p class="small note">Rule groups: built from schema and data without an LLM. Word groups: proposed and rated by an LLM offline.</p>
 <aside>What each half of the intent space contributes, on the 3,819 AMBROSIA test questions with the final model. With rule groups only, the two "combined how" types are unchanged at 90.3 and 88.4 and vague-word questions fall to 21.2. With word groups only, the "combined how" types are not found at all and vague-word questions reach 68.8. So the two sources are complementary. The table also shows a remaining loss: on vague words the full system is at 65.2, below word groups alone, because rule groups fire on some clear questions.</aside>
 </section>
