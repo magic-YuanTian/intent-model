@@ -80,3 +80,13 @@ Suggested order: `amb440` first (the set of the published comparison), then the 
 
 Copy `.cache/full_flags_air_*.json` to `.cache/` on this server and run `python full_llm.py report`. The AIR rows appear
 next to the other systems on the same questions.
+
+### 5. Fidelity of the AIR re-implementation (read before running)
+
+Known differences from the paper: (1) `ext_llm.PER_JOB = 10` puts ten questions in one prompt, the paper makes one call per
+question; for an API run set `PER_JOB = 1` (the few-shot examples are then repeated in every call, so use prompt caching);
+(2) the paper's five few-shot examples are not published, ours are five AMBROSIA few-shot questions from databases outside
+the test split; (3) the 100-question pilot was answered by Claude Code subagents, not by plain API calls; (4) one Sonnet
+Adversary round (13 questions) was stopped by the provider and counted as "no new interpretation".
+Check first: run Claude Opus 5.5 on `amb440` (the setting the paper reports) and compare with the paper's numbers before
+running the other sets.
