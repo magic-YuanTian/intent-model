@@ -6,7 +6,7 @@
 <x-shape kind="arrow-right" class="arr off"></x-shape>
 <div class="step2 off" style="width:300px"><x-icon name="Wrench" class="ic"></x-icon><h3>Rules + LLM</h3><p class="t">find every decision a question can leave open</p></div>
 <x-shape kind="arrow-right" class="arr off"></x-shape>
-<div class="step2 off" style="flex:1"><x-icon name="Link" class="ic"></x-icon><h3>Exclusive group “Pay” = SQL templates</h3><p class="code">SELECT hourly_rate FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary FROM trainer</p></div>
+<div class="step2 off" style="flex:1"><x-icon name="Link" class="ic"></x-icon><h3>Exclusive group (SQL templates)</h3><p class="code">SELECT hourly_rate FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary FROM trainer</p></div>
 </div>
 <div class="lane">
 <p class="lanelab on">Online<br>per<br>question</p>
@@ -14,7 +14,7 @@
 <x-shape kind="arrow-right" class="arr on"></x-shape>
 <div class="step2 on" style="width:300px"><x-icon name="Lightning" class="ic"></x-icon><h3>Small model</h3><p class="t">reads the question with each group: is it left open?</p></div>
 <x-shape kind="arrow-right" class="arr on"></x-shape>
-<div class="verdict2" style="flex:1"><p class="v">Ambiguous · 0.69</p><p class="t">Pay group left open: hourly rate, or monthly salary? Ask the user</p></div>
+<div class="verdict2" style="flex:1"><p class="v">Ambiguous · 0.69</p><p class="t">“earn” could mean hourly_rate or monthly_salary: ask the user</p></div>
 </div>
-<aside>The whole method on one example database of a gym chain. Offline, once per database: rules on the schema and data, plus an LLM for everyday words, list every decision a question about this database can leave open. Each decision is an exclusive group, stored as alternative SQL templates: here, what someone earns is either the hourly rate or the monthly salary. Online, for each question: one small model reads the question together with each group and says whether the question leaves it open. "How much does Ana Lopez earn?" leaves the pay group open with 0.69, so the question is flagged and the two readings are shown. No LLM runs at query time.</aside>
+<aside>The whole method on one example database of a gym chain. Offline, once per database: rules on the schema and data, plus an LLM for everyday words, list every decision a question about this database can leave open. Each decision is an exclusive group, stored as alternative SQL templates: here, what someone earns is either the hourly rate or the monthly salary. Online, for each question: one small model reads the question together with each group and says whether the question leaves it open. "How much does Ana Lopez earn?" leaves the hourly rate or monthly salary group open with 0.69, so the question is flagged and the two readings are shown. No LLM runs at query time.</aside>
 </section>
