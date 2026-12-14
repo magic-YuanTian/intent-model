@@ -41,7 +41,7 @@ JS = r"""
       const runs = [];
       const walk = (n, bold, color) => {
         for (const c of n.childNodes) {
-          if (c.nodeType === 3) { if (c.textContent) runs.push({t: c.textContent.replace(/\s+/g, ' '), b: bold, col: color}); }
+          if (c.nodeType === 3) { if (c.textContent) runs.push({t: c.textContent.replace(/\s+/g, ' '), b: bold, col: color, f: getComputedStyle(c.parentElement).fontFamily.split(',')[0].replace(/['"]/g, '')}); }
           else if (c.tagName === 'BR') runs.push({t: '\n', b: bold, col: color});
           else if (c.nodeType === 1 && !['P','H1','H2','H3','DIV'].includes(c.tagName)) { const cs = getComputedStyle(c); walk(c, parseInt(cs.fontWeight) >= 600, col(cs.color)); }
         }
@@ -89,7 +89,7 @@ with sync_playwright() as p:
                         if j: para = tf.add_paragraph(); para.alignment = tf.paragraphs[0].alignment
                         if not part: continue
                         run = para.add_run(); run.text = part
-                        run.font.size = Pt(it["fs"] * 0.5); run.font.bold = r["b"]; run.font.name = {"Space Grotesk": "Arial", "Inter": "Arial", "JetBrains Mono": "Consolas"}.get(it["font"], "Arial")
+                        run.font.size = Pt(it["fs"] * 0.5); run.font.bold = r["b"]; run.font.name = {"Space Grotesk": "Arial", "Inter": "Arial", "JetBrains Mono": "Consolas"}.get(r.get("f") or it["font"], "Arial")
                         if r["col"]: run.font.color.rgb = rgb(r["col"])
             elif it["k"] == "table":
                 rows = it["rows"]; ncol = max(sum(c["span"] for c in r) for r in rows)
