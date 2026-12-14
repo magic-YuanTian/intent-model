@@ -4,7 +4,7 @@ body {
 }
 section {
   padding: 128px;
-  background: #F8F7F3;
+  background: #FFFFFF;
   display: flex;
   flex-direction: column;
 }
@@ -21,10 +21,10 @@ p { font-size: 32px; line-height: 1.35; }
 .spacer { flex: 1; }
 
 /* cover */
-.cover { background: #16202E; justify-content: center; }
-.cover h1 { color: #F8F7F3; }
-.cover .eyebrow { color: #F2A65A; }
-.cover .sub { color: #B9C4D0; margin-top: 40px; }
+.cover { background: #FFFFFF; justify-content: center; }
+.cover h1 { color: #16202E; }
+.cover .eyebrow { color: #B4560F; }
+.cover .sub { color: #55606E; margin-top: 40px; }
 
 /* what changed */
 .flow {
