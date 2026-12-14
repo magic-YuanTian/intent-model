@@ -247,3 +247,17 @@ table.compact tr.ours td { font-weight: 600; }
 .sb .sf { height: 16px; border-radius: 8px; background: #1F5FA8; max-width: 200px; flex: none; }
 .sb .sf.low { background: #9AA3AE; }
 .sb span { font-weight: 700; font-variant-numeric: tabular-nums; }
+.wg { display: grid; grid-template-columns: 300px 44px 1fr 44px 1fr 44px 300px; column-gap: 16px; row-gap: 12px; align-items: center; }
+.wg .wh { font-size: 18px; font-weight: 700; letter-spacing: 1.5px; color: #1F5FA8; line-height: 1.4; align-self: end; }
+.wg .wh span { font-size: 21px; font-weight: 600; letter-spacing: 0; color: #16202E; }
+.wschema { border: 2px solid #1F5FA8; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 8px; }
+.wschema .wk { font-size: 18px; font-weight: 700; letter-spacing: 1.5px; color: #55606E; }
+.wschema .code { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 20px; line-height: 1.5; color: #16202E; }
+.wcell { border: 2px solid #D5DAE1; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+.wcell .wsep { height: 1px; background: #E3E6EA; margin: 12px 0; }
+.wcell .wq { font-size: 22px; color: #55606E; }
+.wcell .wm { font-size: 22px; color: #16202E; }
+.wcell .wy { font-size: 24px; font-weight: 700; color: #1F5FA8; }
+.wcell .wn2 { font-size: 24px; font-weight: 700; color: #8A929C; }
+.wcell .wr { font-size: 20px; color: #55606E; }
+.wg .wh { align-self: start; min-height: 60px; }

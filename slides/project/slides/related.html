@@ -10,7 +10,7 @@
 <tr><td><a href="https://arxiv.org/abs/2606.11424">SOMA-SQL</a></td><td>Query log plus 8 to 9 LLM probes</td><td>query log</td><td>LLM</td></tr>
 <tr><td><a href="https://zenodo.org/records/21938237">PRECISE-LLM</a></td><td>Three rules on a dependency parse</td><td>nothing</td><td>rules</td></tr>
 <tr><td><a href="https://arxiv.org/abs/2212.08902">DTE</a></td><td>BERT tagger marks ambiguous words</td><td>nothing</td><td>BERT</td></tr>
-<tr class="ours"><td><b>Ours</b></td><td>Groups built offline, an encoder reads each question</td><td>exclusive groups</td><td>435M encoder</td></tr>
+<tr class="ours"><td><b>Ours</b></td><td>Groups built offline, an encoder reads each question</td><td>exclusive groups</td><td>184/435M encoder</td></tr>
 </table>
 <p class="refs">Used benchmarks: <a href="https://arxiv.org/abs/2406.19073">AMBROSIA (NeurIPS 2024)</a>, <a href="https://arxiv.org/abs/2310.13659">AmbiQT (EMNLP 2023)</a></p>
 <aside>Eight related systems on one table: how each works, what it builds per database before questions arrive, and what runs at query time, AIR, IntentRL, AmbiSQL and Disambiguate-First build nothing per database and run an LLM for every question. Bridge and SOMA-SQL build something offline, a graph of confusable columns and a synthetic query log, but an LLM still decides online. PRECISE-LLM and DTE use no LLM, but learn nothing about the database: three hand rules, or a BERT tagger on single tables. Ours builds exclusive groups once per database, checks on the data that their interpretations give different results, and uses one 435M encoder online with no LLM. We found no other method with this combination. Descriptions of Bridge and SOMA-SQL come from their preprints.</aside>
