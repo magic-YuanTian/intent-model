@@ -3,11 +3,11 @@
 <p class="lead">Rules read the schema and the data. No LLM. About 22 groups per test database.</p>
 <table class="res-s">
 <tr class="head"><th style="width:20%">Group</th><th style="width:28%">What the rule looks for</th><th style="width:26%">A question that leaves it open</th><th style="width:26%">Interpretations</th></tr>
-<tr><td>Each or all</td><td>two tables linked many-to-many in the data</td><td>“What equipment do we have for each facility?”</td><td>each facility’s own, or only what all share</td></tr>
-<tr><td>Filter scope</td><td>the same column in two tables</td><td>“screenwriters and editors with 15 projects”</td><td>the editors only, or both</td></tr>
-<tr><td>Join path</td><td>two foreign keys between the same tables</td><td>“flights of this airport”</td><td>departing, or arriving</td></tr>
-<tr><td>Aggregation</td><td>a one-to-many join, or a stored total</td><td>“How many customers ordered?”</td><td>count rows, or count distinct customers</td></tr>
-<tr><td>Threshold</td><td>an ordered column or a count per parent</td><td>“students with many pets”</td><td>above a fixed number, or the top few</td></tr>
+<tr><td>Each or all</td><td>two tables linked many-to-many in the data</td><td>“What equipment do we have for each facility?”</td><td>each facility’s own <b class="orw">OR</b> only what all share</td></tr>
+<tr><td>Filter scope</td><td>the same column in two tables</td><td>“screenwriters and editors with 15 projects”</td><td>the editors only <b class="orw">OR</b> both</td></tr>
+<tr><td>Join path</td><td>two foreign keys between the same tables</td><td>“flights of this airport”</td><td>departing <b class="orw">OR</b> arriving</td></tr>
+<tr><td>Aggregation</td><td>a one-to-many join, or a stored total</td><td>“How many customers ordered?”</td><td>count rows <b class="orw">OR</b> count distinct customers</td></tr>
+<tr><td>Threshold</td><td>an ordered column or a count per parent</td><td>“students with many pets”</td><td>above a fixed number <b class="orw">OR</b> the top few</td></tr>
 </table>
 <div class="split">
 <p class="tag tag-off">Same rules for every database</p>

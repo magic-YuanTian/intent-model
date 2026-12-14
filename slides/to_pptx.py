@@ -27,7 +27,8 @@ JS = r"""
     const [x, y, w, h] = box(e); if (w < 2 || h < 2) continue;
     const tag = e.tagName.toLowerCase();
     if (tag === 'table') {
-      const rows = [...e.rows].map(r => [...r.cells].map(c => ({t: c.innerText.trim(), b: parseInt(getComputedStyle(c).fontWeight) >= 600,
+      const cellRuns = c => { const rr = []; const w = (n, b, co, f) => { for (const k of n.childNodes) { if (k.nodeType === 3) { if (k.textContent) rr.push({t: k.textContent.replace(/\s+/g, ' '), b, col: co, f}); } else if (k.tagName === 'BR') rr.push({t: '\n', b, col: co, f}); else if (k.nodeType === 1) { const cs = getComputedStyle(k); w(k, parseInt(cs.fontWeight) >= 600, col(cs.color), cs.fontFamily.split(',')[0].replace(/['"]/g, '')); } } }; const cs = getComputedStyle(c); w(c, parseInt(cs.fontWeight) >= 600, col(cs.color), cs.fontFamily.split(',')[0].replace(/['"]/g, '')); return rr; };
+      const rows = [...e.rows].map(r => [...r.cells].map(c => ({t: c.innerText.trim(), runs: cellRuns(c), b: parseInt(getComputedStyle(c).fontWeight) >= 600,
         col: col(getComputedStyle(c).color), bg: col(getComputedStyle(c.parentElement).backgroundColor), fs: parseFloat(getComputedStyle(c).fontSize),
         al: getComputedStyle(c).textAlign, w: c.getBoundingClientRect().width, h: c.getBoundingClientRect().height, span: c.colSpan, rspan: c.rowSpan})));
       out.push({k: 'table', x, y, w, h, rows}); continue;
@@ -108,15 +109,23 @@ with sync_playwright() as p:
                             cell.merge(gt.cell(i + c["rspan"] - 1, j + c["span"] - 1))
                             for a in range(i, i + c["rspan"]):
                                 for bb in range(j, j + c["span"]): occupied.add((a, bb))
-                        cell.text = c["t"]; cell.vertical_anchor = MSO_ANCHOR.MIDDLE
+                        cell.vertical_anchor = MSO_ANCHOR.MIDDLE
                         cell.margin_left = cell.margin_right = Emu(int(10 * PX)); cell.margin_top = cell.margin_bottom = Emu(int(4 * PX))
                         if c["bg"]: cell.fill.solid(); cell.fill.fore_color.rgb = rgb(c["bg"])
                         else: cell.fill.solid(); cell.fill.fore_color.rgb = RGBColor(255, 255, 255)
-                        for pa in cell.text_frame.paragraphs:
-                            pa.alignment = {"center": PP_ALIGN.CENTER, "right": PP_ALIGN.RIGHT}.get(c["al"], PP_ALIGN.LEFT)
-                            for run in pa.runs:
-                                run.font.size = Pt(c["fs"] * 0.5); run.font.bold = c["b"]; run.font.name = "Arial"
-                                if c["col"]: run.font.color.rgb = rgb(c["col"])
+                        tf = cell.text_frame; tf.text = ""; pa = tf.paragraphs[0]
+                        al = {"center": PP_ALIGN.CENTER, "right": PP_ALIGN.RIGHT}.get(c["al"], PP_ALIGN.LEFT); pa.alignment = al
+                        rs = c["runs"]
+                        while rs and not rs[0]["t"].strip(): rs = rs[1:]
+                        for k, r in enumerate(rs):
+                            for jj, part in enumerate(r["t"].split("\n")):
+                                if jj: pa = tf.add_paragraph(); pa.alignment = al
+                                if k == 0: part = part.lstrip()
+                                if not part: continue
+                                run = pa.add_run(); run.text = part
+                                run.font.size = Pt(c["fs"] * 0.5); run.font.bold = r["b"]
+                                run.font.name = {"JetBrains Mono": "Consolas"}.get(r.get("f"), "Arial")
+                                if r["col"]: run.font.color.rgb = rgb(r["col"])
                         j += c["span"]
         m = re.search(r"<aside>(.*?)</aside>", open(f"project/slides/{sid}.html").read(), re.S)
         if m: sl.notes_slide.notes_text_frame.text = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()

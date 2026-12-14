@@ -7,19 +7,19 @@
 <h3>Vague word</h3>
 <p class="found"><b>Found:</b> the LLM reads table <span class="id">trainer</span> and sees one everyday word fit <span class="id">hourly_rate</span> and <span class="id">monthly_salary</span></p>
 <p class="q">“How much does Ana earn?”</p>
-<p class="code">SELECT hourly_rate FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary FROM trainer</p>
+<p class="code">SELECT hourly_rate FROM trainer</p><p class="or">OR</p><p class="code">SELECT monthly_salary FROM trainer</p>
 </div>
 <div class="gc r">
 <h3>Each or all</h3>
 <p class="found"><b>Found:</b> <span class="id">gym</span> ⟷ <span class="id">gym_class</span> ⟷ <span class="id">class</span> is many-to-many in the data</p>
 <p class="q">“What classes does each gym offer?”</p>
-<p class="code">SELECT gym_id, class_id FROM gym_class</p><p class="or">or</p><p class="code">SELECT class_id FROM gym_class<br>GROUP BY class_id HAVING COUNT(*)<br>= (SELECT COUNT(*) FROM gym)</p>
+<p class="code">SELECT gym_id, class_id FROM gym_class</p><p class="or">OR</p><p class="code">SELECT class_id FROM gym_class<br>GROUP BY class_id HAVING COUNT(*)<br>= (SELECT COUNT(*) FROM gym)</p>
 </div>
 <div class="gc r">
 <h3>Threshold</h3>
 <p class="found"><b>Found:</b> <span class="id">years_experience</span> is an ordered number column</p>
 <p class="q">“Who are the most experienced trainers?”</p>
-<p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">or</p><p class="code">SELECT * FROM trainer ORDER BY<br>years_experience DESC LIMIT :k</p>
+<p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">OR</p><p class="code">SELECT * FROM trainer ORDER BY<br>years_experience DESC LIMIT :k</p>
 </div>
 </div>
 <p class="small note">Exclusive: a query uses exactly one template of a group. Every group is kept only if its templates return different results on the data.</p>
