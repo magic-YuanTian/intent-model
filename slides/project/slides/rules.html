@@ -2,7 +2,7 @@
 <h2>Offline: rule groups</h2>
 <p class="lead">Rules read the schema and the data. No LLM. About 22 groups per test database.</p>
 <table class="res-s">
-<tr class="head"><th style="width:20%">Group</th><th style="width:28%">What the rule looks for</th><th style="width:26%">A question that leaves it open</th><th style="width:26%">Readings</th></tr>
+<tr class="head"><th style="width:20%">Group</th><th style="width:28%">What the rule looks for</th><th style="width:26%">A question that leaves it open</th><th style="width:26%">Interpretations</th></tr>
 <tr><td>Each or all</td><td>two tables linked many-to-many in the data</td><td>“What equipment do we have for each facility?”</td><td>each facility’s own, or only what all share</td></tr>
 <tr><td>Filter scope</td><td>the same column in two tables</td><td>“screenwriters and editors with 15 projects”</td><td>the editors only, or both</td></tr>
 <tr><td>Join path</td><td>two foreign keys between the same tables</td><td>“flights of this airport”</td><td>departing, or arriving</td></tr>
@@ -11,7 +11,7 @@
 </table>
 <div class="split">
 <p class="tag tag-off">Same rules for every database</p>
-<p class="tag tag-on">Each reading is stored as a SQL template</p>
+<p class="tag tag-on">Each interpretation is stored as a SQL template</p>
 </div>
 <aside>Rule groups cover the cells of the taxonomy that follow from structure. Each or all: when two tables are linked through a third table and the link is many-to-many in the stored rows, a question about "each" can mean every one with its own, or only what all have in common. Filter scope: when two tables have the same column, a condition after "A and B" can cover the last one or both. Join path: two foreign keys between the same two tables. Aggregation: over a one-to-many join a count can be over rows or over distinct things, and a stored total can be read or recomputed. Threshold: a gradable word on an ordered column. The rules are the same for every database and were not written for a benchmark. The test databases have 22 rule groups on average.</aside>
 </section>
