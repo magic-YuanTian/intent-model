@@ -34,6 +34,10 @@ JS = r"""
       out.push({k: 'table', x, y, w, h, rows}); continue;
     }
     if (e.closest('table')) continue;
+    if (tag === 'ul' || tag === 'ol') { const ls = getComputedStyle(e.querySelector('li') || e);
+      out.push({k: 'list', x, y, w, h, items: [...e.querySelectorAll(':scope > li')].map(li => li.innerText.trim()), fs: parseFloat(ls.fontSize), col: col(ls.color),
+        gap: parseFloat(s.rowGap) || 0}); continue; }
+    if (e.closest('ul, ol')) continue;
     if (tag === 'x-shape') { out.push({k: 'arrow', x, y, w, h, fill: col(s.backgroundColor)}); continue; }
     const bg = col(s.backgroundColor), bw = parseFloat(s.borderTopWidth) || 0, bc = col(s.borderTopColor);
     if (bg || (bw > 0 && bc)) out.push({k: 'rect', x, y, w, h, fill: bg, line: bw > 0 ? bc : null, lw: bw, r: parseFloat(s.borderTopLeftRadius) || 0});
@@ -92,6 +96,17 @@ with sync_playwright() as p:
                         run = para.add_run(); run.text = part
                         run.font.size = Pt(it["fs"] * 0.5); run.font.bold = r["b"]; run.font.name = {"Space Grotesk": "Arial", "Inter": "Arial", "JetBrains Mono": "Consolas"}.get(r.get("f") or it["font"], "Arial")
                         if r["col"]: run.font.color.rgb = rgb(r["col"])
+            elif it["k"] == "list":
+                from pptx.oxml.ns import qn
+                tb = sl.shapes.add_textbox(x, y, w, h); tf = tb.text_frame; tf.word_wrap = True
+                for j, t in enumerate(it["items"]):
+                    pa = tf.paragraphs[0] if j == 0 else tf.add_paragraph()
+                    run = pa.add_run(); run.text = t; run.font.size = Pt(it["fs"] * 0.5); run.font.name = "Arial"
+                    if it["col"]: run.font.color.rgb = rgb(it["col"])
+                    pPr = pa._p.get_or_add_pPr(); pPr.set("marL", str(int(36 * PX))); pPr.set("indent", str(int(-30 * PX)))
+                    sp = pPr.makeelement(qn("a:spcBef"), {}); pts = sp.makeelement(qn("a:spcPts"), {"val": str(int(it["gap"] * 0.5 * 100)) if j else "0"}); sp.append(pts); pPr.append(sp)
+                    bc = pPr.makeelement(qn("a:buClr"), {}); c = bc.makeelement(qn("a:srgbClr"), {"val": "B4560F"}); bc.append(c); pPr.append(bc)
+                    pPr.append(pPr.makeelement(qn("a:buChar"), {"char": "•"}))
             elif it["k"] == "table":
                 rows = it["rows"]; ncol = max(sum(c["span"] for c in r) for r in rows)
                 gt = sl.shapes.add_table(len(rows), ncol, x, y, w, h).table

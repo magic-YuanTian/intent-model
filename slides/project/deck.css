@@ -234,3 +234,6 @@ table.compact tr.ours td { font-weight: 600; }
 .b2 { grid-template-columns: 330px 1fr 64px; }
 .b2 .gl .gi { white-space: nowrap; }
 .b2 .gl .gi .orw { font-size: 13px; color: #B4560F; padding: 0 3px; }
+.nextlist { margin: 0; padding-left: 40px; display: flex; flex-direction: column; gap: 28px; }
+.nextlist li { font-size: 34px; line-height: 1.35; color: #16202E; padding-left: 8px; }
+.nextlist li::marker { color: #B4560F; }
