@@ -1,13 +1,13 @@
 <section id="taxonomy" data-transition="fade">
 <h2>Taxonomy</h2>
 <table class="res-s">
-<tr class="head"><th style="width:22%">Type</th><th style="width:40%">Description</th><th style="width:38%">Example</th></tr>
-<tr><td><b>Vague word</b><br><span class="ex2">which one?</span></td><td>One word fits several columns or tables</td><td>“safety measures”: equipment, or training</td></tr>
-<tr><td><b>Synonym</b><br><span class="ex2">which one?</span></td><td>Two columns or tables mean the same thing</td><td>“players”: athletes, or competitors</td></tr>
-<tr><td><b>Join path</b><br><span class="ex2">which one?</span></td><td>Two ways to link the same tables</td><td>“flights of this airport”: departing, or arriving</td></tr>
-<tr><td><b>Each or all</b><br><span class="ex2">combined how?</span></td><td>Per item, or shared by all items</td><td>“classes each gym offers”</td></tr>
-<tr><td><b>Filter scope</b><br><span class="ex2">combined how?</span></td><td>A condition after “A and B” covers B, or both</td><td>“screenwriters and editors with 15 projects”</td></tr>
-<tr><td><b>Unstated cut-off</b><br><span class="ex2">where is the line?</span></td><td>A vague amount with no threshold</td><td>“big spenders”, “recent orders”</td></tr>
+<tr class="head"><th style="width:18%">Type</th><th style="width:30%">Description</th><th style="width:52%">Example and its two readings</th></tr>
+<tr><td><b>Vague word</b><br><span class="ex2">which one?</span></td><td>One word fits several columns or tables</td><td>“What safety measures will the architect need?”<br><span class="ex2">2 readings: protective_equipment, or training_programs</span></td></tr>
+<tr><td><b>Synonym</b><br><span class="ex2">which one?</span></td><td>Two columns or tables mean the same thing</td><td>“How many players are there?”<br><span class="ex2">2 readings: the athletes table, or the competitors table</span></td></tr>
+<tr><td><b>Join path</b><br><span class="ex2">which one?</span></td><td>Two ways to link the same tables</td><td>“List the flights of this airport.”<br><span class="ex2">2 readings: flights leaving it, or flights arriving at it</span></td></tr>
+<tr><td><b>Each or all</b><br><span class="ex2">combined how?</span></td><td>Per item, or shared by all items</td><td>“What classes does each gym offer?”<br><span class="ex2">2 readings: each gym’s own classes, or only classes all gyms share</span></td></tr>
+<tr><td><b>Filter scope</b><br><span class="ex2">combined how?</span></td><td>A condition after “A and B” covers B, or both</td><td>“Show screenwriters and editors with 15 projects.”<br><span class="ex2">2 readings: “with 15 projects” applies to editors only, or to both</span></td></tr>
+<tr><td><b>Unstated cut-off</b><br><span class="ex2">where is the line?</span></td><td>A vague amount with no threshold</td><td>“Which customers are big spenders?”<br><span class="ex2">2 readings: spent above some amount, or the top few spenders</span></td></tr>
 </table>
 <p class="small note">A question counts as ambiguous only if its readings give different results on the database.</p>
 <aside>Six types of ambiguity, grouped by what is unclear. Which one: a vague word that fits several columns or tables, a synonym where two columns or tables mean the same thing, or a join path where two links connect the same tables. Combined how: each or all, where "each" can mean per item or shared by all, and filter scope, where a condition after "A and B" can cover B only or both. Where is the line: an unstated cut-off such as "big spenders". The vague-word and synonym types come from word groups that an LLM builds offline; the other types come from rule groups built from the schema and data without an LLM. A question counts as ambiguous only if its readings give different results on the database.</aside>
