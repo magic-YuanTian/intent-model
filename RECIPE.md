@@ -2060,7 +2060,7 @@ come from AMBROSIA's few-shot split, our development data. BIRD was rerun with t
 |---|---|---|---|---|---|---|
 | Zero-shot Claude Sonnet 5.5 | not public | 49.1 | 91.6 | 81.9 | 79.5 | 67.5 |
 | Zero-shot Claude Opus 5.5 | not public | 76.3 | 88.9 | 98.5 | 87.2 | 85.9 |
-| IntentRL-4B | 4.0B | 69.9 | 32.6 | 44.9 | running | |
+| IntentRL-4B | 4.0B | 69.9 | 32.6 | 44.9 | 77.7 | 57.9 |
 | Ours, DeBERTa-v3-base (AX10, before the label fix) | 184M | 78.3 | 63.9 | 86.1 | 72.5 | 79.4 |
 | Ours, DeBERTa-v3-large (EU10) | 435M | 80.9 | 70.0 | 87.7 | 70.7 | 81.9 |
 

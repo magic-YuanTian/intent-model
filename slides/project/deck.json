@@ -31,8 +31,8 @@
     "setup",
     "detection",
     "types",
+    "cost",
     "ablation",
-    "encoder",
     "offllm",
     "next"
   ],

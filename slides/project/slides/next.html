@@ -1,9 +1,9 @@
 <section id="next">
 <h2>Limits and next steps</h2>
 <div class="cards">
-<div class="step"><p class="n">1</p><h3>Word-level ambiguity</h3><p class="d">One word, several columns: 65 on AMBROSIA. Synonyms in the schema: 70 and 88 on AmbiQT, where Opus reaches 89 and 99</p></div>
+<div class="step"><p class="n">1</p><h3>Word-level ambiguity</h3><p class="d">Vague word 65, synonym column 70, synonym table 88. Claude Opus 5.5 reaches 72, 89 and 99</p></div>
 <div class="step"><p class="n">2</p><h3>AIR on all sets</h3><p class="d">Set up in the repository (EXPERIMENTS.md), running on a separate machine with an API key</p></div>
-<div class="step"><p class="n">3</p><h3>One run</h3><p class="d">Each model was trained once. Three runs of the same encoder span 80.4 to 82.8 on the 440 set</p></div>
+<div class="step"><p class="n">3</p><h3>One run</h3><p class="d">Each model was trained once. Three trainings of the same encoder differ by up to 2.4 F1</p></div>
 <div class="step"><p class="n">4</p><h3>Beyond benchmarks</h3><p class="d">Real user questions, human labels, and whether the listed readings help a user choose</p></div>
 </div>
 <aside>Four limits. First, ambiguity at the level of one word: on AMBROSIA's word questions and on AmbiQT the zero-shot LLMs are ahead, because recognising that two column names mean the same thing is world knowledge. Second, AIR, the strongest published system, still has to be run on all sets; the code and the instructions are in the repository and the runs are on a separate machine. Third, each model was trained once; three trainings of the same encoder differ by up to 2.4 points on the 440 set. Fourth, the test questions come from benchmarks; real user questions with human labels, and a study of whether the listed readings help a user, are still to do.</aside>

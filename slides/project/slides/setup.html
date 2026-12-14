@@ -2,16 +2,16 @@
 <h2>Evaluation setup</h2>
 <table class="res-s">
 <tr class="head"><th style="width:30%">Test set</th><th style="width:44%">Example of an ambiguous question</th><th style="width:13%" class="num">Questions</th><th style="width:13%" class="num">Ambiguous</th></tr>
-<tr><td>AMBROSIA, re-split used by IntentRL and AIR</td><td>“What equipment do we have for each facility?”</td><td class="num">440</td><td class="num">131</td></tr>
-<tr><td>AMBROSIA, original test split</td><td>“Show all screenwriters and editors with 15 completed projects.”</td><td class="num">3,819</td><td class="num">1,149</td></tr>
+<tr><td>AMBROSIA, test split</td><td>“Show all screenwriters and editors with 15 completed projects.”</td><td class="num">3,819</td><td class="num">1,149</td></tr>
 <tr><td>AmbiQT, synonymous columns</td><td>“List the ensemble name of each orchestra.” (ensemble_name or band_name)</td><td class="num">1,534</td><td class="num">224</td></tr>
-<tr><td>AmbiQT, synonymous or split tables</td><td>“How many players are there?” (athletes or competitors)</td><td class="num">2,024</td><td class="num">886</td></tr>
+<tr><td>AmbiQT, synonymous tables</td><td>“How many players are there?” (athletes or competitors)</td><td class="num">2,024</td><td class="num">886</td></tr>
 <tr><td>BIRD, 11 unseen databases</td><td>“How many schools are there in Fresno?” (city or county)</td><td class="num">132</td><td class="num">88</td></tr>
+<tr class="ours"><td>All</td><td>no test database or question is used in training</td><td class="num">7,509</td><td class="num">2,347</td></tr>
 </table>
 <div class="split">
 <p class="tag tag-off">Task: question + database → ambiguous or clear (F1)</p>
 <p class="tag tag-on">Baselines: zero-shot Claude Opus 5.5 and Sonnet 5.5, IntentRL-4B</p>
 </div>
 <p class="small note">Every question of every set. No prompt shows the database name (it reveals the ambiguous word). On AMBROSIA a question and its clear rewrites never share an LLM context.</p>
-<aside>Five test sets, every question, nothing sampled. AMBROSIA in two forms: the 440-question re-split that IntentRL and AIR report on, and the original test split with 3,819 questions; in both, the clear questions are rewrites of the ambiguous ones that state a reading. AmbiQT has two parts: a column with a synonym in the schema, and a table with a synonym or split into two. BIRD: 132 questions written for 11 databases that were never used in development. No test database or question is used in training. Baselines: a zero-shot prompt with the schema and data, run with two Claude models on every question, and IntentRL-4B run locally. The LLM never sees the database name, because AMBROSIA and AmbiQT names give away the answer. AIR is being run on a separate machine and will be added.</aside>
+<aside>Four test sets, every question, nothing sampled: 7,509 questions, 2,347 of them ambiguous. AMBROSIA's test split, where the clear questions are rewrites of the ambiguous ones that state a reading. AmbiQT, where a column or a table has a synonym in the schema. BIRD, 132 questions written for 11 databases never used in development. The literature also reports on a 440-question re-split of AMBROSIA; 398 of its questions are in the 3,819 and 42 come from AMBROSIA's few-shot split, which we used for development, so we report the full test split instead. Baselines: a zero-shot prompt with the schema and data, run with two Claude models on every question, and IntentRL-4B, the released fine-tuned model, run locally. The LLM never sees the database name. AIR is being run on a separate machine.</aside>
 </section>

@@ -1,17 +1,18 @@
 <section id="detection" data-transition="fade">
 <h2>Result · complete test sets</h2>
-<p class="lead">F1 on the ambiguous class. Every question of every set.</p>
+<p class="lead">F1 on the ambiguous class. Pooled = all 7,509 questions together.</p>
 <table class="res-s">
-<tr class="head"><th style="width:26%">Method</th><th style="width:14%">LLM at query time</th><th style="width:12%" class="num">AMBROSIA 440</th><th style="width:12%" class="num">AMBROSIA 3,819</th><th style="width:12%" class="num">AmbiQT columns</th><th style="width:12%" class="num">AmbiQT tables</th><th style="width:12%" class="num">BIRD 132</th></tr>
-<tr class="ours"><td>Ours<br><span class="ex2">DeBERTa-v3-large, 435M</span></td><td>none</td><td class="num">80.4</td><td class="num best">80.9</td><td class="num">70.0</td><td class="num">87.7</td><td class="num">70.7</td></tr>
-<tr><td>Zero-shot prompt<br><span class="ex2">Claude Opus 5.5</span></td><td>every question</td><td class="num best">83.4</td><td class="num">76.3</td><td class="num">88.9</td><td class="num best">98.5</td><td class="num best">86.5</td></tr>
-<tr><td>Zero-shot prompt<br><span class="ex2">Claude Sonnet 5.5</span></td><td>every question</td><td class="num">61.7</td><td class="num">49.1</td><td class="num best">91.6</td><td class="num">81.9</td><td class="num">83.4</td></tr>
-<tr><td>IntentRL-4B<br><span class="ex2">Qwen3-4B, fine-tuned</span></td><td>4B model</td><td class="num">70.1</td><td class="num">running</td><td class="num">32.6</td><td class="num">running</td><td class="num">–</td></tr>
+<tr class="head"><th style="width:24%">Method</th><th style="width:12%" class="num">Parameters</th><th style="width:12%" class="num">AMBROSIA</th><th style="width:13%" class="num">AmbiQT columns</th><th style="width:13%" class="num">AmbiQT tables</th><th style="width:12%" class="num">BIRD</th><th style="width:14%" class="num">Pooled</th></tr>
+<tr><td>Zero-shot, Claude Sonnet 5.5</td><td class="num">not public</td><td class="num">49.1</td><td class="num best">91.6</td><td class="num">81.9</td><td class="num">79.5</td><td class="num">67.5</td></tr>
+<tr><td>Zero-shot, Claude Opus 5.5</td><td class="num">not public</td><td class="num">76.3</td><td class="num">88.9</td><td class="num best">98.5</td><td class="num best">87.2</td><td class="num best">85.9</td></tr>
+<tr><td>IntentRL-4B (fine-tuned)</td><td class="num">4.0B</td><td class="num">69.9</td><td class="num">32.6</td><td class="num">44.9</td><td class="num">77.7</td><td class="num">57.9</td></tr>
+<tr class="ours"><td>Ours, DeBERTa-v3-base</td><td class="num">184M</td><td class="num">78.3</td><td class="num">63.9</td><td class="num">86.1</td><td class="num">72.5</td><td class="num">79.4</td></tr>
+<tr class="ours"><td>Ours, DeBERTa-v3-large</td><td class="num">435M</td><td class="num best">80.9</td><td class="num">70.0</td><td class="num">87.7</td><td class="num">70.7</td><td class="num">81.9</td></tr>
+<tr class="head"><td>Questions (ambiguous)</td><td></td><td class="num">3,819 (1,149)</td><td class="num">1,534 (224)</td><td class="num">2,024 (886)</td><td class="num">132 (88)</td><td class="num">7,509 (2,347)</td></tr>
 </table>
 <div class="split">
-<p class="tag tag-off">AMBROSIA 3,819: best of all systems, no LLM at query time</p>
-<p class="tag tag-on">AmbiQT and BIRD: behind the zero-shot LLMs</p>
+<p class="tag tag-off">AMBROSIA: best of all systems</p>
+<p class="tag tag-on">Synonyms and BIRD: behind the zero-shot LLMs</p>
 </div>
-<p class="small note">BIRD: the LLMs judged the questions of one database in one context. “–”: not run.</p>
-<aside>The main table. Ours uses one encoder and no LLM at query time. On AMBROSIA's original test split, 3,819 questions, ours is the best system at 80.9, ahead of Claude Opus 5.5 at 76.3 and Claude Sonnet 5.5 at 49.1. On the 440-question re-split, Opus is ahead by 3 points. On AmbiQT and BIRD the LLMs are clearly ahead: Opus reaches 98.5 on the table questions and 88.9 on the column questions, Sonnet 91.6 on the column questions. These sets are about one schema element having a synonym, which is world knowledge that a large LLM has and a small encoder only partly has. IntentRL-4B is below ours on every set it was run on. On BIRD the LLM numbers come from an earlier run where all questions of one database were judged in one context.</aside>
+<aside>The main table, every question of four test sets. Ours uses one encoder and no LLM at query time. On AMBROSIA, 3,819 questions, ours with DeBERTa-v3-large is the best system at 80.9, ahead of Claude Opus 5.5 at 76.3, IntentRL-4B at 69.9 and Claude Sonnet 5.5 at 49.1. On AmbiQT and BIRD, where the ambiguity is a column or table with a synonym or a vague word, the zero-shot LLMs are ahead. Pooled over all 7,509 questions, Opus reaches 85.9 and ours 81.9; ours is ahead of Sonnet and IntentRL-4B. The parameter counts of the Claude models are not public. Ours is one training run per encoder; the base model shown was trained before the label correction of table groups, and a base model with the final recipe is training.</aside>
 </section>
