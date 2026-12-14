@@ -227,3 +227,5 @@ p { font-size: 32px; line-height: 1.35; }
 .g3 .gc .or { font-size: 18px; }
 .bars2 .more { font-size: 16px; color: #8A929C; font-style: italic; }
 .id { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 0.88em; color: inherit; }
+table.compact td, table.compact th { font-size: 22px; padding: 9px 12px; line-height: 1.25; }
+table.compact tr.ours td { font-weight: 600; }
