@@ -1,0 +1,16 @@
+<section id="groups" data-transition="fade">
+<h2>Exclusive groups = SQL templates</h2>
+<div class="gcards">
+<div class="gcard"><div class="top"><x-icon name="Lightbulb" class="ic"></x-icon><div><h3>Vague word</h3><p class="src">LLM, OFFLINE</p></div></div>
+<p class="cue">“earn”</p>
+<p class="code">SELECT hourly_rate<br>FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary<br>FROM trainer</p></div>
+<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Each or all</h3><p class="src">RULE, NO LLM</p></div></div>
+<p class="cue">“classes each gym offers”</p>
+<p class="code">SELECT gym_id, class_id<br>FROM gym_class</p><p class="or">or</p><p class="code">SELECT class_id FROM gym_class<br>GROUP BY class_id HAVING<br>COUNT(*) = (SELECT COUNT(*)<br>FROM gym)</p></div>
+<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Unstated cut-off</h3><p class="src">RULE, NO LLM</p></div></div>
+<p class="cue">“most experienced trainers”</p>
+<p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">or</p><p class="code">SELECT * FROM trainer<br>ORDER BY years_experience<br>DESC LIMIT :k</p></div>
+</div>
+<p class="small note">Exclusive: a query uses exactly one template of a group. A group is kept only if its templates return different results on the data.</p>
+<aside>What an exclusive group is, concretely. It is one decision a query has to make, written as alternative SQL templates; a query uses exactly one of them. Three groups of the gym database. Vague word, proposed by an LLM offline: earn can mean the hourly rate or the monthly salary. Each or all, built by a rule from the many-to-many link between gyms and classes: the classes of each gym, or only the classes every gym offers. Unstated cut-off, built by a rule from an ordered column: most experienced can mean above a fixed number of years or the top few. The symbols :n and :k are values the question would have to supply. Every group is checked on the data: we run its templates and keep the group only if they give different results.</aside>
+</section>

@@ -1,22 +1,20 @@
 <section id="idea" data-transition="fade">
 <h2>Pipeline</h2>
-<div class="flow">
-<p class="rowlabel-off">Offline<br>once per database</p>
-<div class="box box-new"><div class="hrow"><x-icon name="Database" class="ico-s"></x-icon><h3>Database</h3></div><p class="desc">schema and stored values</p></div>
-<x-shape kind="arrow-right" class="arrow-new"></x-shape>
-<div class="stack-s">
-<div class="box box-new"><div class="hrow"><x-icon name="Wrench" class="ico-s"></x-icon><h3>Rule groups</h3></div><p class="desc">rules on schema and data</p></div>
-<div class="box box-new"><div class="hrow"><x-icon name="Lightbulb" class="ico-s"></x-icon><h3>Word groups</h3></div><p class="desc">proposed by an LLM</p></div>
+<div class="lane">
+<p class="lanelab off">Offline<br>once per<br>database</p>
+<div class="step2 off" style="width:300px"><x-icon name="Database" class="ic"></x-icon><h3>Database</h3><p class="code">gym · class<br>gym_class<br>trainer · member</p></div>
+<x-shape kind="arrow-right" class="arr off"></x-shape>
+<div class="step2 off" style="width:300px"><x-icon name="Wrench" class="ic"></x-icon><h3>Rules + LLM</h3><p class="t">find every decision a question can leave open</p></div>
+<x-shape kind="arrow-right" class="arr off"></x-shape>
+<div class="step2 off" style="flex:1"><x-icon name="Link" class="ic"></x-icon><h3>Exclusive group = SQL templates</h3><p class="code">SELECT hourly_rate FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary FROM trainer</p></div>
 </div>
-<x-shape kind="arrow-right" class="arrow-new"></x-shape>
-<div class="box box-new"><div class="hrow"><x-icon name="Link" class="ico-s"></x-icon><h3>Intent space</h3></div><p class="desc">exclusive groups. One group = one decision a question can leave open. Its members = the readings</p></div>
-<p class="rowlabel-now">Online<br>per question</p>
-<div class="box box-on"><div class="hrow"><x-icon name="Chat" class="ico-s"></x-icon><h3>Question</h3></div><p class="desc">paired with every group of its database</p></div>
-<x-shape kind="arrow-right" class="arrow-on"></x-shape>
-<div class="box box-on"><div class="hrow"><x-icon name="Lightning" class="ico-s"></x-icon><h3>Reading model</h3></div><p class="desc">per group: not involved, stated, or left open</p></div>
-<x-shape kind="arrow-right" class="arrow-on"></x-shape>
-<div class="box box-on"><div class="hrow"><x-icon name="Search" class="ico-s"></x-icon><h3>Flag + readings</h3></div><p class="desc">open groups, each with its readings</p></div>
+<div class="lane">
+<p class="lanelab on">Online<br>per<br>question</p>
+<div class="step2 on" style="width:300px"><x-icon name="Chat" class="ic"></x-icon><h3>Question</h3><p class="t">“How much does Ana Lopez earn?”</p></div>
+<x-shape kind="arrow-right" class="arr on"></x-shape>
+<div class="step2 on" style="width:300px"><x-icon name="Lightning" class="ic"></x-icon><h3>Small model</h3><p class="t">reads the question with each group: is it left open?</p></div>
+<x-shape kind="arrow-right" class="arr on"></x-shape>
+<div class="verdict2" style="flex:1"><p class="v">Ambiguous · 0.69</p><p class="t">“earn” = hourly rate, or monthly salary: ask the user</p></div>
 </div>
-<p class="small note">The LLM is used offline only. Online: no LLM, one checkpoint, one fixed rule.</p>
-<aside>Offline we build the intent space of a database: a list of exclusive groups. A group is one decision of a query that the database leaves open, and its members are the readings; exclusive means a query takes exactly one of them. Groups come from two sources: rules on the schema and the data, and an LLM that groups columns or tables one everyday word could mean. Online, one encoder reads the question together with each group and says whether the question does not involve the group, states one reading, or leaves it open. A group left open with probability at least 0.5 is reported with its readings. The next slides go through each box.</aside>
+<aside>The whole method on one example database of a gym chain. Offline, once per database: rules on the schema and data, plus an LLM for everyday words, list every decision a question about this database can leave open. Each decision is an exclusive group, stored as alternative SQL templates: here, what someone earns is either the hourly rate or the monthly salary. Online, for each question: one small model reads the question together with each group and says whether the question leaves it open. "How much does Ana Lopez earn?" leaves the pay group open with 0.69, so the question is flagged and the two readings are shown. No LLM runs at query time.</aside>
 </section>
