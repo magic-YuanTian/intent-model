@@ -1,16 +1,27 @@
 <section id="groups" data-transition="fade">
 <h2>Exclusive groups = SQL templates</h2>
-<div class="gcards">
-<div class="gcard"><div class="top"><x-icon name="Lightbulb" class="ic"></x-icon><div><h3>Pay</h3><p class="src">VAGUE WORD · LLM, OFFLINE</p></div></div>
-<p class="cue">“How much does Ana earn?”</p>
-<p class="code">SELECT hourly_rate<br>FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary<br>FROM trainer</p></div>
-<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Each or all</h3><p class="src">COMBINED HOW · RULE</p></div></div>
-<p class="cue">“What classes does each gym offer?”</p>
-<p class="code">SELECT gym_id, class_id<br>FROM gym_class</p><p class="or">or</p><p class="code">SELECT class_id FROM gym_class<br>GROUP BY class_id HAVING<br>COUNT(*) = (SELECT COUNT(*)<br>FROM gym)</p></div>
-<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Experience cut-off</h3><p class="src">UNSTATED CUT-OFF · RULE</p></div></div>
-<p class="cue">“Who are the most experienced trainers?”</p>
-<p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">or</p><p class="code">SELECT * FROM trainer<br>ORDER BY years_experience<br>DESC LIMIT :k</p></div>
+<div class="g3">
+<div class="band w"><x-icon name="Lightbulb" class="ic"></x-icon><p>WORD GROUP · BUILT BY AN LLM, OFFLINE</p></div>
+<div class="band r"><x-icon name="Wrench" class="ic"></x-icon><p>RULE GROUPS · BUILT BY RULES FROM SCHEMA AND DATA, NO LLM</p></div>
+<div class="gc w">
+<h3>Pay <span class="kind el">Element</span></h3>
+<p class="found"><b>Found:</b> the LLM reads table trainer; one everyday word fits hourly_rate and monthly_salary</p>
+<p class="q">“How much does Ana earn?”</p>
+<p class="code">SELECT hourly_rate FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary FROM trainer</p>
 </div>
-<p class="small note">Exclusive: a query uses exactly one template of a group. A group is kept only if its templates return different results on the data.</p>
-<aside>What an exclusive group is, concretely. It is one decision a query has to make, written as alternative SQL templates; a query uses exactly one of them. Three groups of the gym database. Vague word, proposed by an LLM offline: earn can mean the hourly rate or the monthly salary. Each or all, built by a rule from the many-to-many link between gyms and classes: the classes of each gym, or only the classes every gym offers. Unstated cut-off, built by a rule from an ordered column: most experienced can mean above a fixed number of years or the top few. The symbols :n and :k are values the question would have to supply. Every group is checked on the data: we run its templates and keep the group only if they give different results.</aside>
+<div class="gc r">
+<h3>Each or all <span class="kind op">Operation</span></h3>
+<p class="found"><b>Found:</b> gym ⟷ gym_class ⟷ class is many-to-many in the data</p>
+<p class="q">“What classes does each gym offer?”</p>
+<p class="code">SELECT gym_id, class_id FROM gym_class</p><p class="or">or</p><p class="code">SELECT class_id FROM gym_class<br>GROUP BY class_id HAVING COUNT(*)<br>= (SELECT COUNT(*) FROM gym)</p>
+</div>
+<div class="gc r">
+<h3>Cut-off <span class="kind ex">Extent</span></h3>
+<p class="found"><b>Found:</b> years_experience is an ordered number column</p>
+<p class="q">“Who are the most experienced trainers?”</p>
+<p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">or</p><p class="code">SELECT * FROM trainer ORDER BY<br>years_experience DESC LIMIT :k</p>
+</div>
+</div>
+<p class="small note">Exclusive: a query uses exactly one template of a group. Every group is kept only if its templates return different results on the data.</p>
+<aside>Three exclusive groups of the gym database, and how each was found. An exclusive group is one decision a query has to make, stored as alternative SQL templates; a query uses exactly one of them. Word groups need knowledge of how people talk, so an LLM builds them once per database: reading the trainer table, it sees that an everyday word like earn or pay fits both the hourly rate and the monthly salary. The LLM also rates the group from 0 to 1 for how real the choice is. Rule groups follow from the structure of the schema and data, so fixed rules build them without an LLM: a many-to-many link between gyms and classes gives each or all, and an ordered number column gives a cut-off. There are about four word groups and about 22 rule groups per database. Every group is checked on the data: its templates are run and the group is kept only if they give different results.</aside>
 </section>
