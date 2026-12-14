@@ -1,14 +1,14 @@
 <section id="groups" data-transition="fade">
 <h2>Exclusive groups = SQL templates</h2>
 <div class="gcards">
-<div class="gcard"><div class="top"><x-icon name="Lightbulb" class="ic"></x-icon><div><h3>Vague word</h3><p class="src">LLM, OFFLINE</p></div></div>
-<p class="cue">“earn”</p>
+<div class="gcard"><div class="top"><x-icon name="Lightbulb" class="ic"></x-icon><div><h3>Pay</h3><p class="src">VAGUE WORD · LLM, OFFLINE</p></div></div>
+<p class="cue">“How much does Ana earn?”</p>
 <p class="code">SELECT hourly_rate<br>FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary<br>FROM trainer</p></div>
-<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Each or all</h3><p class="src">RULE, NO LLM</p></div></div>
-<p class="cue">“classes each gym offers”</p>
+<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Each or all</h3><p class="src">COMBINED HOW · RULE</p></div></div>
+<p class="cue">“What classes does each gym offer?”</p>
 <p class="code">SELECT gym_id, class_id<br>FROM gym_class</p><p class="or">or</p><p class="code">SELECT class_id FROM gym_class<br>GROUP BY class_id HAVING<br>COUNT(*) = (SELECT COUNT(*)<br>FROM gym)</p></div>
-<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Unstated cut-off</h3><p class="src">RULE, NO LLM</p></div></div>
-<p class="cue">“most experienced trainers”</p>
+<div class="gcard"><div class="top"><x-icon name="Wrench" class="ic"></x-icon><div><h3>Experience cut-off</h3><p class="src">UNSTATED CUT-OFF · RULE</p></div></div>
+<p class="cue">“Who are the most experienced trainers?”</p>
 <p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">or</p><p class="code">SELECT * FROM trainer<br>ORDER BY years_experience<br>DESC LIMIT :k</p></div>
 </div>
 <p class="small note">Exclusive: a query uses exactly one template of a group. A group is kept only if its templates return different results on the data.</p>

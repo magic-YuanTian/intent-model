@@ -1,11 +1,12 @@
 <section id="example" data-transition="fade">
 <h2>Online · reading a question</h2>
+<div class="qhead"><p>QUESTION</p><p></p><p>IS THE GROUP LEFT OPEN?</p><p></p><p>OUTPUT</p></div>
 <div class="qrow">
 <p class="qbub">What classes does each gym offer?</p>
 <x-shape kind="arrow-right" class="arr on"></x-shape>
 <div class="bars2">
-<div class="b2"><span>each or all</span><div class="tr"><div class="fl" style="width:100%"></div></div><span class="num2">1.00</span></div>
-<div class="b2"><span>“earn”</span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.01</span></div>
+<div class="b2"><span class="gl"><b>Each or all</b><i>per gym | shared by all gyms</i></span><div class="tr"><div class="fl" style="width:100%"></div></div><span class="num2">1.00</span></div>
+<div class="b2"><span class="gl"><b>Pay</b><i>hourly_rate | monthly_salary</i></span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.01</span></div>
 </div>
 <x-shape kind="arrow-right" class="arr on"></x-shape>
 <div class="out amb"><p class="v">Ambiguous</p><p class="code">per gym · shared by all gyms</p></div>
@@ -14,8 +15,8 @@
 <p class="qbub">How much does Ana Lopez earn?</p>
 <x-shape kind="arrow-right" class="arr on"></x-shape>
 <div class="bars2">
-<div class="b2"><span>each or all</span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.00</span></div>
-<div class="b2"><span>“earn”</span><div class="tr"><div class="fl" style="width:69%"></div></div><span class="num2">0.69</span></div>
+<div class="b2"><span class="gl"><b>Each or all</b><i>per gym | shared by all gyms</i></span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.00</span></div>
+<div class="b2"><span class="gl"><b>Pay</b><i>hourly_rate | monthly_salary</i></span><div class="tr"><div class="fl" style="width:69%"></div></div><span class="num2">0.69</span></div>
 </div>
 <x-shape kind="arrow-right" class="arr on"></x-shape>
 <div class="out amb"><p class="v">Ambiguous</p><p class="code">hourly_rate · monthly_salary</p></div>
@@ -24,12 +25,12 @@
 <p class="qbub">List the name and city of every gym.</p>
 <x-shape kind="arrow-right" class="arr off"></x-shape>
 <div class="bars2">
-<div class="b2"><span>each or all</span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.00</span></div>
-<div class="b2"><span>“earn”</span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.01</span></div>
+<div class="b2"><span class="gl"><b>Each or all</b><i>per gym | shared by all gyms</i></span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.00</span></div>
+<div class="b2"><span class="gl"><b>Pay</b><i>hourly_rate | monthly_salary</i></span><div class="tr"><div class="fl low" style="width:1%"></div></div><span class="num2">0.01</span></div>
 </div>
 <x-shape kind="arrow-right" class="arr off"></x-shape>
 <div class="out clr"><p class="v">Clear</p><p class="code">nothing to ask</p></div>
 </div>
-<p class="small note">Bars: how strongly the question leaves each group open (word groups also weighted by their offline strength). Flag at 0.5. Real outputs of the final model.</p>
-<aside>Three questions against the same gym database, with the real outputs of the final model. The model reads each question together with every group and scores how strongly the question leaves the group open; two of the groups are shown. "What classes does each gym offer?" leaves the each-or-all group fully open, so it is flagged with its two readings: per gym, or shared by all gyms. "How much does Ana Lopez earn?" leaves the pay group open at 0.69, so it is flagged with hourly rate or monthly salary. "List the name and city of every gym" leaves nothing open, so it is clear. One model, one fixed threshold at 0.5, no LLM at query time.</aside>
+<p class="small note">Two exclusive groups of the gym database. Each bar: how strongly the question leaves that group open. Flag at 0.5. Real outputs of the final model.</p>
+<aside>Three questions against the same gym database, with the real outputs of the final model. The model reads each question together with every group and scores how strongly the question leaves the group open; two of the groups are shown. "What classes does each gym offer?" leaves the each-or-all group fully open, so it is flagged with its two readings: per gym, or shared by all gyms. "How much does Ana Lopez earn?" leaves the pay group (hourly rate or monthly salary, found offline from the word earn) open at 0.69, so it is flagged with hourly rate or monthly salary. "List the name and city of every gym" leaves nothing open, so it is clear. One model, one fixed threshold at 0.5, no LLM at query time.</aside>
 </section>
