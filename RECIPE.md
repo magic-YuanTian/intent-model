@@ -2090,3 +2090,10 @@ IntentRL-4B 77.7.
 
 AmbiQT columns: Anchor done, first Adversary round stopped: two subagents (54 of 90 jobs) were stopped by Opus 5.5's
 safeguards ([reasoning_extraction]). Paused; AIR asks for a step-by-step analysis in every answer.
+
+## Zero-shot Claude Haiku 5.5 on the four complete sets (2026-12-14)
+
+Same protocol as Opus and Sonnet (`full_llm.py`, subagents with model haiku). F1: AMBROSIA 41.9 (P 59.7, R 32.3), AmbiQT
+columns 15.1 (R 10.3), AmbiQT tables 5.9 (R 3.2), BIRD 70.6 (P 100, R 54.5); pooled 29.7. By type: each or all 27.1, filter
+scope 38.0, vague word 56.0. Haiku rarely calls a question ambiguous; on AmbiQT it almost never treats a synonymous column
+or table as a real choice.
