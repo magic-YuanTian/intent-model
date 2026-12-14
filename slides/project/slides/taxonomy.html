@@ -1,18 +1,14 @@
 <section id="taxonomy" data-transition="fade">
 <h2>Taxonomy</h2>
-<p class="lead">An ambiguity = a kind × a part of the query. Three kinds, five parts.</p>
 <table class="res-s">
-<tr class="head"><th style="width:16%">Part of query</th><th style="width:28%">Element: which one?</th><th style="width:30%">Operation: combined how?</th><th style="width:26%">Extent: where is the line?</th></tr>
-<tr><td>Join</td><td>source or destination airport</td><td>–</td><td>–</td></tr>
-<tr><td>Row filter</td><td>“Washington”: city or state</td><td>“A and B that are C”: B, or both</td><td>“recent”: which cut-off</td></tr>
-<tr><td>Grouping</td><td>–</td><td>each one, or shared by all</td><td>–</td></tr>
-<tr><td>Aggregate</td><td>–</td><td>count rows, or distinct things</td><td>–</td></tr>
-<tr><td>Output / order</td><td>“name”: artist or performer</td><td>–</td><td>top one, or top few</td></tr>
+<tr class="head"><th style="width:22%">Type</th><th style="width:40%">Description</th><th style="width:38%">Example</th></tr>
+<tr><td><b>Vague word</b><br><span class="ex2">which one?</span></td><td>One word fits several columns or tables</td><td>“safety measures”: equipment, or training</td></tr>
+<tr><td><b>Synonym</b><br><span class="ex2">which one?</span></td><td>Two columns or tables mean the same thing</td><td>“players”: athletes, or competitors</td></tr>
+<tr><td><b>Join path</b><br><span class="ex2">which one?</span></td><td>Two ways to link the same tables</td><td>“flights of this airport”: departing, or arriving</td></tr>
+<tr><td><b>Each or all</b><br><span class="ex2">combined how?</span></td><td>Per item, or shared by all items</td><td>“classes each gym offers”</td></tr>
+<tr><td><b>Filter scope</b><br><span class="ex2">combined how?</span></td><td>A condition after “A and B” covers B, or both</td><td>“screenwriters and editors with 15 projects”</td></tr>
+<tr><td><b>Unstated cut-off</b><br><span class="ex2">where is the line?</span></td><td>A vague amount with no threshold</td><td>“big spenders”, “recent orders”</td></tr>
 </table>
-<div class="split">
-<p class="tag tag-off">Element with a broad word → word groups (LLM offline)</p>
-<p class="tag tag-on">Everything else → rule groups (schema and data, no LLM)</p>
-</div>
-<p class="small note">Rule: a question is ambiguous only if the readings give different results on the database. Readings settled by convention (output order, exact or partial match) are not targets.</p>
-<aside>The taxonomy has two axes. The kind says how the readings differ: which schema element fills a slot, how the same elements are combined, or where a condition draws its line. The part of the query says where the decision sits: join, row filter, grouping, aggregate, output and order. A concrete ambiguity is a combination, and one question can carry several. The cells show one example each. The taxonomy decides how the offline pipeline builds its groups. Element ambiguity with a broad everyday word needs world knowledge, so an LLM proposes these groups offline. The other cells follow from the structure of the schema and the data, so rules build them without an LLM.</aside>
+<p class="small note">A question counts as ambiguous only if its readings give different results on the database.</p>
+<aside>Six types of ambiguity, grouped by what is unclear. Which one: a vague word that fits several columns or tables, a synonym where two columns or tables mean the same thing, or a join path where two links connect the same tables. Combined how: each or all, where "each" can mean per item or shared by all, and filter scope, where a condition after "A and B" can cover B only or both. Where is the line: an unstated cut-off such as "big spenders". The vague-word and synonym types come from word groups that an LLM builds offline; the other types come from rule groups built from the schema and data without an LLM. A question counts as ambiguous only if its readings give different results on the database.</aside>
 </section>
