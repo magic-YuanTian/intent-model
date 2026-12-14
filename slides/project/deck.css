@@ -237,3 +237,13 @@ table.compact tr.ours td { font-weight: 600; }
 .nextlist { margin: 0; padding-left: 40px; display: flex; flex-direction: column; gap: 28px; }
 .nextlist li { font-size: 34px; line-height: 1.35; color: #16202E; padding-left: 8px; }
 .nextlist li::marker { color: #B4560F; }
+.wsteps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.ws { display: flex; gap: 14px; align-items: flex-start; border: 2px solid #1F5FA8; border-radius: 16px; padding: 18px 20px; }
+.ws .wn { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 36px; font-weight: 700; color: #1F5FA8; line-height: 1; }
+.ws .wt { font-size: 24px; font-weight: 700; color: #16202E; }
+.ws .wd { font-size: 19px; line-height: 1.35; color: #55606E; margin-top: 4px; }
+.wcap { font-size: 19px; font-weight: 700; letter-spacing: 1.5px; color: #55606E; margin-top: 36px; margin-bottom: 10px; }
+.sb { display: flex; align-items: center; gap: 12px; }
+.sb .sf { height: 16px; border-radius: 8px; background: #1F5FA8; max-width: 200px; flex: none; }
+.sb .sf.low { background: #9AA3AE; }
+.sb span { font-weight: 700; font-variant-numeric: tabular-nums; }

@@ -1,20 +1,20 @@
 <section id="words" data-transition="fade">
 <h2>Offline: word groups</h2>
-<div class="pipe">
-<div class="node"><x-icon name="Database" class="ico"></x-icon><h3>Schema</h3><p class="desc">tables, columns, sample values</p></div>
-<x-shape kind="arrow-right" class="arrow-new"></x-shape>
-<div class="node"><x-icon name="Lightbulb" class="ico"></x-icon><h3>Propose</h3><p class="desc">LLM: columns or tables one everyday word could mean</p></div>
-<x-shape kind="arrow-right" class="arrow-new"></x-shape>
-<div class="node"><x-icon name="Search" class="ico"></x-icon><h3>Complete</h3><p class="desc">LLM: add members the group is missing</p></div>
-<x-shape kind="arrow-right" class="arrow-new"></x-shape>
-<div class="node"><x-icon name="Chart" class="ico"></x-icon><h3>Rate strength</h3><p class="desc">LLM: alternatives, or parts of one answer?</p></div>
-<x-shape kind="arrow-right" class="arrow-new"></x-shape>
-<div class="node"><x-icon name="Link" class="ico"></x-icon><h3>Word group</h3><p class="desc">members + strength between 0 and 1</p></div>
+<div class="wsteps">
+<div class="ws"><p class="wn">1</p><div><p class="wt">Propose</p><p class="wd">The LLM reads the schema and lists columns or tables that one everyday word could mean</p></div></div>
+<div class="ws"><p class="wn">2</p><div><p class="wt">Complete</p><p class="wd">The LLM adds members a group is missing</p></div></div>
+<div class="ws"><p class="wn">3</p><div><p class="wt">Rate</p><p class="wd">Alternatives (a real choice) <b class="orw">OR</b> parts of one answer? Rating 0 to 1</p></div></div>
+<div class="ws"><p class="wn">4</p><div><p class="wt">Strength</p><p class="wd">rating ÷ mean of the database’s top 3 ratings, capped at 1</p></div></div>
 </div>
-<div class="calc">
-<div class="card"><p class="k">STRONG GROUP, TABLE immigrants</p><p class="v mono"><span class="id">country_of_origin</span>, <span class="id">region_of_origin</span></p><p class="line">“Where do they come from?” fits either. Rated <b>0.81</b> ÷ 0.57 (top-3 mean) → strength <b>1.00</b></p></div>
-<div class="card"><p class="k">WEAK GROUP, SAME TABLE</p><p class="v mono">age, gender</p><p class="line">No everyday word covers both. Rated <b>0.07</b> → strength <b>0.11</b>, too weak to flag a question</p></div>
-</div>
-<p class="small note">Strength = rating ÷ mean rating of the database's top 3 groups, capped at 1. About 4 word groups per test database.</p>
-<aside>Word groups cover the case where one everyday word fits several columns or tables. This needs knowledge of how people talk, so an LLM does it, offline and once per database. Step one proposes groups from the schema with sample values. Step two completes each group with members it missed. Step three rates the group: are the members the same information stored twice or alternatives of one kind, which makes a real choice, or are they parts of one answer like first name and last name, or simply different things. The rating becomes a strength between 0 and 1, divided by the mean of the three strongest groups of the database so that databases are comparable. The example is from a test database: country of origin and region of origin form a strong group, age and gender a weak one. The LLM never sees the database name, which in AMBROSIA contains the vague word.</aside>
+<p class="wcap">ALL 5 WORD GROUPS OF THE GYM DATABASE (top-3 mean rating = 0.59)</p>
+<table class="res-s compact wtab">
+<tr class="head"><th style="width:34%">Members</th><th style="width:30%">Everyday words</th><th style="width:10%" class="num">Rating</th><th style="width:26%">Strength</th></tr>
+<tr><td><span class="id">hourly_rate</span> <b class="orw">OR</b> <span class="id">monthly_salary</span></td><td>pay, wage, earnings</td><td class="num">0.84</td><td><div class="sb"><div class="sf" style="width:200px"></div><span>1.00</span></div></td></tr>
+<tr><td><span class="id">join_date</span> <b class="orw">OR</b> <span class="id">renewal_date</span></td><td>membership date</td><td class="num">0.59</td><td><div class="sb"><div class="sf" style="width:198px"></div><span>0.99</span></div></td></tr>
+<tr><td><span class="id">member</span> <b class="orw">OR</b> <span class="id">trainer</span> (tables)</td><td>people, gym people</td><td class="num">0.34</td><td><div class="sb"><div class="sf" style="width:116px"></div><span>0.58</span></div></td></tr>
+<tr><td><span class="id">certification</span> <b class="orw">OR</b> <span class="id">years_experience</span></td><td>qualifications, background</td><td class="num">0.29</td><td><div class="sb"><div class="sf low" style="width:96px"></div><span>0.48</span></div></td></tr>
+<tr><td><span class="id">first_name</span> <b class="orw">OR</b> <span class="id">last_name</span></td><td>name</td><td class="num">0.13</td><td><div class="sb"><div class="sf low" style="width:42px"></div><span>0.21</span></div></td></tr>
+</table>
+<p class="small note">Online, a word group scores min(left open, strength). So “What is the trainer’s name?” cannot be flagged: first and last name are parts of one answer, not a choice.</p>
+<aside>Word groups cover the case where one everyday word fits several columns or tables. This needs knowledge of how people talk, so an LLM builds them, offline and once per database. On the gym database the LLM proposes five groups, each with the everyday words that could mean either member. It then rates each group: are the members alternatives, a real choice, or parts of one answer? Hourly rate or monthly salary is a real choice, rated 0.84. First name and last name are two parts of one name, rated 0.13. The rating is divided by the mean of the database's three highest ratings, 0.59 here, and capped at 1, so that databases are comparable. Online the group's score is the smaller of left open and strength, so the name group can never flag a question. All numbers are the stored build of the gym database. The LLM never sees the database name.</aside>
 </section>
