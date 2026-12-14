@@ -2,16 +2,16 @@
 <h2>Taxonomies in the literature</h2>
 <table class="res-s">
 <tr class="head"><th style="width:18%">Source</th><th style="width:82%">Its types</th></tr>
-<tr><td>AMBROSIA</td><td>“scope”: each or all · “attachment”: filter scope · “vague”: one word, several columns or tables</td></tr>
-<tr><td>AmbiQT</td><td>column · table · join · precomputed aggregate</td></tr>
-<tr><td>CLARITY</td><td>column words · value words</td></tr>
+<tr><td>AMBROSIA</td><td>“scope”: each or all, “attachment”: filter scope, “vague”: one word, several columns or tables</td></tr>
+<tr><td>AmbiQT</td><td>column, table, join, precomputed aggregate</td></tr>
+<tr><td>CLARITY</td><td>column words, value words</td></tr>
 <tr><td>AmbiSQL</td><td>7 types: schema, value, intent, LLM knowledge</td></tr>
-<tr class="ours"><td>Ours</td><td>vague word · synonym · join path · each or all · filter scope · cut-off (new)</td></tr>
+<tr class="ours"><td>Ours</td><td>vague word, synonym, join path, each or all, filter scope, aggregation, threshold (new)</td></tr>
 </table>
 <div class="split">
 <p class="tag tag-off">Literature: labels for the questions of a benchmark</p>
 <p class="tag tag-on">Ours: the decisions, listed per database</p>
 </div>
-<p class="refs"><a href="https://arxiv.org/abs/2406.19073">AMBROSIA</a> · <a href="https://arxiv.org/abs/2310.13659">AmbiQT</a> · <a href="https://arxiv.org/abs/2604.22313">CLARITY</a> · <a href="https://arxiv.org/abs/2508.15276">AmbiSQL</a></p>
+<p class="refs"><a href="https://arxiv.org/abs/2406.19073">AMBROSIA</a>, <a href="https://arxiv.org/abs/2310.13659">AmbiQT</a>, <a href="https://arxiv.org/abs/2604.22313">CLARITY</a>, <a href="https://arxiv.org/abs/2508.15276">AmbiSQL</a></p>
 <aside>In the literature a taxonomy labels the questions of a benchmark. AMBROSIA has three types. Scope: "what equipment do we have for each facility" can mean each facility with its own equipment or only the equipment all facilities share. Attachment: in "screenwriters and editors with 15 projects" the condition can cover the editors only or both. Vague: one everyday word fits several columns or tables. AmbiQT has column, table and join ambiguity and precomputed aggregates. CLARITY covers column and value words. AmbiSQL lists seven types, some about the LLM's knowledge and not about the database. None has an unstated threshold as a type, and none has count rows or distinct things. In our work the taxonomy is not a label on questions. It is the set of decision kinds that the offline pipeline lists for each database.</aside>
 </section>

@@ -1,5 +1,5 @@
 <section id="types" data-transition="fade">
-<h2>Result · by ambiguity type</h2>
+<h2>Result: by ambiguity type</h2>
 <table class="res-s">
 <tr class="head"><th style="width:18%">Type</th><th style="width:27%">Example</th><th style="width:9%" class="num">Questions</th><th style="width:9%" class="num">Ours, large</th><th style="width:9%" class="num">Opus 5.5</th><th style="width:9%" class="num">Sonnet 5.5</th><th style="width:9%" class="num">Haiku 5.5</th><th style="width:10%" class="num">IntentRL-4B</th></tr>
 <tr><td><b>Each or all</b></td><td>“classes each gym offers”: per gym, or shared by all</td><td class="num">1,350</td><td class="num best">90.3</td><td class="num">70.7</td><td class="num">31.7</td><td class="num warn">27.1</td><td class="num">77.0</td></tr>
@@ -12,6 +12,6 @@
 <p class="tag tag-off">Each or all, filter scope: ours leads or ties</p>
 <p class="tag tag-on">Vague word, synonyms: the LLMs lead</p>
 </div>
-<p class="small note">Cut-off appears only in BIRD: ours finds 15 of 18, Opus, Sonnet and Haiku 18 of 18.</p>
-<aside>The same results split by the type of ambiguity. Two types are about how things are combined: each or all, and which items a filter covers. There ours is at 90.3 and 88.4: 20 points ahead of Claude Opus 5.5 on each or all, level on filter scope, and far ahead of Claude Sonnet 5.5 and IntentRL-4B. Three types are about which element a word means: a vague word, a column with a synonym, a table with a synonym. There the LLMs lead, because recognising that two names mean the same thing is world knowledge. The cut-off type appears only in the BIRD questions: ours finds 15 of 18. The first three rows are AMBROSIA, the last two AmbiQT.</aside>
+<p class="small note">Threshold appears only in BIRD: ours finds 15 of 18, Opus, Sonnet and Haiku 18 of 18.</p>
+<aside>The same results split by the type of ambiguity. Two types are about how things are combined: each or all, and which items a filter covers. There ours is at 90.3 and 88.4: 20 points ahead of Claude Opus 5.5 on each or all, level on filter scope, and far ahead of Claude Sonnet 5.5 and IntentRL-4B. Three types are about which element a word means: a vague word, a column with a synonym, a table with a synonym. There the LLMs lead, because recognising that two names mean the same thing is world knowledge. The threshold type appears only in the BIRD questions: ours finds 15 of 18. The first three rows are AMBROSIA, the last two AmbiQT.</aside>
 </section>

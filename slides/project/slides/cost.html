@@ -1,5 +1,5 @@
 <section id="cost" data-transition="fade">
-<h2>Result · compute per question</h2>
+<h2>Result: compute per question</h2>
 <p class="lead">Forward FLOPs ≈ 2 × parameters × tokens processed. Average over the 7,509 test questions.</p>
 <table class="res-s">
 <tr class="head"><th style="width:28%">Method</th><th style="width:14%" class="num">Parameters</th><th style="width:30%" class="num">Tokens processed per question</th><th style="width:28%" class="num">TFLOPs per question</th></tr>
@@ -12,6 +12,6 @@
 <p class="tag tag-off">11× (large) to 39× (base) less compute than a 4B model</p>
 <p class="tag tag-on">No LLM call at query time; the LLM runs once per database, offline</p>
 </div>
-<p class="small note">Parameters exclude token embeddings. Ours reads one short pair per group of the database; the count grows with the number of groups (BIRD: about 6,700 tokens).</p>
+<p class="small note">Parameters exclude token embeddings. Ours reads one short pair per group of the database, so the count grows with the number of groups (BIRD: about 6,700 tokens).</p>
 <aside>One way to compare compute across all methods is forward FLOPs, about two times the parameters times the tokens processed. Ours reads every group of the database together with the question, about 2,400 tokens per question on average; with DeBERTa-v3-large that is 1.5 TFLOPs, with DeBERTa-v3-base 0.4. IntentRL-4B reads about 960 prompt tokens and writes about 1,230 tokens of reasoning and SQL, 16 TFLOPs, so ours needs 11 to 39 times less compute. For the Claude models the parameter count is not public, so their FLOPs cannot be computed; they read about 380 prompt tokens per question here, plus their own reasoning. The count for ours grows with the number of groups of a database: BIRD databases have many, about 6,700 tokens per question. The generated length of IntentRL-4B was measured on the AMBROSIA questions.</aside>
 </section>
