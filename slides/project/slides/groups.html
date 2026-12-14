@@ -4,19 +4,19 @@
 <div class="band w"><x-icon name="Lightbulb" class="ic"></x-icon><p>WORD GROUP · BUILT BY AN LLM, OFFLINE</p></div>
 <div class="band r"><x-icon name="Wrench" class="ic"></x-icon><p>RULE GROUPS · BUILT BY RULES FROM SCHEMA AND DATA, NO LLM</p></div>
 <div class="gc w">
-<h3>Pay <span class="kind el">Element</span></h3>
+<h3>Pay</h3>
 <p class="found"><b>Found:</b> the LLM reads table trainer; one everyday word fits hourly_rate and monthly_salary</p>
 <p class="q">“How much does Ana earn?”</p>
 <p class="code">SELECT hourly_rate FROM trainer</p><p class="or">or</p><p class="code">SELECT monthly_salary FROM trainer</p>
 </div>
 <div class="gc r">
-<h3>Each or all <span class="kind op">Operation</span></h3>
+<h3>Each or all</h3>
 <p class="found"><b>Found:</b> gym ⟷ gym_class ⟷ class is many-to-many in the data</p>
 <p class="q">“What classes does each gym offer?”</p>
 <p class="code">SELECT gym_id, class_id FROM gym_class</p><p class="or">or</p><p class="code">SELECT class_id FROM gym_class<br>GROUP BY class_id HAVING COUNT(*)<br>= (SELECT COUNT(*) FROM gym)</p>
 </div>
 <div class="gc r">
-<h3>Cut-off <span class="kind ex">Extent</span></h3>
+<h3>Cut-off</h3>
 <p class="found"><b>Found:</b> years_experience is an ordered number column</p>
 <p class="q">“Who are the most experienced trainers?”</p>
 <p class="code">SELECT * FROM trainer<br>WHERE years_experience &gt; :n</p><p class="or">or</p><p class="code">SELECT * FROM trainer ORDER BY<br>years_experience DESC LIMIT :k</p>
