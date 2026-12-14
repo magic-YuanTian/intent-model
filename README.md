@@ -7,7 +7,7 @@ every group and reports the groups the question leaves open. No LLM is used at q
 ## Quick start
 
     pip install -r requirements.txt
-    python cli.py download --repo <user>/<model>       # trained model, 1.7 GB, into .cache/
+    python cli.py download                             # trained model, 1.7 GB, from huggingface.co/DoctorChaos/intent-model
     python cli.py add path/to/shop.sqlite              # register any SQLite database as "shop"
     python cli.py build shop                           # once per database (ANTHROPIC_API_KEY for the word groups)
     python cli.py ask shop "Which stores sell each product?"

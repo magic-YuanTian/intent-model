@@ -1,6 +1,6 @@
 """One entry point for using the detector on any SQLite database.
 
-    python cli.py download                         # fetch the trained model (set INTENT_HF_REPO)
+    python cli.py download                         # fetch the trained model from huggingface.co/DoctorChaos/intent-model
     python cli.py add shop.sqlite                  # register a database under the name "shop"
     python cli.py build shop                       # offline, once per database: rule groups + word groups (LLM)
     python cli.py build shop --llm none            # rule groups only, no LLM and no API key
@@ -22,7 +22,7 @@ USER = ROOT / "data" / "user_dbs"
 def download(args):
     """The checkpoint from the Hugging Face Hub into .cache/."""
     from huggingface_hub import hf_hub_download
-    repo = args.repo or os.environ.get("INTENT_HF_REPO")
+    repo = args.repo or os.environ.get("INTENT_HF_REPO", "DoctorChaos/intent-model")
     if not repo:
         sys.exit("give the model repository: --repo <user>/<name> or INTENT_HF_REPO")
     CKPT.parent.mkdir(exist_ok=True)

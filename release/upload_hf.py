@@ -10,7 +10,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 api = HfApi()
 api.create_repo(repo, private=not public, exist_ok=True)
 api.upload_file(path_or_fileobj=str(root / "release" / "MODEL_CARD.md"), path_in_repo="README.md", repo_id=repo)
-for name in ("joint_EU10.pt", "joint_EL10.pt", "joint_AX10.pt"):
+for name in ("joint_EU10.pt", "joint_EB210.pt"):
     p = root / ".cache" / name
     if p.exists():
         print("uploading", name, p.stat().st_size // 2**20, "MB"); api.upload_file(path_or_fileobj=str(p), path_in_repo=name, repo_id=repo)
