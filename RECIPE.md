@@ -2061,10 +2061,10 @@ come from AMBROSIA's few-shot split, our development data. BIRD was rerun with t
 | Zero-shot Claude Sonnet 5.5 | not public | 49.1 | 91.6 | 81.9 | 79.5 | 67.5 |
 | Zero-shot Claude Opus 5.5 | not public | 76.3 | 88.9 | 98.5 | 87.2 | 85.9 |
 | IntentRL-4B | 4.0B | 69.9 | 32.6 | 44.9 | 77.7 | 57.9 |
-| Ours, DeBERTa-v3-base (AX10, before the label fix) | 184M | 78.3 | 63.9 | 86.1 | 72.5 | 79.4 |
+| Ours, DeBERTa-v3-base (EB210, same recipe as EU10) | 184M | 80.2 | 63.7 | 87.4 | 71.1 | 80.8 |
 | Ours, DeBERTa-v3-large (EU10) | 435M | 80.9 | 70.0 | 87.7 | 70.7 | 81.9 |
 
-Pooled = F1 over all 7,509 questions together. A base encoder with the final recipe (EB210) is training.
+Pooled = F1 over all 7,509 questions together. EB210 = `JOINT_TAG=EB2 JOINT_MODEL=microsoft/deberta-v3-base TAB_FROM=1 QSUFFIX=0.3 READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1 python joint.py train 10` (1 h on one GPU).
 
 By ambiguity type (ours large / Opus / Sonnet / IntentRL-4B): each or all (AMBROSIA scope, 1,350) 90.3 / 70.7 / 31.7 / 77.0;
 filter scope (AMBROSIA attachment, 978) 88.4 / 89.7 / 43.6 / 67.0; vague word (AMBROSIA vague, 1,491) 65.2 / 71.7 / 66.8 / 64.7;
