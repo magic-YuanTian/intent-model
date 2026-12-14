@@ -2077,3 +2077,16 @@ IntentRL-4B about 960 prompt + 1,230 generated tokens, 16.0 TFLOPs. Claude param
 
 Two kinds of groups on AMBROSIA 3,819 (EU10): both 80.9; rule groups only 72.4; word groups only 34.5
 (vague word 65.2 / 21.2 / 68.8).
+
+## AIR + Claude Opus 5.5 on BIRD written (132), subagents (2026-12-14)
+
+`air_sub.py opus bird export|report` (same stages and prompts as ext_llm.py; ten questions per prompt; subagents at low
+effort). Two Anchor bundles and one Adversary bundle were answered from memory of BIRD instead of the schema in the prompt;
+they were set aside and answered again. One query timed out three times (our 5M-step limit), so that reading has no result.
+
+F1 65.2 (P 97.7, R 48.9, clear flagged 2.3%). Found: which one (E) 23/40, combined how (O) 12/30, cut-off (X) 8/18; 1 of 44
+clear questions flagged. Same questions: ours large 70.7, ours base 71.1, zero-shot Opus 87.2, zero-shot Sonnet 79.5,
+IntentRL-4B 77.7.
+
+AmbiQT columns: Anchor done, first Adversary round stopped: two subagents (54 of 90 jobs) were stopped by Opus 5.5's
+safeguards ([reasoning_extraction]). Paused; AIR asks for a step-by-step analysis in every answer.
