@@ -13,10 +13,10 @@ re-uploaded, so nothing derived from its databases or questions is in this repos
 | `inputs/real_rewrites_strong.pkl` | 1,488 usable | LLM rewrites that leave a group open (written by GPT-5.4, cannot be regenerated) |
 | `group_rel_pairs_seed0.json` | | pairs for the earlier group-relation model |
 
-`xenc_train.pkl` (91 MB, pairs of the role head) is rebuilt by `xenc.training_pairs()` and is not in the repository.
+`xenc_train.pkl` (91 MB, pairs of the role head) is not needed any more: the role task was removed on 2026-12-17 (`NO_ROLE=1`, see `RECIPE.md`).
 Sources: Spider (CC BY-SA 4.0) and AmbiQT, which is built from Spider. Questions written by an LLM are marked as such in `RECIPE.md`.
 
 Current recipe (final encoder, corrected labels of table groups):
 
-    JOINT_TAG=EU JOINT_MODEL=microsoft/deberta-v3-large TAB_FROM=1 QSUFFIX=0.3 \
-    READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1 JOINT_LR=1e-5 JOINT_BS_ROLE=24 JOINT_BS_READ=16 python joint.py train 10
+    JOINT_TAG=RL JOINT_MODEL=microsoft/deberta-v3-large NO_ROLE=1 TAB_FROM=1 QSUFFIX=0.3 \
+    READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1 JOINT_LR=1e-5 JOINT_BS_READ=16 python joint.py train 10

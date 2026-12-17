@@ -235,15 +235,21 @@ def relevance(g: dict) -> float:
     return (px + g["pr"]) / 2 if "pr" in g else px
 
 
+def word_open(g: dict) -> float:
+    """P(ambiguous) of a word group, checked against the wording: mean of the read head's P(ambiguous) (g["po"]) and
+    min(1 - P(unrelated), entropy of the string evidence over the members). The second term is 0 when the question
+    names every member or one member only. No role head (ablate_role.py: 80.9 vs 81.9 pooled F1 with it, large)."""
+    return (g["po"] + min(g["pr"], entropy(np.array(g["e"]), np.zeros(len(g["e"])), TAU))) / 2
+
+
 def decide(f: dict, reader: bool = True) -> list[dict]:
     """The groups that make the question ambiguous (empty list = not ambiguous). Needs f["top"] and,
     with reader=True, g["po"]. reader=False is the earlier rule without the reading model."""
     out = []
     for g in f["groups"]:
-        r = relevance(g)
         s = min(1.0, (g["s1"] + g["s3"]) / 2 / f["top"])
-        h = entropy(np.array(g["e"]), np.array(g["xm"]), TAU)
-        o = (g["po"] + min(r, h)) / 2 if reader else min(r, h)
+        r, h = (None, None) if reader else (relevance(g), entropy(np.array(g["e"]), np.array(g["xm"]), TAU))
+        o = word_open(g) if reader else min(r, h)
         if o >= 0.5 and s >= 0.5:
             out.append(dict(members=g["members"], open=o, strength=s, relevance=r, entropy=h))
     return out

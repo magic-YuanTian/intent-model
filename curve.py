@@ -20,10 +20,8 @@ def our_score(f):
 def all_groups(f):
     out = []
     for g in f["groups"]:
-        r = U.relevance(g)
         s = min(1.0, (g["s1"] + g["s3"]) / 2 / f["top"])
-        h = U.entropy(np.array(g["e"]), np.array(g["xm"]), U.TAU)
-        out.append(dict(open=(g["po"] + min(r, h)) / 2, strength=s))
+        out.append(dict(open=U.word_open(g), strength=s))
     return out
 
 

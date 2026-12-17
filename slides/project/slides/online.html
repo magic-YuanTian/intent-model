@@ -7,9 +7,9 @@
 <x-shape kind="arrow-right" class="arrow-on"></x-shape>
 <div class="node node-on"><x-icon name="Lightning" class="ico"></x-icon><h3>Encoder</h3><p class="desc">per pair: P(unrelated), P(clear), P(ambiguous)</p></div>
 <x-shape kind="arrow-right" class="arrow-on"></x-shape>
-<div class="node node-on"><x-icon name="Chart" class="ico"></x-icon><h3>Score</h3><p class="desc">P(ambiguous) per group; the largest is the question's score</p></div>
+<div class="node node-on"><x-icon name="Chart" class="ico"></x-icon><h3>Score</h3><p class="desc">P(ambiguous) per group, plus a string check: is a column already named? The largest is the question's score</p></div>
 <x-shape kind="arrow-right" class="arrow-on"></x-shape>
 <div class="node node-on"><x-icon name="Search" class="ico"></x-icon><h3>Explanation</h3><p class="desc">groups at 0.5 or more, with their interpretations</p></div>
 </div>
-<aside>Online there is no LLM. The question is paired with every group of its database; the group is written as a short text that names its members. One encoder reads each pair and gives three probabilities: the question is unrelated to the group, it is clear about it, or it is ambiguous about it. The score of a group is the probability of ambiguous. The question's score is the largest group score and the question is flagged at 0.5, the same rule for every database and every benchmark. The output lists the open groups with their interpretations.</aside>
+<aside>Online there is no LLM. The question is paired with every group of its database; the group is written as a short text that names its members. One encoder reads each pair and gives three probabilities: the question is unrelated to the group, it is clear about it, or it is ambiguous about it. The score of a group is the probability of ambiguous. For a word group it is averaged with a string check: if the question already names one member, or the value of one member, the choice is stated and the score goes down. The check needs no model. The question's score is the largest group score and the question is flagged at 0.5, the same rule for every database and every benchmark. The output lists the open groups with their interpretations.</aside>
 </section>

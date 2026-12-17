@@ -2097,3 +2097,30 @@ Same protocol as Opus and Sonnet (`full_llm.py`, subagents with model haiku). F1
 columns 15.1 (R 10.3), AmbiQT tables 5.9 (R 3.2), BIRD 70.6 (P 100, R 54.5); pooled 29.7. By type: each or all 27.1, filter
 scope 38.0, vague word 56.0. Haiku rarely calls a question ambiguous; on AmbiQT it almost never treats a synonymous column
 or table as a real choice.
+
+## Role head removed: one encoder, one head (2026-12-17)
+
+Question: is the role head (question + schema item -> 10 roles) needed? `ablate_role.py` rescored the stored features, then
+both encoders were retrained with the read task only (`NO_ROLE=1`, `run_norole.sh`; tags RL large, RB base; 102,934 read
+pairs, 4 epochs; large 80 min on one GPU). Fixed rule at 0.5, one training run each, F1 on the complete sets.
+
+| Model | Training | Word-group score | AMBROSIA | AmbiQT columns | AmbiQT tables | BIRD | Pooled P | Pooled R | Pooled F1 |
+|---|---|---|---|---|---|---|---|---|---|
+| large | read + role (EU10) | with role head | 80.9 | 70.0 | 87.7 | 70.7 | 78.3 | 85.8 | 81.9 |
+| large | read + role (EU10) | role logits set to 0 | 80.3 | 69.8 | 88.3 | 71.1 | 77.1 | 87.3 | 81.8 |
+| large | read + role (EU10) | P(ambiguous) and strength | 79.7 | 71.3 | 80.1 | 69.9 | 75.8 | 81.5 | 78.6 |
+| large | read + role (EU10) | P(ambiguous) only | 78.8 | 65.1 | 78.3 | 71.4 | 70.8 | 83.7 | 76.7 |
+| large | read only (RL10) | no role head | 79.7 | 65.9 | 87.5 | 69.9 | 77.0 | 85.3 | 80.9 |
+| base | read + role (EB210) | with role head | 80.2 | 63.7 | 87.4 | 71.1 | 75.7 | 86.5 | 80.8 |
+| base | read + role (EB210) | role logits set to 0 | 79.1 | 62.5 | 85.9 | 72.8 | 73.0 | 87.3 | 79.5 |
+| base | read only (RB10) | no role head | 80.3 | 63.6 | 85.2 | 73.0 | 75.5 | 85.1 | 80.0 |
+
+Decision: the role task is removed (about 1 F1, within what one training run can move; not tested with more runs). The
+released rule for a word group is `unified.word_open`: (P(ambiguous) + min(1 - P(unrelated), entropy of the string evidence
+over the members)) / 2, then min with strength. The string evidence (a member or one of its values is named in the question)
+needs no model and is worth about 3 F1 (81.8 -> 78.6). Strength matters once the role term is gone (76.7 -> 78.6).
+The detector no longer calls `joint.role_scores`; the checkpoints still hold an unused, untrained role layer.
+
+With RL10 on AMBROSIA 3,819: both kinds of groups 79.7; rule groups only 71.2; word groups only 33.0. By type (both / rules /
+words): each or all 88.0 / 88.0 / 0.0; filter scope 89.1 / 89.1 / 0.0; vague word 63.1 / 18.4 / 67.8.
+RB10: all 80.3, each or all 89.7, filter scope 89.2, vague word 63.1.

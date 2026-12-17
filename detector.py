@@ -4,7 +4,7 @@ Offline, per database (build_db.py, triggers.py):
     element groups   several columns or tables under one everyday word, with a strength in [0, 1]
     triggers         places where the same elements combine in two ways, or a gradable cut-off is unstated
 Online, per question:
-    the one encoder scores (question, schema item) -> roles, and (question, group or trigger) -> none / named / open
+    the one encoder scores (question, group or trigger) -> none / named / open   (read head only since 2026-12-17)
     a group makes the question ambiguous iff it is strong (>= 0.5) and left open (>= 0.5)   [unified.decide]
     a trigger makes it ambiguous iff the model reads it as open (P(open) >= 0.5)
 
@@ -84,7 +84,6 @@ class Detector:
 
     def features(self, questions: list[str]) -> list[dict]:
         """Per question: every group with its evidence and model outputs, every trigger with P(open)."""
-        X = J.role_scores(self.name, questions, self.seed) if self.groups else None   # roles are only needed for groups
         texts = [g["text"] for g in self.groups] + [t["text"] for t in self.triggers]
         ng = len(self.groups)                                            # a rule group whose wording cue is absent is 0 anyway: not scored
         need = [(qi, ti) for qi, q in enumerate(questions) for ti in range(len(texts)) if ti < ng or TR.cue_present(self.triggers[ti - ng], q)]
@@ -100,7 +99,6 @@ class Detector:
                 name = A.mention(q, g["members"])
                 val = EV.value_evidence(q, g["members"], self.db) if g["kind"] == "columns" else np.zeros(len(g["members"]))
                 gs.append(dict(members=g["members"], e=np.maximum(name, val).tolist(), s1=g["raw"], s3=g["raw"],
-                               xm=[float(X[qi][i].max()) if i else -20.0 for i in g["per"]],
                                po=float(P[qi, gi, 2]), pr=1 - float(P[qi, gi, 0])))
             ts = [dict(kind=t["kind"], slot=t["slot"], name=t["name"], readings=t["readings"],
                        open=float(P[qi, len(self.groups) + ti, 2]) if TR.cue_present(t, q) else 0.0)   # no cue, no ambiguity

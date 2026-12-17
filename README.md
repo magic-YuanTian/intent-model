@@ -59,14 +59,14 @@ A GPU is used when present. On CPU a question takes a few seconds with the large
 
 ## Training
 
-    JOINT_TAG=EU JOINT_MODEL=microsoft/deberta-v3-large TAB_FROM=1 QSUFFIX=0.3 \
-    READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1 JOINT_LR=1e-5 JOINT_BS_ROLE=24 JOINT_BS_READ=16 python joint.py train 10
+    JOINT_TAG=RL JOINT_MODEL=microsoft/deberta-v3-large NO_ROLE=1 TAB_FROM=1 QSUFFIX=0.3 \
+    READ_EXTRA=.cache/trigpairs_aw.json READ_EXTRA_X=1 JOINT_LR=1e-5 JOINT_BS_READ=16 python joint.py train 10
 
-About 3 hours on one 24 GB GPU. Needs the Spider data set (`INTENT_SPIDER=<path>`) and the files in `train_data/`.
+About 80 minutes on one 24 GB GPU (read task only, one output head). Needs the Spider data set (`INTENT_SPIDER=<path>`) and the files in `train_data/`.
 
 ## Results and limits
 
-F1 on the ambiguous class, fixed rule, one training run: AMBROSIA test (3,819 questions) 80.9; AmbiQT tables 87.7,
-AmbiQT synonymous columns 70.0. The detector is strong where the ambiguity is in the sentence structure (about 90 F1) and
+F1 on the ambiguous class, fixed rule, one training run: AMBROSIA test (3,819 questions) 79.7; AmbiQT tables 87.5,
+AmbiQT synonymous columns 65.9; pooled over 7,509 questions 80.9. The detector is strong where the ambiguity is in the sentence structure (about 90 F1) and
 weaker where one word fits several columns or tables, where a zero-shot prompt with a large LLM does better. Details in
 `RECIPE.md`.

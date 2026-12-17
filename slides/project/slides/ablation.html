@@ -3,9 +3,9 @@
 <p class="lead">F1 on the AMBROSIA test split (3,819)</p>
 <table class="res">
 <tr class="head"><th style="width:34%">Intent space</th><th style="width:12%" class="num">All</th><th style="width:18%" class="num">Each or all</th><th style="width:18%" class="num">Filter scope</th><th style="width:18%" class="num">Vague word</th></tr>
-<tr class="ours"><td>Rule groups + word groups</td><td class="num best">80.9</td><td class="num">90.3</td><td class="num">88.4</td><td class="num">65.2</td></tr>
-<tr><td>Rule groups only</td><td class="num">72.4</td><td class="num">90.3</td><td class="num">88.4</td><td class="num warn">21.2</td></tr>
-<tr><td>Word groups only</td><td class="num">34.5</td><td class="num warn">0.0</td><td class="num warn">0.0</td><td class="num best">68.8</td></tr>
+<tr class="ours"><td>Rule groups + word groups</td><td class="num best">79.7</td><td class="num">88.0</td><td class="num">89.1</td><td class="num">63.1</td></tr>
+<tr><td>Rule groups only</td><td class="num">71.2</td><td class="num">88.0</td><td class="num">89.1</td><td class="num warn">18.4</td></tr>
+<tr><td>Word groups only</td><td class="num">33.0</td><td class="num warn">0.0</td><td class="num warn">0.0</td><td class="num best">67.8</td></tr>
 </table>
-<aside>What each half of the intent space contributes, on the 3,819 AMBROSIA test questions with the final model. With rule groups only, the two "combined how" types are unchanged at 90.3 and 88.4 and vague-word questions fall to 21.2. With word groups only, the "combined how" types are not found at all and vague-word questions reach 68.8. So the two sources are complementary. The table also shows a remaining loss: on vague words the full system is at 65.2, below word groups alone, because rule groups fire on some clear questions.</aside>
+<aside>What each half of the intent space contributes, on the 3,819 AMBROSIA test questions with the final model. With rule groups only, the two "combined how" types are unchanged at 88.0 and 89.1 and vague-word questions fall to 18.4. With word groups only, the "combined how" types are not found at all and vague-word questions reach 67.8. So the two sources are complementary. The table also shows a remaining loss: on vague words the full system is at 63.1, below word groups alone, because rule groups fire on some clear questions.</aside>
 </section>

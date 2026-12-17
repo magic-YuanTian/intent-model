@@ -16,8 +16,8 @@ query time.
 
 | File | Encoder | Parameters | Use with |
 |---|---|---|---|
-| `joint_EU10.pt` | microsoft/deberta-v3-large | 435M | `JOINT_TAG=EU JOINT_MODEL=microsoft/deberta-v3-large` (default of `cli.py`) |
-| `joint_EB210.pt` | microsoft/deberta-v3-base | 184M | `JOINT_TAG=EB2 JOINT_MODEL=microsoft/deberta-v3-base` |
+| `joint_RL10.pt` | microsoft/deberta-v3-large | 435M | `JOINT_TAG=RL JOINT_MODEL=microsoft/deberta-v3-large` (default of `cli.py`) |
+| `joint_RB10.pt` | microsoft/deberta-v3-base | 184M | `JOINT_TAG=RB JOINT_MODEL=microsoft/deberta-v3-base` |
 
 Both are trained with the same data and recipe (see `RECIPE.md` in the code repository).
 
@@ -32,8 +32,8 @@ Both are trained with the same data and recipe (see `RECIPE.md` in the code repo
 
 | Model | AMBROSIA test (3,819) | AmbiQT columns (1,534) | AmbiQT tables (2,024) | BIRD written (132) | Pooled (7,509) |
 |---|---|---|---|---|---|
-| DeBERTa-v3-large | 80.9 | 70.0 | 87.7 | 70.7 | 81.9 |
-| DeBERTa-v3-base | 80.2 | 63.7 | 87.4 | 71.1 | 80.8 |
+| DeBERTa-v3-large | 79.7 | 65.9 | 87.5 | 69.9 | 80.9 |
+| DeBERTa-v3-base | 80.3 | 63.6 | 85.2 | 73.0 | 80.0 |
 
 Compute per question: about 1.5 TFLOPs (large) and 0.4 TFLOPs (base).
 

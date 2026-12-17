@@ -114,7 +114,7 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
     import xenc
     torch.manual_seed(seed)
     rng = random.Random(seed)
-    A = list(xenc.training_pairs())
+    A = [] if os.environ.get("NO_ROLE") == "1" else list(xenc.training_pairs())   # NO_ROLE=1: read task only (ablation of the role task)
     B = RD.data(seed)
     rng.shuffle(A)
     sa, sb = len(A) // bs_role, read_epochs * (len(B) // bs_read)
@@ -136,6 +136,7 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=lr, total_steps=len(order), pct_start=0.06, anneal_strategy="linear")
     net.train()
     ia = ib = 0
+    micro = int(os.environ.get("JOINT_MICRO", "0"))
     tot = {"role": [0.0, 0], "read": [0.0, 0], "pair": [0.0, 0], "scl": [0.0, 0], "scl_ce": [0.0, 0]}
     for step, task in enumerate(order, 1):
         if task == "role":
@@ -176,10 +177,20 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
                 rng.shuffle(B); ib = 0
             b = B[ib:ib + bs_read]; ib += bs_read
             enc = tok([with_tail(q, rng, q_tail) for q, _, _ in b], [t for _, t, _ in b], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
-            with torch.autocast("cuda", dtype=torch.bfloat16):
-                lg = net("read", **enc)
-            loss = nn.functional.cross_entropy(lg.float(), torch.tensor([y for _, _, y in b], device=DEV))
-        opt.zero_grad(); loss.backward()
+            yb = torch.tensor([y for _, _, y in b], device=DEV)
+            if micro:                                  # JOINT_MICRO=n: the same batch in chunks of n, gradients summed (same update, less memory)
+                opt.zero_grad(); loss = 0.0
+                for i in range(0, len(b), micro):
+                    with torch.autocast("cuda", dtype=torch.bfloat16):
+                        lg = net("read", **{k: v[i:i + micro] for k, v in enc.items()})
+                    li = nn.functional.cross_entropy(lg.float(), yb[i:i + micro], reduction="sum") / len(b)
+                    li.backward(); loss = loss + li.detach()
+            else:
+                with torch.autocast("cuda", dtype=torch.bfloat16):
+                    lg = net("read", **enc)
+                loss = nn.functional.cross_entropy(lg.float(), yb)
+        if not (micro and task == "read"):
+            opt.zero_grad(); loss.backward()
         nn.utils.clip_grad_norm_(net.parameters(), 1.0)
         opt.step(); sched.step()
         tot[task][0] += loss.item(); tot[task][1] += 1
