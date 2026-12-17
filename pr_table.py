@@ -16,7 +16,7 @@ def systems(s):
     if p.exists(): out["IntentRL-4B"] = {int(k): v for k, v in json.load(open(p)).items()}
     p = CACHE / f"full_flags_air_opus_{s}.json"
     if p.exists(): out["AIR opus"] = {int(k): v for k, v in json.load(open(p)).items()}
-    for tag in sys.argv[1:] or ("UB10", "UL10", "RB10", "RL10"):
+    for tag in sys.argv[1:] or ("UB10", "UL10", "EB210", "EU10"):
         try: out[f"ours {tag}"] = F.ours(s, tag)
         except Exception as e: print(s, tag, "missing:", type(e).__name__)
     return out

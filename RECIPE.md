@@ -2124,3 +2124,10 @@ The detector no longer calls `joint.role_scores`; the checkpoints still hold an 
 With RL10 on AMBROSIA 3,819: both kinds of groups 79.7; rule groups only 71.2; word groups only 33.0. By type (both / rules /
 words): each or all 88.0 / 88.0 / 0.0; filter scope 89.1 / 89.1 / 0.0; vague word 63.1 / 18.4 / 67.8.
 RB10: all 80.3, each or all 89.7, filter scope 89.2, vague word 63.1.
+
+Final choice (user, 2026-12-17): keep the released checkpoints EU10 (large) and EB210 (base), trained with both tasks, and
+drop the role head at query time only (rows "role logits set to 0" above: pooled F1 81.8 and 79.5). `cli.py` default is EU;
+the read-only checkpoints RL10 / RB10 stay local as the ablation. EU10 without the role head on AMBROSIA 3,819: both kinds of
+groups 80.3; rule groups only 72.4; word groups only 34.3. By type (both / rules / words): each or all 90.3 / 90.3 / 0.0;
+filter scope 88.4 / 88.4 / 0.0; vague word 64.0 / 21.2 / 67.2. The Hugging Face files are unchanged; the model card there
+was reduced to the license section.

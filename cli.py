@@ -13,7 +13,7 @@
 import argparse, json, os, pathlib, re, shutil, sqlite3, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent
-os.environ.setdefault("JOINT_TAG", "RL")                              # the released checkpoint .cache/joint_RL10.pt
+os.environ.setdefault("JOINT_TAG", "EU")                              # the released checkpoint .cache/joint_EU10.pt (its role layer is not used)
 os.environ.setdefault("JOINT_MODEL", "microsoft/deberta-v3-large")
 CKPT = ROOT / ".cache" / f"joint_{os.environ['JOINT_TAG']}10.pt"
 USER = ROOT / "data" / "user_dbs"
