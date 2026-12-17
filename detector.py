@@ -61,6 +61,10 @@ class Detector:
             s = (v1.get(GR.key(g["members"]), {}).get("strength", 0.5) + g["rel"]["duplicates"] + g["rel"]["alternatives"]) / 2
             self.groups.append(dict(members=g["members"], kind=g["kind"], phrases=g.get("phrases", []), text=GR.group_text(g),
                                     raw=s, per=[U.member_atoms([m], self.atoms) for m in cm]))
+        import group_read as RD_
+        self.ctx = RD_.CTX
+        if "sch" in self.ctx:                                            # READ_CTX: the columns of the group's tables, as in training
+            for g in self.groups: g["sch"] = RD_.sch_ctx(self.db, g["members"])
         top = sorted((g["raw"] for g in self.groups), reverse=True)[:3]
         self.top = max(float(np.mean(top)), 0.05) if top else 1.0
         self.triggers = [dict(t, text=TD.text(t)) for t in TR.triggers(self.db)]
@@ -89,7 +93,12 @@ class Detector:
         need = [(qi, ti) for qi, q in enumerate(questions) for ti in range(len(texts)) if ti < ng or TR.cue_present(self.triggers[ti - ng], q)]
         P = np.zeros((len(questions), len(texts), 3)); P[:, :, 0] = 1.0
         if need:
-            R = np.asarray(READ([(questions[qi], texts[ti]) for qi, ti in need], self.seed))
+            if self.ctx:
+                import group_read as RD_
+                tx = lambda qi, ti: texts[ti] + ((RD_.hint_ctx(self.db, self.groups[ti]["members"], questions[qi]) if "hint" in self.ctx else "") + self.groups[ti].get("sch", "") if ti < ng else "")
+            else:
+                tx = lambda qi, ti: texts[ti]
+            R = np.asarray(READ([(questions[qi], tx(qi, ti)) for qi, ti in need], self.seed))
             for (qi, ti), r in zip(need, R):
                 P[qi, ti] = r
         out = []

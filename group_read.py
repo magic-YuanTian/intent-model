@@ -10,11 +10,45 @@ from transformers import AutoModel, AutoTokenizer
 import group_rel as GR
 from vector_index import CACHE
 DEV="cuda"; MODEL=os.environ.get("READ_MODEL",GR.MODEL); TAG=os.environ.get("READ_TAG","")   # READ_TAG names the weight/score files of another encoder
-def gtext(members,kind,phrase,rng=None):
+CTX=os.environ.get("READ_CTX","")                   # more input for a word group: "sch" = the columns of its tables, "hint" = what the question names; "sch+hint" = both
+_DB={}
+def _db(name):
+    if name not in _DB:
+        from base_intents import load_database
+        try: _DB[name]=load_database(name)
+        except Exception: _DB[name]=None
+    return _DB[name]
+def sch_ctx(db,members,orig=None,cap=12):
+    """' ; table T: c1, c2, ...' for every table of the members (at most two tables, cap columns each). orig=(table, column or None,
+    synonyms): the AmbiQT-train groups, whose synonymous names are not in the stored schema."""
+    if db is None: return ""
+    sc=db.schema(); out=[]
+    if orig:
+        t,c,syn=orig; cols=list(sc.get(t,{}))
+        if c: cols=[x for x in cols if x!=c]+list(syn); tabs=[(t,cols)]
+        else: tabs=[(s_,cols) for s_ in syn]
+    else: tabs=[(t,list(sc.get(t,{}))) for t in dict.fromkeys(m.split(".")[0].lower() for m in members)]
+    for t,cols in tabs[:2]:
+        if cols: out.append(f"table {t.replace('_',' ')}: "+", ".join(x.replace("_"," ") for x in cols[:cap]))
+    return " ; "+" ; ".join(out) if out else ""
+def hint_ctx(db,members,q):
+    """' ; question names: a, b' and ' ; question has a value of: a': string evidence given to the model as text."""
+    import amb_score as A_, evidence as EV_
+    nm=A_.mention(q,members); t=""
+    val=EV_.value_evidence(q,members,db) if db is not None and all("." in m for m in members) else [0]*len(members)
+    show=lambda idx: ", ".join(members[i].split(".")[-1].replace("_"," ") for i in idx)
+    if any(nm): t+=" ; question names: "+show([i for i,v in enumerate(nm) if v])
+    if any(val): t+=" ; question has a value of: "+show([i for i,v in enumerate(val) if v])
+    return t
+def gtext(members,kind,phrase,rng=None,db=None,q=None,orig=None):
     names=[m.replace("_"," ").replace("."," . ") for m in members]
     if rng: names=rng.sample(names,len(names))
     t=f"{kind}: "+" | ".join(names)
     if phrase and (rng is None or rng.random()<.5): t+=f" ; words: {phrase}"
+    if CTX and db is not None:
+        d=_db(db)
+        if "hint" in CTX and q is not None: t+=hint_ctx(d,members,q)
+        if "sch" in CTX: t+=sch_ctx(d,members,orig)
     return t
 def data(seed):
     rng=random.Random(seed)
@@ -45,13 +79,13 @@ def data(seed):
             vs+=[(v['vague'],v['by']) for v in var.get(k,[])[:2]
                  if v['vague'].strip().lower()!=x['q'].strip().lower() and v['by'] and not (set(v['by'].lower().replace('"','').split())<=EMPTY)]
         for vq,by in vs:
-            out.append((vq,gtext(x['members'],x['kind'],drop(ph,by) if 20<=seed<30 else more(x['db'],x['members'],ph),rng),2))
-        out.append((x['q'],gtext(x['members'],x['kind'],more(x['db'],x['members'],ph),rng),1))
+            out.append((vq,gtext(x['members'],x['kind'],drop(ph,by) if 20<=seed<30 else more(x['db'],x['members'],ph),rng,db=x['db'],q=vq),2))
+        out.append((x['q'],gtext(x['members'],x['kind'],more(x['db'],x['members'],ph),rng,db=x['db'],q=x['q']),1))
     n=len(rw)
     named=[r for r in rows if r['label']!='none']; none=[r for r in rows if r['label']=='none']
     if TAB_FROM: none=[r for r in none if not (r['kind']=='tables' and from_tables(r.get('sql') or '')&{m.lower() for m in r['members']})]
-    for r in rng.sample(named,min(len(named),3*n)): out.append((r['q'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng),1))
-    for r in rng.sample(none,min(len(none),5*n)): out.append((r['q'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng),0))
+    for r in rng.sample(named,min(len(named),3*n)): out.append((r['q'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng,db=r['db'],q=r['q']),1))
+    for r in rng.sample(none,min(len(none),5*n)): out.append((r['q'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng,db=r['db'],q=r['q']),0))
     # an open question shown with a different group of the same database is 'none' for that group
     by=collections.defaultdict(list)
     for r in rows: by[r['db']].append(r)
@@ -59,7 +93,7 @@ def data(seed):
     for x in rw:
         c=[r for r in by[x['db']] if not (set(r['members'])&set(x['members'])) and not ({m.split('.')[0] for m in r['members']}&{m.split('.')[0] for m in x['members']})]
         if c:
-            r=rng.choice(c); out.append((x['vague'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng),0))
+            r=rng.choice(c); out.append((x['vague'],gtext(r['members'],r['kind'],more(r['db'],r['members'],r['phrase']),rng,db=r['db'],q=x['vague']),0))
     if seed>=10: out+=duplicates(rng)
     if os.environ.get("READ_EXTRA"):                   # extra (question, text, label) rows, e.g. trigger data
         extra=json.load(open(os.environ["READ_EXTRA"])); out+=[tuple(x) for x in extra]*int(os.environ.get("READ_EXTRA_X","1"))
@@ -91,7 +125,8 @@ def duplicates(rng,cap=6):
         t=r['table'].lower(); c=(r['column'] or '').lower()
         mem=[f"{t}.{s}" for s in r['syn']] if r['kind']=='columns' else list(r['syn'])
         ph=(r['column'] or r['table']).replace('_',' ')
-        out.append((r['q'],gtext(mem,r['kind'],ph,rng),2))
+        OR=(t,c or None,[x.lower() for x in r['syn']])
+        out.append((r['q'],gtext(mem,r['kind'],ph,rng,db=r['db'],q=r['q'],orig=OR),2))
         if os.environ.get("DUP_STATED")=="1":              # the same question with the name replaced by one synonym states a reading
             import re
             m=re.search(r'\b'+re.escape(ph)+r'(?=(s|es)?\b)',r['q'],flags=re.I)
@@ -103,7 +138,7 @@ def duplicates(rng,cap=6):
                 out.append((r['q'],tx,2))
                 if neg: out.append((rng.choice(neg),tx,0))
         else: neg=[q for q,u,ft in used[r['db']] if u is not None and t not in {x.lower().split('.')[0] for x in u} and not (TAB_FROM and t in ft)]
-        if neg: out.append((rng.choice(neg),gtext(mem,r['kind'],ph,rng),0))
+        if neg: nq=rng.choice(neg); out.append((nq,gtext(mem,r['kind'],ph,rng,db=r['db'],q=nq,orig=OR),0))
     print('duplicate-type pairs',collections.Counter(y for _,_,y in out),flush=True)
     return out
 class Net(nn.Module):

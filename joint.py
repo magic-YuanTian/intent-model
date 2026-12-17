@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import functools
 import os
+import re
 import random
 import sys
 
@@ -32,6 +33,14 @@ DEV = "cuda" if torch.cuda.is_available() else "cpu"
 TAG = os.environ.get("JOINT_TAG", "")
 READ_LEN = int(os.environ.get("READ_LEN", "128"))                    # tokens of (question, group text) for the read head
 N_ROLES = 10
+# Variants of the read model; every default is the released recipe.
+LOSS = os.environ.get("JOINT_LOSS", "ce")            # ce | ls (label smoothing 0.1) | focal (gamma 2) | binary (ambiguous against the rest)
+RDROP = float(os.environ.get("JOINT_RDROP", "0"))    # R-Drop (Liang et al. 2021): weight of the KL term between two dropout passes
+FGM = float(os.environ.get("JOINT_FGM", "0"))        # adversarial step on the word embeddings (Miyato et al. 2017), size of the step
+LLRD = float(os.environ.get("JOINT_LLRD", "1"))      # layer-wise learning-rate decay (1 = one rate for every layer)
+POOL = os.environ.get("JOINT_POOL", "cls")           # cls | mean
+ARCH = os.environ.get("JOINT_ARCH", "cross")         # cross (one pass over question + group) | bi (two towers, vectors combined) | late (two towers + one joint layer)
+Q_LEN, T_LEN = 64, 96                                # tokens per tower when the question and the group are encoded separately
 
 
 class Net(nn.Module):
@@ -40,13 +49,50 @@ class Net(nn.Module):
         self.enc = AutoModel.from_pretrained(MODEL)
         h = self.enc.config.hidden_size
         self.role = nn.Linear(h, N_ROLES)
-        self.read = nn.Linear(h, 3)
+        self.read = nn.Linear(4 * h if ARCH == "bi" else h, 3)
+        if ARCH == "late":
+            self.fuse = nn.TransformerEncoderLayer(h, 8, 4 * h, dropout=0.1, batch_first=True, norm_first=True)
+
+    def pool(self, x, mask):
+        if POOL == "mean":
+            m = mask.unsqueeze(-1).to(x.dtype)
+            return (x * m).sum(1) / m.sum(1).clamp(min=1)
+        return x[:, 0]
+
+    def read_logits(self, enc):
+        """Logits (none, named, open) for a batch made by enc_read."""
+        if ARCH == "cross":
+            return self.read(self.pool(self.enc(**enc).last_hidden_state, enc["attention_mask"]))
+        q, t = self.enc(**enc["q"]).last_hidden_state, self.enc(**enc["t"]).last_hidden_state
+        if ARCH == "bi":                             # two vectors, combined as in Sentence-BERT: u, v, |u - v|, u * v
+            u, v = self.pool(q, enc["q"]["attention_mask"]), self.pool(t, enc["t"]["attention_mask"])
+            return self.read(torch.cat([u, v, (u - v).abs(), u * v], -1))
+        x = torch.cat([q, t], 1); m = torch.cat([enc["q"]["attention_mask"], enc["t"]["attention_mask"]], 1)
+        return self.read(self.fuse(x.float(), src_key_padding_mask=(m == 0))[:, 0])      # late: one joint layer over both token sequences
 
     def forward(self, task: str, **batch):
         x = self.enc(**batch).last_hidden_state[:, 0]
         if task == "scl":                            # read logits and the pooled vector, for the contrastive batches
             return self.read(x), x
         return self.role(x) if task == "role" else self.read(x)
+
+
+def enc_read(tok, qs, ts):
+    if ARCH == "cross":
+        return tok(qs, ts, truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
+    return dict(q=tok(qs, truncation=True, max_length=Q_LEN, padding=True, return_tensors="pt").to(DEV),
+                t=tok(ts, truncation=True, max_length=T_LEN, padding=True, return_tensors="pt").to(DEV))
+
+
+def read_loss(lg, y):
+    if LOSS == "ls":
+        return nn.functional.cross_entropy(lg, y, label_smoothing=0.1)
+    if LOSS == "focal":
+        ce = nn.functional.cross_entropy(lg, y, reduction="none")
+        return ((1 - torch.exp(-ce)) ** 2 * ce).mean()
+    if LOSS == "binary":                             # class 1 (named) is never a target: ambiguous against everything else
+        return nn.functional.cross_entropy(lg, torch.where(y == 2, 2, 0))
+    return nn.functional.cross_entropy(lg, y)
 
 
 def path(seed: int):
@@ -112,11 +158,13 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
     pair_w, margin, bs_pair = float(os.environ.get("PAIR_W", "0")), float(os.environ.get("PAIR_MARGIN", "4")), 16
     import group_read as RD
     import xenc
-    torch.manual_seed(seed)
-    rng = random.Random(seed)
+    tseed = int(os.environ.get("JOINT_TORCH_SEED", seed))      # another training run on the same data (run-to-run spread)
+    torch.manual_seed(tseed)
+    rng = random.Random(tseed)
     A = [] if os.environ.get("NO_ROLE") == "1" else list(xenc.training_pairs())   # NO_ROLE=1: read task only (ablation of the role task)
     B = RD.data(seed)
     rng.shuffle(A)
+    if tseed != seed: rng.shuffle(B)
     sa, sb = len(A) // bs_role, read_epochs * (len(B) // bs_read)
     order = ["role"] * sa + ["read"] * sb
     P = pair_sites(B, seed) if pair_w > 0 else []    # PAIR_W=0 (default) is the recipe of joint_G10
@@ -132,8 +180,18 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
     print(f"role pairs {len(A)} ({sa} steps), read pairs {len(B)} ({sb} steps)", flush=True)
     tok = AutoTokenizer.from_pretrained(MODEL)
     net = Net().to(DEV)
-    opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=0.01)
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=lr, total_steps=len(order), pct_start=0.06, anneal_strategy="linear")
+    if LLRD < 1:                                     # lower layers learn more slowly: rate x LLRD per layer below the top
+        L = net.enc.config.num_hidden_layers; groups = {}
+        for n, p_ in net.named_parameters():
+            m = re.search(r"enc\.(?:encoder\.)?layers?\.(\d+)\.", n)
+            d = L - 1 - int(m.group(1)) if m else (L if n.startswith("enc.embeddings") else 0)
+            groups.setdefault(d, []).append(p_)
+        pg = [dict(params=v, lr=lr * LLRD ** d) for d, v in sorted(groups.items())]
+        opt = torch.optim.AdamW(pg, lr=lr, weight_decay=0.01)
+        sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=[g["lr"] for g in pg], total_steps=len(order), pct_start=0.06, anneal_strategy="linear")
+    else:
+        opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=0.01)
+        sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=lr, total_steps=len(order), pct_start=0.06, anneal_strategy="linear")
     net.train()
     ia = ib = 0
     micro = int(os.environ.get("JOINT_MICRO", "0"))
@@ -176,21 +234,32 @@ def train(seed: int, lr: float = 2e-5, bs_role: int = 48, bs_read: int = 32, rea
             if ib + bs_read > len(B):
                 rng.shuffle(B); ib = 0
             b = B[ib:ib + bs_read]; ib += bs_read
-            enc = tok([with_tail(q, rng, q_tail) for q, _, _ in b], [t for _, t, _ in b], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
+            enc = enc_read(tok, [with_tail(q, rng, q_tail) for q, _, _ in b], [t for _, t, _ in b])
             yb = torch.tensor([y for _, _, y in b], device=DEV)
             if micro:                                  # JOINT_MICRO=n: the same batch in chunks of n, gradients summed (same update, less memory)
                 opt.zero_grad(); loss = 0.0
                 for i in range(0, len(b), micro):
                     with torch.autocast("cuda", dtype=torch.bfloat16):
-                        lg = net("read", **{k: v[i:i + micro] for k, v in enc.items()})
-                    li = nn.functional.cross_entropy(lg.float(), yb[i:i + micro], reduction="sum") / len(b)
+                        lg = net.read_logits({k: v[i:i + micro] for k, v in enc.items()})
+                    li = read_loss(lg.float(), yb[i:i + micro]) * len(yb[i:i + micro]) / len(b)      # a mean per chunk, weighted by its size
                     li.backward(); loss = loss + li.detach()
             else:
                 with torch.autocast("cuda", dtype=torch.bfloat16):
-                    lg = net("read", **enc)
-                loss = nn.functional.cross_entropy(lg.float(), yb)
+                    lg = net.read_logits(enc).float()
+                    lg2 = net.read_logits(enc).float() if RDROP > 0 else None
+                loss = read_loss(lg, yb)
+                if RDROP > 0:                          # the same batch twice with different dropout: both fit the labels and agree
+                    a_, b_ = torch.log_softmax(lg, -1), torch.log_softmax(lg2, -1)
+                    kl = (nn.functional.kl_div(a_, b_, log_target=True, reduction="batchmean") + nn.functional.kl_div(b_, a_, log_target=True, reduction="batchmean")) / 2
+                    loss = (loss + read_loss(lg2, yb)) / 2 + RDROP * kl
         if not (micro and task == "read"):
             opt.zero_grad(); loss.backward()
+        if FGM > 0 and task == "read":                 # one more pass with the embeddings moved along their gradient
+            emb = net.enc.get_input_embeddings().weight
+            r_ = FGM * emb.grad / (emb.grad.norm() + 1e-12); emb.data.add_(r_)
+            with torch.autocast("cuda", dtype=torch.bfloat16):
+                la = read_loss(net.read_logits(enc).float(), yb)
+            la.backward(); emb.data.sub_(r_)
         nn.utils.clip_grad_norm_(net.parameters(), 1.0)
         opt.step(); sched.step()
         tot[task][0] += loss.item(); tot[task][1] += 1
@@ -219,9 +288,9 @@ def read_pairs(items: list[tuple[str, str]], seed: int) -> np.ndarray:
     out = np.zeros((len(items), 3), dtype=np.float32)
     for i in range(0, len(items), 256):
         idx = order[i:i + 256]
-        enc = tok([items[j][0] for j in idx], [items[j][1] for j in idx], truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
+        enc = enc_read(tok, [items[j][0] for j in idx], [items[j][1] for j in idx])
         with torch.autocast("cuda", dtype=torch.bfloat16):
-            out[idx] = torch.softmax(net("read", **enc).float(), -1).cpu().numpy()
+            out[idx] = torch.softmax(net.read_logits(enc).float(), -1).cpu().numpy()
     return out
 
 

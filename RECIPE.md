@@ -2131,3 +2131,42 @@ the read-only checkpoints RL10 / RB10 stay local as the ablation. EU10 without t
 groups 80.3; rule groups only 72.4; word groups only 34.3. By type (both / rules / words): each or all 90.3 / 90.3 / 0.0;
 filter scope 88.4 / 88.4 / 0.0; vague word 64.0 / 21.2 / 67.2. The Hugging Face files are unchanged; the model card there
 was reduced to the license section.
+
+## Model and training variants (2026-12-17)
+
+One factor at a time on the base encoder, read task only, compared on development sets only (AmbiQT dev 1,439 questions,
+AMBROSIA few-shot vague 162, few-shot scope and attachment). `./run_variant.sh <tag> <gpu> [ENV=value ...]` trains and
+scores one variant, `python dev_eval.py table` prints the table, `run_round1.sh` is the queue. One run each; the baseline
+with another torch seed is the noise reference (pooled F1 61.2 vs 63.9).
+
+| Variant (switch) | AmbiQT dev | vague | scope | attach. | P | R | pooled F1 | AUROC |
+|---|---|---|---|---|---|---|---|---|
+| baseline (RB10) | 53.6 | 68.0 | 91.1 | 90.9 | 51.4 | 75.6 | 61.2 | 85.4 |
+| baseline, other seed (`JOINT_TORCH_SEED=11`) | 57.8 | 64.5 | 91.3 | 95.9 | 51.7 | 83.5 | 63.9 | 87.7 |
+| schema + hints in input (`READ_CTX=sch+hint READ_LEN=192`) | 61.4 | 74.5 | 87.8 | 90.7 | 56.8 | 82.1 | 67.1 | 87.3 |
+| schema + hints, other seed | 59.5 | 72.1 | 93.1 | 93.3 | 54.6 | 83.3 | 65.9 | 87.9 |
+| hints in input (`READ_CTX=hint`) | 54.9 | 74.5 | 92.2 | 88.3 | 51.8 | 78.6 | 62.5 | 86.1 |
+| schema in input (`READ_CTX=sch READ_LEN=192`) | 56.0 | 69.7 | 88.9 | 90.9 | 50.7 | 81.2 | 62.4 | 86.4 |
+| focal loss (`JOINT_LOSS=focal`) | 57.2 | 68.8 | 91.3 | 89.5 | 55.4 | 76.0 | 64.1 | 86.2 |
+| label smoothing (`JOINT_LOSS=ls`) | 55.2 | 70.7 | 91.1 | 88.6 | 51.9 | 78.4 | 62.5 | 86.2 |
+| binary loss (`JOINT_LOSS=binary`) | 51.2 | 71.3 | 93.2 | 92.3 | 50.4 | 74.0 | 59.9 | 84.1 |
+| R-Drop (`JOINT_RDROP=1`) | 54.6 | 73.9 | 90.0 | 92.1 | 51.9 | 77.7 | 62.2 | 85.7 |
+| FGM (`JOINT_FGM=1`) | 56.2 | 67.4 | 90.0 | 94.6 | 55.9 | 73.5 | 63.5 | 85.0 |
+| layer-wise LR decay 0.9 (`JOINT_LLRD=0.9`) | 52.5 | 66.0 | 91.4 | 88.3 | 48.7 | 77.7 | 59.9 | 84.2 |
+| mean pooling (`JOINT_POOL=mean`) | 53.4 | 71.6 | 90.2 | 93.3 | 48.2 | 82.1 | 60.7 | 85.7 |
+| NLI-pretrained DeBERTa-v3-base | 56.6 | 72.3 | 89.8 | 89.5 | 49.0 | 86.7 | 62.6 | 87.5 |
+| ModernBERT-base | 52.7 | 61.5 | 91.1 | 87.3 | 49.5 | 74.2 | 59.3 | 82.2 |
+| dual tower (`JOINT_ARCH=bi`) | 38.6 | 41.9 | 86.3 | 93.3 | 35.1 | 66.0 | 45.9 | 71.5 |
+| late fusion (`JOINT_ARCH=late`) | 33.9 | 35.6 | 82.6 | 92.1 | 43.4 | 45.1 | 44.2 | 68.3 |
+
+Only schema + hints was above the seed gap on both seeds, so it was trained on the large encoder (VSL10, read task only) and
+scored on the test sets:
+
+| large model | AMBROSIA | AmbiQT col. | AmbiQT tab. | BIRD | P | R | pooled F1 |
+|---|---|---|---|---|---|---|---|
+| read only (RL10) | 79.7 | 65.9 | 87.5 | 69.9 | 77.0 | 85.3 | 80.9 |
+| read only, schema + hints in input (VSL10) | 80.9 | 65.9 | 85.6 | 71.2 | 75.7 | 86.3 | 80.6 |
+| released (EU10, role head not used) | 80.3 | 69.8 | 88.3 | 71.1 | 77.1 | 87.3 | 81.8 |
+
+No gain on the large encoder (80.6 vs 80.9), so the recipe is unchanged. Dual tower and late fusion are clearly worse; loss,
+regularisation and encoder changes are within the seed gap.
