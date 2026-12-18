@@ -2165,3 +2165,31 @@ Correction (2026-12-18): the first large run of it (then tagged VSL10) did not r
 no `READ_CTX`, lr 2e-5, batch 32). It is a plain read-only large model and is kept as RLb10 (test pooled F1 80.6, RL10 80.9).
 The statement "no gain on the large encoder" made on 2026-12-17 is withdrawn; the run is repeated by `run_large_queue.sh`.
 Dual tower and late fusion are clearly worse; loss, regularisation and encoder changes are within the seed gap.
+
+## Training-data fixes and schema input on the large model (2026-12-18)
+
+Audit of the read training pairs (group type x label; Unrelated / Clear / Ambiguous): word groups, columns 7,969 / 4,380 / 1,022;
+word groups, tables 937 / 1,572 / 466; synonym columns 5,738 / 0 / 5,813; synonym tables 3,431 / 0 / 3,461. Synonym groups have no
+Clear rows, so "related synonym group" predicts Ambiguous by type alone.
+
+Two fixes, no new LLM calls: `DUP_STATED=1` (a Clear row for the member-specific wording of each synonym question) and `REWRITE_VAR=1`
+(two more stored rewrites per question as Ambiguous word-group rows). 110,343 read pairs instead of 102,934.
+
+Dev (base, read only; pooled F1): baseline 61.2 / 63.9 (two seeds); stated rows 61.4; values in input 57.9; values + stated 62.0;
+hints + stated 61.5; stated + more rewrites 63.4. All within seed noise.
+
+Test, large, one run each (F1 on the ambiguous class; pooled over 7,509 questions). All runs lr 1e-5, read batch 16; settings were
+checked in the process environment.
+
+| Run | Change | AMBROSIA | AmbiQT columns | AmbiQT tables | BIRD | Pooled P | Pooled R | Pooled F1 |
+|---|---|---|---|---|---|---|---|---|
+| RL10 | read only | 79.7 | 65.9 | 87.5 | 69.9 | 77.0 | 85.3 | 80.9 |
+| VSL10 | read only, schema + hints in the input (`READ_CTX=sch+hint READ_LEN=192`) | 79.2 | 63.6 | 88.3 | 71.3 | 75.4 | 86.4 | 80.6 |
+| RV10 | read only, both data fixes | 80.5 | 62.5 | 83.6 | 73.8 | 73.9 | 85.6 | 79.3 |
+| EU10 | read + role (released) | 80.3 | 69.8 | 88.3 | 71.1 | 77.1 | 87.3 | 81.8 |
+| EV10 | read + role, both data fixes | 79.9 | 63.9 | 84.3 | 71.6 | 73.4 | 86.6 | 79.5 |
+| zero-shot Opus | | 76.3 | 88.9 | 98.5 | 87.2 | 81.3 | 91.0 | 85.9 |
+
+Neither change is adopted. Schema + hints: pooled 80.6 vs 80.9, AmbiQT columns precision 57.0 -> 50.4. Data fixes: pooled -1.6 (read
+only) and -2.3 (read + role); the loss is precision on AmbiQT (columns 59.1 -> 52.3, tables 84.4 -> 78.5 with the role task). The
+released checkpoints stay EU10 and EB210.
