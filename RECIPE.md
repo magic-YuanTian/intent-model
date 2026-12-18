@@ -2235,3 +2235,8 @@ AmbiQT columns, flags per question kind (EU10 -> ED10): disambiguated clear 46 -
 224, original clear 86 -> 141 of 1,086. The intended error class is halved, but new false flags appear on original questions
 (for example "How many cartoons did each director create?" on `cartoon.directed_by` / `cartoon.written_by`), and the table-split
 clear questions rise from 69 to 145 of 741. BIRD precision rises to 96.5. Net pooled F1 is lower; the released checkpoints stay.
+
+Second use of the descriptions, no retraining (2026-12-18): a question word that occurs in exactly one member's description
+counts as naming that member (added to the string evidence of the released rule, EU10 features). Dev: AmbiQT dev 62.5 -> 64.7,
+AMBROSIA vague 72.2 -> 69.6. Test, one check of the fixed rule: AMBROSIA vague 64.0 -> 64.2, AmbiQT columns 69.8 -> 71.6,
+AmbiQT tables 88.3 -> 86.7 (30 true flags lost). No net gain; not adopted.
