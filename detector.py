@@ -65,6 +65,8 @@ class Detector:
         self.ctx = RD_.CTX
         if "sch" in self.ctx:                                            # READ_CTX: the columns of the group's tables, as in training
             for g in self.groups: g["sch"] = RD_.sch_ctx(self.db, g["members"])
+        if "val" in self.ctx:                                            # a few stored values of each member column
+            for g in self.groups: g["sch"] = g.get("sch", "") + RD_.val_ctx(self.db, g["members"])
         top = sorted((g["raw"] for g in self.groups), reverse=True)[:3]
         self.top = max(float(np.mean(top)), 0.05) if top else 1.0
         self.triggers = [dict(t, text=TD.text(t)) for t in TR.triggers(self.db)]

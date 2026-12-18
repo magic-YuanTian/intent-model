@@ -10,7 +10,7 @@ from transformers import AutoModel, AutoTokenizer
 import group_rel as GR
 from vector_index import CACHE
 DEV="cuda"; MODEL=os.environ.get("READ_MODEL",GR.MODEL); TAG=os.environ.get("READ_TAG","")   # READ_TAG names the weight/score files of another encoder
-CTX=os.environ.get("READ_CTX","")                   # more input for a word group: "sch" = the columns of its tables, "hint" = what the question names; "sch+hint" = both
+CTX=os.environ.get("READ_CTX","")                   # more input for a word group: "sch" = the columns of its tables, "hint" = what the question names; "val" = a few stored values of each member; join with +
 _DB={}
 def _db(name):
     if name not in _DB:
@@ -31,6 +31,16 @@ def sch_ctx(db,members,orig=None,cap=12):
     for t,cols in tabs[:2]:
         if cols: out.append(f"table {t.replace('_',' ')}: "+", ".join(x.replace("_"," ") for x in cols[:cap]))
     return " ; "+" ; ".join(out) if out else ""
+def val_ctx(db,members,orig=None,k=3):
+    """' ; values: a: v1, v2, v3 | b: ...': a few stored values of every member column (enrichment from the data, no LLM).
+    orig as in sch_ctx: synonymous names hold the values of the original column."""
+    if db is None or not all("." in m for m in members): return ""
+    out=[]
+    for m in members:
+        col=db.columns.get(f"{orig[0]}.{orig[1]}" if orig and orig[1] else m.lower())
+        vs=[str(v).strip()[:20] for v in (col.samples if col is not None else []) if str(v).strip()][:k]
+        if vs: out.append(m.split(".")[-1].replace("_"," ")+": "+", ".join(vs))
+    return " ; values: "+" | ".join(out) if out else ""
 def hint_ctx(db,members,q):
     """' ; question names: a, b' and ' ; question has a value of: a': string evidence given to the model as text."""
     import amb_score as A_, evidence as EV_
@@ -49,6 +59,7 @@ def gtext(members,kind,phrase,rng=None,db=None,q=None,orig=None):
         d=_db(db)
         if "hint" in CTX and q is not None: t+=hint_ctx(d,members,q)
         if "sch" in CTX: t+=sch_ctx(d,members,orig)
+        if "val" in CTX: t+=val_ctx(d,members,orig)
     return t
 def data(seed):
     rng=random.Random(seed)
@@ -65,7 +76,8 @@ def data(seed):
             return ' / '.join([p for p in [ph] if p]+extra)
     else:
         more=lambda db,members,ph: ph
-    var=pickle.load(open(CACHE/'real_rewrites_var.pkl','rb')) if 20<=seed<40 else {}
+    VAR=20<=seed<40 or os.environ.get('REWRITE_VAR')=='1'   # REWRITE_VAR=1: two more stored LLM rewrites per question as 'open' rows
+    var=pickle.load(open(CACHE/'real_rewrites_var.pkl','rb')) if VAR else {}
     EMPTY={'thing','things','thingies','thingy','ones','one','entries','entry','stuff','items','item','it','null','none','this','that','those','these','something','whatever','info','information','details','data'}
     def drop(ph,by):
         """the phrase list without the expression the question itself uses (no string matching to learn)"""
@@ -74,7 +86,7 @@ def data(seed):
     for x in rw:
         ph=x['phrase'].split(' / ',1)[1] if ' / ' in x['phrase'] else x['phrase']
         vs=[(x['vague'],x['by'])]
-        if 20<=seed<40:
+        if VAR:
             k=(x['db'],x['q'],"|".join(sorted(x['members'])))
             vs+=[(v['vague'],v['by']) for v in var.get(k,[])[:2]
                  if v['vague'].strip().lower()!=x['q'].strip().lower() and v['by'] and not (set(v['by'].lower().replace('"','').split())<=EMPTY)]
@@ -130,7 +142,7 @@ def duplicates(rng,cap=6):
         if os.environ.get("DUP_STATED")=="1":              # the same question with the name replaced by one synonym states a reading
             import re
             m=re.search(r'\b'+re.escape(ph)+r'(?=(s|es)?\b)',r['q'],flags=re.I)
-            if m: out.append((r['q'][:m.start()]+rng.choice(r['syn']).replace('_',' ')+r['q'][m.end():],gtext(mem,r['kind'],ph,rng),1))
+            if m: sq=r['q'][:m.start()]+rng.choice(r['syn']).replace('_',' ')+r['q'][m.end():]; out.append((sq,gtext(mem,r['kind'],ph,rng,db=r['db'],q=sq,orig=OR),1))
         if r['kind']=='columns': neg=[q for q,u,_ in used[r['db']] if u is not None and f"{t}.{c}" not in {x.lower() for x in u}]
         if os.environ.get("DUP_SPLIT")=="1" and r['kind']=='columns' and per[k]<=2:   # the same column stored in a table and in its side table
             two=[f"{t}.{c}",f"{t}_{c}.{c}"]; rng.shuffle(two)

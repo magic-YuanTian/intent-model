@@ -2159,14 +2159,9 @@ with another torch seed is the noise reference (pooled F1 61.2 vs 63.9).
 | dual tower (`JOINT_ARCH=bi`) | 38.6 | 41.9 | 86.3 | 93.3 | 35.1 | 66.0 | 45.9 | 71.5 |
 | late fusion (`JOINT_ARCH=late`) | 33.9 | 35.6 | 82.6 | 92.1 | 43.4 | 45.1 | 44.2 | 68.3 |
 
-Only schema + hints was above the seed gap on both seeds, so it was trained on the large encoder (VSL10, read task only) and
-scored on the test sets:
+Only schema + hints was above the seed gap on both seeds.
 
-| large model | AMBROSIA | AmbiQT col. | AmbiQT tab. | BIRD | P | R | pooled F1 |
-|---|---|---|---|---|---|---|---|
-| read only (RL10) | 79.7 | 65.9 | 87.5 | 69.9 | 77.0 | 85.3 | 80.9 |
-| read only, schema + hints in input (VSL10) | 80.9 | 65.9 | 85.6 | 71.2 | 75.7 | 86.3 | 80.6 |
-| released (EU10, role head not used) | 80.3 | 69.8 | 88.3 | 71.1 | 77.1 | 87.3 | 81.8 |
-
-No gain on the large encoder (80.6 vs 80.9), so the recipe is unchanged. Dual tower and late fusion are clearly worse; loss,
-regularisation and encoder changes are within the seed gap.
+Correction (2026-12-18): the first large run of it (then tagged VSL10) did not receive its settings (a shell quoting error:
+no `READ_CTX`, lr 2e-5, batch 32). It is a plain read-only large model and is kept as RLb10 (test pooled F1 80.6, RL10 80.9).
+The statement "no gain on the large encoder" made on 2026-12-17 is withdrawn; the run is repeated by `run_large_queue.sh`.
+Dual tower and late fusion are clearly worse; loss, regularisation and encoder changes are within the seed gap.
