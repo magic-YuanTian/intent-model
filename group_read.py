@@ -10,7 +10,7 @@ from transformers import AutoModel, AutoTokenizer
 import group_rel as GR
 from vector_index import CACHE
 DEV="cuda"; MODEL=os.environ.get("READ_MODEL",GR.MODEL); TAG=os.environ.get("READ_TAG","")   # READ_TAG names the weight/score files of another encoder
-CTX=os.environ.get("READ_CTX","")                   # more input for a word group: "sch" = the columns of its tables, "hint" = what the question names; "val" = a few stored values of each member; join with +
+CTX=os.environ.get("READ_CTX","")                   # more input for a word group: "sch" = the columns of its tables, "hint" = what the question names; "val" = a few stored values of each member; "desc" = one offline LLM sentence per member (member_desc.py); join with +
 _DB={}
 def _db(name):
     if name not in _DB:
@@ -41,6 +41,18 @@ def val_ctx(db,members,orig=None,k=3):
         vs=[str(v).strip()[:20] for v in (col.samples if col is not None else []) if str(v).strip()][:k]
         if vs: out.append(m.split(".")[-1].replace("_"," ")+": "+", ".join(vs))
     return " ; values: "+" | ".join(out) if out else ""
+_DESC=None
+def desc_ctx(name,members,orig=None,words=15):
+    """' ; meaning: a: sentence | b: sentence' from the offline descriptions. orig as in sch_ctx: a synonymous name carries
+    the sentence of its original column or table."""
+    global _DESC
+    if _DESC is None:
+        p=CACHE/'member_desc1.json'; _DESC=json.load(open(p)) if p.exists() else {}
+    D=_DESC.get(name,{}); out=[]
+    for m in members:
+        d=D.get((f"{orig[0]}.{orig[1]}" if orig[1] else orig[0]).lower() if orig else m.lower())
+        if d: out.append(m.split(".")[-1].replace("_"," ")+": "+" ".join(d.split()[:words]))
+    return " ; meaning: "+" | ".join(out) if out else ""
 def hint_ctx(db,members,q):
     """' ; question names: a, b' and ' ; question has a value of: a': string evidence given to the model as text."""
     import amb_score as A_, evidence as EV_
@@ -60,6 +72,7 @@ def gtext(members,kind,phrase,rng=None,db=None,q=None,orig=None):
         if "hint" in CTX and q is not None: t+=hint_ctx(d,members,q)
         if "sch" in CTX: t+=sch_ctx(d,members,orig)
         if "val" in CTX: t+=val_ctx(d,members,orig)
+        if "desc" in CTX: t+=desc_ctx(db,members,orig)
     return t
 def data(seed):
     rng=random.Random(seed)

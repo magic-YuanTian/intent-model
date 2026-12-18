@@ -2193,3 +2193,45 @@ checked in the process environment.
 Neither change is adopted. Schema + hints: pooled 80.6 vs 80.9, AmbiQT columns precision 57.0 -> 50.4. Data fixes: pooled -1.6 (read
 only) and -2.3 (read + role); the loss is precision on AmbiQT (columns 59.1 -> 52.3, tables 84.4 -> 78.5 with the role task). The
 released checkpoints stay EU10 and EB210.
+
+## Member descriptions as offline enrichment (`member_desc.py`, `READ_CTX=desc`, 2026-12-18) — not adopted
+
+Offline, one job per database: an LLM (Claude Sonnet 5.5 subagents) sees the schema with stored values, never a question and
+never the database name, and writes one sentence of at most 15 words for every member of an exclusive group. 451 databases
+(140 training, 36 dev, 275 test), 8,820 members described, 6 missing; about 2.0M subagent tokens in total (about 4.4k per
+database). The sentences are appended to the group text in training and at inference:
+`columns: pets . type | pets . kind ; meaning: type: Species of the pet, such as cat or dog; same as kind. | kind: ...`
+A training group built from synonymous names carries the sentence of its original column for every member.
+
+    python member_desc.py export all && python member_desc.py export test     # jobs -> .cache/llm_jobs/member_desc1
+    python member_desc.py ingest                                              # -> .cache/member_desc1.json
+    ./run_desc_dev.sh; ./run_desc_dev2.sh                                     # dev, base
+    ./run_desc_large_train.sh; ./run_desc_large_eval.sh                       # test, large
+
+Dev (base, read only). "Stated" = `DUP_STATED=1`, Clear rows for the member-specific wording of synonym questions.
+
+| Run | AmbiQT dev | vague | pooled P | pooled R | pooled F1 | flags on 302 disambiguated clear |
+|---|---|---|---|---|---|---|
+| RB10 / RBs10 (baseline, two seeds) | 53.6 / 57.8 | 68.0 / 64.5 | 51.4 / 51.7 | 75.6 / 83.5 | 61.2 / 63.9 | 115 / 118 |
+| VD10 descriptions | 51.8 | 72.1 | 48.8 | 77.4 | 59.8 | 186 |
+| VDH10 descriptions + hints | 51.0 | 65.9 | 48.3 | 74.4 | 58.6 | 171 |
+| VDS10 descriptions + stated | 61.8 | 68.8 | 59.8 | 77.4 | 67.5 | 51 |
+| VDSV10 descriptions + stated + more rewrites | 56.5 | 72.1 | 55.2 | 75.6 | 63.8 | 80 |
+
+Descriptions alone amplify the shortcut "same sentence for both members = Ambiguous" (synonym groups have no Clear rows);
+with the stated rows the false flags on disambiguated questions fall from 115 to 51.
+
+Test, large, one run each (settings checked in the process environment; every word group of the test databases carried
+its sentences):
+
+| Run | AMBROSIA | AmbiQT columns | AmbiQT tables | BIRD | Pooled P | Pooled R | Pooled F1 |
+|---|---|---|---|---|---|---|---|
+| RL10 read only | 79.7 | 65.9 | 87.5 | 69.9 | 77.0 | 85.3 | 80.9 |
+| RD10 read only + descriptions + stated | 79.3 | 64.7 | 87.7 | 69.0 | 75.7 | 86.1 | 80.6 |
+| EU10 read + role (released) | 80.3 | 69.8 | 88.3 | 71.1 | 77.1 | 87.3 | 81.8 |
+| ED10 read + role + descriptions + stated | 79.9 | 61.7 | 86.7 | 75.9 | 74.5 | 87.3 | 80.4 |
+
+AmbiQT columns, flags per question kind (EU10 -> ED10): disambiguated clear 46 -> 23 of 224, original ambiguous 191 -> 173 of
+224, original clear 86 -> 141 of 1,086. The intended error class is halved, but new false flags appear on original questions
+(for example "How many cartoons did each director create?" on `cartoon.directed_by` / `cartoon.written_by`), and the table-split
+clear questions rise from 69 to 145 of 741. BIRD precision rises to 96.5. Net pooled F1 is lower; the released checkpoints stay.
