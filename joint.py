@@ -77,7 +77,22 @@ class Net(nn.Module):
         return self.role(x) if task == "role" else self.read(x)
 
 
+GROUP_FMT = os.environ.get("GROUP_FMT", "")                          # "num": numbered interpretations instead of "a | b"
+
+
+def fmt(t: str) -> str:
+    """'columns: a | b ; words: w' -> 'columns ; interpretation 1: a ; interpretation 2: b ; words: w' (rule groups: the list
+    after 'readings:'). Only the list of interpretations is rewritten; any context after the next ' ; ' is kept."""
+    if GROUP_FMT != "num" or " | " not in t:
+        return t
+    head, _, rest = t.partition(" ; readings: ") if " ; readings: " in t else t.partition(": ")
+    lst, sep, tail = rest.partition(" ; ")
+    items = lst.split(" | ")
+    return head + " ; " + " ; ".join(f"interpretation {i + 1}: {x}" for i, x in enumerate(items)) + sep + tail
+
+
 def enc_read(tok, qs, ts):
+    ts = [fmt(t) for t in ts]
     if ARCH == "cross":
         return tok(qs, ts, truncation=True, max_length=READ_LEN, padding=True, return_tensors="pt").to(DEV)
     return dict(q=tok(qs, truncation=True, max_length=Q_LEN, padding=True, return_tensors="pt").to(DEV),

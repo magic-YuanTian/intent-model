@@ -61,6 +61,9 @@ class Detector:
             s = (v1.get(GR.key(g["members"]), {}).get("strength", 0.5) + g["rel"]["duplicates"] + g["rel"]["alternatives"]) / 2
             self.groups.append(dict(members=g["members"], kind=g["kind"], phrases=g.get("phrases", []), text=GR.group_text(g),
                                     raw=s, per=[U.member_atoms([m], self.atoms) for m in cm]))
+        if os.environ.get("WORDS_MAX"):                                  # at most k words in the group text (training shows 0 or 1 in 78% of rows)
+            k = int(os.environ["WORDS_MAX"])
+            for g in self.groups: g["text"] = GR.group_text(dict(members=g["members"], kind=g["kind"], phrases=g["phrases"][:k]))
         import group_read as RD_
         self.ctx = RD_.CTX
         if "sch" in self.ctx:                                            # READ_CTX: the columns of the group's tables, as in training
