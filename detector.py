@@ -66,6 +66,21 @@ class Detector:
             for g in self.groups: g["text"] = GR.group_text(dict(members=g["members"], kind=g["kind"], phrases=g["phrases"][:k]))
         import group_read as RD_
         self.ctx = RD_.CTX
+        if os.environ.get("DUP_RULE") == "1":                            # rule, no LLM: two columns of one table equal in every row are one group
+            have = {frozenset(m.lower() for m in g["members"]) for g in self.groups}
+            best = max((g["raw"] for g in self.groups), default=1.0)
+            for t, cols in self.db.schema().items():
+                cs = list(cols)
+                for i in range(len(cs)):
+                    for j in range(i + 1, len(cs)):
+                        mem = [f"{t}.{cs[i]}".lower(), f"{t}.{cs[j]}".lower()]
+                        if frozenset(mem) not in have and all(m in self.db.columns for m in mem) and RD_.same_data(self.db, mem):
+                            self.groups.append(dict(members=mem, kind="columns", phrases=[], text=GR.group_text(dict(members=mem, kind="columns")),
+                                                    raw=best, per=[U.member_atoms([self.cls.get(m, m)], self.atoms) for m in mem]))
+        if "rel" in self.ctx:                                            # same data or different data, right after the members as in training
+            for g in self.groups:
+                head, sep, tail = g["text"].partition(" ; ")
+                g["text"] = head + RD_.rel_ctx(self.db, g["members"]) + sep + tail
         if "sch" in self.ctx:                                            # READ_CTX: the columns of the group's tables, as in training
             for g in self.groups: g["sch"] = RD_.sch_ctx(self.db, g["members"])
         if "val" in self.ctx:                                            # a few stored values of each member column

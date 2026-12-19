@@ -10,7 +10,7 @@ from transformers import AutoModel, AutoTokenizer
 import group_rel as GR
 from vector_index import CACHE
 DEV="cuda"; MODEL=os.environ.get("READ_MODEL",GR.MODEL); TAG=os.environ.get("READ_TAG","")   # READ_TAG names the weight/score files of another encoder
-CTX=os.environ.get("READ_CTX","")                   # more input for a word group: "sch" = the columns of its tables, "hint" = what the question names; "val" = a few stored values of each member; "desc" = one offline LLM sentence per member (member_desc.py); join with +
+CTX=os.environ.get("READ_CTX","")                   # more input for a word group: "sch" = the columns of its tables, "hint" = what the question names; "val" = a few stored values of each member; "desc" = one offline LLM sentence per member (member_desc.py); "rel" = whether the members hold the same data; join with +
 _DB={}
 def _db(name):
     if name not in _DB:
@@ -53,6 +53,38 @@ def desc_ctx(name,members,orig=None,words=15):
         d=D.get((f"{orig[0]}.{orig[1]}" if orig[1] else orig[0]).lower() if orig else m.lower())
         if d: out.append(m.split(".")[-1].replace("_"," ")+": "+" ".join(d.split()[:words]))
     return " ; meaning: "+" | ".join(out) if out else ""
+_REL={}
+def same_data(db,members,cap=20000):
+    """True when the members hold the same data (enrichment from the data, no LLM): columns of one table that are equal in
+    every row, or tables with the same content. Such members are two names for one thing."""
+    if db is None: return False
+    k=(db.path,tuple(members))
+    if k in _REL: return _REL[k]
+    import sqlite3
+    Q=lambda x: '"'+x.replace('"','""')+'"'; r=False
+    try:
+        con=sqlite3.connect(f"file:{db.path}?mode=ro",uri=True); con.text_factory=lambda b: b.decode("utf-8","replace")
+        if all("." in m for m in members):
+            tabs={m.split(".")[0].lower() for m in members}
+            if len(tabs)==1 and len(members)>=2:
+                t=members[0].split(".")[0]; cs=[m.split(".",1)[1] for m in members]
+                n,k,ints=con.execute(f"SELECT count(*), count(DISTINCT {Q(cs[0])}), sum(typeof({Q(cs[0])})='integer') FROM {Q(t)}").fetchone()
+                diff=" OR ".join(f"{Q(cs[0])} IS NOT {Q(c)}" for c in cs[1:])
+                # row numbers of a tiny table are equal by chance (an id and a reference that both count 1, 2, 3): integers that
+                # never repeat need 20 rows
+                r=k>=2 and not (k==n and ints==n and n<20) and con.execute(f"SELECT 1 FROM {Q(t)} WHERE {diff} LIMIT 1").fetchone() is None
+        elif all("." not in m for m in members) and len(members)>=2:
+            sig=[]
+            for t in members:
+                cols=[x[1] for x in con.execute(f"PRAGMA table_info({Q(t)})")]
+                sig.append(sorted(tuple(sorted(str(x[0]) for x in con.execute(f"SELECT {Q(c)} FROM {Q(t)} LIMIT {cap}"))) for c in cols))
+            r=bool(sig[0]) and len(sig[0][0])>=3 and all(x==sig[0] for x in sig[1:])
+        con.close()
+    except Exception: r=False
+    _REL[k]=r; return r
+def rel_ctx(db,members,orig=None):
+    """' ; data: same' or ' ; data: different'. orig as in sch_ctx: synonymous names of one element hold the same data."""
+    return " ; data: same" if orig or same_data(db,members) else " ; data: different"
 def hint_ctx(db,members,q):
     """' ; question names: a, b' and ' ; question has a value of: a': string evidence given to the model as text."""
     import amb_score as A_, evidence as EV_
@@ -66,6 +98,7 @@ def gtext(members,kind,phrase,rng=None,db=None,q=None,orig=None):
     names=[m.replace("_"," ").replace("."," . ") for m in members]
     if rng: names=rng.sample(names,len(names))
     t=f"{kind}: "+" | ".join(names)
+    if "rel" in CTX and db is not None: t+=rel_ctx(_db(db),members,orig)      # right after the members, never cut by the length limit
     if phrase and (rng is None or rng.random()<.5): t+=f" ; words: {phrase}"
     if CTX and db is not None:
         d=_db(db)
@@ -129,6 +162,7 @@ def from_tables(sql):
     import re
     return {t.lower() for t in re.findall(r'\b(?:from|join)\s+([A-Za-z_]\w*)',sql,flags=re.I)}
 TAB_FROM=os.environ.get("TAB_FROM")=="1"              # table groups: a question is a 'none' row only if its query does not read the table
+HARD=int(os.environ.get("DUP_HARD","0"))               # per duplicate-type row, this many more Unrelated rows from questions on the same table
 def duplicates(rng,cap=6):
     """Duplicate-type groups (AmbiQT TRAIN split, Spider-train databases): one column or table is known
     under two synonymous names; a real question that uses it is 'open', one that does not is 'none'."""
@@ -164,6 +198,9 @@ def duplicates(rng,cap=6):
                 if neg: out.append((rng.choice(neg),tx,0))
         else: neg=[q for q,u,ft in used[r['db']] if u is not None and t not in {x.lower().split('.')[0] for x in u} and not (TAB_FROM and t in ft)]
         if neg: nq=rng.choice(neg); out.append((nq,gtext(mem,r['kind'],ph,rng,db=r['db'],q=nq,orig=OR),0))
+        if HARD and r['kind']=='columns':              # questions that read the same table and not this column: the hard Unrelated rows
+            hard=[q for q,u,_ in used[r['db']] if u is not None and f"{t}.{c}" not in {x.lower() for x in u} and t in {x.lower().split('.')[0] for x in u}]
+            for nq in rng.sample(hard,min(HARD,len(hard))): out.append((nq,gtext(mem,r['kind'],ph,rng,db=r['db'],q=nq,orig=OR),0))
     print('duplicate-type pairs',collections.Counter(y for _,_,y in out),flush=True)
     return out
 class Net(nn.Module):

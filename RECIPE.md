@@ -2277,3 +2277,75 @@ Released checkpoint EU10 with `TRIG_GAPS=1` (`./run_gaps_eval.sh`, tag EUg, no t
 Dev pooled 68.2 -> 66.8 (AmbiQT dev 62.5 -> 60.4, scope 89.1 -> 91.4). BIRD gains 3.1, AmbiQT loses 0.7 to 0.8 through false
 flags of "pooled or per group"; pooled F1 is unchanged within 0.2. Numbered interpretations in the model input
 (`GROUP_FMT=num`, VF10, base, dev): pooled 60.3 against 61.2 / 63.9, no difference.
+
+## Where AmbiQT columns are lost, and a tag for groups whose members hold the same data (2026-12-19)
+
+All on the development sets (AmbiQT dev 1,439 questions: 302 ambiguous, 302 disambiguated, 835 original clear; AMBROSIA
+few-shot vague 162). No test set was used for any choice below.
+
+Errors of the released model (EU10) on AmbiQT dev, fixed rule: 242 found, 230 false flags, 60 misses (F1 62.5).
+- False flags, disambiguated questions (114): the doubled pair itself 78, at a score of 0.51 to 0.56 (one member is named
+  and the model still gives P(ambiguous) near 1); another word group that holds one of the pair ("title" is named, the group
+  `nation | localname` fires) about 25; rule groups 12.
+- False flags, original clear questions (116): word groups of the original schema (`maker | fullname`, `name | localname`,
+  `continent | region`) and the pair on questions that do not use the column 76; rule groups 40 ("population" in several
+  tables 12, join path 12, best group 12).
+- Misses (60): no group for the pair 18 (the LLM step did not propose it); the pair read as Unrelated or Clear 42, mostly
+  questions that give only a stored value ("United Airlines flights") or that use a word equal to one synonym ("type of pet"
+  with `type | kind`; AmbiQT labels these ambiguous).
+
+Decision-rule variants computed from the stored features (one-off scripts, not kept), AmbiQT dev / AMBROSIA dev F1:
+released 62.5 / 72.2; one named member settles the group 61.9 / 72.1; a member named in an overlapping group settles 57.9 / 66.7;
+a stored value held by two members opens the group 64.8 / 72.2; full-name match only 62.3 / 73.7. Each rule trades false flags
+for misses one for one. Not adopted.
+Upper bound with a perfect linker (a word group may fire only if the gold SQL uses a member): 65.6. Better schema linking is
+not where the points are.
+Zero-shot Opus on the test set of the same kind: P 80.0, R 100.0. It flags every question that touches a doubled column and
+almost no question on the natural groups of the schema.
+
+Diagnosis: the training data holds two labelling conventions and the group text does not say which one applies.
+Duplicate-type groups (AmbiQT train, two names for one column): a natural question that uses the column is Ambiguous.
+Word groups of a real schema: a natural Spider question that uses one member is Clear. The data tells them apart: the two
+names of a duplicate hold the same values in every row.
+
+`group_read.same_data` (no LLM): columns of one table that are equal in every row (at least two different values; integers
+that never repeat need 20 rows, because an id and a reference of a tiny table are equal by chance), or tables with the same
+content. `READ_CTX=rel` writes ` ; data: same` or ` ; data: different` right after the members, in training and in the
+detector. Check: the injected pair is found in 15 of 15 AmbiQT dev databases and 27 of 30 held-out ones; no group of the 21
+AMBROSIA dev databases is tagged. `DUP_RULE=1` adds every such column pair that the LLM step missed as a group.
+`DUP_HARD=k`: k more Unrelated rows per duplicate-type row, from questions that read the same table and not the column.
+
+Base encoder, read task only, `./run_rel_dev.sh`, `./run_rel_dev2.sh` (F1; pooled P / R / F1 / AUROC):
+
+| Run | AmbiQT dev | vague | scope | attachment | pooled |
+|---|---|---|---|---|---|
+| RB10 (released recipe) | 53.6 | 68.0 | 91.1 | 90.9 | 51.4 / 75.6 / 61.2 / 85.4 |
+| VRELn10 = RB + tag, rule on | 53.3 | 74.7 | 93.2 | 87.2 | 44.5 / 91.2 / 59.8 / 89.9 |
+| RBs10 = RB + `DUP_STATED=1` | 57.8 | 64.5 | 91.3 | 95.9 | 51.7 / 83.5 / 63.9 / 87.7 |
+| VREL10 = RBs + tag, rule on | 58.8 | 75.0 | 92.0 | 85.4 | 51.7 / 87.0 / 64.8 / 89.2 |
+| VREL10, rule off | 60.5 | | | | |
+| VRELh10 = VREL + `DUP_HARD=2`, rule on | 60.8 | 72.1 | 91.4 | 88.9 | 59.6 / 77.4 / 67.3 / 87.3 |
+| VHN10 = RBs + `trigpairs_awh.json` | 53.9 | 72.2 | 92.2 | 90.9 | 50.2 / 79.5 / 61.6 / 87.4 |
+
+Flags on AmbiQT dev by source (ambiguous found through the pair / original clear flagged through the pair / disambiguated
+flagged through the pair): RBs10 233 / 93 / 77; VREL10 rule off 244 / 118 / 11; VREL10 rule on 254 / 175 / 14;
+VRELh10 202 / 42 / 10.
+- The tag removes the false flags on disambiguated questions (77 -> 11) and raises AUROC on AmbiQT dev (84.7 -> 87.2 with
+  stated rows, 80.4 -> 88.6 without).
+- With the tag the pair fires on more clear questions that read the same table; the pairs added by the rule have no word
+  list and cost 46 false flags for 10 detections.
+- Hard Unrelated rows cut these (175 -> 42) and also 52 detections; pooled F1 is the highest of the base runs (67.3), AUROC
+  is not higher. The gain at the fixed rule is partly a shift of the operating point.
+
+`trigger_hard.py` (rule groups, no LLM): 3,751 new Clear rows from real Spider-train questions whose SQL has the pattern of
+a rule group and reads its elements (pooled or per group 339, best group 415, rows or distinct 888, two named values 1,236,
+one name in several tables 1,019). Reason: in `trigpairs_aw.json` "pooled or per group" has 68 Ambiguous rows with an average
+word and 20 real rows with AVG in the SQL. Run VHN10: rule false flags on original clear AmbiQT dev questions 29 -> 28,
+pooled 63.9 -> 61.6. Not adopted.
+
+Edge of the fixed rule, noted and not changed: a word group read as Clear with certainty (P(ambiguous) 0, P(unrelated) 0, no
+member named) scores exactly 0.5 and is flagged. EU10 on the dev sets: 7 clear and 3 ambiguous questions are flagged this way.
+`amb_score.mention` misses a one-word column name of 10 or more letters when the question has its plural ("facilities"):
+with the fix AMBROSIA dev 72.2 -> 73.7, AmbiQT dev unchanged. Not changed in the released detector.
+
+Large runs `./run_rel_large.sh`: ELR10 = EU recipe + `READ_CTX=rel DUP_STATED=1`, ELRh10 = ELR + `DUP_HARD=2`.
