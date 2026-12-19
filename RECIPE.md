@@ -2240,3 +2240,40 @@ Second use of the descriptions, no retraining (2026-12-18): a question word that
 counts as naming that member (added to the string evidence of the released rule, EU10 features). Dev: AmbiQT dev 62.5 -> 64.7,
 AMBROSIA vague 72.2 -> 69.6. Test, one check of the fixed rule: AMBROSIA vague 64.0 -> 64.2, AmbiQT columns 69.8 -> 71.6,
 AmbiQT tables 88.3 -> 86.7 (30 true flags lost). No net gain; not adopted.
+
+## Coverage by SQL pattern, and the released model with the gap rules on (2026-12-19)
+
+The 296 ambiguous questions written by Opus for 33 databases (`site_coverage.py`, sets bird / fresh / pilot; the writer never
+saw our groups) were each labelled with the SQL pattern in which their interpretations differ (labels by the assistant, a
+model; `.cache/coverage_sql_pattern.json`). Covered = matched to one of our groups in the stored matching rounds, which
+include the gap rules (`TRIG_GAPS=1`).
+
+| SQL pattern | covered |
+|---|---|
+| Column (a different column) | 50/59 |
+| Table (the same thing stored in two tables) | 26/32 |
+| Join path or direction | 10/12 |
+| Value set (which values of a category column a word covers) | 0/8 |
+| AND or OR (INTERSECT or UNION) | 15/19 |
+| Condition grouping (A AND (B OR C)) | 8/8 |
+| Quantifier (any or every, same row or any row) | 2/6 |
+| Threshold (WHERE col > :n) | 33/41 |
+| Top-k (threshold or LIMIT, top one or top few) | 32/36 |
+| Distinct (COUNT(*) or COUNT(DISTINCT)) | 28/36 |
+| Aggregation level (pooled or per group) | 12/15 |
+| Aggregate function (SUM, AVG, MAX or the list) | 1/4 |
+| Stored or computed | 8/15 |
+| Latest or all rows | 2/4 |
+| Outer join | 0/1 |
+| All | 227/296 = 77% (bird 64/88, fresh 66/88, pilot 97/120) |
+
+Released checkpoint EU10 with `TRIG_GAPS=1` (`./run_gaps_eval.sh`, tag EUg, no training; the gap rules are off by default):
+
+| | AMBROSIA | AmbiQT columns | AmbiQT tables | BIRD | pooled P / R / F1 |
+|---|---|---|---|---|---|
+| EU10 | 80.3 | 69.8 | 88.3 | 71.1 (P 86.9, R 60.2) | 77.1 / 87.3 / 81.8 |
+| EU10 + gap rules | 80.3 | 69.0 | 87.6 | 74.2 (P 83.1, R 67.0) | 76.1 / 87.9 / 81.6 |
+
+Dev pooled 68.2 -> 66.8 (AmbiQT dev 62.5 -> 60.4, scope 89.1 -> 91.4). BIRD gains 3.1, AmbiQT loses 0.7 to 0.8 through false
+flags of "pooled or per group"; pooled F1 is unchanged within 0.2. Numbered interpretations in the model input
+(`GROUP_FMT=num`, VF10, base, dev): pooled 60.3 against 61.2 / 63.9, no difference.
