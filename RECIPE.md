@@ -2376,7 +2376,17 @@ BIRD features were stopped: `same_data` checks every column pair of a table one 
 | ELR10 | 76.4 / 83.0 / 79.6 | 56.3 / 83.9 / 67.4 | 80.4 / 82.7 / 81.5 | 75.2 / 83.0 / 78.9 |
 | ELRh10 | 77.6 / 81.4 / 79.4 | 53.0 / 81.7 / 64.3 | 79.4 / 85.4 / 82.3 | 74.9 / 83.0 / 78.7 |
 
-Worse than EU10 on every set, most on AmbiQT tables (recall 92.6 -> 82.7). Every large run with `DUP_STATED=1` so far lost
+With the rule off, all four test sets (`pr_table.py`, P / R / F1):
+
+| tag | AMBROSIA | AmbiQT columns | AmbiQT tables | BIRD | pooled |
+|---|---|---|---|---|---|
+| EU10 | 75.5 / 85.6 / 80.3 | 59.1 / 85.3 / 69.8 | 84.4 / 92.6 / 88.3 | 86.9 / 60.2 / 71.1 | 77.1 / 87.3 / 81.8 |
+| ELR10nr | 77.1 / 82.9 / 79.9 | 56.5 / 83.9 / 67.5 | 80.4 / 82.7 / 81.5 | 93.5 / 65.9 / 77.3 | 76.0 / 82.3 / 79.0 |
+| ELRh10nr | 78.0 / 81.4 / 79.7 | 52.9 / 81.2 / 64.1 | 79.4 / 85.4 / 82.3 | 85.0 / 58.0 / 68.9 | 75.3 / 82.0 / 78.5 |
+| zero-shot Opus | 69.8 / 84.1 / 76.3 | 80.0 / 100.0 / 88.9 | 98.1 / 99.0 / 98.5 | 100.0 / 77.3 / 87.2 | 81.3 / 91.0 / 85.9 |
+| zero-shot Sonnet | 60.6 / 41.3 / 49.1 | 86.2 / 97.8 / 91.6 | 96.3 / 71.2 / 81.9 | 100.0 / 65.9 / 79.5 | 79.0 / 58.9 / 67.5 |
+
+Worse than EU10 on the three large sets, most on AmbiQT tables (recall 92.6 -> 82.7). BIRD has 132 questions (ELR10nr finds 58 of 88 against 53). Every large run with `DUP_STATED=1` so far lost
 AmbiQT tables on the test set (EV10 84.3, RV10 83.6, ELR10 81.5 against 88.3), and the dev sets do not show it because they
 hold no table duplicates.
 
