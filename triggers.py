@@ -168,6 +168,47 @@ def grid_triggers(db, fks, keys):
     return out
 
 
+STORED = re.compile(r"(^|_)(total|sum|balance|avg|average)(_|$)")
+UNIT = re.compile(r"price|cost|fee|charge|wage|(^|_)rate($|_)")
+QTY = re.compile(r"quantity|qty|(^|_)(units?|hours|nights|copies|pieces|items)($|_)")
+
+
+def stored_triggers(db, fks, keys):
+    """Stored or computed, SQL pattern: SELECT a stored column, or an expression over other columns or rows (TRIG_STORED=1).
+    aggregate  a stored total (name has total / sum / balance / average) in a table whose rows have detail rows with a quantity
+    row        a unit value next to a quantity in one table: the value as stored, or value times quantity"""
+    T = lambda k: k.split(".")[0]; out = []
+    isnum = lambda c: (c.numeric or getattr(c, "data_numeric", False)) and c.key not in keys and not IDLIKE.search(c.name.lower())
+    child = collections.defaultdict(set)
+    for a, b in fks:
+        child[T(b)].add(T(a))
+    by = collections.defaultdict(list)
+    for c in db.columns.values():
+        if isnum(c) and not DATE.search(c.name.lower()) and not NONQTY.search(c.name.lower()):
+            by[c.table].append(c)
+    have = set()
+    for t, cols in by.items():
+        for c in cols:
+            if not STORED.search(c.name.lower()) or c.name.lower().endswith("count"):
+                continue
+            for ct in sorted(child[t]):
+                det = [d for d in by.get(ct, []) if not STORED.search(d.name.lower())]
+                near = [d for d in det if shared_part(d.name, c.name, 4)] or (det if len(det) == 1 else [])
+                for d in near[:1]:
+                    if (c.key, d.key) not in have:
+                        have.add((c.key, d.key))
+                        out.append(dict(kind="O", slot="aggregate", name=f"stored {c.key}", elements=[c.key, d.key],
+                                        readings=[f"read {c.key}", f"compute it from {d.key} over the rows of {ct}"]))
+        unit = [c for c in cols if UNIT.search(c.name.lower()) and not STORED.search(c.name.lower())]
+        qty = [c for c in cols if QTY.search(c.name.lower())]
+        for u in unit[:2]:
+            for q in qty[:1]:
+                if u is not q:
+                    out.append(dict(kind="O", slot="aggregate", name=f"{u.key} alone or times {q.key}", elements=[u.key, q.key],
+                                    readings=[f"{u.key} as stored, for one unit", f"{u.key} times {q.key}"]))
+    return out
+
+
 def shared_part(x: str, y: str, n: int = 5) -> bool:
     """Two column names share a word-like part of at least n letters that is not a generic word."""
     x, y = x.lower(), y.lower()
@@ -413,6 +454,8 @@ def triggers(db, all_links: bool = False) -> list[dict]:
         out += gap_triggers(db, fks, keys)
     if GAPS() >= 2:
         out += grid_triggers(db, fks, keys)
+    if os.environ.get("TRIG_STORED") == "1":
+        out += stored_triggers(db, fks, keys)
     seen = set()                                                          # two foreign keys can give the same site twice
     out = [t for t in out if not ((k := (t['kind'], t['slot'], t['name'])) in seen or seen.add(k))]
     return out

@@ -2349,3 +2349,24 @@ member named) scores exactly 0.5 and is flagged. EU10 on the dev sets: 7 clear a
 with the fix AMBROSIA dev 72.2 -> 73.7, AmbiQT dev unchanged. Not changed in the released detector.
 
 Large runs `./run_rel_large.sh`: ELR10 = EU recipe + `READ_CTX=rel DUP_STATED=1`, ELRh10 = ELR + `DUP_HARD=2`.
+
+## Stored or computed: two rule kinds written and counted (`triggers.stored_triggers`, `TRIG_STORED=1`, 2026-12-19) — not continued
+
+SQL pattern: SELECT a stored column, or an expression over other columns or rows. Written from the four uncovered questions of
+the pilot and fresh written sets (BIRD questions were not used for the design).
+- stored total: a column whose name has total / sum / balance / average, in a table whose detail rows hold a quantity
+  (readings: read it | compute it from the detail rows; probe `group_probes.p_stored`).
+- unit value next to a quantity in one table (`unitprice`, `quantity`): the value as stored | value times quantity
+  (probe `p_times`: SUM(u) against SUM(u * q)).
+
+| Databases | with a group | groups | probe: readings differ |
+|---|---|---|---|
+| 140 Spider training databases | 3 | 5 | 4 |
+| 26 databases of the pilot and fresh written sets | 2 | 2 | 2 |
+| 11 BIRD dev databases | 0 | 0 | 0 |
+| 21 AMBROSIA dev databases | 1 | 1 | 1 |
+
+The two groups on the written sets are the two questions the rules were modelled on ("How much money is in account 1?",
+"What is the total cost of materials?"). No BIRD database gets a group and three training databases are too few to write
+training questions for. No LLM batch was run. The other uncovered questions of this pattern need an expression that the
+schema does not announce (percentage times population, a margin from revenue and expenses). The rules stay in the code, off.

@@ -269,8 +269,16 @@ def p_stored(con, db, g):
     return sets
 
 
+def p_times(con, db, g):
+    """A unit value as stored, or times the quantity next to it: the totals differ when some quantity is not 1."""
+    (t, u), (_, q) = _col(g["members"][0]), _col(g["members"][1])
+    return [[f"SELECT ROUND(SUM({u}), 4) FROM {t}", f"SELECT ROUND(SUM({u} * {q}), 4) FROM {t}"]]
+
+
 def proposer(g):
     n, k = g["name"], g["kind"]
+    if " alone or times " in n:
+        return p_times
     if n == "join path":
         return p_join
     if g["source"] != "schema rule" or n.startswith('"'):

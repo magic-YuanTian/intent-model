@@ -107,6 +107,9 @@ def templates(db, g):
                     f"SELECT {Q(lq[0])} FROM {Q(t)} GROUP BY {Q(lq[0])} HAVING COUNT(DISTINCT {Q(lp[0])}) = (SELECT COUNT(*) FROM {Q(p)})"]
         return [f"SELECT {Q(lq[0])} FROM {Q(t)} WHERE {Q(lp[0])} IN (:a, :b) GROUP BY {Q(lq[0])} HAVING COUNT(DISTINCT {Q(lp[0])}) = 2",
                 f"SELECT DISTINCT {Q(lq[0])} FROM {Q(t)} WHERE {Q(lp[0])} IN (:a, :b)"]
+    if " alone or times " in n:
+        u, q = el
+        return [f"SELECT SUM({Q(u)}) FROM {Q(T(u))}", f"SELECT SUM({Q(u)} * {Q(q)}) FROM {Q(T(u))}"]
     if n.startswith("stored "):
         c = el[0]; d = el[1]
         if "." in d:                                                       # detail rows carry the same quantity
