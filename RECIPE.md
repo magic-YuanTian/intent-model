@@ -2350,16 +2350,96 @@ with the fix AMBROSIA dev 72.2 -> 73.7, AmbiQT dev unchanged. Not changed in the
 
 Large runs `./run_rel_large.sh`: ELR10 = EU recipe + `READ_CTX=rel DUP_STATED=1`, ELRh10 = ELR + `DUP_HARD=2`.
 
+Large encoder, dev sets (one run each; `nr` = identical-column rule off):
+
+| tag | AmbiQT dev | vague | scope | attachment | pooled P | R | F1 | AUROC |
+|---|---|---|---|---|---|---|---|---|
+| EU10 (released) | 62.5 | 72.2 | 89.1 | 93.3 | 57.9 | 83.0 | 68.2 | 90.2 |
+| ELR10 | 61.7 | 65.9 | 89.3 | 93.5 | 57.9 | 80.0 | 67.2 | 88.5 |
+| ELR10nr | 62.7 | 65.9 | 89.3 | 96.0 | 60.5 | 78.4 | 68.3 | 88.4 |
+| ELRh10 | 56.3 | 72.3 | 90.9 | 97.3 | 58.1 | 72.6 | 64.5 | 83.8 |
+| ELRh10nr | 54.9 | 72.3 | 90.9 | 97.3 | 57.9 | 70.7 | 63.7 | 83.3 |
+
+Not adopted. On the large encoder the tag moves errors and does not remove them. AmbiQT dev, EU10 -> ELR10nr: false flags on
+disambiguated questions 114 -> 55, false flags on original clear questions 116 -> 140 (53 through the pair group alone), ambiguous
+found 242 -> 227, AUROC 87.9 -> 85.9. The hard Unrelated rows lose 57 detections through the pair group (185 -> 128) for 33
+fewer false flags and lower the AUROC to 77.4. The gain of 2 to 3 points seen with the base encoder did not carry over, as
+with earlier base-only gains. The released checkpoint stays EU10.
+
+Final check on three test sets with the identical-column rule on (P / R / F1; pooled over these three sets). The rule-on
+BIRD features were stopped: `same_data` checks every column pair of a table one query at a time, and one wide BIRD table
+(about 70 columns) took more than 15 minutes, so the rule as written does not scale to wide tables.
+
+| tag | AMBROSIA | AmbiQT columns | AmbiQT tables | pooled (3 sets) |
+|---|---|---|---|---|
+| EU10 | 75.5 / 85.6 / 80.3 | 59.1 / 85.3 / 69.8 | 84.4 / 92.6 / 88.3 | 76.8 / 88.3 / 82.2 |
+| ELR10 | 76.4 / 83.0 / 79.6 | 56.3 / 83.9 / 67.4 | 80.4 / 82.7 / 81.5 | 75.2 / 83.0 / 78.9 |
+| ELRh10 | 77.6 / 81.4 / 79.4 | 53.0 / 81.7 / 64.3 | 79.4 / 85.4 / 82.3 | 74.9 / 83.0 / 78.7 |
+
+Worse than EU10 on every set, most on AmbiQT tables (recall 92.6 -> 82.7). Every large run with `DUP_STATED=1` so far lost
+AmbiQT tables on the test set (EV10 84.3, RV10 83.6, ELR10 81.5 against 88.3), and the dev sets do not show it because they
+hold no table duplicates.
+
+### Separate thresholds for word groups and rule groups: better on dev, worse on test (2026-12-19, free)
+
+Scratch scripts `thr.py`, `thr3.py`, `thr_test.py` on stored features of EU10. Grid 0.5 to 0.95 for each of the two thresholds.
+
+| EU10 | AmbiQT dev | vague | scope | attachment | pooled dev F1 |
+|---|---|---|---|---|---|
+| word 0.5, rule 0.5 (released) | 62.5 | 72.2 | 89.1 | 93.3 | 68.2 |
+| word 0.75, rule 0.95 (best on pooled dev) | 66.2 | 74.4 | 90.0 | 95.9 | 72.3 |
+
+One check on the test sets (P / R / F1):
+
+| EU10 | AMBROSIA | AmbiQT columns | AmbiQT tables | BIRD | pooled |
+|---|---|---|---|---|---|
+| word 0.5, rule 0.5 | 75.5 / 85.6 / 80.3 | 59.1 / 85.3 / 69.8 | 84.4 / 92.6 / 88.3 | 86.9 / 60.2 / 71.1 | 77.1 / 87.3 / 81.8 |
+| word 0.75, rule 0.95 | 81.6 / 80.3 / 81.0 | 71.6 / 79.9 / 75.5 | 87.0 / 69.2 / 77.1 | 93.0 / 45.5 / 61.1 | 82.4 / 74.8 / 78.4 |
+
+Not adopted: pooled test F1 falls 3.4. The dev sets hold AmbiQT synonymous columns and AMBROSIA only. They hold no table
+duplicates (2 ambiguous dev questions are found through a table group) and no BIRD-like questions, and these are the two test
+sets that lose recall. A threshold cannot be chosen on the present dev sets. One factor at a time on dev (columns, tables or
+rules threshold alone) moves pooled dev F1 by at most 1.8, within run-to-run noise.
+
+### One checkpoint from the mean of several (`soup.py`, `run_soup.sh`, 2026-12-19, free)
+
+Mean of the weights of large checkpoints that share the released input format. No training, one checkpoint as output.
+
+| tag | mean of | AmbiQT dev | vague | scope | attachment | pooled dev F1 | AUROC |
+|---|---|---|---|---|---|---|---|
+| EU10 | - | 62.5 | 72.2 | 89.1 | 93.3 | 68.2 | 90.2 |
+| SA10 | EU10, EL10 | 59.9 | 71.0 | 93.2 | 93.3 | 66.3 | 90.4 |
+| SB10 | EU10, EL10, RL10 | 52.7 | 71.3 | 95.0 | 87.2 | 60.8 | 85.3 |
+| SC10 | EU10, EL10, RL10, ES10 | 57.9 | 68.8 | 80.5 | 78.9 | 62.7 | 82.3 |
+| SD10 | EU10, EL10, RL10, ES10, EV10, RV10 | 56.4 | 71.7 | 91.3 | 83.8 | 63.6 | 83.8 |
+
+Not adopted. The mean of two keeps the AUROC and gains nothing. The mean of three or more loses 5 to 8 points of AUROC, so
+separately fine-tuned runs of this recipe do not end close enough to be averaged. The averaged checkpoints were deleted.
+
+### Errors against zero-shot Opus, per test set (2026-12-19, `budget.py`, `tab.py`, counts only)
+
+| Test set | questions | ambiguous | EU10 false flags | EU10 misses | Opus false flags | Opus misses | EU10 errors minus Opus errors |
+|---|---|---|---|---|---|---|---|
+| AMBROSIA | 3,819 | 1,149 | 319 | 165 | 418 | 183 | -117 |
+| AmbiQT columns | 1,534 | 224 | 132 | 33 | 56 | 0 | +109 |
+| AmbiQT tables | 2,024 | 886 | 151 | 66 | 17 | 9 | +191 |
+| BIRD | 132 | 88 | 8 | 35 | 0 | 20 | +23 |
+
+AmbiQT tables is the largest part of the pooled gap, not AmbiQT columns. By benchmark kind, EU10: synonymous tables 26 of 637
+ambiguous missed and 82 of 397 clear flagged; split tables 40 of 249 missed and 69 of 741 clear flagged. Opus: 0 and 12; 9 and 5.
+On every set EU10 flags 9 to 21% of the clear questions (AMBROSIA 12%, AmbiQT columns 10%, synonymous tables 21%, split tables 9%,
+BIRD 18%). Opus flags 1 to 4% of the clear AmbiQT questions, none on BIRD and 16% on AMBROSIA.
+
 ## Stored or computed: two rule kinds written and counted (`triggers.stored_triggers`, `TRIG_STORED=1`, 2026-12-19) — not continued
 
 SQL pattern: SELECT a stored column, or an expression over other columns or rows. Written from the four uncovered questions of
 the pilot and fresh written sets (BIRD questions were not used for the design).
 - stored total: a column whose name has total / sum / balance / average, in a table whose detail rows hold a quantity
-  (readings: read it | compute it from the detail rows; probe `group_probes.p_stored`).
+  (interpretations: read it | compute it from the detail rows; probe `group_probes.p_stored`).
 - unit value next to a quantity in one table (`unitprice`, `quantity`): the value as stored | value times quantity
   (probe `p_times`: SUM(u) against SUM(u * q)).
 
-| Databases | with a group | groups | probe: readings differ |
+| Databases | with a group | groups | probe: interpretations differ |
 |---|---|---|---|
 | 140 Spider training databases | 3 | 5 | 4 |
 | 26 databases of the pilot and fresh written sets | 2 | 2 | 2 |
